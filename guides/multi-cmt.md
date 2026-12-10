@@ -16,7 +16,7 @@ Use multi-CMT to ask whether parts of a large rupture can be told apart by their
 | 2004 Sumatra, first-hour W phase | 10 s | 33 s | **1 h** |
 | 2004 Sumatra, mantle waves | 14 s | 127 s | **9 h 27 min** |
 
-Add 2½–4 minutes to download the records. The first earthquake at a new depth also needs 1–3 minutes to calculate Green functions. [Measured times](../validation/timing/method_wall_time.tsv) · [Eight earthquakes](../validation/multi-cmt/runtime.tsv)
+Add 2½–4 minutes to download the records. The first earthquake at a new depth also needs 1–3 minutes to calculate Green functions. [How the times were measured](../validation/timing/README.md)
 
 ## How it works
 
@@ -34,17 +34,17 @@ Add 2½–4 minutes to download the records. The first earthquake at a new depth
 
 ![Centroids and moment-rate histories from the Wharton, Kaikōura and Sumatra benchmarks](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.png)
 
-**Our sources and the published ones.** Squares are published locations. Beachballs are our mechanisms, labeled with their time. The lower panels show moment rate, with a different scale for each earthquake. [Print version](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.pdf)
+**Sources found here and the published ones.** Squares are published locations. Beachballs are the mechanisms found here, labeled with their time. The lower panels show moment rate, with a different scale for each earthquake. [Print version](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.pdf)
 
 | Earthquake | Sources in the paper | Sources here | What agrees and what does not |
 |---|---:|---:|---|
-| [Wharton Basin](../validation/multi-cmt/events/Wharton/README.md) | 2 | 2 of 3 tested | Both put the later source to the west-southwest. It is 63 s and 303 km from the first one here, and 70 s and 209 km in the paper. Our first source has 51% of the moment, against about 68%. |
-| [Kaikōura](../validation/multi-cmt/events/Kaikoura/README.md) | 4 | 1 of 4 | We see one main source, to the northeast. The authors also used mapped faults and a 3-D Earth model. Our data alone cannot separate the four mechanisms. |
-| [Sumatra–Andaman](../validation/multi-cmt/events/Sumatra/README.md) | 5 | 3 of 5, from nine hours | Both move northward. Ours ends near 272 s with 4.08 × 10²² N m. The paper continues to 490 s with 1.17 × 10²³ N m. |
+| [Wharton Basin](../validation/multi-cmt/events/Wharton/README.md) | 2 | 2 of 3 tested | Both put the later source to the west-southwest. It is 63 s and 303 km from the first one here, and 70 s and 209 km in the paper. The first source here has 51% of the moment, against about 68%. |
+| [Kaikōura](../validation/multi-cmt/events/Kaikoura/README.md) | 4 | 1 of 4 | The data show one main source, to the northeast. The authors also used mapped faults and a 3-D Earth model. These data alone cannot separate the four mechanisms. |
+| [Sumatra–Andaman](../validation/multi-cmt/events/Sumatra/README.md) | 5 | 3 of 5, from nine hours | Both move northward. The solution here ends near 272 s with 4.08 × 10²² N m. The paper continues to 490 s with 1.17 × 10²³ N m. |
 
-**Wenchuan.** Yue and Lay found seven parts, using body waves and a 300 km search along the fault. We tried up to seven sources at 100–450 s and still found support for only two. Seven sources fit one group of unused stations better, but only with large moments that cancel each other. [Yue & Lay (2020), Fig. 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [Tests](../validation/multi-cmt/source-tests/README.md#can-wenchuan-resolve-seven-sources)
+**Wenchuan.** Yue and Lay found seven parts, using body waves and a 300 km search along the fault. The test here tried up to seven sources at 100–450 s and still found support for only two. Seven sources fit one group of unused stations better, but only with large moments that cancel each other. [Yue & Lay (2020), Fig. 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [Tests](../validation/multi-cmt/source-tests/README.md#can-wenchuan-resolve-seven-sources)
 
-**Tohoku.** The search chose three sources out of up to five. The last two are only 2 s apart. They moved 251 and 579 km when we changed the stations, so we cannot say that they are two separate parts of the rupture.
+**Tohoku.** The search chose three sources out of up to five. The last two are only 2 s apart. They moved 251 and 579 km when the stations changed, so they cannot be called two separate parts of the rupture.
 
 ## Run an earthquake
 
@@ -68,11 +68,11 @@ The first command downloads the records and calculates the Green functions. The 
 |---|---|
 | Choose the largest number of sources | `--max-sources 7` |
 | Use Green functions you already calculated | `--cmt-greens FOLDER` |
-| Use our published displacement records | `--cmt-records FILE` |
+| Use the published displacement records | `--cmt-records FILE` |
 
 [Inversion program](../codes/cmt_inversion.py) · [Wharton records](../validation/multi-cmt/events/Wharton/README.md#data-and-reproduction)
 
-**One hour or nine?** For Sumatra, the first hour gave four sources with 7.12 × 10²² N m in total. The last one moved 1,131 km when we used separate stations. At seven stations that neither fit had used, the one-hour result predicted the W phase better and the nine-hour result predicted the later mantle waves better. Use the first hour for an early estimate of moment. Neither fit locates the northern end of the rupture well. [Comparison](../validation/multi-cmt/source-tests/README.md#how-much-record-does-sumatra-need)
+**One hour or nine?** For Sumatra, the first hour gave four sources with 7.12 × 10²² N m in total. The last one moved 1,131 km with separate stations. At seven stations that neither fit had used, the one-hour result predicted the W phase better and the nine-hour result predicted the later mantle waves better. Use the first hour for an early estimate of moment. Neither fit locates the northern end of the rupture well. [Comparison](../validation/multi-cmt/source-tests/README.md#how-much-record-does-sumatra-need)
 
 ## Read a solution
 
@@ -84,11 +84,11 @@ Look in this order:
 
 Beachballs are lower-hemisphere projections. On the maps, their area is proportional to moment. In the movies, it is proportional to moment rate at that second. A movie frame every second does not mean that the data resolve one second.
 
-**How many sources?** We divide the stations by azimuth into three groups: one to fit, one to choose the number of sources, and one for a final test. Another source must reduce the misfit at the second group by at least 5%. Very small sources and sources that cancel each other are limited. [Example: sources](../validation/multi-cmt/events/Tohoku/centroids.tsv) · [Number of sources and misfit](../validation/multi-cmt/events/Tohoku/models.tsv) · [Effect of changing stations](../validation/multi-cmt/events/Tohoku/station_sensitivity.tsv)
+**How many sources?** The stations are divided by azimuth into three groups: one to fit, one to choose the number of sources, and one for a final test. Another source must reduce the misfit at the second group by at least 5%. Very small sources and sources that cancel each other are limited. [Example: Tohoku](../validation/multi-cmt/events/Tohoku/README.md)
 
 ![Long-period station distribution and observed and predicted Wharton displacement](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.png)
 
-**2012-04-11 M8.6 Wharton Basin.** The map shows which stations were used to fit the sources and which to test them. The seismograms compare observed and predicted displacement. The match at the test stations supports two sources. Their positions and their shares of the moment differ from the published solution. [Full-size figure](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.pdf) · [Movie](../validation/multi-cmt/events/Wharton/Wharton_moment_release.mp4) · [Fit at the test stations](../validation/multi-cmt/events/Wharton/new_station_predictions.tsv)
+**2012-04-11 M8.6 Wharton Basin.** The map shows which stations were used to fit the sources and which to test them. The seismograms compare observed and predicted displacement. The match at the test stations supports two sources. Their positions and their shares of the moment differ from the published solution. [Full-size figure](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.pdf) · [Movie](../validation/multi-cmt/events/Wharton/Wharton_moment_release.mp4)
 
 ## Compare with P-wave radiation
 
@@ -101,4 +101,4 @@ Both commands show BP, MUSIC and CS from two arrays beside the moment release, o
 
 ## Credit
 
-Tsai, Nettles, Ekström and Dziewonski used five sources for Sumatra–Andaman. Duputel and colleagues fitted two to the W phase of the 2012 Wharton Basin earthquake. Duputel and Rivera used four on known faults for Kaikōura. The inversion here is our own Python program, not theirs. The source search and station tests are our choices. [Tsai et al. (2005)](https://doi.org/10.1029/2005GL023813) · [Duputel et al. (2012), §5](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Kanamori & Rivera, W phase](https://doi.org/10.1111/j.1365-246X.2008.03887.x) · [Wang et al., QSSP](https://doi.org/10.1093/gji/ggx259) · [QSSP program](https://github.com/pyrocko/fomosto-qssp2017/tree/0b663dcf78ebd451e2c2fb754aaf3879d4901ade) · [Print this guide](../pdfs/guides/multi-cmt.pdf)
+Tsai, Nettles, Ekström and Dziewonski used five sources for Sumatra–Andaman. Duputel and colleagues fitted two to the W phase of the 2012 Wharton Basin earthquake. Duputel and Rivera used four on known faults for Kaikōura. The inversion here is a separate Python program, not theirs. The source search and station tests were chosen for this project. [Tsai et al. (2005)](https://doi.org/10.1029/2005GL023813) · [Duputel et al. (2012), §5](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Kanamori & Rivera, W phase](https://doi.org/10.1111/j.1365-246X.2008.03887.x) · [Wang et al., QSSP](https://doi.org/10.1093/gji/ggx259) · [QSSP program](https://github.com/pyrocko/fomosto-qssp2017/tree/0b663dcf78ebd451e2c2fb754aaf3879d4901ade) · [Print this guide](../pdfs/guides/multi-cmt.pdf)

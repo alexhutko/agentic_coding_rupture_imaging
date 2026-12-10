@@ -6,7 +6,7 @@ MUSIC (multiple signal classification) finds where P waves came from using the *
 
 **What it cannot tell you.** The height of a MUSIC peak measures how well the phases agree. It does not measure slip, moment or radiated energy. At Tohoku, MUSIC is strongest for the earliest P waves, although BP power peaks much later. [Timing tests](../validation/music-timing/README.md)
 
-**Time needed.** The Vanuatu example with 46 stations takes about 13 s with the fast settings and 17 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [Measured times](../validation/timing/method_wall_time.tsv)
+**Time needed.** The Vanuatu example with 46 stations takes about 13 s with the fast settings and 17 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [How the times were measured](../validation/timing/README.md)
 
 ## Run MUSIC for an earthquake
 
@@ -21,20 +21,20 @@ For another earthquake, replace `--example` with, for example, `--event Wenchuan
 
 ## Reference windows and apparent source migration
 
-In some array images the source seems to drift, or *swim*, although it is not moving. MUSIC avoids this by using the same part of each seismogram for the whole map. We follow the fixed reference window of Meng and colleagues. [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
+In some array images the source seems to drift, or *swim*, although it is not moving. MUSIC avoids this by using the same part of each seismogram for the whole map. The program follows the fixed reference window of Meng and colleagues. [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
 
-We tested it with a synthetic source that does not move, using the Tohoku stations. An ordinary stack with moving windows drifted by 24 km. Both images with fixed windows stayed in place. [Measured positions](../validation/music-solver/Tohoku_stationary_pulse_reference_windows.tsv)
+This was tested with a synthetic source that does not move, using the Tohoku stations. An ordinary stack with moving windows drifted by 24 km. Both images with fixed windows stayed in place. [Tests of the MUSIC program](../validation/music-solver/README.md)
 
-With a fixed window, the time of the source differs slightly from point to point on the map. We correct for this at each point, using its mean P travel time to the array.
+With a fixed window, the time of the source differs slightly from point to point on the map. The program corrects for this at each point, using its mean P travel time to the array.
 
 ## Common stations and weights
 
-In our comparisons, MUSIC uses exactly the same stations, time shifts, weights and travel times as BP and CS. A station's first P must correlate with the stack of the others by at least 0.55, or 0.45 for the global low-frequency array. The six-earthquake comparison with CS uses 0.55 throughout. This limit is our choice. MUSIC itself does not require one. [How stations are selected](station-selection.md) · [First-P selection in each band](../validation/passband-selection/README.md)
+In the comparisons here, MUSIC uses exactly the same stations, time shifts, weights and travel times as BP and CS. A station's first P must correlate with the stack of the others by at least 0.55, or 0.45 for the global low-frequency array. The six-earthquake comparison with CS uses 0.55 throughout. This limit was chosen for this project. MUSIC itself does not require one. [How stations are selected](station-selection.md) · [First-P selection in each band](../validation/passband-selection/README.md)
 
 | To do this | Add |
 |---|---|
 | Scale and weight as the MUSIC authors do: divide by the standard deviation of the first 30 s, and weight all stations equally | `--trace-policy music` |
-| Scale and weight as in our BP: divide by the early P peak, and give dense clusters less weight | `--trace-policy bp` |
+| Scale and weight as in this project's BP: divide by the early P peak, and give dense clusters less weight | `--trace-policy bp` |
 | Change only the weights | `--station-weights equal` or `density` |
 
 [Maps and movies for each choice](../validation/station-treatments/README.md) · [P waves before and after alignment](../validation/music-reference/palu-mccc/README.md)
@@ -47,10 +47,10 @@ Use `--calibrators prior` to use only earthquakes from before the mainshock, as 
 
 ## Implementation
 
-For each frequency, MUSIC splits the recorded wavefield into signal and noise, then looks for the map point that fits the signal part. We assume **one source at a time** in each window. When two parts of a fault radiate together, or one large area does, this assumption fails. Before you give a rupture speed, look for competing peaks, check the point-source response, and compare with a second array.
+For each frequency, MUSIC splits the recorded wavefield into signal and noise, then looks for the map point that fits the signal part. The program assumes **one source at a time** in each window. When two parts of a fault radiate together, or one large area does, this assumption fails. Before you give a rupture speed, look for competing peaks, check the point-source response, and compare with a second array.
 
-Good examples to study: Palu for P-wave alignment, and Tohoku and Gorkha for comparisons with published results on two arrays. [Comparison with the authors' program](../validation/music-solver/README.md) · [Two arrays, P records and maps](../validation/music-arrays/README.md) · [Our program](../codes/music.py)
+Good examples to study: Palu for P-wave alignment, and Tohoku and Gorkha for comparisons with published results on two arrays. [Comparison with the authors' program](../validation/music-solver/README.md) · [Two arrays, P records and maps](../validation/music-arrays/README.md) · [MUSIC program](../codes/music.py)
 
 ## Credit
 
-The method is from Schmidt (1986). Meng, Inbal and Ampuero applied it to teleseismic P waves. Lingsen Meng, Han Bao and Tian Feng share their MATLAB program MUSICBP and example records, which our Python program follows. [Schmidt (1986)](https://doi.org/10.1109/TAP.1986.1143830) · [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118) · [MUSICBP, the version we compared with](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Print this guide](../pdfs/guides/music.pdf)
+The method is from Schmidt (1986). Meng, Inbal and Ampuero applied it to teleseismic P waves. Lingsen Meng, Han Bao and Tian Feng share their MATLAB program MUSICBP and example records, which the Python program here follows. [Schmidt (1986)](https://doi.org/10.1109/TAP.1986.1143830) · [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118) · [MUSICBP, the version used for comparison](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Print this guide](../pdfs/guides/music.pdf)

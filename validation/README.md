@@ -1,6 +1,6 @@
-# Tests behind our choices
+# Tests behind the choices
 
-These pages show how we chose the stations and settings, and how our programs compare with published results. You do not need them to make an image.
+These pages show how the stations and settings were chosen, and how the programs compare with published results. You do not need them to make an image.
 
 [Five regional aperture tests, with BP, MUSIC and CS movies](regional-arrays/README.md) · [Multi-CMT source counts and record length](multi-cmt/source-tests/README.md)
 
@@ -8,9 +8,9 @@ These pages show how we chose the stations and settings, and how our programs co
 
 ## Downloading data
 
-We ask EarthScope and the other data centers for every broadband station at 30°–90°. We found two ways to lose stations, and fixed both: giving up on slow data centers too early, and letting earthquakes use up each other's downloading time. [How earthquakes are downloaded](../guides/data-acquisition.md) · [Stations that returned data last week](../guides/station-availability.md)
+The program asks EarthScope and the other data centers for every broadband station at 30°–90°. Two ways to lose stations were found and fixed: giving up on slow data centers too early, and letting earthquakes use up each other's downloading time. [How earthquakes are downloaded](../guides/data-acquisition.md) · [Stations that returned data last week](../guides/station-availability.md)
 
-[How long should we wait for a data center?](download-timeouts/README.md) · [Several earthquakes downloading at once](concurrent-downloads/README.md) · [Which stations are missing from each array?](download-completeness/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
+[How long should a request wait for a data center?](download-timeouts/README.md) · [Several earthquakes downloading at once](concurrent-downloads/README.md) · [Which stations are missing from each array?](download-completeness/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
 
 ## Data selection
 

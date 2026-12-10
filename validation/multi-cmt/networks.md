@@ -1,6 +1,6 @@
 # Recording networks
 
-We thank the operators of the long-period stations and the archives that supplied their public MiniSEED records and StationXML instrument responses. Each earthquake page gives the full channel ID and UTC recording window. Use those dates when looking up temporary network codes, which can be reassigned. [EarthScope Data Services](https://service.earthscope.org/) · [EIDA](https://www.orfeus-eu.org/data/eida/) · [International Federation of Digital Seismograph Networks](https://www.fdsn.org/networks/)
+Thanks go to the operators of the long-period stations and the archives that supplied their public MiniSEED records and StationXML instrument responses. Each earthquake page gives the full channel ID and UTC recording window. Use those dates when looking up temporary network codes, which can be reassigned. [EarthScope Data Services](https://service.earthscope.org/) · [EIDA](https://www.orfeus-eu.org/data/eida/) · [International Federation of Digital Seismograph Networks](https://www.fdsn.org/networks/)
 
 | Network | Operator and citation |
 |---|---|

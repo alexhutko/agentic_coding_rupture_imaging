@@ -10,7 +10,7 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 
 [Ishii et al. (2005), Sumatra–Andaman](https://doi.org/10.1038/nature03675) · [Koper et al. (2012), Maule](https://doi.org/10.1029/2011JB008576)
 
-**Time needed.** The Vanuatu example has 46 stations. It takes about 15 s with the fast settings and 20 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [Measured times](../validation/timing/method_wall_time.tsv) · [How to install and run](README.md)
+**Time needed.** The Vanuatu example has 46 stations. It takes about 15 s with the fast settings and 20 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [How the times were measured](../validation/timing/README.md) · [How to install and run](README.md)
 
 ## How the image is made
 
@@ -25,7 +25,7 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 
 ## Stations and P arrival times
 
-**Stations.** We ask for vertical broadband channels from all networks, at all azimuths, and prefer HHZ over BHZ. Besides the directions with the most stations, the program always tries Japan–Korea, Taiwan, the Caribbean, Southeast Asia and West Asia. [How seismograms are downloaded](data-acquisition.md) · [Five regional arrays](../validation/regional-arrays/README.md)
+**Stations.** The program asks for vertical broadband channels from all networks, at all azimuths, and prefers HHZ over BHZ. Besides the directions with the most stations, the program always tries Japan–Korea, Taiwan, the Caribbean, Southeast Asia and West Asia. [How seismograms are downloaded](data-acquisition.md) · [Five regional arrays](../validation/regional-arrays/README.md)
 
 **Predicted times** come from iasp91. [Kennett and Engdahl (1991)](https://doi.org/10.1111/j.1365-246X.1991.tb06724.x) · [Crotwell et al. (1999), TauP](https://doi.org/10.1785/gssrl.70.2.154)
 
@@ -46,7 +46,7 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 
 Each station has the weight **1/(1 + N)**, where N is the number of other accepted stations within 250 km. A lone station counts fully, and a station in a dense cluster counts for less. The weights are then scaled to add up to 1.
 
-For example, the Mandalay image from Europe uses 663 stations. WM.AVE has no neighbors and carries 4.36% of the total weight. FR.OGCN has 156 neighbors and carries 0.028%. The median station has 67 neighbors. [Station list](../validation/station-spacing/Mandalay-stations.tsv) · [The calculation](../codes/bp_stack.py#L248-L259)
+For example, the Mandalay image from Europe uses 663 stations. WM.AVE has no neighbors and carries 4.36% of the total weight. FR.OGCN has 156 neighbors and carries 0.028%. The median station has 67 neighbors. [The calculation](../codes/bp_stack.py#L248-L259)
 
 Other programs do this differently. EarthScope's BP lowers the weight of clusters using both distance and azimuth. MUSIC, as published, weights all stations equally. You can use either kind of weight with either method. [EarthScope's weights](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/lib/back_projection_lib.py#L357-L412) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Maps with each choice](../validation/station-treatments/README.md#station-weights) · [Equations](../paper/supporting-information.md#station-influence)
 
@@ -59,7 +59,7 @@ Before stacking, each trace is divided by its early P peak, so that all stations
 
 Arrivals that line up in time and sign at most stations survive. Arrivals seen at only some stations get weaker as N increases. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x)
 
-**We use N = 3**, the third-root stack, for the data and for the point-source test. Figure 1 always shows an ordinary mean. An arrival that is identical at every station keeps its full amplitude for any N.
+**The standard is N = 3**, the third-root stack, for the data and for the point-source test. Figure 1 always shows an ordinary mean. An arrival that is identical at every station keeps its full amplitude for any N.
 
 The choice affects how strong secondary pulses look. For Wharton Basin seen from Europe (747 stations), a second pulse appears at 101 s with all three roots. Its amplitude, relative to the largest pulse, is 0.82 with N = 1, 0.63 with N = 2 and 0.52 with N = 3. [Comparison of the three roots](../validation/bp-roots/README.md)
 
@@ -88,8 +88,8 @@ python codes/run_rupture_imaging.py --method compare --example --preset full --b
 <summary>More measurements of the time sampling</summary>
 
 - At 25 samples per second the largest rounding error is 0.020 s or 0.385 km, and at 100 samples per second it is 0.005 s or 0.096 km. iasp91 gives 5.778 s/degree (0.05196 s/km) at 75° and 4.639 s/degree (0.04172 s/km) at 90°, for 10 km depth.
-- For nine pairs of Kaikōura stations, the relative P time changed by at most 0.000198 s between 50 and 25 samples per second, and 0.000024 s between 50 and 40. Picking a different arrival causes errors far larger than these. [Each pair](../validation/sampling/station-pair-lags.tsv)
-- Cutting the tails of both Hann windows at 10% left all 31 Wenchuan peaks in place but saved only 0.3 s, so we keep the full windows. [Test](../validation/hann-trimming/README.md)
+- For nine pairs of Kaikōura stations, the relative P time changed by at most 0.000198 s between 50 and 25 samples per second, and 0.000024 s between 50 and 40. Picking a different arrival causes errors far larger than these. [Test of the sampling rate](../validation/sampling/README.md)
+- Cutting the tails of both Hann windows at 10% left all 31 Wenchuan peaks in place but saved only 0.3 s, so the full windows are kept. [Test](../validation/hann-trimming/README.md)
 - To repeat an earlier version of the regional calculation, use `-samplerate 25 -delay interpolated -beamfraction 0.08 -nolf`.
 
 </details>
@@ -140,7 +140,7 @@ A rupture length is called *resolved* when all of these are true:
 - The point-source response fits inside the map.
 - The peaks last at least as long as the point source does at 25% of its power.
 
-The factor 1.5 is our working rule, not a theoretical limit. An image can last longer than the point source even when its length is not resolved. Stations can be thinned only as far as the point-source response allows. [Test with 23 to 215 stations](../validation/station-density/README.md)
+The factor 1.5 is a working rule, not a theoretical limit. An image can last longer than the point source even when its length is not resolved. Stations can be thinned only as far as the point-source response allows. [Test with 23 to 215 stations](../validation/station-density/README.md)
 
 ## Peak tables and plotted times
 
@@ -178,4 +178,4 @@ More cores help one earthquake only a little, so the catalog gives each earthqua
 
 ## Credit
 
-The processing follows the investigator's Backprojection program and EarthScope's algorithm from the IRIS DMC Data Products Team. Ishii and colleagues introduced teleseismic rupture tracking, and Koper and colleagues applied it with several arrays. [Ishii et al. (2005)](https://doi.org/10.1038/nature03675) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576) · [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [EarthScope code, the version we compared with](https://github.com/iris-edu/backprojection/tree/f435643bb1be3387d273dae7b6e7ba22bca16eb2) · Coastlines from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Print this guide](../pdfs/guides/backprojection.pdf)
+The processing follows the investigator's Backprojection program and EarthScope's algorithm from the IRIS DMC Data Products Team. Ishii and colleagues introduced teleseismic rupture tracking, and Koper and colleagues applied it with several arrays. [Ishii et al. (2005)](https://doi.org/10.1038/nature03675) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576) · [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [EarthScope code, the version used for comparison](https://github.com/iris-edu/backprojection/tree/f435643bb1be3387d273dae7b6e7ba22bca16eb2) · Coastlines from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Print this guide](../pdfs/guides/backprojection.pdf)

@@ -8,7 +8,7 @@ The stations of an array must all see a similar first P. The program compares ea
 
 This happened for the 2021 M8.2 Chignik earthquake. Southern California set the pattern for North America, and most stations in the central and eastern United States were rejected.
 
-## What we did
+## What was done
 
 1. Formed each array as usual.
 2. Took the stations whose P wave did not match the others. Noisy stations, incomplete records and stations closer than 10 km to a better one were left out.

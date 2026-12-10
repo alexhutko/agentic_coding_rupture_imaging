@@ -31,7 +31,7 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 | EPOS-France | 13 | 1.8% | 0 | — | — |
 | GEOFON | 6 | 0.8% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one request. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 <!-- end download statistics -->
 
 ## W-phase magnitude

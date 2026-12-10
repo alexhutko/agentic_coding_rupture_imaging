@@ -69,7 +69,7 @@ def images(p, out):
     )
     mu, _ = source_clock(np.maximum(music - len(freq), 0), p)
     # The production time-domain stack uses 50 Hz traces and an integer delay
-    # in samples. Restore that time sampling once from our common 20 Hz records.
+    # in samples. Restore that time sampling once from the common 20 Hz records.
     bp_traces = resample_poly(p["trace"], 5, 2, axis=1).astype("f4")
     bp = bp_stack.stack(
         bp_traces,

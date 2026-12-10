@@ -165,7 +165,7 @@ def review():
         prior.index("| Earthquake and array |") : prior.index("\nThe top maps")
     ]
     body = [
-        "# Effect of the BP stacking root", "", "**In short:** We stack the cube roots of the traces (N = 3). This page compares that with ordinary stacking (N = 1) and square roots (N = 2), on the same seismograms. Higher roots weaken pulses that are seen at only part of the array. They do not change the times and places of strong pulses much.",
+        "# Effect of the BP stacking root", "", "**In short:** BP here stacks the cube roots of the traces (N = 3). This page compares that with ordinary stacking (N = 1) and square roots (N = 2), on the same seismograms. Higher roots weaken pulses that are seen at only part of the array. They do not change the times and places of strong pulses much.",
         "",
         "Production uses N=3. Each test below uses identical accepted P records, station weights, shifts, travel times and source grid. Take the signed Nth root of each station amplitude before summing, then restore the signed Nth power of the sum. The root controls the influence of arrivals that disagree across the array. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x) · [Maule backprojection study](https://doi.org/10.1029/2011JB008576) · [EarthScope software](https://github.com/iris-edu/backprojection)",
         "",

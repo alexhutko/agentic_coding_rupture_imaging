@@ -1,8 +1,8 @@
 # Compressive sensing of the 2011 Tohoku earthquake
 
-**In short:** Our first CS test, for Tohoku at a single frequency. It asks whether a few sources can predict the records of stations that were left out. The present CS images use more frequencies. [CS guide](../../guides/compressive-sensing.md)
+**In short:** The first CS test, for Tohoku at a single frequency. It asks whether a few sources can predict the records of stations that were left out. The present CS images use more frequencies. [CS guide](../../guides/compressive-sensing.md)
 
-This first test asks whether a sparse distribution of P-wave sources predicts observations at stations excluded from the fit. We used the North American array of 395 stations, the BP MCCC shifts and the same iasp91 grid geometry. The inversion fits complex Fourier coefficients at 0.5 Hz. A penalty on the sum of source magnitudes favors a small number of radiating regions. The original Tohoku study analyzed multiple frequencies and time windows. [Yao, Gerstoft, Shearer and Mecklenbräuker (2011)](https://doi.org/10.1029/2011GL049223) · [Original paper](https://igppweb.ucsd.edu/~shearer/mahi/PDF/2011/Yao_GRL_2011.pdf) · [Recording networks](../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
+This first test asks whether a sparse distribution of P-wave sources predicts observations at stations excluded from the fit. It used the North American array of 395 stations, the BP MCCC shifts and the same iasp91 grid geometry. The inversion fits complex Fourier coefficients at 0.5 Hz. A penalty on the sum of source magnitudes favors a small number of radiating regions. The original Tohoku study analyzed multiple frequencies and time windows. [Yao, Gerstoft, Shearer and Mecklenbräuker (2011)](https://doi.org/10.1029/2011GL049223) · [Original paper](https://igppweb.ucsd.edu/~shearer/mahi/PDF/2011/Yao_GRL_2011.pdf) · [Recording networks](../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
 ![Two prescribed sources and two observed Tohoku windows imaged by compressive sensing](Tohoku_North_America_compressive_sensing.png)
 
@@ -18,7 +18,7 @@ The residual is the norm of the spectral prediction error divided by the norm of
 
 Window centers are measured from the aligned P arrival. All three tuning splits favored the smallest penalty tried, 0.08 times the value that would suppress every source coefficient. The preferred penalty below that point remains undetermined.
 
-Yin’s published MATLAB inversion and aligned Tohoku seismograms provide an independent reference. We identified 148 channels common to the authors’ archive and this pilot. [Reference implementation, matched stations and published rupture comparisons](author-reference.md)
+Yin’s published MATLAB inversion and aligned Tohoku seismograms provide an independent reference. The comparison identified 148 channels common to the authors’ archive and this pilot. [Reference implementation, matched stations and published rupture comparisons](author-reference.md)
 
 To repeat this pilot with the prepared Tohoku North America observations, run the following command from the checkout.
 

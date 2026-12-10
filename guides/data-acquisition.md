@@ -1,12 +1,17 @@
 # Downloading seismograms
 
-For each earthquake we want one vertical P-wave seismogram, and its instrument response, from every broadband station 30°–90° from the source, at all azimuths. We prefer HHZ and use BHZ otherwise. Arrays are chosen afterwards, from the stations whose seismograms arrived.
+The aim for each earthquake is one vertical P-wave seismogram, and its instrument response, from every broadband station 30°–90° from the source, at all azimuths. HHZ is preferred, and BHZ is used otherwise. Arrays are chosen afterwards, from the stations whose seismograms arrived.
 
 The seismograms come from EarthScope and almost 20 other data centers of the International Federation of Digital Seismograph Networks (FDSN). On this page a *data center* is an organization that delivers seismograms. A *network* is a seismograph network, such as IU or CI. [FDSN data centers](https://www.fdsn.org/datacenters/)
 
-| In this guide | |
+## The short version
+
+The program lists every broadband station that should have been running, asks EarthScope for its stations first, and then asks the other data centers for the rest. It asks for up to 200 stations at a time. If a data center is slow, the program asks for fewer stations at a time. If a data center says it has no data for a station, the program does not ask for that channel again. If time runs out, the earthquake goes back in line and later continues where it stopped.
+
+## In this guide
+
+| Section | What it covers |
 |---|---|
-| [The short version](#the-short-version) | What the program does, in one paragraph |
 | [Which stations are asked for?](#which-stations-are-asked-for) | Where the list of candidate stations comes from |
 | [One earthquake, step by step](#one-earthquake-step-by-step) | From the station list to the finished records |
 | [How data centers send their data](#how-data-centers-send-their-data) | A steady feed, or a long wait and then everything at once |
@@ -14,10 +19,6 @@ The seismograms come from EarthScope and almost 20 other data centers of the Int
 | [Signing in to EarthScope](#signing-in-to-earthscope-from-december-15-2026) | New limits from December 15, 2026 |
 | [Several earthquakes at once](#several-earthquakes-at-once) | How earthquakes take turns |
 | [What was received?](#what-was-received) | The tables written for each earthquake |
-
-## The short version
-
-The program lists every broadband station that should have been running, asks EarthScope for its stations first, and then asks the other data centers for the rest. It asks for up to 200 stations at a time. If a data center is slow, the program asks for fewer stations at a time. If a data center says it has no data for a station, the program does not ask for that channel again. If time runs out, the earthquake goes back in line and later continues where it stopped.
 
 ## Which stations are asked for?
 
@@ -30,7 +31,7 @@ The weekly test of time limits uses a different list. Its *expected* stations ar
 ## One earthquake, step by step
 
 1. **List the stations**, as described above. The list is saved, so a later attempt does not ask for it again.
-2. **Choose a data center for each station.** EarthScope comes first. Next comes a center that returned this station in our latest daily test. The remaining centers follow, from fastest to slowest. [Which center returned each station](../validation/download-timeouts/station_directory.tsv) · [Speed of each center](../validation/download-timeouts/center_speed.tsv)
+2. **Choose a data center for each station.** EarthScope comes first. Next comes a center that returned this station in the latest daily test. The remaining centers follow, from fastest to slowest. [The daily test](../validation/download-timeouts/README.md#which-stations-were-expected)
 3. **Put the stations in order.** The global networks IU and II go first. Then comes one station from every 10 km cell, so that every region is covered early. The remaining stations of dense networks, such as those in Southern California and Texas, go last.
 4. **Wait for a turn.** Only two earthquakes download at the same time.
 5. **Check that EarthScope is working.** The program downloads one known minute (IU.MAJO.00.BHZ, June 1, 2025, 00:00 UTC). If that fails, it stops and tries again later.
@@ -72,7 +73,7 @@ The times "per station" on these pages are averages, the total time divided by t
 
 Medians for seismogram requests of 60 or more stations, December 9–10, 2026.
 
-**Instrument responses** are slow at the two California centers. SCEDC needs about 1.4 s per station and NCEDC about 1.2 s, all of it silence before the package arrives. We therefore ask those two for only 20 responses at a time, which takes about 30 seconds.
+**Instrument responses** are slow at the two California centers. SCEDC needs about 1.4 s per station and NCEDC about 1.2 s, all of it silence before the package arrives. Those two are therefore asked for only 20 responses at a time, which takes about 30 seconds.
 
 ## Time limits
 
@@ -89,7 +90,7 @@ Medians for seismogram requests of 60 or more stations, December 9–10, 2026.
 
 **The silence limit is one rule that grows with the request.** It also covers the wait before the first data arrive. It has to grow because EarthScope stays silent longer when asked for more stations. It suits INGV too, whose pauses are only a few seconds.
 
-**A request that is still receiving data is never cut off for being slow.** Until December 9, 2026 a request for 200 stations was stopped after 100 s in total. INGV needs about 150 s for that many stations, so we lost nearly every INGV request while its data were still arriving.
+**A request that is still receiving data is never cut off for being slow.** Until December 9, 2026 a request for 200 stations was stopped after 100 s in total. INGV needs about 150 s for that many stations, so nearly every INGV request was lost while its data were still arriving.
 
 **Downloading time is a stopwatch for one earthquake.** It runs only while a data center is working on a request for that earthquake. It stops while the earthquake waits in line behind others. Before December 9, 2026 it kept running during the wait. That is why 4,046 of the 5,726 candidate stations for the 2021 M8.2 Chignik earthquake were never requested, including all 90 stations of the Texas network (TX). [What changed, and the test on eight earthquakes](../validation/concurrent-downloads/README.md)
 
@@ -100,7 +101,7 @@ Medians for seismogram requests of 60 or more stations, December 9–10, 2026.
 | Stations per request | Up to 200, and 20 for responses at SCEDC and NCEDC |
 | Requests at one data center at the same time | 3, shared by all earthquakes |
 | Time between the starts of two requests | At least 0.1 s |
-| "Too many requests" from a data center | We stop asking that center for the rest of the run |
+| "Too many requests" from a data center | The program stops asking that center for the rest of the run |
 
 ## Signing in to EarthScope from December 15, 2026
 
@@ -129,7 +130,7 @@ Station lists and instrument responses need no account, but they count toward th
 
 3. `es login` shows a web address. Open it in any browser and approve the sign-in.
 
-That is all. Our programs find the sign-in and use it for EarthScope seismograms. EarthScope's program keeps the sign-in on your computer and renews it. We never store it, print it, or send it to another data center. [EarthScope sign-in instructions](https://docs.earthscope.org/sdk/authentication) · [How our program uses it](../codes/earthscope_login.py)
+That is all. The programs here find the sign-in and use it for EarthScope seismograms. EarthScope's program keeps the sign-in on your computer and renews it. They never store it, print it, or send it to another data center. [EarthScope sign-in instructions](https://docs.earthscope.org/sdk/authentication) · [How the program uses it](../codes/earthscope_login.py)
 
 **Not yet tested with a real account.** This was added on December 10, 2026 and tested only with a stand-in for EarthScope's program.
 
@@ -191,7 +192,7 @@ The totals in `acquisition.tsv` count each candidate station once:
 | `coverage` | `search complete` means every station gave an answer |
 | `search_version` | 6 is the current set of rules, in use since December 10, 2026 |
 
-**Were the stations of one array downloaded completely?** A good worldwide total can hide a whole region that is missing. We therefore also count the outcomes for every imaged array. [Completeness of every array](../validation/download-completeness/README.md)
+**Were the stations of one array downloaded completely?** A good worldwide total can hide a whole region that is missing. The outcomes are therefore also counted for every imaged array. [Completeness of every array](../validation/download-completeness/README.md)
 
 ## Less common problems
 
@@ -200,7 +201,7 @@ The totals in `acquisition.tsv` count each candidate station once:
 | A data center refuses a request as too large | Asks for half as many stations |
 | EarthScope gives up after 60 s on a large request ("gateway timeout") | Asks for half as many stations |
 | A data center suddenly reports no data for everything | Tests it with a minute known to have data. If that is also empty, waits 5½ minutes. |
-| AusPass reports no data for any time written with a final "Z" | Writes all times without the "Z". They are still UTC. Before December 10, 2026 we never received a seismogram from AusPass because of this. |
+| AusPass reports no data for any time written with a final "Z" | Writes all times without the "Z". They are still UTC. Before December 10, 2026 no seismogram ever arrived from AusPass because of this. |
 | The security certificate of a data center names a different address | Uses the address on the certificate. KOERI is the one known case. |
 
 ## Credit

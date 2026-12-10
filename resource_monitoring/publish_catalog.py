@@ -36,7 +36,7 @@ def progress_stamp():
 
 
 def git_release(paths, message):
-    """Serialize against the status publisher. Retry only our own pending tip."""
+    """Serialize against the status publisher. Retry only this program's own pending tip."""
     with lock(STATE / "lock"):
         head = git("rev-parse", "HEAD")
         remote = git("ls-remote", "origin", BRANCH).split()[0]

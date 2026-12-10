@@ -3,9 +3,9 @@
 These choices apply to the present images. Dated decisions, with their figures, are in [Working decisions](Working_Decisions.md). Older choices are in [Project_iteration.md](Project_iteration.md).
 
 - **Starting point.** Since December 2, 2026 the calculation follows the Backprojection program supplied by the investigator.
-- **Stations.** We use every public network at 30°–90°, with one vertical channel per station, HHZ if available. We check that the P waves agree *before* we thin dense clusters.
+- **Stations.** Every public network at 30°–90° is used, with one vertical channel per station, HHZ if available. The P waves must agree *before* dense clusters are thinned.
 - **Source grid.** All earthquakes use the same grid spacing, whatever their magnitude.
-- **Resolution.** We measure what each array can resolve with a synthetic point source, and compare with EarthScope's images and published rupture histories.
+- **Resolution.** A synthetic point source shows what each array can resolve. The images are compared with EarthScope's images and published rupture histories.
 - **Alignment figures.** All panels show the same length of time.
 - **Open questions.** Anything that waits for a decision by the investigator is in [Current sticking points](Current_sticking_points.md).
 

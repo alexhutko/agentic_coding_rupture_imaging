@@ -1,8 +1,8 @@
 # What 23 Japanese station geometries would resolve
 
-**In short:** What could 23 stations in Japan see? We imitated their layout with European records of the Wenchuan earthquake. The main pulse keeps its time, but the point-source response becomes about twice as wide, 155 × 131 km instead of 76 × 48 km. Fifty or 100 well-spread stations do as well as all 215.
+**In short:** What could 23 stations in Japan see? Their layout was imitated with European records of the Wenchuan earthquake. The main pulse keeps its time, but the point-source response becomes about twice as wide, 155 × 131 km instead of 76 × 48 km. Fifty or 100 well-spread stations do as well as all 215.
 
-A request to all FDSN data centers on 1 June 2025 returned one minute of BHZ or HHZ at 25 Japanese stations. Merging locations within 2 km left 23 sites. To test the effect of that aperture using actual seismograms, we used the European recordings of the Wenchuan earthquake. We selected European stations whose horizontal direct-P slownesses approximated those from Denali to the 23 Japanese sites, after centering each array in slowness. Other subsets spread 50 and 100 stations over the available European aperture. All runs used the same measured station corrections and 0.25–1 Hz passband.
+A request to all FDSN data centers on 1 June 2025 returned one minute of BHZ or HHZ at 25 Japanese stations. Merging locations within 2 km left 23 sites. To test the effect of that aperture using actual seismograms, the test used the European recordings of the Wenchuan earthquake. It selected European stations whose horizontal direct-P slownesses approximated those from Denali to the 23 Japanese sites, after centering each array in slowness. Other subsets spread 50 and 100 stations over the available European aperture. All runs used the same measured station corrections and 0.25–1 Hz passband.
 
 | Array | Stations | Strongest pulse (s) | Half-power dimensions (km) | Median / 90th percentile separation from full-array peaks (km) |
 |---|---:|---:|---:|---:|

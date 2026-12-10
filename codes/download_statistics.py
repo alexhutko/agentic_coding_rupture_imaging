@@ -221,7 +221,7 @@ def section(name, used=None, imaged=None, cache=None):
 
     notes = ["Stations are counted by the data center that delivered the usable record."]
     if centers:
-        notes.append("Time is how long each center was working on at least one of our requests. "
+        notes.append("Time is how long each center was working on at least one request. "
                      "Several centers work at the same time, so their times add up to more than the total.")
         if detailed and int(receipt["in_cache"]):
             notes.append("Requests, times and data received are for this download only. They leave out seismograms that were already on disk.")

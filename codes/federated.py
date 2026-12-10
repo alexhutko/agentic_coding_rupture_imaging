@@ -282,7 +282,7 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
                 # split and sent again; it is not a failure of the data center.
                 # 504 on a large request: the center's own gateway gave up
                 # while it assembled the records (EarthScope stops at 60 s).
-                # Like our own timeout, the stations go again in smaller requests.
+                # As after a local timeout, the stations go again in smaller requests.
                 oversize_gateway = response.status_code == 504 and splits(kind, count)
                 # 401: EarthScope refused an expired or invalid login. The next
                 # request goes without one, so this is not a failure of the center.

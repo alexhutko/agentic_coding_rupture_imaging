@@ -15,14 +15,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 16:40:00 UTC
+RUPTURE IMAGING   2026-12-10 16:50:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $65.04 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 1.80 h | medium (Haiku 5.5) 0.04 h
+Claude, at API prices  $67.48 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.87 h | medium (Haiku 5.5) 0.04 h
 Opus 5.5, time above 80% of 5-hour limit: not recorded yet
 Opus 5.5, time above 50% of weekly limit: not recorded yet
-Local CPU              597.7374 core-h | now 0.0 busy | peak 51.9 | cap 50
+Local CPU              597.8660 core-h | now 1.0 busy | peak 51.9 | cap 50
 Phase                  Full catalog published. The six-minute download test and six-event
                        calibration review are complete.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -46,13 +46,13 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 ## Where to start
 
-**New here?** Read [how to choose a method](guides/README.md). It explains the words we use, and shows how to install the programs and make a first image.
+**New here?** Read [how to choose a method](guides/README.md). It explains the terms, and shows how to install the programs and make a first image.
 
 **Guides:** [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md) · [W-phase magnitude](guides/wphase.md) · [Choosing and aligning stations](guides/station-selection.md) · [Downloading seismograms](guides/data-acquisition.md)
 
 **What changed recently, and why:** [Working decisions](Working_Decisions.md)
 
-| I want to… | Open |
+| To do this | Open |
 |---|---|
 | Image an earthquake with BP, MUSIC and CS | [First image](guides/README.md) · [Regional array tests](validation/regional-arrays/README.md) |
 | See what station weights and travel-time corrections do to an image | [The same seismograms with each choice](validation/station-treatments/README.md) |
@@ -62,7 +62,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 | Compare the six reference earthquakes | [Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and Maule](paper/comparisons/README.md) |
 | Compare the three P-wave methods | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |
 | Find the figures, movies and station lists for an earthquake | [BP, MUSIC and CS catalog](catalog_comparisons/README.md) · [Original BP catalog](catalog_results/README.md) · [Reference events](reference_results/README.md) |
-| See the tests behind our choices | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |
+| See the tests behind the choices | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |
 | Read the programs | [MUSIC and the slowness correction](guides/music.md#reference-windows-and-apparent-source-migration) · [Time-domain stacking](codes/bp_stack.py) · [MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |
 | Run or continue the project | [Session handoff](README_prompt.md) · [Questions for the investigator](Current_sticking_points.md) · [Project documents and PDFs](#project-documents) |
 
@@ -70,10 +70,10 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 Each earthquake page credits the seismograph networks that recorded it.
 
-- **BP** follows the investigator's Backprojection program and the IRIS DMC algorithm. EarthScope supplied the images we compare with. [IRIS DMC BP](https://doi.org/10.17611/dp/bp.code.1) · [EarthScope data product](https://doi.org/10.17611/dp/bp.1)
+- **BP** follows the investigator's Backprojection program and the IRIS DMC algorithm. EarthScope supplied the images used for comparison. [IRIS DMC BP](https://doi.org/10.17611/dp/bp.code.1) · [EarthScope data product](https://doi.org/10.17611/dp/bp.1)
 - **MUSIC** follows the MATLAB program of Meng, Bao and Feng. [MUSICBP](https://github.com/lsmeng/MUSICBP)
 - **CS** follows Jiuxun Yin's MATLAB program, and the work of Yao, Gerstoft, Shearer and Mecklenbräuker and of Yin, Denolle and Yao. Yin also supplied the Tohoku records. [CSBP](https://github.com/yinjiuxun/CSBP)
-- **Multi-CMT** is our own program. It follows the long-period methods of Tsai and colleagues and of Duputel and colleagues, and uses Wang and colleagues' QSSP. [Sources](guides/multi-cmt.md)
+- **Multi-CMT** was written for this project. It follows the long-period methods of Tsai and colleagues and of Duputel and colleagues, and uses Wang and colleagues' QSSP. [Sources](guides/multi-cmt.md)
 
 [All references and data credits](REFERENCES.md)
 

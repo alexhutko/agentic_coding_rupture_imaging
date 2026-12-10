@@ -1,8 +1,8 @@
 # How many moment tensors do these records support?
 
-**In short:** How many separate sources do long-period records support? Usually one or two. We tried up to five for each earthquake, and only Tohoku went from two to three. Adding sources often improves the fit a little without fixing where they are.
+**In short:** How many separate sources do long-period records support? Usually one or two. The tests tried up to five for each earthquake, and only Tohoku went from two to three. Adding sources often improves the fit a little without fixing where they are.
 
-Two was the upper limit in the first five reference runs below. We repeated each search at orders one through five, keeping its displacement records, passband, PREM Green functions, station groups and source-selection rule fixed. Only Tohoku changed the selected count. The final column uses newly downloaded stations that took no part in the selection. A smaller value means less residual waveform energy.
+Two was the upper limit in the first five reference runs below. Each search was repeated at orders one through five, keeping its displacement records, passband, PREM Green functions, station groups and source-selection rule fixed. Only Tohoku changed the selected count. The final column uses newly downloaded stations that took no part in the selection. A smaller value means less residual waveform energy.
 
 | Event | Selected, original → expanded search | New-station errors at 1 / 2 / 3 / 4 / 5 centroids |
 |---|---:|---|
@@ -16,7 +16,7 @@ Two was the upper limit in the first five reference runs below. We repeated each
 
 ## Can Wenchuan resolve seven sources?
 
-Yue and Lay used teleseismic body waves and searched along a roughly 300 km line following the ruptured fault. Their seven subevents include changes from thrust to strike-slip faulting. Our independent search uses three-component displacement at 100–450 s. With the same 42 stations and Green functions, we tested one through seven centroids. The preferred solution still has two. [Yue & Lay (2020), Figure 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [All seven source orders](Wenchuan/models.tsv) · [Fitted moment tensors](Wenchuan/centroids.tsv)
+Yue and Lay used teleseismic body waves and searched along a roughly 300 km line following the ruptured fault. Their seven subevents include changes from thrust to strike-slip faulting. The independent search here uses three-component displacement at 100–450 s. With the same 42 stations and Green functions, the test tried one through seven centroids. The preferred solution still has two. [Yue & Lay (2020), Figure 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [All seven source orders](Wenchuan/models.tsv) · [Fitted moment tensors](Wenchuan/centroids.tsv)
 
 | Wenchuan model | Fit stations | Selection stations | Original test stations | 11 newly downloaded stations | Sum of scalar moments / net tensor moment |
 |---|---:|---:|---:|---:|---:|
@@ -40,6 +40,6 @@ Both free searches tested one through five sources at periods of 200–500 s. Th
 | Four first-hour centroids | **0.137** | 0.689 |
 | Three nine-hour centroids | 0.314 | **0.454** |
 
-Both models predicted the same seven new stations in each column. The early and late portions of the records favor different source models. At Tsai et al.’s five fixed locations and times, our first-hour refit gives 1.18 × 10²³ N m, close to their 1.17 × 10²³ N m. This refit prescribes the published rupture geometry and timing. The freely located northern centroid remains uncertain. [Same-station predictions](Sumatra/common_station_predictions.tsv) · [First-hour models](Sumatra/models.tsv) · [Separate-station locations](Sumatra/station_sensitivity.tsv) · [Nine-hour models](../events/Sumatra/models.tsv)
+Both models predicted the same seven new stations in each column. The early and late portions of the records favor different source models. At Tsai et al.’s five fixed locations and times, the first-hour refit gives 1.18 × 10²³ N m, close to their 1.17 × 10²³ N m. This refit prescribes the published rupture geometry and timing. The freely located northern centroid remains uncertain. [Same-station predictions](Sumatra/common_station_predictions.tsv) · [First-hour models](Sumatra/models.tsv) · [Separate-station locations](Sumatra/station_sensitivity.tsv) · [Nine-hour models](../events/Sumatra/models.tsv)
 
 Reproduce the early fit with `run_rupture_imaging --method multi-cmt --event Sumatra --preset full --cmt-window first-hour`. Add `--cmt-records validation/multi-cmt/source-tests/Sumatra/Sumatra_first_hour_records.npz` for the measured sample. The W phase can be fitted before an hour on many earthquakes. This experiment tested a one-hour cutoff. [First-hour station seismograms](Sumatra/Sumatra_stations_and_displacement.png) · [Centroid migration and moment release](Sumatra/Sumatra_moment_release.mp4) · [Independent records](Sumatra/Sumatra_first_hour_independent.npz) · [Multi-CMT guide](../../../guides/multi-cmt.md)

@@ -179,8 +179,8 @@ def compare(event_dir, archive):
                 print(f"{station}\t{lat:.5f}\t{lon:.5f}\t{int(station in local)}\t{present}", file=out)
         # Both archives release the peak-power history as text. This also works
         # after the temporary plotting files have been discarded.
-        our = np.atleast_2d(np.loadtxt(event_dir / peak_filename(ev, name, "root"), skiprows=1))
-        tau = our[:, 0]
+        history = np.atleast_2d(np.loadtxt(event_dir / peak_filename(ev, name, "root"), skiprows=1))
+        tau = history[:, 0]
         _, _, lat, lon = bp_stack.make_grid(ev["lat"], ev["lon"], par["grid_hw"],
                                             par["grid_step"], par.get("grid_bounds_km"))
         d = dict(lat_vec=lat, lon_vec=lon)
@@ -189,7 +189,7 @@ def compare(event_dir, archive):
         # longitude and DataPeak in the first four columns.
         tes = es[:, 0] + offset
         y = es[:, 3] / max(es[:, 3])
-        z = our[:, 3] / max(our[:, 3])
+        z = history[:, 3] / max(history[:, 3])
         root = np.sqrt(y)
         ie = int(np.argmax(y))
         ii = int(np.argmax(z))
@@ -200,7 +200,7 @@ def compare(event_dir, archive):
             else np.nan
         )
         dr = (
-            bp_stack.dist_az(our[ii, 1], our[ii, 2], es[ie, 1], es[ie, 2])[0]
+            bp_stack.dist_az(history[ii, 1], history[ii, 2], es[ie, 1], es[ie, 2])[0]
             * bp_stack.KM_PER_DEG
         )
         fig, axes = plt.subplots(
@@ -268,10 +268,10 @@ def compare(event_dir, archive):
         if res["kind"] == "regional":
             bp_plots.array_arrow(ax, res["az_center"])
         clean = np.array(res["m_root"]["track_time"])
-        ours = res["m_root"]
+        track = res["m_root"]
         ax.scatter(
-            ours["track_lon"],
-            ours["track_lat"],
+            track["track_lon"],
+            track["track_lat"],
             s=12,
             facecolor="k",
             edgecolor="white",

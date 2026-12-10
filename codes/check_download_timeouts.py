@@ -277,8 +277,7 @@ def report(today, controls, work, test_times):
     lines = [
         "# How long should a waveform request wait?",
         "",
-        "Data centers can be slow. If we give up too early we lose stations, and if we wait too long one slow "
-        "center holds up everything else. Each week we therefore repeat one download with our normal time limits, "
+        "Data centers can be slow. If the program gives up too early, stations are lost. If it waits too long, one slow center holds up everything else. Each week one download is therefore repeated with the normal time limits, "
         "with all of them doubled, and with all of them tripled.",
         "",
         f"**Result for {first} to {last}:** doubling every limit {change(2)}. Tripling every limit {change(3)}.",
@@ -306,12 +305,12 @@ def report(today, controls, work, test_times):
     comparable = sum(counts[1] > 0 for counts in counts_by_minute.values())
     lines += [
         "",
-        f"**Longest silence:** we give up on a request if nothing arrives for this long. For more than "
+        f"**Longest silence:** a request is abandoned if nothing arrives for this long. For more than "
         f"{REFERENCE_ROWS} stations the limit grows by {READ_TIMEOUT / REFERENCE_ROWS:g} s per station, so it is "
         f"{READ_TIMEOUT * 200 / REFERENCE_ROWS:g} s for 200 stations with the normal limits. A request that keeps "
         "receiving data is never stopped for being slow.",
         "",
-        "**Downloading time:** a stopwatch that runs only while a data center is working on one of our requests. "
+        "**Downloading time:** a stopwatch that runs only while a data center is working on a request. "
         f"When it reaches its limit, requests already under way get {GRACE:g} s more to finish "
         f"({2 * GRACE:g} or {3 * GRACE:g} s with longer limits), and no new ones are sent.",
         "",
@@ -350,8 +349,7 @@ def report(today, controls, work, test_times):
         "",
         f"Doubling the limits returned more than 1% additional stations in {above_one_percent[2]} of {comparable} minutes, "
         f"and tripling them in {above_one_percent[3]} of {comparable}. "
-        f"Standard limits returned more stations than double limits in {standard_ahead} of {len(counts_by_minute)} minutes. "
-        "[Requests for each search](test_minutes.tsv)",
+        f"Standard limits returned more stations than double limits in {standard_ahead} of {len(counts_by_minute)} minutes.",
         "",
         station_sets,
     ]
@@ -370,8 +368,7 @@ def report(today, controls, work, test_times):
         "",
         "## Which stations were expected?",
         "",
-        "We cannot tell from a station list alone which stations really have data. So every day we ask for four "
-        "minutes, chosen at random from two and three weeks earlier, and wait ten times longer than normal "
+        "A station list alone does not show which stations really have data. So every day the program asks for four minutes, chosen at random from two and three weeks earlier, and waits ten times longer than normal "
         f"({10 * CONNECT_TIMEOUT:g} s to make contact, {10 * READ_TIMEOUT:g} s of silence and "
         f"{10 * BUDGET:,g} s of downloading time). A station is *expected* if it returned "
         f"a vertical seismogram (HHZ or BHZ) for any of the four minutes. The list from {today} has **{n:,} stations**.",
@@ -389,12 +386,22 @@ def report(today, controls, work, test_times):
         f"EarthScope was working before {verified} of {len(attempts)} searches, as shown by a known test minute. "
         f"The data centers answered \"too many requests\" {throttled} times. "
         f"The six searches sent {started[0]:,} waveform requests with standard limits, {started[1]:,} with double "
-        f"and {started[2]:,} with triple. {stopped} of {len(attempts)} searches ran out of downloading time. "
-        "[Checks for each search](test_minutes.tsv)",
+        f"and {started[2]:,} with triple. {stopped} of {len(attempts)} searches ran out of downloading time.",
         "",
-        "[Four control minutes](control_minutes.tsv) · [Expected stations](expected_stations.tsv) · "
-        "[Latest daily station list](daily_expected_stations.tsv) · [Latest daily control minutes](daily_control_minutes.tsv) · "
-        "[Results for each station](station_returns.tsv) · [How earthquakes are downloaded](../../guides/data-acquisition.md)",
+        "[How earthquakes are downloaded](../../guides/data-acquisition.md)",
+        "",
+        "## Tables",
+        "",
+        "Plain text, with columns separated by tabs.",
+        "",
+        "| Table | What it contains |",
+        "|---|---|",
+        "| [Expected stations](expected_stations.tsv) | One row per station: its location, how many of the four minutes "
+        "it returned, its first channel (HHZ or BHZ), and the data center that sent it |",
+        "| [Results for each station](station_returns.tsv) | One row per station and one column per search. The column "
+        "name gives the minute and the limits (1x standard, 2x double, 3x triple). 1 means the station returned data, 0 means it did not. |",
+        "| [Results for each search](test_minutes.tsv) | One row per search: the limits, the stations requested and "
+        "returned, the requests sent, and whether the search ran out of time |",
         "",
     ]
     stops = archives_stopped_after_errors(work, attempts)
@@ -403,41 +410,9 @@ def report(today, controls, work, test_times):
             "## Data centers that stopped after three errors",
             "",
             "After three failed requests, a search stops asking that data center. In "
-            f"{len({(t, f) for t, f, *_ in stops})} of {len(attempts)} searches at least one center stopped this way. "
-            "[Centers and skipped requests](archive_stops.tsv)",
+            f"{len({(t, f) for t, f, *_ in stops})} of {len(attempts)} searches at least one center stopped this way.",
             "",
         ]
-    public = Path(__file__).resolve().parents[1] / "validation/download-timeouts"
-    history = []
-    if (public / "2026-12-06_test_minutes.tsv").is_file():
-        history.append(
-            "- **December 4–6, 2026, with the present downloading time, before the limits for single "
-            "requests were doubled** (then 10 s to make contact, and for every 80 stations 20 s of silence and 40 s in total). "
-            "Standard, double and triple limits returned 5,124, 5,547 and 5,548 of 5,664 stations; all 423 "
-            "stations gained by doubling were at INGV. [Counts](2026-12-06_test_minutes.tsv) · "
-            "[Stations](2026-12-06_station_returns.tsv) · [Expected stations](2026-12-06_expected_stations.tsv)")
-    if (public / "2026-11-29_test_minutes.tsv").is_file():
-        history.append(
-            "- **November 27–29, 2026, when the stopwatch also ran during waits.** "
-            "Requests had 48 stations. Standard, double and triple limits returned 5,334, 5,449 "
-            "and 5,449 of 5,539 stations. [Counts](2026-11-29_test_minutes.tsv) · "
-            "[Stations](2026-11-29_station_returns.tsv) · [Expected stations](2026-11-29_expected_stations.tsv)")
-    if (public / "original_5480_test_minutes.tsv").is_file():
-        history.append(
-            "- **The same week on the original 5,480-station list,** before the Spanish archive address was "
-            "corrected: 5,387, 5,391 and 5,391 stations. [Counts](original_5480_test_minutes.tsv) · "
-            "[Spanish archive check](fallback_archive_check.tsv)")
-    if (public / "fixed_budget_minutes.tsv").is_file():
-        history.append(
-            "- **The same week with every search held to 280 s.** Longer limits for single requests returned "
-            "5,117, 5,178 and 4,945 stations: when the whole search has a fixed time, longer waits for single "
-            "requests leave less time for the rest. [Counts](fixed_budget_minutes.tsv)")
-    if (public / "timeout_yield.tsv").is_file():
-        history.append(
-            "- **November survey.** Each setting asked for a different third of the stations, so the totals "
-            "could not be compared station by station. [Counts](timeout_yield.tsv)")
-    if history:
-        lines += ["## Earlier tests", "", *history, ""]
     (work / "README.md").write_text("\n".join(lines))
 
 

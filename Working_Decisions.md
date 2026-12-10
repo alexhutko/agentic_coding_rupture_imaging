@@ -1,8 +1,14 @@
 # Working decisions
 
+## 2026-12-10 16:51 UTC · Writing rules for every page
+
+No page uses the first person, singular or plural (investigator decision). Pages, captions and code comments name the program, the test or the project instead. An automatic test checks every page.
+
+A raw table is linked only where the sentence says what it contains. The guides and the download pages now follow this rule. The "Earlier tests" section was removed from the [time-limit test](validation/download-timeouts/README.md). Many older test pages still link bare tables.
+
 ## 2026-12-10 06:50 UTC · A second array from rejected stations: tested, not yet adopted
 
-Stations with good records are rejected when their first P does not look like the others in their array. We put those stations through the same alignment and checks as an array of their own, for six earthquakes (investigator request).
+Stations with good records are rejected when their first P does not look like the others in their array. This test put those stations through the same alignment and checks as an array of their own, for six earthquakes (investigator request).
 
 Second arrays with at least 50 stations were as good as the main arrays, or better. For Chignik the second North America array (154 stations) shows one clear BP source for 63 seconds, against 25 for the main array. For Tohoku it agrees better with arrays in other directions (58 km against 92 km). Second arrays with 30 or fewer stations were mostly poor.
 

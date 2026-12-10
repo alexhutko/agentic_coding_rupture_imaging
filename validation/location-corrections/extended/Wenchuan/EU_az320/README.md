@@ -4,7 +4,7 @@
 
 Each gray line in the middle panels joins the ordinary and corrected epicentral errors for one earthquake withheld from the fit. A smaller error indicates a better location. Purple shading shows where at least three calibration earthquakes constrain a spatial shift. Horizontal coordinates are relative to the mainshock hypocenter.
 
-We attempted 33 reviewed earthquakes. BP located 13 and retained 13 for estimating offsets. MUSIC located 13 and retained 13 for estimating offsets.
+33 reviewed earthquakes were attempted. BP located 13 and retained 13 for estimating offsets. MUSIC located 13 and retained 13 for estimating offsets.
 
 [Full-size figure](location_corrections.pdf) · [Earthquakes and reasons for exclusion](selection.tsv)
 

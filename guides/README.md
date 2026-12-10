@@ -44,7 +44,7 @@ The last column is how long you must wait after an earthquake for the waves you 
 - The times start with the seismograms already on your disk. Downloading adds about 5 minutes for P waves, or 2½–4 minutes for long-period records.
 - Full can also look for nearby earthquakes to measure a slowness correction, which takes longer.
 
-[All measured times](../validation/timing/method_wall_time.tsv) · [Time spent at each stage](../validation/timing/README.md)
+[How the times were measured](../validation/timing/README.md)
 
 ## Install and make a first image
 
@@ -60,7 +60,7 @@ python -m pip install -e .
 run_rupture_imaging --method BP --example
 ```
 
-This makes an image of the 2009 M7.7 Vanuatu earthquake from stations in northeast China. The program asks for 48 stations. In our test 46 had usable data. When it finishes it prints the name of the folder with the results. Look at the figures in this order:
+This makes an image of the 2009 M7.7 Vanuatu earthquake from stations in northeast China. The program asks for 48 stations. In a test, 46 had usable data. When it finishes it prints the name of the folder with the results. Look at the figures in this order:
 
 1. **Figure 1:** the stations and their aligned P waves. Do the first arrivals line up?
 2. **Figure 2:** the path of the rupture.
@@ -88,7 +88,7 @@ This example compares two P-wave arrays with a global long-period inversion for 
 
 ## Choose your earthquake and array
 
-**An earthquake in our catalog:** give its name or USGS ID. The program knows the origin time, magnitude and depth.
+**An earthquake in the catalog:** give its name or USGS ID. The program knows the origin time, magnitude and depth.
 
 **Any other earthquake:** give the origin time (UTC), latitude, longitude, depth in km and magnitude.
 
@@ -129,18 +129,18 @@ Full is the default. All three P-wave methods then treat the data in the same wa
 4. Stations in dense clusters count for less. The weight is **1/(1 + N)**, where N is the number of other stations within **250 km**.
 5. A slowness correction is used only if it passed a location test for that earthquake, array and frequency band. The results say which correction was used.
 
-When we compare with a published study, we use its authors' choices instead. You can change these choices:
+A comparison with a published study uses its authors' choices instead. You can change these choices:
 
 | Choice | What changes | Compare both choices |
 |---|---|---|
 | `--corrections none` / `auto` | Use ordinary iasp91 P times or apply an independently tested correction when available. First P is aligned in either case. | [Gorkha maps](../validation/station-treatments/README.md#aftershock-slowness-correction) |
 | `--corrections slowness` | Require a slowness table for the specified array. The correction varies across the source grid. | [BP movie](../validation/station-treatments/Gorkha_EU_az315_BP_slowness.mp4) · [MUSIC movie](../validation/station-treatments/Tohoku/Tohoku_NA_az040_MUSIC_slowness.mp4) |
 | `--calibrators prior`, `after` or `both` | Use earlier earthquakes, aftershocks or both to estimate the correction. Use earlier earthquakes for a real-time study. | [Independent location tests](../validation/sebp/README.md) |
-| `--trace-policy bp` / `music` | BP divides each trace by its early P peak. The MUSIC authors divide by the standard deviation of the first 30 s. The first also gives stations in dense clusters less weight; the second weights all stations equally. Our standard BP and MUSIC comparisons use the BP policy. | [BP maps](../validation/station-treatments/README.md) · [MUSIC maps](../validation/station-treatments/README.md) |
+| `--trace-policy bp` / `music` | BP divides each trace by its early P peak. The MUSIC authors divide by the standard deviation of the first 30 s. The first also gives stations in dense clusters less weight; the second weights all stations equally. The standard BP and MUSIC comparisons use the BP policy. | [BP maps](../validation/station-treatments/README.md) · [MUSIC maps](../validation/station-treatments/README.md) |
 | `--station-weights equal` / `density` | Change only the station weights. The MUSIC authors weight stations equally. In the density-weighted BP calculation, each accepted station has weight 1/(1 + N), where N counts the other accepted stations within 250 km. | [BP weights](../validation/station-treatments/README.md) · [MUSIC weights](../validation/station-treatments/README.md#station-weights) |
 | `--band-policy method` / `common` | In four-method comparisons, use the band appropriate to each P method or use one band and one station list for all. | [Wharton](../paper/comparisons/Wharton/README.md#four-methods) · [Illapel](../paper/comparisons/Illapel/README.md#four-methods) |
 
-**Example: what does the slowness correction change?** These two commands image the 2015 Gorkha earthquake from Europe, with and without its correction. Both use the same stations, and each writes to its own folder. The second uses the seismograms that the first one downloaded. Our published comparison uses the same P shifts, weights and scaling at all 361 stations.
+**Example: what does the slowness correction change?** These two commands image the 2015 Gorkha earthquake from Europe, with and without its correction. Both use the same stations, and each writes to its own folder. The second uses the seismograms that the first one downloaded. The comparison published here uses the same P shifts, weights and scaling at all 361 stations.
 
 ```sh
 run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 --corrections slowness
@@ -150,7 +150,7 @@ run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 
 
 Add `--matrix` to repeat an image with both ways of scaling the traces, both ways of weighting stations, and a stricter correlation limit. [Maps and movies for each choice](../validation/station-treatments/README.md)
 
-The Gorkha correction comes from published aftershock picks. We tested it by leaving out one aftershock at a time and locating it with the others. The median location error fell from 21.7 to 11.8 km, but one of the four aftershocks moved farther from its catalog location. [Calibration data and limitations](../validation/sebp/README.md) · [Your own station lists, weights and corrections](comparing-methods.md)
+The Gorkha correction comes from published aftershock picks. It was tested by leaving out one aftershock at a time and locating it with the others. The median location error fell from 21.7 to 11.8 km, but one of the four aftershocks moved farther from its catalog location. [Calibration data and limitations](../validation/sebp/README.md) · [Your own station lists, weights and corrections](comparing-methods.md)
 
 ## Fast and full settings
 
@@ -171,7 +171,7 @@ With an upper frequency of 1 Hz, regional BP forms a stack every 0.26 s. [Why 0.
 | Wenchuan, Europe | 634 | −10 to 120 s | 18 s | 42 s |
 | 2011-03-11 Tohoku, North America (BP, MUSIC and CS) | 148 | −10 to 174 s | 35 s | 75 s |
 
-**Downloading:** each earthquake gets up to 280 s of downloading at a time, and continues in further rounds until its stations have all been asked for. [How earthquakes are downloaded](data-acquisition.md) A search for eight earthquakes to calibrate Gorkha took another 3.2 minutes, with part of the data already on disk. These times depend on the array, the data centers and how busy the computer is. [Measured runs](../validation/timing/preset_wall_time.tsv) · [Time spent at each stage](../validation/timing/README.md)
+**Downloading:** each earthquake gets up to 280 s of downloading at a time, and continues in further rounds until its stations have all been asked for. [How earthquakes are downloaded](data-acquisition.md). A search for eight earthquakes to calibrate Gorkha took another 3.2 minutes, with part of the data already on disk. These times depend on the array, the data centers and how busy the computer is. [Time spent at each stage](../validation/timing/README.md)
 
 ## Station selection and P alignment
 
@@ -179,7 +179,7 @@ Before you interpret a rupture path, look at three things: whether the first P w
 
 ## Credits for the methods
 
-- **BP:** our Python program follows the investigator's Backprojection program and the IRIS DMC algorithm. [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Koper et al.](https://doi.org/10.1029/2011JB008576)
+- **BP:** the Python program here follows the investigator's Backprojection program and the IRIS DMC algorithm. [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Koper et al.](https://doi.org/10.1029/2011JB008576)
 - **MUSIC:** follows the MATLAB program MUSICBP of Meng, Bao and Feng. [Authors' code](https://github.com/lsmeng/MUSICBP) · [Meng et al., reference windows](https://doi.org/10.5047/eps.2012.05.010)
 - **CS:** follows Jiuxun Yin's MATLAB program CSBP and the method of Yao and colleagues. [Released source and observations](https://github.com/yinjiuxun/CSBP) · [Yao et al.](https://doi.org/10.1029/2011GL049223) · [Yin, Denolle & Yao](https://doi.org/10.1002/2017JB014265)
-- **Multi-CMT:** our own Python inversion, following published multiple-centroid and W-phase methods, with Green functions from the original Fortran program QSSP. [Tsai et al.](https://doi.org/10.1029/2005GL023813) · [Duputel et al.](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera](https://doi.org/10.1016/j.pepi.2017.02.004) · [QSSP](https://doi.org/10.1093/gji/ggx259)
+- **Multi-CMT:** a Python inversion written for this project, following published multiple-centroid and W-phase methods, with Green functions from the original Fortran program QSSP. [Tsai et al.](https://doi.org/10.1029/2005GL023813) · [Duputel et al.](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera](https://doi.org/10.1016/j.pepi.2017.02.004) · [QSSP](https://doi.org/10.1093/gji/ggx259)

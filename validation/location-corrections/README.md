@@ -1,6 +1,6 @@
 # Correcting rupture locations with nearby earthquakes
 
-**In short:** We compared three ways to correct source locations: correcting the P time at each station, shifting the whole map, and shifting each part of the map differently. A shift of the whole map cannot change the length or speed of a rupture. The other two can.
+**In short:** This test compared three ways to correct source locations: correcting the P time at each station, shifting the whole map, and shifting each part of the map differently. A shift of the whole map cannot change the length or speed of a rupture. The other two can.
 
 Each of the six mainshocks was tested with two arrays. Each calibration earthquake was removed in turn before fitting the corrections or identifying unusual locations. Its catalog epicenter provides an independent check.
 
@@ -25,7 +25,7 @@ The default search used 12 candidate earthquakes for each mainshock and up to 10
 
 BP had 1 paired tests, with median errors of 2.1 and 2.3 km at 50 and 100 km. MUSIC had no withheld locations supported at both distances. The plotted errors measure agreement with the catalog. A sparse array of calibration earthquakes gives little evidence about how path corrections vary along the rupture.
 
-For Tohoku we checked records from 18 additional earthquakes. The European array located 13 of the 30 earthquakes tested, and North America located 11. When each was withheld, none had three others within 100 km. [Distance to the third earthquake](Tohoku/additional_recordings/earthquake_spacing.png) · [Individual distances](Tohoku/additional_recordings/earthquake_spacing.tsv)
+For Tohoku the test checked records from 18 additional earthquakes. The European array located 13 of the 30 earthquakes tested, and North America located 11. When each was withheld, none had three others within 100 km. [Distance to the third earthquake](Tohoku/additional_recordings/earthquake_spacing.png) · [Individual distances](Tohoku/additional_recordings/earthquake_spacing.tsv)
 
 The local map averages apparent-to-catalog displacement vectors with Gaussian weights. At least three other earthquakes must lie within the smoothing distance. The 50 or 100 km distance is chosen on the training earthquakes alone. With six or more training events, a vector is flagged if its disagreement with its three nearest neighbors exceeds both 10 km and the median disagreement plus three scaled median absolute deviations. The held-out earthquake never influences that decision. Measured offsets can include path structure, source complexity and catalog error.
 

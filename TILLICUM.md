@@ -2,8 +2,8 @@
 
 Tillicum is a computer cluster at the University of Washington. Use it to process many earthquakes at once when your own computer is busy. It will not make one earthquake faster than a good workstation.
 
-- **The graphics processors (GPUs) are not used.** Our programs run on ordinary processor cores. But Tillicum charges by GPU, and one GPU comes with up to eight cores.
-- **Timing.** On our own computer, the 51-station Kaikōura example took 157 s on one core and 88 s on four. We have not measured times on Tillicum.
+- **The graphics processors (GPUs) are not used.** The programs run on ordinary processor cores. But Tillicum charges by GPU, and one GPU comes with up to eight cores.
+- **Timing.** On the project's computer, the 51-station Kaikōura example took 157 s on one core and 88 s on four. Times on Tillicum have not been measured.
 
 [Measurements](validation/timing/README.md) · [How Tillicum schedules and charges](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
 
@@ -82,4 +82,4 @@ conda run --no-capture-output -n rupture-bp python -u codes/run_catalog.py \
   --stage backprojection --set production --workers "$SLURM_CPUS_PER_TASK" --cpus-per-event 1
 ```
 
-Tillicum keeps the job within what it asked for. On your own computer, our programs share the machine with other users. It is simplest to run the catalog on one computer at a time. If you use both, divide the limits on cores, memory and disk between them. `hyakusage` shows how much you have used. [Project limits](USAGE_CAP.txt) · [Tillicum usage](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
+Tillicum keeps the job within what it asked for. On your own computer, the programs share the machine with other users. It is simplest to run the catalog on one computer at a time. If you use both, divide the limits on cores, memory and disk between them. `hyakusage` shows how much you have used. [Project limits](USAGE_CAP.txt) · [Tillicum usage](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)

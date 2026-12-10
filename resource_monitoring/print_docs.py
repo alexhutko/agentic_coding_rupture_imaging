@@ -34,7 +34,7 @@ def wrapped_markdown(source):
             return
         if max(map(len, original.splitlines()), default=0) <= 100:
             # A revised caption can fit on shorter lines. Refresh any reading
-            # copy we previously generated from a longer version of the text.
+            # copy previously generated from a longer version of the text.
             companion = source.with_suffix(".md")
             if not companion.is_file():
                 return

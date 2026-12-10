@@ -1,8 +1,8 @@
 # Selecting P records in the imaging band
 
-**In short:** A first P that lines up in one frequency band can be a cycle off in another. We therefore line up and test every station in the band used for the image.
+**In short:** A first P that lines up in one frequency band can be a cycle off in another. Every station is therefore lined up and tested in the band used for the image.
 
-A first-P pick on a broadband seismogram can fall on another cycle after filtering. We align and test each station in the imaging band. BP, MUSIC and CS then use the same accepted stations. For the Wharton Basin earthquake, lowering the band admitted five more Australian stations and raised the median first-P correlation from 0.88 to 0.91.
+A first-P pick on a broadband seismogram can fall on another cycle after filtering. Each station is aligned and tested in the imaging band. BP, MUSIC and CS then use the same accepted stations. For the Wharton Basin earthquake, lowering the band admitted five more Australian stations and raised the median first-P correlation from 0.88 to 0.91.
 
 ![Frequency dependence of MCCC-aligned P at Wharton and Wenchuan](Wharton_Wenchuan_P_passbands.png)
 
@@ -19,4 +19,4 @@ The bold bottom trace is the arithmetic stack of every accepted first P in that 
 
 At Wenchuan the lower band gives similar northeastward migration on two independent arrays, despite its lower single-station SNR. The higher-band comparison remains available for judging the late background and competing sources. At Wharton the lower band admits five more stations, but the Australian array still has no sustained late track. [Wenchuan images in both regional bands](../compressive-sensing/events/Wenchuan/README.md) · [Wharton images](../compressive-sensing/events/Wharton/README.md) · [Measurements](passbands.tsv)
 
-We first require the early P to reach twice the peak pre-P noise. MCCC then refines the archived station shifts by less than half a cycle at the upper corner. The median time correction stays fixed. We reject signed correlations below 0.55 and recompute them against the remaining stations. The published 0.5–1 Hz and 0.05–0.2 Hz Tohoku runs remain as literature controls. Regional Tohoku comparisons use 0.3–1 and 0.1–0.2 Hz. [Station selection code](../../codes/compare_first_p.py) · [Yao et al. (2011)](https://doi.org/10.1029/2011GL049223) · [Print](../../pdfs/validation/passband-selection/README.pdf)
+The early P must first reach twice the peak pre-P noise. MCCC then refines the archived station shifts by less than half a cycle at the upper corner. The median time correction stays fixed. Signed correlations below 0.55 are rejected, and the others are recomputed against the remaining stations. The published 0.5–1 Hz and 0.05–0.2 Hz Tohoku runs remain as literature controls. Regional Tohoku comparisons use 0.3–1 and 0.1–0.2 Hz. [Station selection code](../../codes/compare_first_p.py) · [Yao et al. (2011)](https://doi.org/10.1029/2011GL049223) · [Print](../../pdfs/validation/passband-selection/README.pdf)

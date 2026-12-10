@@ -1,6 +1,6 @@
 # 2015-04-25 M7.8 Gorkha · Australian stations
 
-**In short:** The first Gorkha images had no Australian stations, because all 49 were in requests that we gave up on too early. Waiting longer recovered up to 71 stations. This test led to the present [download rules](../../guides/data-acquisition.md).
+**In short:** The first Gorkha images had no Australian stations, because all 49 were in requests that were abandoned too early. Waiting longer recovered up to 71 stations. This test led to the present [download rules](../../guides/data-acquisition.md).
 
 The original event log contains 49 AU station requests. All 49 were in requests that timed out waiting for EarthScope to send waveform data. The original catalog run returned no Australian records. A later search recovered 16 full records from other networks in Australia. Fifteen passed the SNR screen and 13 passed first-P selection.
 
@@ -16,7 +16,7 @@ Longer read limits recovered additional stations. The 280 s event budget also ma
 
 ![Australian records returned for Gorkha](Gorkha_Australia_waveform_downloads.png)
 
-[Waveform outcomes by channel](AU_one_minute_waveforms.tsv) · [Full-size map](Gorkha_Australia_waveform_downloads.pdf)
+[Full-size map](Gorkha_Australia_waveform_downloads.pdf)
 
 ## Australian P seismograms and rupture images
 

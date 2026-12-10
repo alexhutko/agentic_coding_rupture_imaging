@@ -33,7 +33,7 @@ The local map averages apparent-to-catalog displacement vectors with Gaussian we
 
 For Tohoku, Europe (N=618), 17 withheld BP earthquakes supported all three corrections. Median epicentral errors were 25.5 km with ordinary P times, 10.0 km with station-specific times, 10.1 km with one map shift and 9.4 km with local shifts. Haiti, Denali and Mandalay had no withheld earthquake with all three corrections on the same array. Their array pages show the corrections that could be measured. [Full-size figure](same_earthquake_errors.pdf) · [Measurements](same_earthquake_errors.tsv)
 
-For Tohoku, we also selected up to six additional earthquakes in each of three 60 km circles along the coast. Their centers are the hypocenter and points 100 km north-northeast and south-southwest. The selection used catalog magnitudes and locations only. [Sampling areas and origins](Tohoku/calibration_patches.tsv)
+For Tohoku, the test also selected up to six additional earthquakes in each of three 60 km circles along the coast. Their centers are the hypocenter and points 100 km north-northeast and south-southwest. The selection used catalog magnitudes and locations only. [Sampling areas and origins](Tohoku/calibration_patches.tsv)
 
 ![Spacing of Tohoku calibration earthquakes before and after adding nearby events](Tohoku/earthquake_spacing.png)
 

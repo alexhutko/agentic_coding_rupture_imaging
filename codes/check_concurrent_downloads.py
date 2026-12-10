@@ -164,18 +164,13 @@ def report(root, labels, out):
 
 
 TRIAL_NOTES = {
-    "new-v1": "EarthScope sometimes needs more than a minute to prepare 200 seismograms, but we gave up after 60 s without new "
-              "data. We now wait 150 s.",
-    "new-v2": "When a request for 200 stations took too long, we counted all its stations as lost. We now ask again "
-              "for half as many at a time. One earthquake also spent its last round on centers that were failing, so "
+    "new-v1": "EarthScope sometimes needs more than a minute to prepare 200 seismograms, but the program gave up after 60 s without new data. It now waits 150 s.",
+    "new-v2": "When a request for 200 stations took too long, all its stations were counted as lost. The program now asks again for half as many at a time. One earthquake also spent its last round on centers that were failing, so "
               "stations not yet asked for now go first.",
-    "new-v3": "Requests to INGV in Italy were stopped while their data were still arriving, and EarthScope was often "
-              "just too slow for our limit. A request that is receiving data is no longer stopped, and the longest "
+    "new-v3": "Requests to INGV in Italy were stopped while their data were still arriving, and EarthScope was often just too slow for the limit. A request that is receiving data is no longer stopped, and the longest "
               "silence allowed is twice as long: 0.5 s per station.",
-    "new-v4": "With the longer limit, EarthScope itself gave up on large requests after 60 s. Three such replies made "
-              "us stop asking EarthScope. We now ask again for half as many stations, and do not count this as a "
-              "failure.",
-    "new": "The rules of December 9, 2026. On December 10 we added smaller requests for instrument responses.",
+    "new-v4": "With the longer limit, EarthScope itself gave up on large requests after 60 s. After three such replies the program stopped asking EarthScope. It now asks again for half as many stations, and does not count this as a failure.",
+    "new": "The rules of December 9, 2026. Smaller requests for instrument responses were added on December 10.",
 }
 
 
@@ -200,11 +195,11 @@ def readme(out, labels):
     lines = [
         "# Several earthquakes downloading at once: old and new rules",
         "",
-        "**In short:** under the rules we used before December 9, 2026, earthquakes that downloaded at the same time "
+        "**In short:** under the rules used before December 9, 2026, earthquakes that downloaded at the same time "
         "used up each other's time, and half of the stations were never asked for. Under the new rules every "
         "station is asked for.",
         "",
-        f"We started the same {len(names)} earthquakes together, once with the old rules and once with the new ones. "
+        f"The same {len(names)} earthquakes were started together, once with the old rules and once with the new ones. "
         "Both tests began with no seismograms on disk. These earthquakes had all run out of time in the catalog.",
         "",
         "| | Old rules | New rules |",
@@ -267,10 +262,10 @@ def readme(out, labels):
             lines.append(f"| {net} | {n_all} | {count(old, net, 'received')} → {count(new, net, 'received')} | "
                          f"{count(old, net, 'never_requested')} → {count(new, net, 'never_requested')} | "
                          f"{count(old, net, 'no_data')} → {count(new, net, 'no_data')} |")
-        lines += ["", "[Texas stations, old rules](chignik_texas_old.tsv) · [Texas stations, new rules](chignik_texas_new.tsv)"]
+        lines += ["", "Two tables list the Texas stations and what happened to each: under the [old rules](chignik_texas_old.tsv) and the [new rules](chignik_texas_new.tsv)."]
     if earlier:
         lines += ["", "## Earlier trials of the new rules", "",
-                  "We needed five trials to reach the present rules. Each one showed a problem, which we fixed before the next.", "",
+                  "It took five trials to reach the present rules. Each one showed a problem, which was fixed before the next.", "",
                   "| Trial | Program version | Received | Data center failed | Never requested | What it showed |",
                   "|---|---|---:|---:|---:|---|"]
         for label in [*earlier, new]:
@@ -281,7 +276,7 @@ def readme(out, labels):
               f"(code `{runs[old].get('commit', '')[:10]}`) and new run "
               f"{runs[new]['started_utc'][:16].replace('T', ' ')} UTC (code `{runs[new].get('commit', '')[:10]}`). "
               "The data centers may have been more or less busy in one test than in the other.",
-              "", "[Each earthquake](events.tsv) · [Each array](arrays.tsv) · "
+              "", "The station counts are also in two tables, one row [per earthquake](events.tsv) or [per array](arrays.tsv) and set of rules. "
               "[Test program](../../codes/check_concurrent_downloads.py)", ""]
     (out / "README.md").write_text("\n".join(lines))
     for f in out.iterdir():

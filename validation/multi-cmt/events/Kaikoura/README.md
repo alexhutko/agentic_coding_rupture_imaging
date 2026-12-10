@@ -1,6 +1,6 @@
 # 2016-11-13 Kaikōura, M7.8
 
-One freely located centroid lies about 128 km northeast of the hypocenter, at 55 s. Adding three more free centroids worsens the predictions on the eight new stations. Duputel and Rivera fixed four locations from field and satellite observations and calculated three-dimensional Green functions. At their four fixed centroids our refitted tensors improve the original test error from 0.273 to 0.230, but raise the eight-station error from 0.185 to 0.189. The independent records support a northeastward concentration of moment. They give little leverage on four separate mechanisms in our inversion. [Duputel and Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Supplement, Tables S1–S3](https://ars.els-cdn.com/content/image/1-s2.0-S0031920117300195-mmc1.pdf)
+One freely located centroid lies about 128 km northeast of the hypocenter, at 55 s. Adding three more free centroids worsens the predictions on the eight new stations. Duputel and Rivera fixed four locations from field and satellite observations and calculated three-dimensional Green functions. At their four fixed centroids the refitted tensors improve the original test error from 0.273 to 0.230, but raise the eight-station error from 0.185 to 0.189. The independent records support a northeastward concentration of moment. They give little leverage on four separate mechanisms in this inversion. [Duputel and Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Supplement, Tables S1–S3](https://ars.els-cdn.com/content/image/1-s2.0-S0031920117300195-mmc1.pdf)
 
 ![Kaikoura long-period centroid mechanisms, moment rates and model comparison](Kaikoura_centroids_and_moment.png)
 
@@ -26,7 +26,7 @@ A value of zero is an exact fit, and 1 is the error from predicting zero displac
 
 The new prediction used 8 stations. [New-station errors](new_station_predictions.tsv) · [Depth, duration and damping tests](models.tsv) · [Location changes with station set](station_sensitivity.tsv)
 
-The published four-model check uses the four mechanisms in Table S1 at depths of 10.5, 10.5, 19.5 and 19.5 km. We used triangular half durations from moment scaling because Table S1 omits source durations.
+The published four-model check uses the four mechanisms in Table S1 at depths of 10.5, 10.5, 19.5 and 19.5 km. The test used triangular half durations from moment scaling because Table S1 omits source durations.
 
 ## Data and reproduction
 

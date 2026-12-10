@@ -39,7 +39,7 @@ Station coverage for the M8.2 Chignik, Alaska earthquake. Colors identify the re
 | NOA | 125 | 3.3% | 3 | 18 s | 3 MB |
 | 9 others | 591 | 15.6% | 19 | — | 29 MB |
 
-Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one request. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 <!-- end download statistics -->
 
 ## W-phase magnitude

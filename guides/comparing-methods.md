@@ -13,7 +13,7 @@ run_rupture_imaging --method compare --event Gorkha --azimuth 315 --offline --ma
 ```
 
 1. The first makes BP, MUSIC and CS images, and downloads the seismograms.
-2. The second scales and weights the traces as in our BP for all three methods. `--offline` uses the seismograms already on your disk.
+2. The second scales and weights the traces as in this project's BP for all three methods. `--offline` uses the seismograms already on your disk.
 3. The third repeats the images with five different station treatments.
 
 Each command writes to its own folder. The station tables list every channel with its polarity, time shift, scale and weight.
@@ -47,7 +47,7 @@ python codes/plot_peak_thresholds.py paper/comparisons --event Wenchuan \
 
 Each movie starts and ends with a map summed over the whole rupture. In between, every frame is **one second later in the earthquake**. The playing speed on your screen is not real time.
 
-Neighboring frames share most of their data, because each uses a window several seconds long. In multi-CMT movies, the frames show a long-period source model every second. They do not show detail at that time scale. [Number of frames checked in each movie](../validation/timing/movie_sampling.tsv)
+Neighboring frames share most of their data, because each uses a window several seconds long. In multi-CMT movies, the frames show a long-period source model every second. They do not show detail at that time scale.
 
 ## Run MUSIC for a catalog earthquake
 
@@ -55,7 +55,7 @@ Neighboring frames share most of their data, because each uses a window several 
 run_rupture_imaging --method MUSIC --event Palu
 ```
 
-This downloads the seismograms, lines up the first P and makes the images and a movie. Add `--preset full` for the 2 km grid. [How our MUSIC compares with the authors' program](../validation/music-solver/README.md) · [Authors' program and data](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
+This downloads the seismograms, lines up the first P and makes the images and a movie. Add `--preset full` for the 2 km grid. [How this MUSIC program compares with the authors' program](../validation/music-solver/README.md) · [Authors' program and data](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
 
 ## Apply aftershock slowness corrections
 

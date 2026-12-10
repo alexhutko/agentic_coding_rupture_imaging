@@ -31,7 +31,7 @@ def distance(latitude, longitude, station_latitude, station_longitude):
 
 
 def archive_time_reference(records, ev, travel, par):
-    """Express the archive's P reference in seconds from our iasp91 P at each station.
+    """Express the archive's P reference in seconds from the project's iasp91 P at each station.
 
     MUSICBP decimates each SAC record, advances it by ret.timeshift and starts
     its first window at MATLAB index ret.parr * sr. ret.t1 gives the first

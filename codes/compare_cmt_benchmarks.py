@@ -82,7 +82,7 @@ def draw(folder):
             bounds(xy),
         )
         record_counts = {"Kaikoura": "60", "Sumatra": "81"}
-        station_label = f"Our global stations (N={meta['stations']})"
+        station_label = f"This study (N={meta['stations']})"
         if tag in record_counts:
             station_label += f"  ·  published N={record_counts[tag]}"
         ax.set_title(label + "\n" + station_label, fontsize=9, fontweight="bold")
@@ -154,7 +154,7 @@ def draw(folder):
     )
     caption(
         fig,
-        "Squares mark published positions. Beachballs show our fitted mechanisms with area proportional to moment. Labels give centroid time after origin. "
+        "Squares mark published positions. Beachballs show the fitted mechanisms with area proportional to moment. Labels give centroid time after origin. "
         "The curves retain absolute moment-rate units for each earthquake. Kaikōura half durations were estimated from the published moments. "
         "An independent station test accompanies each earthquake.",
     )

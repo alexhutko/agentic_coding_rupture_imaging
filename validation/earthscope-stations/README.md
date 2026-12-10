@@ -1,6 +1,6 @@
 # EarthScope station lists
 
-**In short:** Which stations did EarthScope use in its own images? This page lists them, so that we can compare images from the same or different stations.
+**In short:** Which stations did EarthScope use in its own images? This page lists them, to help compare images from the same or different stations.
 
 The M7.4 Rat Islands earthquake of 30 November 2026 provides a check on station membership. EarthScope lists 51 different NET.STA pairs for its North American array. Each station was located using channel metadata at the event epoch. The final trace list supplies the network, station, location, channel, time window and federated data center. [EarthScope final trace list](https://data.earthscope.org/archive/seismology/products/back_projections/events/2026/es-dp-bp_eseid-us6000uee5/BP_NA_2026.11.30.03.07_stations.txt) · [Station coordinates](Rat_Islands_EarthScope_NA_stations.tsv)
 

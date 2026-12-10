@@ -15,7 +15,7 @@ def solve_columns(matrix, data, penalty):
 
     An upper bound on a complex magnitude is a three-dimensional cone:
     t >= sqrt(real**2 + imag**2). There is one cone per residual and one per
-    source. The station multipliers from the solution let us test whether any
+    source. The station multipliers from the solution allow a test of whether any
     omitted grid point can improve the fit.
     """
     import clarabel

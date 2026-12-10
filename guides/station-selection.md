@@ -20,7 +20,7 @@ A rupture image is only as good as the alignment of its first P waves. This page
 
 [VanDecar and Crosson (1990), BSSA 80, 150–169. VanDecar's own account is in chapter 3.](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39) · [The program](../codes/bp_align.py)
 
-**How large are the shifts?** For the 212 accepted West Asian stations of the Mandalay earthquake, the first pass moved the traces by 0.79 s (median) and at most 2.81 s. The second pass changed that by 0.14 s (median) and at most 0.84 s. [Measurements](../validation/passband-selection/Mandalay_West_Asia_alignment.tsv)
+**How large are the shifts?** For the 212 accepted West Asian stations of the Mandalay earthquake, the first pass moved the traces by 0.79 s (median) and at most 2.81 s. The second pass changed that by 0.14 s (median) and at most 0.84 s. [First-P selection in each band](../validation/passband-selection/README.md)
 
 **Two different correlations appear on these pages.** The map colors show each station against the *stack*. The *mean pairwise* correlation from MCCC compares stations two at a time. The values are not the same. Some figures also show a correlation at 0.02–1 Hz, as a separate check at longer periods. It does not change the shifts.
 
@@ -46,7 +46,7 @@ Stations around the world can see opposite P polarities. The global array uses t
 
 ![Measured first-P signs against three Global CMT focal mechanisms](../decisions/figures/Maule_Tohoku_Wharton_GSN_P_polarity.png)
 
-**Are the flips real?** For Tohoku, the published mechanism predicts both polarities at the accepted stations. Away from the nodal planes, 32 of 34 signs agree with a ±2 s search, and 32 of 33 with ±5 s. For Maule and Wharton the stations sample only one predicted sign, so they test little. If the mechanism changes along the rupture, look at the first pulse only. [Global CMT, Ekström et al. (2012)](https://doi.org/10.1016/j.pepi.2012.04.002) · [Signs and takeoff angles](../decisions/figures/GSN_station_polarities.tsv)
+**Are the flips real?** For Tohoku, the published mechanism predicts both polarities at the accepted stations. Away from the nodal planes, 32 of 34 signs agree with a ±2 s search, and 32 of 33 with ±5 s. For Maule and Wharton the stations sample only one predicted sign, so they test little. If the mechanism changes along the rupture, look at the first pulse only. [Global CMT, Ekström et al. (2012)](https://doi.org/10.1016/j.pepi.2012.04.002)
 
 ## An example of what missing data can do
 
