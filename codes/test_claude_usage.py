@@ -67,3 +67,15 @@ def test_top_lines_give_reasoning_levels(tmp_path):
     assert top[1] == "Claude time, est.      high 0.60 h"
     assert top[2] == "Opus 5.5, time above 80% of 5-hour limit: not recorded yet"
     assert top[3] == "Opus 5.5, time above 50% of weekly limit: not recorded yet"
+
+
+def test_install_keeps_other_settings(tmp_path):
+    path = tmp_path / "settings.json"
+    path.write_text('{"theme": "dark"}')
+    assert c.install(path).startswith("Added")
+    settings = json.loads(path.read_text())
+    assert settings["theme"] == "dark" and settings["statusLine"]["command"].endswith("claude_usage.py")
+    assert (tmp_path / "settings.json.before-claude-usage").read_text() == '{"theme": "dark"}'
+    assert c.install(path).startswith("Already")
+    path.write_text('{"statusLine": {"type": "command", "command": "mine"}}')
+    assert c.install(path).endswith("Nothing changed.") and "mine" in path.read_text()

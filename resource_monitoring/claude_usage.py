@@ -10,7 +10,11 @@ Message text is never copied.
 
 The shares of the 5-hour and weekly limits are not in those logs. Claude Code
 gives them only to a "status line" program while a session is open. To record
-them, add this to ~/.claude/settings.json (it also shows them in the terminal):
+them, run this once (it also shows them at the bottom of the terminal):
+
+  python3 resource_monitoring/claude_usage.py --install
+
+It adds one setting to ~/.claude/settings.json and keeps a copy of the old file:
 
   "statusLine": {"type": "command", "command": "python3 PATH/claude_usage.py"}
 
@@ -24,6 +28,8 @@ from datetime import datetime, timezone
 import csv
 import json
 from pathlib import Path
+import shlex
+import shutil
 import sys
 import time
 
@@ -165,7 +171,7 @@ def top_lines(logs=LOGS, readings=READINGS):
     return out
 
 
-def lines(codex_dollars=None, cap=None, logs=LOGS, readings=READINGS, work=WORK):
+def lines(logs=LOGS, readings=READINGS, work=WORK):
     """Text of the Claude section."""
     total = usage(logs)
     if not total:
@@ -184,8 +190,6 @@ def lines(codex_dollars=None, cap=None, logs=LOGS, readings=READINGS, work=WORK)
         f"Active time            {active:.2f} h, of which {think:.2f} h thinking (running commands not included)",
         f"Cost at API prices     ${total['dollars']:.2f} for the tokens used, at published prices",
     ]
-    if codex_dollars is not None and cap:
-        out.append(f"Codex and Claude       ${codex_dollars + total['dollars']:.2f} together | project cap ${cap:g}")
     out.append(f"Commands run           {total['commands']:,}")
     limits = limit_summary(readings)
     names = {"five_hour": "5-hour limit ", "seven_day": "Weekly limit "}
@@ -231,5 +235,23 @@ def record(text, path=READINGS, project=PROJECT):
     return "Claude limits used: " + " · ".join(shown) if shown else ""
 
 
+def install(path=Path.home() / ".claude/settings.json"):
+    """Add the status-line setting. Keep every other setting and a copy of the old file."""
+    path = Path(path)
+    old = path.read_text() if path.is_file() else "{}"
+    settings = json.loads(old)
+    entry = {"type": "command", "command": f"python3 {shlex.quote(str(Path(__file__).resolve()))}"}
+    if settings.get("statusLine") == entry:
+        return "Already installed. Nothing changed."
+    if "statusLine" in settings:
+        return f"{path} already has another status line. Nothing changed."
+    path.parent.mkdir(exist_ok=True)
+    if path.is_file():
+        shutil.copy2(path, path.with_name(path.name + ".before-claude-usage"))
+    settings["statusLine"] = entry
+    path.write_text(json.dumps(settings, indent=2) + "\n")
+    return f"Added the status line to {path}. To undo, remove the \"statusLine\" entry."
+
+
 if __name__ == "__main__":
-    print(record(sys.stdin.read()))
+    print(install() if sys.argv[1:] == ["--install"] else record(sys.stdin.read()))

@@ -554,7 +554,7 @@ def refresh():
     usage_rows.append("Time is estimated from response timestamps, excluding tool waits. Dollar estimates use recorded tokens, cached inputs, model and service tier. Unpriced records are omitted from the dollar total.")
     explain = info["detail"]
     simple += "\n\n" + "\n".join(usage_rows[:-1]) + "\n"
-    claude = claude_usage.lines(usage["dollars"], limits.get("AI_USD"))
+    claude = claude_usage.lines()
     if claude:
         simple += "\n" + wrap_lines("\n".join(claude), width=86, continuation=" " * 12) + "\n"
     explain = [*explain, usage_rows[-1]]
