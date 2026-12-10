@@ -3,16 +3,20 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-10 15:50:00 UTC
+RUPTURE IMAGING   2026-12-10 15:57:30 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $57.53 | 1.63 h active | since 2026-12-08
-Local CPU              592.8708 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+Claude, at API prices  $59.31 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.66 h | medium (Haiku 5.5) 0.04 h
+Opus 5.5, time above 80% of 5-hour limit: not recorded yet
+Opus 5.5, time above 50% of weekly limit: not recorded yet
+Local CPU              593.9032 core-h | now 31.8 busy | peak 51.9 | cap 50
+CPU allocation         32 reserved (32 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.76 GB | cap 500 GB
+Project disk           468.88 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -71,17 +75,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 15:49 UTC
-Active time            1.63 h, of which 0.58 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 15:57 UTC
+Active time            1.70 h, of which 0.61 h thinking (running commands not
             included)
-Cost at API prices     $57.53 for the tokens used, at published prices
-Codex and Claude       $980.45 together | project cap $1000
-Commands run           610
+Cost at API prices     $59.31 for the tokens used, at published prices
+Codex and Claude       $982.23 together | project cap $1000
+Commands run           629
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.61            0.57              $57.53      598
-haiku-5-5 / medium            0.02            0.01            no price        6
+opus-5-5 / high               1.66            0.59              $59.31      613
+haiku-5-5 / medium            0.04            0.01            no price       15
 
 What Claude did
 2026-12-08  Found why 4,046 of 5,726 stations were never requested for the 2021

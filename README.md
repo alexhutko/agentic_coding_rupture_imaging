@@ -15,14 +15,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 15:50:00 UTC
+RUPTURE IMAGING   2026-12-10 15:57:30 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $57.53 | 1.63 h active | since 2026-12-08
-Local CPU              592.8708 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
-Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.76 GB | cap 500 GB
+Claude, at API prices  $59.31 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.66 h | medium (Haiku 5.5) 0.04 h
+Opus 5.5, time above 80% of 5-hour limit: not recorded yet
+Opus 5.5, time above 50% of weekly limit: not recorded yet
+Local CPU              593.9032 core-h | now 31.8 busy | peak 51.9 | cap 50
 Phase                  Full catalog published. The six-minute download test and six-event
                        calibration review are complete.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
