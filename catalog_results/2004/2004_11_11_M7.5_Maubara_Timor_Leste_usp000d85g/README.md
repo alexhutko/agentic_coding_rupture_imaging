@@ -11,22 +11,32 @@ Station coverage for the M7.5 Maubara Timor Leste earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 553 |
 | Stations with a usable record | 212 (38.3%) |
-| Stations without a usable record | 341 (61.7%) |
+| – downloaded in this search | 0 |
+| – already on disk | 212 |
+| No data at any data center | 341 (61.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 123 |
 | From EarthScope | 195 (92.0%) |
 | From other data centers | 17 (8.0%), 2 centers |
-| Download time | Not recorded for this search |
+| Download time | 1 s while data centers were working on requests; 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, under 1 s |
+| Single request that took longest | AusPass, under 1 s for seismograms from 5 stations |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 195 | 92.0% |
-| EPOS-France | 15 | 7.1% |
-| GEOFON | 2 | 0.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 195 | 92.0% | 0 | — | — |
+| EPOS-France | 15 | 7.1% | 0 | — | — |
+| GEOFON | 2 | 0.9% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

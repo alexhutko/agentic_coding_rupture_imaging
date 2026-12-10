@@ -11,23 +11,35 @@ Station coverage for the M7.1 Tadine New Caledonia earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 561 |
-| Stations with a usable record | 262 (46.7%) |
-| Stations without a usable record | 299 (53.3%) |
+| Stations with a usable record | 409 (72.9%) |
+| – downloaded in this search | 147 |
+| – already on disk | 262 |
+| No data at any data center | 152 (27.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 172 |
-| From EarthScope | 244 (93.1%) |
-| From other data centers | 18 (6.9%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 244 (59.7%) |
+| From other data centers | 165 (40.3%), 6 centers |
+| Download time | 2 min 11 s while data centers were working on requests; 3 min 14 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 34 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 10 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 244 | 93.1% |
-| EPOS-France | 14 | 5.3% |
-| GEOFON | 3 | 1.1% |
-| INGV | 1 | 0.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 244 | 59.7% | 0 | — | — |
+| SCEDC | 114 | 27.9% | 7 | 1 min 34 s | 9 MB |
+| NCEDC | 28 | 6.8% | 4 | 36 s | 1 MB |
+| EPOS-France | 14 | 3.4% | 0 | — | — |
+| AusPass | 5 | 1.2% | 2 | 2 s | 240 kB |
+| GEOFON | 3 | 0.7% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

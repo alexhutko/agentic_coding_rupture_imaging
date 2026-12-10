@@ -11,28 +11,37 @@ Station coverage for the M7.2 Pizarro Colombia earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,397 |
-| Stations with a usable record | 613 (43.9%) |
-| Stations without a usable record | 784 (56.1%) |
+| Stations with a usable record | 791 (56.6%) |
+| – downloaded in this search | 178 |
+| – already on disk | 613 |
+| No data at any data center | 606 (43.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 388 |
-| From EarthScope | 398 (64.9%) |
-| From other data centers | 215 (35.1%), 10 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 398 (50.3%) |
+| From other data centers | 393 (49.7%), 12 centers |
+| Download time | 2 min 23 s while data centers were working on requests; 3 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 58 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 13 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 398 | 64.9% |
-| GEOFON | 50 | 8.2% |
-| BGR | 29 | 4.7% |
-| EPOS-France | 28 | 4.6% |
-| ETH Zurich | 27 | 4.4% |
-| IGN Spain | 27 | 4.4% |
-| University of Bergen | 18 | 2.9% |
-| ORFEUS | 15 | 2.4% |
-| 3 others | 21 | 3.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 398 | 50.3% | 0 | — | — |
+| SCEDC | 139 | 17.6% | 8 | 1 min 58 s | 11 MB |
+| GEOFON | 50 | 6.3% | 0 | — | — |
+| NCEDC | 39 | 4.9% | 3 | 28 s | 2 MB |
+| BGR | 29 | 3.7% | 0 | — | — |
+| EPOS-France | 28 | 3.5% | 0 | — | — |
+| ETH Zurich | 27 | 3.4% | 0 | — | — |
+| IGN Spain | 27 | 3.4% | 0 | — | — |
+| 6 others | 54 | 6.8% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

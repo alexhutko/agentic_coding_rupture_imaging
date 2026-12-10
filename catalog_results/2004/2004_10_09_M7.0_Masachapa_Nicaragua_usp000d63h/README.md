@@ -11,28 +11,37 @@ Station coverage for the M7.0 Masachapa Nicaragua earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,303 |
-| Stations with a usable record | 607 (46.6%) |
-| Stations without a usable record | 696 (53.4%) |
+| Stations with a usable record | 793 (60.9%) |
+| – downloaded in this search | 186 |
+| – already on disk | 607 |
+| No data at any data center | 510 (39.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 307 |
-| From EarthScope | 410 (67.5%) |
-| From other data centers | 197 (32.5%), 10 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 410 (51.7%) |
+| From other data centers | 383 (48.3%), 12 centers |
+| Download time | 2 min 24 s while data centers were working on requests; 5 min 41 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 23 s |
+| Single request that took longest | SCEDC, 33 s for instrument responses from 20 stations |
+| Data received | 13 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 410 | 67.5% |
-| GEOFON | 48 | 7.9% |
-| EPOS-France | 33 | 5.4% |
-| IGN Spain | 27 | 4.4% |
-| ETH Zurich | 25 | 4.1% |
-| University of Bergen | 20 | 3.3% |
-| BGR | 14 | 2.3% |
-| ORFEUS | 12 | 2.0% |
-| 3 others | 18 | 3.0% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 410 | 51.7% | 0 | — | — |
+| SCEDC | 136 | 17.2% | 10 | 2 min 23 s | 10 MB |
+| GEOFON | 48 | 6.1% | 0 | — | — |
+| NCEDC | 38 | 4.8% | 3 | 26 s | 2 MB |
+| EPOS-France | 33 | 4.2% | 0 | — | — |
+| IGN Spain | 27 | 3.4% | 0 | — | — |
+| BGR | 26 | 3.3% | 2 | 7 s | 120 kB |
+| ETH Zurich | 25 | 3.2% | 0 | — | — |
+| 6 others | 50 | 6.3% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

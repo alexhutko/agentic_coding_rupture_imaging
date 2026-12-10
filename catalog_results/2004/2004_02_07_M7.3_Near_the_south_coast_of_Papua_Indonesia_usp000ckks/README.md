@@ -11,23 +11,33 @@ Station coverage for the M7.3 Near the south coast of Papua Indonesia earthquake
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 515 |
-| Stations with a usable record | 317 (61.6%) |
-| Stations without a usable record | 198 (38.4%) |
+| Stations with a usable record | 318 (61.7%) |
+| – downloaded in this search | 1 |
+| – already on disk | 317 |
+| No data at any data center | 197 (38.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 187 |
-| From EarthScope | 296 (93.4%) |
-| From other data centers | 21 (6.6%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 296 (93.1%) |
+| From other data centers | 22 (6.9%), 4 centers |
+| Download time | 2 s while data centers were working on requests; 20 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 8 stations |
+| Data received | 34 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 296 | 93.4% |
-| EPOS-France | 19 | 6.0% |
-| GEOFON | 1 | 0.3% |
-| INGV | 1 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 296 | 93.1% | 0 | — | — |
+| EPOS-France | 19 | 6.0% | 0 | — | — |
+| AusPass | 1 | 0.3% | 2 | 1 s | 34 kB |
+| GEOFON | 1 | 0.3% | 0 | — | — |
+| INGV | 1 | 0.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

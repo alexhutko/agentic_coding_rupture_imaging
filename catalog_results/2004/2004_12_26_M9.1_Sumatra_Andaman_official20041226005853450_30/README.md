@@ -11,28 +11,37 @@ Station coverage for the M9.1 Great Sumatra-Andaman Islands earthquake. Colors i
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 830 |
-| Stations with a usable record | 417 (50.2%) |
-| Stations without a usable record | 413 (49.8%) |
+| Stations with a usable record | 430 (51.8%) |
+| – downloaded in this search | 13 |
+| – already on disk | 417 |
+| No data at any data center | 400 (48.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 307 |
-| From EarthScope | 146 (35.0%) |
-| From other data centers | 271 (65.0%), 8 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 146 (34.0%) |
+| From other data centers | 284 (66.0%), 9 centers |
+| Download time | 3 s while data centers were working on requests; 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 22 stations |
+| Data received | 1 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 146 | 35.0% |
-| supplied-public-archive | 99 | 23.7% |
-| GEOFON | 57 | 13.7% |
-| BGR | 33 | 7.9% |
-| ETH Zurich | 27 | 6.5% |
-| University of Bergen | 20 | 4.8% |
-| EPOS-France | 15 | 3.6% |
-| ORFEUS | 12 | 2.9% |
-| 1 other | 8 | 1.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 146 | 34.0% | 0 | — | — |
+| supplied-public-archive | 99 | 23.0% | 0 | — | — |
+| GEOFON | 57 | 13.3% | 0 | — | — |
+| BGR | 33 | 7.7% | 0 | — | — |
+| ETH Zurich | 27 | 6.3% | 0 | — | — |
+| University of Bergen | 20 | 4.7% | 0 | — | — |
+| EPOS-France | 15 | 3.5% | 0 | — | — |
+| AusPass | 13 | 3.0% | 2 | 2 s | 1 MB |
+| 2 others | 20 | 4.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

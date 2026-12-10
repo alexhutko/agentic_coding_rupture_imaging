@@ -11,22 +11,32 @@ Station coverage for the M7.1 Riverton New Zealand earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 207 |
-| Stations with a usable record | 95 (45.9%) |
-| Stations without a usable record | 112 (54.1%) |
+| Stations with a usable record | 98 (47.3%) |
+| – downloaded in this search | 3 |
+| – already on disk | 95 |
+| No data at any data center | 109 (52.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 60 |
-| From EarthScope | 76 (80.0%) |
-| From other data centers | 19 (20.0%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 76 (77.6%) |
+| From other data centers | 22 (22.4%), 3 centers |
+| Download time | 3 s while data centers were working on requests; 29 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 7 stations |
+| Data received | 167 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 76 | 80.0% |
-| EPOS-France | 15 | 15.8% |
-| GEOFON | 4 | 4.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 76 | 77.6% | 0 | — | — |
+| EPOS-France | 15 | 15.3% | 0 | — | — |
+| GEOFON | 4 | 4.1% | 0 | — | — |
+| AusPass | 3 | 3.1% | 2 | 2 s | 167 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
