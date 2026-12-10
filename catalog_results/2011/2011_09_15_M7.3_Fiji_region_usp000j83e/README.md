@@ -11,28 +11,35 @@ Station coverage for the M7.3 Fiji region earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 1,673 |
-| Stations with a usable record | 82 (4.9%) |
-| Stations without a usable record | 1,591 (95.1%) |
+| Stations with a usable record | 980 (58.6%) |
+| – downloaded in this search | 898 |
+| – already on disk | 82 |
+| No data at any data center | 693 (41.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 64 |
-| From EarthScope | 47 (57.3%) |
-| From other data centers | 35 (42.7%), 3 centers |
-| Download time | 2 min 41 s with requests in progress |
-| Longest data center | SCEDC, 1 min 17 s |
-| Longest single request | NCEDC, 20 s for responses from 26 stations |
-| Data received | 31 MB |
+| From EarthScope | 709 (72.3%) |
+| From other data centers | 271 (27.7%), 6 centers |
+| Download time | 5 min 32 s while data centers were working on requests; 15 min 14 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 32 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 61 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 47 | 57.3% | 7 | 1 min 0 s | 6 MB |
-| GEOFON | 21 | 25.6% | 13 | 19 s | 825 kB |
-| EPOS-France | 13 | 15.9% | 6 | 6 s | 967 kB |
-| INGV | 1 | 1.2% | 2 | 5 s | 45 kB |
-| SCEDC | 0 | 0.0% | 7 | 1 min 17 s | 11 MB |
-| 2 others | 0 | 0.0% | 20 | — | 13 MB |
+| EarthScope | 709 | 72.3% | 62 | 5 min 32 s | 42 MB |
+| SCEDC | 164 | 16.7% | 13 | 1 min 56 s | 10 MB |
+| NCEDC | 52 | 5.3% | 5 | 33 s | 7 MB |
+| GEOFON | 21 | 2.1% | 0 | — | — |
+| AusPass | 20 | 2.0% | 2 | 4 s | 1 MB |
+| EPOS-France | 13 | 1.3% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,36 +11,37 @@ Station coverage for the M7.2 Dalbandin Pakistan earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,359 |
-| Stations with a usable record | 1,538 (65.2%) |
-| – downloaded in this search | 587 |
-| – already on disk | 951 |
-| No data at any data center | 805 (34.1%) |
-| Data center failed | 16 (0.7%) |
+| Stations with a usable record | 1,551 (65.7%) |
+| – downloaded in this search | 13 |
+| – already on disk | 1,538 |
+| No data at any data center | 808 (34.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 700 |
-| From EarthScope | 626 (41.5%) |
-| From other data centers | 883 (58.5%), 13 centers |
+| From EarthScope | 626 (41.1%) |
+| From other data centers | 896 (58.9%), 14 centers |
 | Data center not recorded | 29 |
-| Download time | 4 min 28 s with requests in progress; 5 min 38 s including waiting |
-| Longest data center | EarthScope, 4 min 27 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 60 MB |
+| Download time | 3 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 16 stations |
+| Data received | 768 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 626 | 41.5% | 24 | 4 min 27 s | 53 MB |
-| INGV | 192 | 12.7% | 2 | 14 s | 1 MB |
-| GEOFON | 158 | 10.5% | 6 | 13 s | 3 MB |
-| ORFEUS | 131 | 8.7% | 0 | — | — |
-| EPOS-France | 87 | 5.8% | 0 | — | — |
-| NOA | 84 | 5.6% | 0 | — | — |
+| EarthScope | 626 | 41.1% | 0 | — | — |
+| INGV | 192 | 12.6% | 0 | — | — |
+| GEOFON | 158 | 10.4% | 0 | — | — |
+| ORFEUS | 131 | 8.6% | 0 | — | — |
+| EPOS-France | 87 | 5.7% | 0 | — | — |
+| NOA | 84 | 5.5% | 0 | — | — |
 | BGR | 50 | 3.3% | 0 | — | — |
 | IGN Spain | 45 | 3.0% | 0 | — | — |
-| 6 others | 136 | 9.0% | 2 | — | 3 MB |
+| AusPass | 13 | 0.9% | 2 | 3 s | 768 kB |
+| 6 others | 136 | 8.9% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

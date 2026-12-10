@@ -11,35 +11,36 @@ Station coverage for the M7.3 Funato Japan earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,366 |
-| Stations with a usable record | 2,297 (68.2%) |
-| – downloaded in this search | 1,760 |
-| – already on disk | 537 |
-| No data at any data center | 1,054 (31.3%) |
-| Data center failed | 15 (0.4%) |
+| Stations with a usable record | 2,311 (68.7%) |
+| – downloaded in this search | 14 |
+| – already on disk | 2,297 |
+| No data at any data center | 1,055 (31.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 290 |
-| From EarthScope | 1,306 (56.9%) |
-| From other data centers | 991 (43.1%), 13 centers |
-| Download time | 12 min 20 s with requests in progress; 32 min 15 s including waiting |
-| Longest data center | EarthScope, 10 min 0 s |
-| Longest single request | INGV, 2 min 22 s for waveforms from 200 stations |
-| Data received | 172 MB |
+| From EarthScope | 1,306 (56.5%) |
+| From other data centers | 1,005 (43.5%), 14 centers |
+| Download time | 4 s while data centers were working on requests; 11 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 15 stations |
+| Data received | 883 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,306 | 56.9% | 106 | 10 min 0 s | 112 MB |
-| INGV | 179 | 7.8% | 8 | 3 min 10 s | 12 MB |
-| SCEDC | 164 | 7.1% | 30 | 6 min 10 s | 32 MB |
-| GEOFON | 146 | 6.4% | 0 | — | — |
-| ORFEUS | 100 | 4.4% | 3 | 3 s | 20 kB |
+| EarthScope | 1,306 | 56.5% | 0 | — | — |
+| INGV | 179 | 7.7% | 0 | — | — |
+| SCEDC | 164 | 7.1% | 0 | — | — |
+| GEOFON | 146 | 6.3% | 0 | — | — |
+| ORFEUS | 100 | 4.3% | 0 | — | — |
 | NOA | 83 | 3.6% | 0 | — | — |
-| KOERI | 70 | 3.0% | 2 | 1 min 38 s | 9 MB |
+| KOERI | 70 | 3.0% | 0 | — | — |
 | BGR | 53 | 2.3% | 0 | — | — |
-| 6 others | 196 | 8.5% | 7 | — | 8 MB |
+| AusPass | 14 | 0.6% | 2 | 3 s | 883 kB |
+| 6 others | 196 | 8.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

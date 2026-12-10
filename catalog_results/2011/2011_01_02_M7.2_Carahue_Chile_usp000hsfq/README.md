@@ -11,35 +11,35 @@ Station coverage for the M7.2 Carahue Chile earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,816 |
-| Stations with a usable record | 1,087 (59.9%) |
-| – downloaded in this search | 1,015 |
-| – already on disk | 72 |
-| No data at any data center | 566 (31.2%) |
-| Data center failed | 2 (0.1%) |
-| Never requested, or cut off | 161 (8.9%) |
+| Stations with a usable record | 1,237 (68.1%) |
+| – downloaded in this search | 150 |
+| – already on disk | 1,087 |
+| No data at any data center | 579 (31.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 52 |
-| From EarthScope | 990 (91.1%) |
-| From other data centers | 97 (8.9%), 8 centers |
-| Download time | 9 min 28 s with requests in progress; 14 min 58 s including waiting |
-| Longest data center | EarthScope, 7 min 54 s |
-| Longest single request | SCEDC, 1 min 21 s for responses from 162 stations |
-| Data received | 100 MB |
+| From EarthScope | 990 (80.0%) |
+| From other data centers | 247 (20.0%), 8 centers |
+| Download time | 1 min 36 s while data centers were working on requests; 8 min 50 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 34 s |
+| Single request that took longest | SCEDC, 29 s for instrument responses from 20 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 990 | 91.1% | 116 | 7 min 54 s | 74 MB |
-| GEOFON | 32 | 2.9% | 2 | 7 s | 559 kB |
-| NCEDC | 30 | 2.8% | 2 | 21 s | 1 MB |
-| EPOS-France | 15 | 1.4% | 0 | — | — |
+| EarthScope | 990 | 80.0% | 0 | — | — |
+| SCEDC | 156 | 12.6% | 9 | 1 min 34 s | 2 MB |
+| GEOFON | 32 | 2.6% | 0 | — | — |
+| NCEDC | 30 | 2.4% | 0 | — | — |
+| EPOS-France | 15 | 1.2% | 0 | — | — |
 | IGN Spain | 7 | 0.6% | 0 | — | — |
-| SCEDC | 6 | 0.6% | 21 | 4 min 14 s | 25 MB |
-| ORFEUS | 4 | 0.4% | 0 | — | — |
+| ORFEUS | 4 | 0.3% | 0 | — | — |
 | University of São Paulo | 2 | 0.2% | 0 | — | — |
 | 2 others | 1 | 0.1% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

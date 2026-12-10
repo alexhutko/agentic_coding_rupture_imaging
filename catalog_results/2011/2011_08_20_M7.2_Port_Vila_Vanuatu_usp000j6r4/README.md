@@ -7,23 +7,30 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,172 |
-| Stations with a usable record | 35 (3.0%) |
-| Stations without a usable record | 1,137 (97.0%) |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 35 (100.0%), 3 centers |
-| Download time | Not recorded for this search |
+| Stations with a usable record | 716 (61.1%) |
+| – downloaded in this search | 681 |
+| – already on disk | 35 |
+| No data at any data center | 456 (38.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| From EarthScope | 472 (65.9%) |
+| From other data centers | 244 (34.1%), 4 centers |
+| Download time | 4 min 37 s while data centers were working on requests; 25 min 20 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 4 min 36 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 45 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| GEOFON | 20 | 57.1% |
-| EPOS-France | 10 | 28.6% |
-| SCEDC | 5 | 14.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 472 | 65.9% | 29 | 4 min 36 s | 30 MB |
+| SCEDC | 164 | 22.9% | 10 | 1 min 50 s | 10 MB |
+| NCEDC | 50 | 7.0% | 5 | 29 s | 4 MB |
+| GEOFON | 20 | 2.8% | 0 | — | — |
+| EPOS-France | 10 | 1.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
-
-**The latest search, on December 3, 2026, did not replace these records** because too many data center requests failed.
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 <!-- end download statistics -->
 
 ## W-phase magnitude

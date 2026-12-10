@@ -7,31 +7,31 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,097 |
-| Stations with a usable record | 721 (65.7%) |
-| – downloaded in this search | 702 |
-| – already on disk | 19 |
-| No data at any data center | 357 (32.5%) |
-| Data center failed | 19 (1.7%) |
+| Stations with a usable record | 737 (67.2%) |
+| – downloaded in this search | 16 |
+| – already on disk | 721 |
+| No data at any data center | 360 (32.8%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
-| From EarthScope | 488 (67.7%) |
-| From other data centers | 233 (32.3%), 4 centers |
-| Download time | 6 min 38 s with requests in progress; 8 min 33 s including waiting |
-| Longest data center | SCEDC, 6 min 14 s |
-| Longest single request | SCEDC, 1 min 27 s for responses from 174 stations |
-| Data received | 99 MB |
+| From EarthScope | 488 (66.2%) |
+| From other data centers | 249 (33.8%), 5 centers |
+| Download time | 4 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 19 stations |
+| Data received | 1 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 488 | 67.7% | 26 | 4 min 20 s | 45 MB |
-| SCEDC | 167 | 23.2% | 29 | 6 min 14 s | 42 MB |
-| NCEDC | 47 | 6.5% | 9 | 1 min 20 s | 12 MB |
+| EarthScope | 488 | 66.2% | 0 | — | — |
+| SCEDC | 167 | 22.7% | 0 | — | — |
+| NCEDC | 47 | 6.4% | 0 | — | — |
+| AusPass | 16 | 2.2% | 2 | 3 s | 1 MB |
 | EPOS-France | 13 | 1.8% | 0 | — | — |
 | GEOFON | 6 | 0.8% | 0 | — | — |
-| 2 others | 0 | 0.0% | 2 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 <!-- end download statistics -->
 
 ## W-phase magnitude

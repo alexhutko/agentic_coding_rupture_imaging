@@ -11,31 +11,37 @@ Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 3 rounds |
 | Candidate stations | 3,351 |
-| Stations with a usable record | 756 (22.6%) |
-| Stations without a usable record | 2,595 (77.4%) |
+| Stations with a usable record | 2,304 (68.8%) |
+| – downloaded in this search | 1,548 |
+| – already on disk | 756 |
+| No data at any data center | 1,047 (31.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 534 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 756 (100.0%), 10 centers |
-| Download time | 4 min 20 s with requests in progress |
-| Longest data center | INGV, 2 min 27 s |
-| Longest single request | INGV, 40 s for waveforms from 60 stations |
-| Data received | 78 MB |
+| From EarthScope | 1,245 (54.0%) |
+| From other data centers | 1,059 (46.0%), 14 centers |
+| Download time | 10 min 30 s while data centers were working on requests; 16 min 20 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 10 min 28 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 102 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 176 | 23.3% | 35 | 1 min 25 s | 15 MB |
-| INGV | 162 | 21.4% | 22 | 2 min 27 s | 13 MB |
-| ORFEUS | 131 | 17.3% | 20 | 1 min 11 s | 10 MB |
-| NOA | 87 | 11.5% | 12 | 18 s | 6 MB |
-| BGR | 52 | 6.9% | 6 | 15 s | 3 MB |
-| EPOS-France | 40 | 5.3% | 14 | 20 s | 5 MB |
-| NIEP | 39 | 5.2% | 7 | 10 s | 2 MB |
-| ETH Zurich | 38 | 5.0% | 4 | 12 s | 2 MB |
-| 8 others | 31 | 4.1% | 42 | — | 23 MB |
+| EarthScope | 1,245 | 54.0% | 177 | 10 min 28 s | 79 MB |
+| GEOFON | 176 | 7.6% | 0 | — | — |
+| SCEDC | 167 | 7.2% | 11 | 2 min 7 s | 11 MB |
+| INGV | 162 | 7.0% | 0 | — | — |
+| ORFEUS | 131 | 5.7% | 0 | — | — |
+| NOA | 87 | 3.8% | 0 | — | — |
+| KOERI | 70 | 3.0% | 2 | 43 s | 6 MB |
+| BGR | 52 | 2.3% | 0 | — | — |
+| 7 others | 214 | 9.3% | 7 | — | 6 MB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,28 +11,37 @@ Station coverage for the M9.1 Great Tohoku, Japan earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,350 |
-| Stations with a usable record | 2,094 (62.5%) |
-| Stations without a usable record | 1,256 (37.5%) |
+| Stations with a usable record | 2,310 (69.0%) |
+| – downloaded in this search | 216 |
+| – already on disk | 2,094 |
+| No data at any data center | 1,040 (31.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,233 |
-| From EarthScope | 1,112 (53.1%) |
-| From other data centers | 982 (46.9%), 13 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,112 (48.1%) |
+| From other data centers | 1,198 (51.9%), 15 centers |
+| Download time | 2 min 43 s while data centers were working on requests; 3 min 28 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 15 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 29 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 1,112 | 53.1% |
-| INGV | 180 | 8.6% |
-| GEOFON | 172 | 8.2% |
-| supplied-public-archive | 165 | 7.9% |
-| ORFEUS | 116 | 5.5% |
-| NOA | 78 | 3.7% |
-| KOERI | 67 | 3.2% |
-| BGR | 52 | 2.5% |
-| 6 others | 152 | 7.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,112 | 48.1% | 0 | — | — |
+| INGV | 180 | 7.8% | 0 | — | — |
+| GEOFON | 172 | 7.4% | 0 | — | — |
+| supplied-public-archive | 165 | 7.1% | 0 | — | — |
+| SCEDC | 164 | 7.1% | 10 | 2 min 15 s | 14 MB |
+| ORFEUS | 116 | 5.0% | 0 | — | — |
+| NOA | 78 | 3.4% | 0 | — | — |
+| KOERI | 67 | 2.9% | 0 | — | — |
+| 8 others | 256 | 11.1% | 6 | — | 14 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
