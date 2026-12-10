@@ -11,24 +11,35 @@ Station coverage for the M8.4 Arequipa, Peru earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 720 |
-| Stations with a usable record | 191 (26.5%) |
-| Stations without a usable record | 529 (73.5%) |
+| Stations with a usable record | 312 (43.3%) |
+| – downloaded in this search | 121 |
+| – already on disk | 191 |
+| No data at any data center | 408 (56.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 143 |
-| From EarthScope | 147 (77.0%) |
-| From other data centers | 44 (23.0%), 4 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 147 (47.1%) |
+| From other data centers | 165 (52.9%), 5 centers |
+| Download time | 1 min 29 s while data centers were working on requests; 5 min 12 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 28 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 10 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 147 | 77.0% |
-| NCEDC | 23 | 12.0% |
-| GEOFON | 15 | 7.9% |
-| EPOS-France | 5 | 2.6% |
-| ICGC | 1 | 0.5% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 147 | 47.1% | 0 | — | — |
+| SCEDC | 121 | 38.8% | 8 | 1 min 28 s | 10 MB |
+| NCEDC | 23 | 7.4% | 0 | — | — |
+| GEOFON | 15 | 4.8% | 0 | — | — |
+| EPOS-France | 5 | 1.6% | 0 | — | — |
+| ICGC | 1 | 0.3% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

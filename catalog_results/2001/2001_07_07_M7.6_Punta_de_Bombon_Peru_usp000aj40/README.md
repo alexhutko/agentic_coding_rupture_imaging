@@ -11,23 +11,34 @@ Station coverage for the M7.6 Punta de Bombon Peru earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 770 |
-| Stations with a usable record | 186 (24.2%) |
-| Stations without a usable record | 584 (75.8%) |
+| Stations with a usable record | 307 (39.9%) |
+| – downloaded in this search | 121 |
+| – already on disk | 186 |
+| No data at any data center | 463 (60.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 95 |
-| From EarthScope | 146 (78.5%) |
-| From other data centers | 40 (21.5%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 146 (47.6%) |
+| From other data centers | 161 (52.4%), 4 centers |
+| Download time | 2 min 3 s while data centers were working on requests; 4 min 1 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 2 s |
+| Single request that took longest | SCEDC, 31 s for instrument responses from 20 stations |
+| Data received | 9 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 146 | 78.5% |
-| NCEDC | 23 | 12.4% |
-| GEOFON | 12 | 6.5% |
-| EPOS-France | 5 | 2.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 146 | 47.6% | 0 | — | — |
+| SCEDC | 121 | 39.4% | 8 | 2 min 2 s | 9 MB |
+| NCEDC | 23 | 7.5% | 0 | — | — |
+| GEOFON | 12 | 3.9% | 0 | — | — |
+| EPOS-France | 5 | 1.6% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

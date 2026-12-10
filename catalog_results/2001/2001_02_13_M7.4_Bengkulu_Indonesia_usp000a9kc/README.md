@@ -11,23 +11,33 @@ Station coverage for the M7.4 Bengkulu Indonesia earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 463 |
-| Stations with a usable record | 293 (63.3%) |
-| Stations without a usable record | 170 (36.7%) |
+| Stations with a usable record | 304 (65.7%) |
+| – downloaded in this search | 11 |
+| – already on disk | 293 |
+| No data at any data center | 159 (34.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 155 |
-| From EarthScope | 195 (66.6%) |
-| From other data centers | 98 (33.4%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 195 (64.1%) |
+| From other data centers | 109 (35.9%), 4 centers |
+| Download time | 4 s while data centers were working on requests; 11 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 4 s |
+| Single request that took longest | AusPass, 3 s for seismograms from 12 stations |
+| Data received | 399 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 195 | 66.6% |
-| GEOFON | 69 | 23.5% |
-| EPOS-France | 28 | 9.6% |
-| University of Bergen | 1 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 195 | 64.1% | 0 | — | — |
+| GEOFON | 69 | 22.7% | 0 | — | — |
+| EPOS-France | 28 | 9.2% | 0 | — | — |
+| AusPass | 11 | 3.6% | 2 | 4 s | 399 kB |
+| University of Bergen | 1 | 0.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

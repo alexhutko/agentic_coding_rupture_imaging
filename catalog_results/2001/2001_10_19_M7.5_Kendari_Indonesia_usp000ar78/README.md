@@ -11,22 +11,32 @@ Station coverage for the M7.5 Kendari Indonesia earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 453 |
-| Stations with a usable record | 187 (41.3%) |
-| Stations without a usable record | 266 (58.7%) |
+| Stations with a usable record | 199 (43.9%) |
+| – downloaded in this search | 12 |
+| – already on disk | 187 |
+| No data at any data center | 254 (56.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 122 |
-| From EarthScope | 155 (82.9%) |
-| From other data centers | 32 (17.1%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 155 (77.9%) |
+| From other data centers | 44 (22.1%), 3 centers |
+| Download time | 6 s while data centers were working on requests; 1 min 33 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 4 s |
+| Single request that took longest | AusPass, 4 s for seismograms from 13 stations |
+| Data received | 486 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 155 | 82.9% |
-| EPOS-France | 29 | 15.5% |
-| GEOFON | 3 | 1.6% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 155 | 77.9% | 0 | — | — |
+| EPOS-France | 29 | 14.6% | 0 | — | — |
+| AusPass | 12 | 6.0% | 2 | 4 s | 486 kB |
+| GEOFON | 3 | 1.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

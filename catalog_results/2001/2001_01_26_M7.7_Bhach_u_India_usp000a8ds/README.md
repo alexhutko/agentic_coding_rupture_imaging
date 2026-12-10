@@ -11,28 +11,37 @@ Station coverage for the M7.7 Bhach u India earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 650 |
-| Stations with a usable record | 321 (49.4%) |
-| Stations without a usable record | 329 (50.6%) |
+| Stations with a usable record | 336 (51.7%) |
+| – downloaded in this search | 15 |
+| – already on disk | 321 |
+| No data at any data center | 314 (48.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 251 |
-| From EarthScope | 155 (48.3%) |
-| From other data centers | 166 (51.7%), 8 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 155 (46.1%) |
+| From other data centers | 181 (53.9%), 9 centers |
+| Download time | 3 s while data centers were working on requests; 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 19 stations |
+| Data received | 605 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 155 | 48.3% |
-| GEOFON | 88 | 27.4% |
-| BGR | 24 | 7.5% |
-| ETH Zurich | 21 | 6.5% |
-| EPOS-France | 13 | 4.0% |
-| University of Bergen | 12 | 3.7% |
-| INGV | 4 | 1.2% |
-| ORFEUS | 3 | 0.9% |
-| 1 other | 1 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 155 | 46.1% | 0 | — | — |
+| GEOFON | 88 | 26.2% | 0 | — | — |
+| BGR | 24 | 7.1% | 0 | — | — |
+| ETH Zurich | 21 | 6.2% | 0 | — | — |
+| AusPass | 15 | 4.5% | 2 | 3 s | 605 kB |
+| EPOS-France | 13 | 3.9% | 0 | — | — |
+| University of Bergen | 12 | 3.6% | 0 | — | — |
+| INGV | 4 | 1.2% | 0 | — | — |
+| 2 others | 4 | 1.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

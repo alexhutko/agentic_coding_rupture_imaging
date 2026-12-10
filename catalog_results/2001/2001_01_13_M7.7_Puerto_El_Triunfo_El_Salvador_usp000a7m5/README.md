@@ -11,28 +11,37 @@ Station coverage for the M7.7 Puerto El Triunfo El Salvador earthquake. Colors i
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 824 |
-| Stations with a usable record | 330 (40.0%) |
-| Stations without a usable record | 494 (60.0%) |
+| Stations with a usable record | 441 (53.5%) |
+| – downloaded in this search | 111 |
+| – already on disk | 330 |
+| No data at any data center | 383 (46.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 209 |
-| From EarthScope | 188 (57.0%) |
-| From other data centers | 142 (43.0%), 10 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 188 (42.6%) |
+| From other data centers | 253 (57.4%), 11 centers |
+| Download time | 1 min 48 s while data centers were working on requests; 2 min 46 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 47 s |
+| Single request that took longest | SCEDC, 31 s for instrument responses from 20 stations |
+| Data received | 9 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 188 | 57.0% |
-| GEOFON | 41 | 12.4% |
-| BGR | 24 | 7.3% |
-| ETH Zurich | 21 | 6.4% |
-| NCEDC | 20 | 6.1% |
-| EPOS-France | 15 | 4.5% |
-| University of Bergen | 11 | 3.3% |
-| University of São Paulo | 4 | 1.2% |
-| 3 others | 6 | 1.8% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 188 | 42.6% | 0 | — | — |
+| SCEDC | 111 | 25.2% | 7 | 1 min 47 s | 9 MB |
+| GEOFON | 41 | 9.3% | 0 | — | — |
+| BGR | 24 | 5.4% | 0 | — | — |
+| ETH Zurich | 21 | 4.8% | 0 | — | — |
+| NCEDC | 20 | 4.5% | 0 | — | — |
+| EPOS-France | 15 | 3.4% | 0 | — | — |
+| University of Bergen | 11 | 2.5% | 0 | — | — |
+| 5 others | 10 | 2.3% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
