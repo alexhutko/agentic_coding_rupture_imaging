@@ -13,13 +13,13 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 00:40:00 UTC
+RUPTURE IMAGING   2026-12-10 00:50:00 UTC
 AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              588.0418 core-h | now 6.9 busy | peak 51.9 | cap 50
-CPU allocation         12 reserved (12 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              588.2150 core-h | now 1.0 busy | peak 51.9 | cap 50
+CPU allocation         8 reserved (8 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           453.79 GB | cap 500 GB
+Project disk           453.96 GB | cap 500 GB
 Phase                  Full catalog published. The six-minute download test and six-event
                        calibration review are complete.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
