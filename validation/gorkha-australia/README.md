@@ -1,5 +1,7 @@
 # 2015-04-25 M7.8 Gorkha · Australian stations
 
+**In short:** The first Gorkha images had no Australian stations, because all 49 were in requests that we gave up on too early. Waiting longer recovered up to 71 stations. This test led to the present [download rules](../../guides/data-acquisition.md).
+
 The original event log contains 49 AU station requests. All 49 were in requests that timed out waiting for EarthScope to send waveform data. The original catalog run returned no Australian records. A later search recovered 16 full records from other networks in Australia. Fifteen passed the SNR screen and 13 passed first-P selection.
 
 A new EarthScope-first test requested one minute around P for 119 BHZ and HHZ channels at 98 AU stations at 30°–90°. The live IU.MAJO control returned its known waveform before each experiment. FDSN metadata alone do not show which channel returned the earthquake. [Australian National Seismograph Network](https://www.fdsn.org/networks/detail/AU/) · [AusPass archive guidance for AU](https://www.auspass.edu.au/xwiki/bin/view/Data/AusPass%20Data/)

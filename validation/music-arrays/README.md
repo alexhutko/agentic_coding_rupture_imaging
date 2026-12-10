@@ -1,5 +1,7 @@
 # MUSIC on independent arrays at Gorkha and Tohoku
 
+**In short:** Do two separate arrays see the same rupture with MUSIC? For Gorkha, Europe shows it moving east at about 2.5 km/s. Alaska has a wide point-source response, so its speed depends on which times are used.
+
 These two published MUSIC earthquakes test whether independent arrays recover the same radiation. Each source map is evaluated on a 2 km grid at one-second intervals with a 10 s fixed window at 0.5–1 Hz. This band tests the published method. The six-earthquake comparisons also include wider and lower regional bands. [Six-earthquake comparison](../../paper/comparisons/README.md) · [Frequency tests](../passband-selection/README.md) · [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
 
 ## 2015-04-25 M7.8 Gorkha, Nepal

@@ -1,5 +1,7 @@
 # Selecting P records in the imaging band
 
+**In short:** A first P that lines up in one frequency band can be a cycle off in another. We therefore line up and test every station in the band used for the image.
+
 A first-P pick on a broadband seismogram can fall on another cycle after filtering. We align and test each station in the imaging band. BP, MUSIC and CS then use the same accepted stations. For the Wharton Basin earthquake, lowering the band admitted five more Australian stations and raised the median first-P correlation from 0.88 to 0.91.
 
 ![Frequency dependence of MCCC-aligned P at Wharton and Wenchuan](Wharton_Wenchuan_P_passbands.png)

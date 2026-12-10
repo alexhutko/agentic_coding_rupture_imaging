@@ -1,10 +1,15 @@
 # Running backprojection on UW Tillicum
 
-The present beam calculation uses compiled CPU threads. One H200 GPU and ten H200 GPUs both leave the beam calculation on the CPUs. On the local host the complete 51-station Kaikōura calculation took 157 s on one CPU and 88 s on four. An isolated short scan saved only 1.01 s. No elapsed-time comparison has been measured on Tillicum. Its potential benefit for this code is running independent earthquakes at once when local CPUs are occupied. Tillicum bills by allocated GPU-unit hours. A full H200 unit includes up to eight CPUs. [Complete measurements](validation/timing/README.md) · [UW scheduling and usage](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
+Tillicum is a computer cluster at the University of Washington. Use it to process many earthquakes at once when your own computer is busy. It will not make one earthquake faster than a good workstation.
+
+- **The graphics processors (GPUs) are not used.** Our programs run on ordinary processor cores. But Tillicum charges by GPU, and one GPU comes with up to eight cores.
+- **Timing.** On our own computer, the 51-station Kaikōura example took 157 s on one core and 88 s on four. We have not measured times on Tillicum.
+
+[Measurements](validation/timing/README.md) · [How Tillicum schedules and charges](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
 
 ## 1. Log in and make the project directory
 
-Replace `UWNetID` with your UW login and `GROUP` with the storage group assigned to your project. Use the login node to copy files and submit jobs. Slurm runs the calculation on a compute node after the allocation starts. [UW access](https://hyak.uw.edu/docs/systems/tillicum/get-started/) · [UW storage](https://hyak.uw.edu/docs/systems/tillicum/storage/)
+Replace `UWNetID` with your UW login and `GROUP` with the storage group assigned to your project. You log in to a *login node*, which is for copying files and submitting jobs. The calculation itself runs on another machine, started by a program called Slurm. [UW access](https://hyak.uw.edu/docs/systems/tillicum/get-started/) · [UW storage](https://hyak.uw.edu/docs/systems/tillicum/storage/)
 
 ```sh
 ssh UWNetID@tillicum.hyak.uw.edu
@@ -19,18 +24,18 @@ conda run -n rupture-bp python codes/run_BP.py -h
 
 ## 2. Copy the prepared observations
 
-Issue the following command from the local machine containing the project, from inside its checkout. This preserves one shared, paced path to the public archives. The catalog runner expects the observation directory beside the checkout and looks for an acquisition receipt for each event. Start with one completed reference. The example uses Wenchuan. [Acquisition and imaging program](codes/run_catalog.py)
+Download the seismograms on your own computer first, then copy them. This way the data centers are asked only once. The example copies the Wenchuan earthquake. Run it on your own computer, inside your copy of this repository. The seismograms go into a folder next to the repository, where the program looks for them. [The catalog program](codes/run_catalog.py)
 
 ```sh
 event=2008_05_12_M7.9_Wenchuan_usp000g650
 rsync -a "../data/backprojection/$event/" "UWNetID@tillicum.hyak.uw.edu:/gpfs/projects/GROUP/RUPTURE_IMAGING/data/backprojection/$event/"
 ```
 
-For a catalog run, stage the other prepared event directories the same way. Published figures, site credentials, the local reporting directory and API logs are unnecessary for calculation. Keep results in project storage, or transfer them back from scrubbed storage before its published purge deadline. [UW storage](https://hyak.uw.edu/docs/systems/tillicum/storage/)
+For the whole catalog, copy the other earthquake folders the same way. You do not need the figures, passwords or log files. Some Tillicum storage is erased after a fixed time, so copy your results back before then. [UW storage](https://hyak.uw.edu/docs/systems/tillicum/storage/)
 
 ## 3. Submit a single earthquake
 
-On Tillicum, from inside the checkout, save these lines as `reference.slurm`. The job requests one H200 allocation for its associated CPUs. The program uses four of them. With the normal queue a waiting job can start after you log out. [UW batch jobs](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
+On Tillicum, inside your copy of the repository, save these lines as `reference.slurm`. The job asks for one GPU, because that is how Tillicum gives out cores, and uses four of its cores. You can log out while the job waits. [UW batch jobs](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
 
 ```sh
 #!/bin/bash -l
@@ -58,7 +63,7 @@ sbatch reference.slurm
 squeue -u "$USER"
 ```
 
-The number returned by `sbatch` is the job ID. Substitute it for `12345` below. The log records the processing steps. The results directory contains the event maps, stations, seismograms, beam power, point-source response and movies. Compare the station table and peak-power time series against the local run from the same staged observations. [UW Python environments](https://hyak.uw.edu/docs/guides/software/conda-python/)
+`sbatch` prints a job number. Use it in place of `12345` below. When the job is done, compare the station table and the peak-power curve with the same earthquake on your own computer. They should agree. [UW Python environments](https://hyak.uw.edu/docs/guides/software/conda-python/)
 
 ```sh
 sacct -j 12345 --format=JobID,State,Elapsed,AllocCPUS,MaxRSS
@@ -68,7 +73,7 @@ ls ../results/backprojection
 
 ## 4. Submit the remaining catalog
 
-After the reference comparisons, change the job name and give the job adequate time. In the example above replace the last command with the one below. It assigns one CPU to each earthquake and uses as many simultaneous workers as the allocation permits. The scheduler avoids repeating an imaged event whose source signature and observation receipt match. Missing acquisition receipts appear in the progress reports. The time needed depends strongly on station count, magnitude, map extent and output length. Use the first batch to estimate a suitable time limit and memory reservation.
+When the single earthquake looks right, change the job name, ask for more time, and replace the last command with the one below. It gives each earthquake one core and runs as many at once as the job has cores. Earthquakes that are already done are skipped. If an earthquake has no downloaded data, the progress reports say so. The time depends on the number of stations, the magnitude and the length of the record. Use a first small batch to estimate the time and memory you need.
 
 ```sh
 export NUMBA_NUM_THREADS=1
@@ -77,4 +82,4 @@ conda run --no-capture-output -n rupture-bp python -u codes/run_catalog.py \
   --stage backprojection --set production --workers "$SLURM_CPUS_PER_TASK" --cpus-per-event 1
 ```
 
-Slurm enforces this allocation on Tillicum. resource limits on the local host account for all users. Before running on both systems, divide the project-wide CPU, memory and disk allowances between them, allow for both copies of the observations, and retain the requested host headroom. The simpler arrangement is to run the catalog on one host at a time. Check allocation use with `hyakusage`. [Project limits](USAGE_CAP.txt) · [UW usage and scheduling](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
+Tillicum keeps the job within what it asked for. On your own computer, our programs share the machine with other users. It is simplest to run the catalog on one computer at a time. If you use both, divide the limits on cores, memory and disk between them. `hyakusage` shows how much you have used. [Project limits](USAGE_CAP.txt) · [Tillicum usage](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)

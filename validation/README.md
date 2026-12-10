@@ -1,4 +1,6 @@
-# Data selection and BP parameter tuning
+# Tests behind our choices
+
+These pages show how we chose the stations and settings, and how our programs compare with published results. You do not need them to make an image.
 
 [Five regional aperture tests, with BP, MUSIC and CS movies](regional-arrays/README.md) · [Multi-CMT source counts and record length](multi-cmt/source-tests/README.md)
 
@@ -6,11 +8,9 @@
 
 ## Downloading data
 
-Each earthquake asks for every HHZ and BHZ station 30°–90° from the source, through EarthScope FedCatalog and EIDA routing, EarthScope first. Up to 200 stations go in one request. At most two earthquakes download at once, every request on the host starts at least 0.1 s after the previous one, and each data center has at most three requests under way. A clean "no data" reply is final for that channel. A failed request is retried once in smaller requests, then at the next data center. Three failures close a data center for the rest of the pass, and HTTP 429 (too many requests) closes it for the catalog run.
+We ask EarthScope and the other data centers for every broadband station at 30°–90°. We found two ways to lose stations, and fixed both: giving up on slow data centers too early, and letting earthquakes use up each other's downloading time. [How earthquakes are downloaded](../guides/data-acquisition.md) · [Stations that returned data last week](../guides/station-availability.md)
 
-A single request has 20 s to connect and may pause 40 s without data for every 80 stations it asks for. A request that keeps receiving data is not cut off. A request that times out as a whole is sent again in half-size requests, down to 25 stations. A pass ends after 280 s of **network time**, counted only while one of the earthquake's own requests is being transferred, or after 150 s of network time with no new data. Stations not reached are requested in another pass, until a pass adds fewer than 1% of the candidates. [How one or several earthquakes are downloaded](../guides/data-acquisition.md) · [Weekly waveform coverage](../guides/station-availability.md)
-
-[Which stations return with standard, double or triple time limits?](download-timeouts/README.md) · [Old and new rules with eight earthquakes downloading at once](concurrent-downloads/README.md) · [Station outcomes for each imaged array](download-completeness/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
+[How long should we wait for a data center?](download-timeouts/README.md) · [Several earthquakes downloading at once](concurrent-downloads/README.md) · [Which stations are missing from each array?](download-completeness/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
 
 ## Data selection
 
@@ -23,16 +23,16 @@ A single request has 20 s to connect and may pause 40 s without data for every 8
 | Does the array support a higher frequency? | [Tohoku from Alaska in three passbands](tohoku-alaska/README.md) |
 | Did EarthScope use the same stations? | [Published station lists and their provenance](earthscope-stations/README.md) |
 
-## BP parameter tuning
+## BP settings
 
 | Question | Evidence |
 |---|---|
-| Do 25, 50 and 100 Hz samples give the same peak? | [Delay interpolation and subgrid checks](sampling/README.md) |
-| How often should the beam be formed? | [Wenchuan pulse positions, times and migration](beam-interval/README.md) |
-| Can the tails of the Hann windows be dropped? | [Hann thresholds on 25 and 100 stations](hann-trimming/README.md) |
-| What are the memory, storage and CPU requirements? | [Complete-event measurements](timing/README.md) · [Catalog estimates](timing/catalog-efficiency.md) |
+| Do 25, 50 and 100 samples per second give the same peak? | [Sampling test](sampling/README.md) |
+| How often should the stack be calculated? | [Wenchuan pulse positions, times and migration](beam-interval/README.md) |
+| Can the ends of the averaging windows be cut off to save time? | [Window test on 25 and 100 stations](hann-trimming/README.md) |
+| How much time, memory and disk does an earthquake need? | [Measurements](timing/README.md) · [Estimates for the catalog](timing/catalog-efficiency.md) |
 
-[Which CS locations repeat on independent station halves?](cs-array-quality/README.md)
+[Do two halves of an array give the same CS source?](cs-array-quality/README.md)
 
 ## Comparisons between methods
 
@@ -42,4 +42,4 @@ A single request has 20 s to connect and may pause 40 s without data for every 8
 
 [Recording network citations](network_citations.tsv) · [Print this index](../pdfs/validation/README.pdf)
 
-On 5 December 2026 the repository link check covered all Markdown pages and 789 external destinations, including 31 links verified against their DOI registration. It also checked 1,437 URLs in the public data tables. Of 20 historical waveform-service addresses, 15 were verified from their archive records only. [Link checker](../resource_monitoring/check_links.py)
+All links on these pages were checked on December 5, 2026. [Link checker](../resource_monitoring/check_links.py)

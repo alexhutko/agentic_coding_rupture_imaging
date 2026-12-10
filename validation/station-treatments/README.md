@@ -1,5 +1,7 @@
 # Effects of station weights, normalization and travel-time corrections
 
+**In short:** What do station weights, trace scaling and travel-time corrections do to an image? Each link below compares two choices with everything else the same: same stations, same time shifts, same map.
+
 Each earthquake has the same six comparisons. BP uses a signed third-root stack (N=3). MUSIC measures cross-spectral coherence. It has no stacking-root parameter. Both methods use the same accepted, MCCC-shifted P seismograms and a 2 km source grid. [BP method](../../guides/backprojection.md) · [MUSIC method](../../guides/music.md)
 
 | Date and earthquake | Array | Trace treatment | Station weights | Station travel times |

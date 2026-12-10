@@ -1,14 +1,16 @@
 # Catalog efficiency and the Maule timing record
 
+**In short:** A technical record of how long the catalog took to compute, with the M8.8 Maule earthquake as an example. For normal use, see the [measured times](README.md).
+
 Twelve of the thirteen quoted event receipts already use the current stack sampling intervals of 0.26 s regionally and 1.04 s globally. Their summed one-CPU imaging times fell from 4 h 04 min to 2 h 32 min (38%) compared with the preceding 0.08 s runs. The two series used 50 Hz traces, nearest-sample delays, 10 km minimum station spacing and identical retained station IDs on each array. Host load and cache state also varied. These are sums of individual elapsed times. Catalog workers can run concurrently.
 
 ## M8.8 Maule, Chile
 
-The 1,917.2 s receipt covers processing from cached waveforms through six MP4s. Its process tree consumed 1,890 CPU seconds on one allocated CPU. The 30°–90° search found 1,713 stations. The acquisition receipt listed 1,110 usable stations, 1,314 waveform files and 110 stations with outstanding provider failures. The first two times below include time sharing the project's serialized request queue with other earthquakes. The log records batch start times and cache writes but lacks a per-event stopwatch for time actively transferring bytes.
+The 1,917.2 s receipt covers processing from seismograms on disk through six MP4s. Its process tree consumed 1,890 CPU seconds on one allocated CPU. The 30°–90° search found 1,713 stations. The acquisition receipt listed 1,110 usable stations, 1,314 waveform files and 110 stations with outstanding provider failures. The first two times below include time sharing the project's serialized request queue with other earthquakes. The log records batch start times and cache writes but lacks a per-event stopwatch for time actively transferring bytes.
 
-| Wall time | Share of cached run | Processing step |
+| Elapsed time | Share of cached run | Processing step |
 |---:|---:|---|
-| 1 h 17 min 22 s | Before imaging | Federated search, instrument responses and waveforms through the last successful waveform write |
+| 1 h 17 min 22 s | Before imaging | Search of all FDSN data centers, instrument responses and waveforms through the last successful waveform write |
 | 52 min 14 s | Before imaging | Further provider attempts and waiting until the acquisition receipt closed |
 | 134 s | 7.0% | Read seismograms, remove instrument response, resample, filter and check SNR |
 | 66 s | 3.4% | Align the P waves by cross-correlation |
@@ -27,7 +29,7 @@ Only steps exceeding 10 s are shown. The final six arrays ran in sequence on one
 
 **From acquisition through the completed run.** On 2 December UTC, Maule's event cache was created at 08:44:45, the last waveform and response arrived at 10:02:07, and the acquisition receipt closed at 10:54:21. Acquisition spanned **2 h 09 min 35 s**, including retries and waits. Appending the measured imaging run gives **2 h 41 min 32 s** if imaging starts as soon as acquisition closes. For this particular release, the cached run started at 19:39:14 and finished at 20:11:12. The observed calendar interval from initial acquisition to this version of the results was **11 h 26 min 26 s**, including an **8 h 44 min 54 s** gap between acquisition and this reprocessing run.
 
-**Where further savings could come from.** Observed and point-source beams together took 620 s. The seven compressed grids took about 336 s to write, and the static figures and movies took another 538 s. The grid files occupied 7.76 GB for 8.96 GB of uncompressed arrays. Halving the wall time for the same figures and movies would save 269 s (14.0%) for Maule. Halving grid-writing time as well would bring the saving to about 437 s (22.8%), for an imaging time near 24 min 40 s. That 437 s would reduce acquisition plus imaging by 4.5%. Halving the 52 min spent on remaining provider attempts would have saved 26 min (16% of acquisition plus imaging) in this case. The 52 min produced no additional waveforms for Maule. Neither scenario has been timed, and providers can deliver useful data on later attempts for other events. The comparison between the old and new Maule runs measured 1,842 s versus 620 s for beam formation and power averaging. Those stages account for about 20 min 22 s of the observed 27 min 18 s reduction.
+**Where further savings could come from.** Observed and point-source beams together took 620 s. The seven compressed grids took about 336 s to write, and the static figures and movies took another 538 s. The grid files occupied 7.76 GB for 8.96 GB of uncompressed arrays. Halving the elapsed time for the same figures and movies would save 269 s (14.0%) for Maule. Halving grid-writing time as well would bring the saving to about 437 s (22.8%), for an imaging time near 24 min 40 s. That 437 s would reduce acquisition plus imaging by 4.5%. Halving the 52 min spent on remaining provider attempts would have saved 26 min (16% of acquisition plus imaging) in this case. The 52 min produced no additional waveforms for Maule. Neither scenario has been timed, and providers can deliver useful data on later attempts for other events. The comparison between the old and new Maule runs measured 1,842 s versus 620 s for beam formation and power averaging. Those stages account for about 20 min 22 s of the observed 27 min 18 s reduction.
 
 The catalog retains peak histories and selected maps. [Archived output](compact-output.md)
 

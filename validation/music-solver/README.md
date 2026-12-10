@@ -1,5 +1,7 @@
 # Direct MUSIC solver comparison at Palu and Tohoku
 
+**In short:** Does our MUSIC program give the same answer as the authors' program? Yes. With the same seismograms and the same frequencies, both chose the same map point in all 23 time windows.
+
 **With the same Fourier frequencies, the published MUSICBP program and the project Python solver selected the same grid point in all 23 ten-second windows.** The largest MUSIC difference anywhere on either source grid was 1.4 × 10⁻¹¹ of the reference map maximum or less. The programs read identical aligned seismograms and computed the maps independently. We ran the authors’ original MATLAB-language source under GNU Octave 9.4.0. [MUSICBP by Lingsen Meng, Han Bao and Tian Feng](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Published source calculation](https://github.com/lsmeng/MUSICBP/blob/3c415db41fcb7e478e9c440676b8b7936c97afa5/code/runteleBPmusic.m) · [Project solver](../../codes/music.py) · [Printable report](../../pdfs/validation/music-solver/README.pdf)
 
 | Earthquake and array | Grid and windows | MUSIC with each program’s default frequencies | MUSIC result with identical frequencies |
@@ -9,7 +11,7 @@
 
 ## Why the Tohoku maps initially differed
 
-At 10 samples/s, a ten-second window has Fourier bins spaced by 0.1 Hz. The 0.25 Hz lower corner lies halfway between bins. MUSICBP interpolates and rounds the bin index. Under Octave it evaluated to 3.4999999999999996 in one-based indexing, then rounded down. Taking alternate bins gave 0.2, 0.4, 0.6, 0.8 and 1.0 Hz. The project uses alternate bins inside the requested passband, giving 0.3, 0.5, 0.7 and 0.9 Hz. Both programs applied the same nominal 0.25–1 Hz Butterworth filter. Changing only the bins summed by Python reproduced the reference map for both windows. The 60–70 s default conventional-beam maximum also shifted 91.6 km and the MUSICBP conventional maximum was on the test boundary. This distance describes the window and grid used here. [Every Tohoku grid comparison](Tohoku_MUSICBP_grid_comparison.tsv) · [Tohoku P seismograms and station roster](../music-reference/README.md)
+At 10 samples/s, a ten-second window has Fourier bins spaced by 0.1 Hz. The 0.25 Hz lower corner lies halfway between bins. MUSICBP interpolates and rounds the bin index. Under Octave it evaluated to 3.4999999999999996 in one-based indexing, then rounded down. Taking alternate bins gave 0.2, 0.4, 0.6, 0.8 and 1.0 Hz. The project uses alternate bins inside the requested passband, giving 0.3, 0.5, 0.7 and 0.9 Hz. Both programs applied the same nominal 0.25–1 Hz Butterworth filter. Changing only the bins summed by Python reproduced the reference map for both windows. The 60–70 s default conventional-beam maximum also shifted 91.6 km and the MUSICBP conventional maximum was on the test boundary. This distance describes the window and grid used here. [Every Tohoku grid comparison](Tohoku_MUSICBP_grid_comparison.tsv) · [Tohoku P seismograms and station station list](../music-reference/README.md)
 
 ![Tohoku MUSIC source map in the late window for MUSICBP, Python defaults and matching Fourier frequencies](Tohoku_MUSICBP_matched_maps.png)
 
@@ -17,7 +19,7 @@ At 10 samples/s, a ten-second window has Fourier bins spaced by 0.1 Hz. The 0.25
 
 ## Controls and interpretation
 
-Palu used the available 0.5–1 Hz aligned array from the authors’ archive. Both solvers filtered that array again because their distributed workspace omits the aligned broadband records. One station has two archived records. The calculations use all 50 in their original order. The 0.5 Hz lower corner falls on a Fourier bin, and both programs used 0.5, 0.7 and 0.9 Hz. This is a fresh run of the published MUSIC solver, distinct from the conventional maxima distributed in the example workspace. [Every Palu grid comparison](Palu_MUSICBP_grid_comparison.tsv) · [Archived station roster](../music-reference/Palu_archived_stations.tsv) · [Bao et al. (2019), Palu rupture](https://doi.org/10.1038/s41561-018-0297-z)
+Palu used the available 0.5–1 Hz aligned array from the authors’ archive. Both solvers filtered that array again because their distributed workspace omits the aligned broadband records. One station has two archived records. The calculations use all 50 in their original order. The 0.5 Hz lower corner falls on a Fourier bin, and both programs used 0.5, 0.7 and 0.9 Hz. This is a fresh run of the published MUSIC solver, distinct from the conventional maxima distributed in the example workspace. [Every Palu grid comparison](Palu_MUSICBP_grid_comparison.tsv) · [Archived station station list](../music-reference/Palu_archived_stations.tsv) · [Bao et al. (2019), Palu rupture](https://doi.org/10.1038/s41561-018-0297-z)
 
 ![Palu MUSIC maps in the final window for MUSICBP and both Python calculations](Palu_MUSICBP_matched_maps.png)
 

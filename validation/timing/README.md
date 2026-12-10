@@ -1,4 +1,6 @@
-# Backprojection wall time
+# Backprojection elapsed time
+
+**In short:** How long does an earthquake take to process? Small examples take 15–40 s. Large earthquakes with hundreds of stations take minutes to tens of minutes, mostly for stacking on the map. This page records how we made the programs faster without changing the images.
 
 The Vanuatu example on 46 stations and two CPUs took 15/20 s for BP, 13/17 s for MUSIC and 31/39 s for BP + MUSIC + CS (fast/full). Each starts with local raw seismograms. For one-CPU multi-CMT on prepared records, the difference reached 113 s for the long Sumatra test. [Measured times, with required record lengths](method_wall_time.tsv) · [Method and preset guide](../../guides/README.md)
 
@@ -8,12 +10,12 @@ The earlier catalog timing audit follows Maule from downloading seismograms from
 
 ## Complete Palu processing
 
-Five regional arrays and one global array were processed from the same cached Palu waveforms on four CPUs. Each run includes instrument correction, filtering, MCCC, station selection, both observed beams, point-source tests, figures and movies. The stopwatch enclosed the entire event process. Fetching the waveforms preceded these measurements. There was one complete run per setting on a shared host.
+Five regional arrays and one global array were processed from the same Palu seismograms on disk on four CPUs. Each run includes instrument correction, filtering, MCCC, station selection, both observed beams, point-source tests, figures and movies. The stopwatch enclosed the entire event process. Fetching the waveforms preceded these measurements. There was one complete run per setting on a shared host.
 
 | Waveform and beam calculation | Elapsed time | Change from the preceding comparable run |
 |---|---:|---|
 | 25 Hz, original fractional interpolation | 316.7 s | Initial control |
-| 25 Hz, vectorized fractional interpolation | 179.5 s | 43% less elapsed time, all 28 power fields bit-identical |
+| 25 Hz, vectorized fractional interpolation | 179.5 s | 43% less elapsed time, all 28 power fields exactly identical |
 | 50 Hz, nearest sample | 175.5 s | 2.2% less than vectorized 25 Hz interpolation |
 | 100 Hz, nearest sample | 217.0 s | 21% longer than vectorized 25 Hz interpolation |
 | 50 Hz, nearest sample, shared point-source pulse | 172.1 s | 2.0% less than repeating the pulse for every station at 50 Hz |
@@ -58,13 +60,13 @@ The following estimates replace just the computation on the array that determine
 
 The original 25 Hz implementation took 29.0 min for Wenchuan and 52.3 min for Mandalay. Higher-rate preprocessing was appreciable for the dense Mandalay array. Preparing and aligning that array took 493 s at 25 Hz and 745 s at 50 Hz, timed before the source scan. Mandalay's estimate lies close to the 10% criterion, and variation in host load can affect it. Palu, above, is a complete-event stopwatch measurement.
 
-The forecast starts with the original event elapsed time. It replaces the longest array's historical travel-time and scanning block and adds the measured difference in waveform preparation at 25 and 50 Hz. We measured both beams on a distributed sample of the original 2 km grid with every retained station and the entire source-time axis, including the overlapping smoothing windows. Trace preparation occurs once. The remaining scanning time scales with the number of grid points. An independent timing sample supplies the cost of differential travel times. Figure and movie times, writing the results and the other event work stay in the total. The forecast assumes the same array controls completion, four CPUs per event, cached waveforms and comparable host load. It does not multiply the time for one smoothed snapshot by the number of output times, which would count overlapping windows repeatedly. [Whole-event estimates and inputs](whole-event-estimates.tsv) · [50 Hz repeated scan measurements](50Hz-grid-repeats.tsv)
+The forecast starts with the original event elapsed time. It replaces the longest array's historical travel-time and scanning block and adds the measured difference in waveform preparation at 25 and 50 Hz. We measured both beams on a distributed sample of the original 2 km grid with every retained station and the entire source-time axis, including the overlapping smoothing windows. Trace preparation occurs once. The remaining scanning time scales with the number of grid points. An independent timing sample supplies the cost of differential travel times. Figure and movie times, writing the results and the other event work stay in the total. The forecast assumes the same array controls completion, four CPUs per event, seismograms on disk and comparable host load. It does not multiply the time for one smoothed snapshot by the number of output times, which would count overlapping windows repeatedly. [Whole-event estimates and inputs](whole-event-estimates.tsv) · [50 Hz repeated scan measurements](50Hz-grid-repeats.tsv)
 
-When acquisition is part of the wall-clock interval, add its elapsed time to both alternatives. The resulting percentage saving depends on the responding providers and cache coverage.
+When acquisition is part of the elapsed interval, add its elapsed time to both alternatives. The resulting percentage saving depends on the responding providers and cache coverage.
 
 ## Kaikōura beam calculation on one and four CPUs
 
-The same 48 observed station seismograms were stacked at 10,201 locations, 2 km apart, for 46 one-second output times. Trial positions were distributed among the available CPU threads. The median of three warmed runs was 2.107 s with one CPU and 1.097 s with four, a speedup of 1.92. Both complete power fields matched bit for bit in all six runs. These measurements exclude waveform downloads, response removal, drawing and movie encoding. The separate fixed-input run took 86 s end to end with six CPUs reserved. [Measurements and checksums](Kaikoura_stack.tsv)
+The same 48 observed station seismograms were stacked at 10,201 locations, 2 km apart, for 46 one-second output times. Trial positions were distributed among the available CPU threads. The median of three warmed runs was 2.107 s with one CPU and 1.097 s with four, a speedup of 1.92. Both complete power fields were exactly identical in all six runs. These measurements exclude waveform downloads, response removal, drawing and movie encoding. The separate fixed-input run took 86 s end to end with six CPUs reserved. [Measurements and checksums](Kaikoura_stack.tsv)
 
 Four CPUs saved 1.010 s per call and used approximately 3.11 CPU-seconds, compared with 2.11 CPU-seconds on one core. For an isolated call the saving is negligible. The catalog default is one CPU per event, with spare CPUs assigned to other earthquakes. Multiple CPUs within an event can be worthwhile when the same calculation is repeated or several independent arrays dominate elapsed time. Measure the complete event including seismogram processing, point-source tests, figures and movie encoding before reserving additional CPUs.
 
@@ -78,6 +80,6 @@ The revised Kaikōura Antarctic-array calculation included response removal, bot
 | 1 | 157 | 109.1 | Cached travel-time table |
 | 4 | 88 | 43.9 | Same cached table |
 
-On the two runs that read the same table, all four complete power fields matched bit for bit. Four CPUs saved 69 s per event against that one-CPU run. The first one-CPU run gave the same reported peak and station count. Small field differences arose because the earlier travel-time writer rounded to four decimal places on disk. The current writer preserves full precision. These are single measurements on a shared host. Four CPUs can reduce latency for a repeated full-grid reference calculation. For many independent earthquakes, assign one CPU to each by default. [Timings and checksums](Kaikoura_complete_event.tsv) · [Resulting images](../kaikoura/lower-frequency/README.md)
+On the two runs that read the same table, all four complete power fields were exactly identical. Four CPUs saved 69 s per event against that one-CPU run. The first one-CPU run gave the same reported peak and station count. Small field differences arose because the earlier travel-time writer rounded to four decimal places on disk. The current writer preserves full precision. These are single measurements on a shared host. Four CPUs can reduce latency for a repeated full-grid reference calculation. For many independent earthquakes, assign one CPU to each by default. [Timings and checksums](Kaikoura_complete_event.tsv) · [Resulting images](../kaikoura/lower-frequency/README.md)
 
-These wall times were measured on the project host with the station sets and processing options identified above. The reference origins are from ComCat. [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [Backprojection implementation and data sources](../../REFERENCES.md)
+These elapsed times were measured on the project host with the station sets and processing options identified above. The reference origins are from ComCat. [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [Backprojection implementation and data sources](../../REFERENCES.md)

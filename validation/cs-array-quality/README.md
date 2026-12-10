@@ -1,5 +1,7 @@
 # Which CS rupture locations repeat on independent stations?
 
+**In short:** CS always finds sources, even in poor data. To see which are real, we split each array into two halves and ask whether both find the source in the same place. Good arrays mostly agree. Denali from the Pacific, with ten stations, never does.
+
 Each test divides the accepted stations into two geographically interleaved sets. Both use the published P shifts and polarities, frequency band, source grid and travel times. A reproducible location requires a compact, interior peak in both halves at the same second. Their separation must fall inside the full array’s half-power point-source contour.
 
 ![CS source locations on independent station halves](Independent_station_halves_CS_tracks.png)

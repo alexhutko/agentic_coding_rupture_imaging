@@ -1,5 +1,7 @@
 # How many moment tensors do these records support?
 
+**In short:** How many separate sources do long-period records support? Usually one or two. We tried up to five for each earthquake, and only Tohoku went from two to three. Adding sources often improves the fit a little without fixing where they are.
+
 Two was the upper limit in the first five reference runs below. We repeated each search at orders one through five, keeping its displacement records, passband, PREM Green functions, station groups and source-selection rule fixed. Only Tohoku changed the selected count. The final column uses newly downloaded stations that took no part in the selection. A smaller value means less residual waveform energy.
 
 | Event | Selected, original → expanded search | New-station errors at 1 / 2 / 3 / 4 / 5 centroids |

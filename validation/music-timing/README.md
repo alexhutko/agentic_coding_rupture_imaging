@@ -1,5 +1,7 @@
 # Why MUSIC peaks early at Tohoku
 
+**In short:** MUSIC is strongest at about 6 s for Tohoku, although BP peaks near 91 s. This is not an error. MUSIC measures how well the phases agree, and they agree best for the first P, before waves from different places overlap. Do not read the height of a MUSIC peak as radiated energy.
+
 At the 2011-03-11 M9.1 Tohoku earthquake, the same North American stations give different times of strongest radiation. At 0.3–1 Hz (N=148), MUSIC peaks at 6 s, CS at 79 s and third-root BP at 91 s. At 0.1–0.2 Hz (N=144), MUSIC peaks at 8 s, CS at 116 s and third-root BP at 113 s. First-P alignment favors the first coherent arrival. Later radiation can be stronger at each station while sources at different locations overlap. [Tohoku stations and images](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702)
 
 ![Measured Tohoku histories and timing checks](Tohoku_MUSIC_timing.png)

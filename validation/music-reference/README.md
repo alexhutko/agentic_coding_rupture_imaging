@@ -1,5 +1,7 @@
 # MUSIC reference results for Palu and Tohoku
 
+**In short:** How close are our MUSIC images to the published ones for Palu and Tohoku? For Palu, with stations that we chose ourselves, our peaks are 10 km (median) from the authors' backprojection peaks. For Tohoku, MUSIC and ordinary stacking agree at the start and differ by 51 km at 60–70 s.
+
 The direct comparison of the original MUSICBP program with Python now covers 21 Palu and two Tohoku windows. After matching the Fourier frequencies, all grid maxima agree. [Solver comparison and source maps](../music-solver/README.md)
 
 MUSIC is in reference development. At M7.5 Palu, a 30 s low-frequency alignment window recovered the same early P pulse across the Australian array. On 44 independently selected stations, the median separation between our MUSIC maximum and the authors’ conventional maximum was 10.0 km across 20 matched window starts. At M9.1 Tohoku the onset maxima from MUSIC and conventional beamforming coincide, while their 60–70 s maxima differ by 51 km. [Palu timing experiment](palu-mccc/README.md) · [Method and reproduction](../../guides/music.md)

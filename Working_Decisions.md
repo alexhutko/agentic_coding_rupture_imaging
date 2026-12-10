@@ -1,5 +1,25 @@
 # Working decisions
 
+## 2026-12-10 06:30 UTC · New images for the 2021 Chignik earthquake
+
+The investigator compared the old and new images and chose to publish the new ones.
+
+| | Earlier images | New images |
+|---|---:|---:|
+| Arrays | 4 | 13 |
+| Stations used | 566 | 1,998 |
+| Seconds with a combined BP location, first 70 s | 26 of 71 | 68 of 71 |
+
+All three methods now show the rupture moving east-northeast, to about 110–160 km from the epicenter at 60–75 s. The earlier array at azimuth 105° (29 stations) showed a chain of false peaks. The array that replaces it has 287 stations and one main source.
+
+Three cautions: CS locations after about 70 s are unreliable, the Pacific array (24 stations) is mostly noise, and no station of the Texas network is used. The pages that compare stacking roots and first-P alignments still show the four earlier arrays. [Chignik images](catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md)
+
+## 2026-12-10 06:20 UTC · Signing in to EarthScope
+
+From December 15, 2026, EarthScope limits downloads without an account to 1 GiB per day. With a free account the limit is 1 TiB. One earthquake needs about 44 MB from EarthScope (median), and the whole catalog about 22 GB, so catalog downloads need an account.
+
+The download program now uses an EarthScope sign-in if one is set up on the computer, and works as before if not. It sends the sign-in only to EarthScope. If a daily limit is reached during an earthquake, the missing stations are asked for in a later run. This has been tested only with a stand-in for EarthScope's program, not with a real account. [What to do](guides/data-acquisition.md#signing-in-to-earthscope-from-december-15-2026)
+
 ## 2026-12-10 00:48 UTC · Ask for instrument responses in smaller requests, and write times without "Z"
 
 <!-- response requests 2026-12-10 -->
@@ -14,7 +34,17 @@ On three earthquakes every candidate station now got an answer in one pass, with
 
 Searches that left any station unanswered, or that failed before requesting stations, are repeated (investigator request). Passes now also continue while they reach stations not asked before. A failed search no longer replaces the receipt of one that finished.
 
-**Pending:** 373 earthquakes are being downloaded again, started at 00:47 UTC on December 10. The 38 without EarthScope stations and the 21 with failed searches go first. The result will replace this note. [Download guide](guides/data-acquisition.md)
+**Result.** 373 earthquakes were downloaded again on December 10, from 00:47 to 05:56 UTC. None failed. Counting a station once for each earthquake:
+
+| | Stations | Share |
+|---|---:|---:|
+| Candidates | 765,400 | |
+| Usable seismogram | 515,544 | 67.4% |
+| No data at any data center | 248,698 | 32.5% |
+| Data center failed, or was skipped after failing | 1,158 | 0.15% |
+| Never requested because time ran out | 0 | 0% |
+
+In the whole catalog of 401 earthquakes, usable station records rose from 489,259 to 581,570 (+19%). AusPass, which had never delivered a record before, supplied 6,087. Every earthquake now has stations from EarthScope; 38 had none before. No imaged array has more than 5% of its possible stations never requested; before December 9 there were 708. **The images do not use the new stations yet, except for Chignik.** [Download guide](guides/data-acquisition.md) · [Each array](validation/download-completeness/README.md)
 
 ## 2026-12-09 21:50 UTC · Download statistics on every earthquake page
 
@@ -25,19 +55,19 @@ All 401 pages have the table. On every page the counts by data center, plus any 
 ## 2026-12-09 06:42 UTC · A request is no longer cut off while its data arrive
 
 <!-- request limits 2026-12-09 -->
-The weekly comparison for December 4–6 ran under the new download rules with 200-station requests. Standard limits returned 5,124 of the 5,664 expected stations (90.5%), double limits 5,547 (97.9%) and triple limits 5,548 (98.0%). No search reached its network time. All 423 stations gained by doubling were at INGV (319 in the IV network). INGV sends steadily but slowly. In the eight-earthquake test every INGV request that failed was cut off at the one-request limit while data were still arriving, at about 0.75 s per station against the 0.5 s allowed. Double limits still lost INGV in two of six minutes; triple limits never did. EarthScope, separately, needed about 0.25–0.3 s per station before its first byte, right at the old pause limit. [Weekly comparison](validation/download-timeouts/README.md) · [Eight earthquakes](validation/concurrent-downloads/README.md)
+The weekly comparison for December 4–6 ran under the new download rules with 200-station requests. Standard limits returned 5,124 of the 5,664 expected stations (90.5%), double limits 5,547 (97.9%) and triple limits 5,548 (98.0%). No search reached its downloading time. All 423 stations gained by doubling were at INGV (319 in the IV network). INGV sends steadily but slowly. In the eight-earthquake test every INGV request that failed was cut off at the one-request limit while data were still arriving, at about 0.75 s per station against the 0.5 s allowed. Double limits still lost INGV in two of six minutes; triple limits never did. EarthScope, separately, needed about 0.25–0.3 s per station before its first byte, right at the old pause limit. [Weekly comparison](validation/download-timeouts/README.md) · [Eight earthquakes](validation/concurrent-downloads/README.md)
 
 | Decision | Setting |
 |---|---|
-| One-request limit | Removed for waveform and response requests. A request that keeps receiving data continues until it finishes, pauses too long, or the pass's 280 s of network time (plus 20 s) runs out. Station lists from the federators keep their total limit. |
-| Pause in incoming data | 40 s per 80 stations (was 20 s): 100 s for 200 stations, including before the first byte. |
+| One-request limit | Removed for waveform and response requests. A request that keeps receiving data continues until it finishes, pauses too long, or the pass's 280 s of downloading time (plus 20 s) runs out. Station lists from the federators keep their total limit. |
+| Longest silence during a request | 0.5 s per station and never less than 40 s, so 100 s for 200 stations (was half that). It includes the wait before the first data arrive. |
 | Connect | 20 s (was 10 s), as in the doubled setting that was tested. |
 | Gateway timeout (HTTP 504) on a request of more than 80 stations | Treated like a whole request timing out: its stations go again in half-size requests, and it does not count toward the three-failure limit. With the longer pause limit, the first repeat of the eight-earthquake test waited for EarthScope's own gateway, which gives up after 60 s on 200-station requests. Three 504 replies closed EarthScope for each pass, and received stations fell from 11,668 to 4,380. A center's reduced request size now also carries into the next pass. |
-| Network time per pass | Unchanged at 280 s. An earthquake that reaches it gets another pass that sends the unfinished stations again; see the repeat of the weekly test below. |
+| Downloading time per pass | Unchanged at 280 s. An earthquake that reaches it gets another pass that sends the unfinished stations again; see the repeat of the weekly test below. |
 
 With these limits and the gateway-timeout rule, the same eight earthquakes downloading together received 13,064 stations, against 11,668 under the earlier limits and 2,730 under the rules before December 9. Provider errors fell from 2,077 to 338, and no station was left unrequested. Chignik received 3,784 of its 5,725 candidates with no provider errors; 86 of the 90 TX stations arrived and the other four had no data. [Eight earthquakes](validation/concurrent-downloads/README.md)
 
-The weekly comparison, repeated with these limits on the same 5,664 stations and six minutes, returned 5,545 stations (97.9%) with standard limits, 5,548 (98.0%) doubled and 5,548 tripled. Doubling now adds 3 stations instead of 423. In single minutes, standard limits still returned up to 420 fewer stations than doubled ones. In 5 of the 6 standard searches, INGV requests were still receiving data, for up to 145 s, when the search's 280 s of network time ran out. A slow center now reaches the pass's time limit instead of its own per-request limit. The weekly test makes one pass per minute. An earthquake sends those stations again in its next pass, and all eight earthquakes in the concurrent test ended with every route tried. Network time per pass therefore stays at 280 s; doubling it would only help a single-pass search. [Weekly comparison](validation/download-timeouts/README.md)
+The weekly comparison, repeated with these limits on the same 5,664 stations and six minutes, returned 5,545 stations (97.9%) with standard limits, 5,548 (98.0%) doubled and 5,548 tripled. Doubling now adds 3 stations instead of 423. In single minutes, standard limits still returned up to 420 fewer stations than doubled ones. In 5 of the 6 standard searches, INGV requests were still receiving data, for up to 145 s, when the search's 280 s of downloading time ran out. A slow center now reaches the pass's time limit instead of its own per-request limit. The weekly test makes one pass per minute. An earthquake sends those stations again in its next pass, and all eight earthquakes in the concurrent test ended with every route tried. Downloading time per pass therefore stays at 280 s; doubling it would only help a single-pass search. [Weekly comparison](validation/download-timeouts/README.md)
 
 ## 2026-12-09 05:08 UTC · Download time no longer runs while an earthquake waits behind others
 
@@ -66,7 +96,7 @@ At Chignik, 4,046 of 5,726 candidate stations were never requested, including al
 
 All 133 Texas stations in the federated inventory lay inside this array’s azimuth window (55°–105°) at distances of 41.5°–50.9°. The 280 s download limit expired for 110, including all 90 stations of network TX. For 14 more, the archive returned no continuous P record with a matching response. Nine stations from network 2T reached alignment, all with SNR above 260. Two fell below the 0.55 low-frequency correlation threshold. At the other seven, the early and longer first-P windows gave shifts differing by 0.90–1.04 s. The regional limit is 0.35 s. None reached the 10 km spacing test. [Texas station outcomes](decisions/Chignik_Texas_station_selection.tsv)
 
-Across the array, all 129 assigned records passed the SNR and continuity checks, 90 passed the P-wave checks, and 86 remained after thinning. BP, MUSIC and CS used those same 86 stations. [Published station map and seismograms](catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/NA_az080/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_NA_az080_stations_and_P.pdf) · [Station selection](guides/station-selection.md)
+Across the array, all 129 assigned records passed the SNR and continuity checks, 90 passed the P-wave checks, and 86 remained after thinning. BP, MUSIC and CS used those same 86 stations. [Published station map and seismograms](https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/33ea6c86f1fe494b8ddfaf983620849b75677b23/catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/NA_az080/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_NA_az080_stations_and_P.pdf) · [Station selection](guides/station-selection.md)
 
 ## 2026-12-07 02:42 UTC · Extended calibration search
 
@@ -145,7 +175,7 @@ Use N=3 for production BP. The first-P data figure shows individual traces and t
 | Test calibrated P times on Wenchuan, Tohoku and Sumatra–Andaman as well as Gorkha. | [Withheld locations](validation/sebp/README.md#four-mainshocks) |
 | Show station fits for each W-phase magnitude, use ±0.8 for the residual plots and order earthquakes by magnitude. | [W-phase guide](guides/wphase.md) |
 | Compare BP stack orders on Tohoku and Sumatra. Use a closer map for a well-defined track and include relative peak amplitude through time. | [BP roots, amplitude histories and movies](validation/bp-roots/README.md) |
-| Recheck Australian waveform availability for Gorkha. | [47-station array, P records and three-method movies](validation/gorkha-australia/README.md#expanded-australian-array) |
+| Recheck Australian waveform availability for Gorkha. | [47-station array, P records and three-method movies](validation/gorkha-australia/README.md#australian-p-seismograms-and-rupture-images) |
 | Verify three dates at 00 and 12 UTC, with EarthScope first, and test archived waveform returns at three timeout settings. | [Last-week station map](guides/station-availability.md) · [Measured timeout effects](validation/download-timeouts/README.md) |
 
 ## 2026-12-05 19:10 PST · For review

@@ -1,5 +1,7 @@
 # Correcting rupture locations with nearby earthquakes
 
+**In short:** We compared three ways to correct source locations: correcting the P time at each station, shifting the whole map, and shifting each part of the map differently. A shift of the whole map cannot change the length or speed of a rupture. The other two can.
+
 Each of the six mainshocks was tested with two arrays. Each calibration earthquake was removed in turn before fitting the corrections or identifying unusual locations. Its catalog epicenter provides an independent check.
 
 ![Location errors for each earthquake, array and method](withheld_location_errors.png)

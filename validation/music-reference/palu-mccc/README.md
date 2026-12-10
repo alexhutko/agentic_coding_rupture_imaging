@@ -1,5 +1,7 @@
 # Palu P-wave alignment and source-window checks
 
+**In short:** For Palu seen from Australia, the first alignment window ended too early. It caught the first pulse at near stations but not at far ones, and put the two groups 4.35 s apart. A 30 s window reduced this to 0.01 s.
+
 At M7.5 Palu, the original first MCCC window ended 5.64 s after predicted P. An early positive crest fell inside that window at all 11 nearer stations and beyond its end at 14 of the 15 more distant stations. The resulting shifts placed the two groups 4.35 s apart. Extending the first window to 30 s reduced that difference to 0.01 s on exactly the same channels. [Station times and shifts](Palu_MCCC_station_delays.tsv) · [Original project record section](https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/d03e8863334dbf27883870700d9995ad67ad9fc8/validation/music-reference/Palu_MUSIC_stations_and_P.png)
 
 ![Original and revised shifts on 26 labeled Palu seismograms](Palu_MCCC_window_comparison.png)

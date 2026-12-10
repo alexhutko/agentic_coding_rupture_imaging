@@ -1,5 +1,7 @@
 # Compressive sensing of the 2011 Tohoku earthquake
 
+**In short:** Our first CS test, for Tohoku at a single frequency. It asks whether a few sources can predict the records of stations that were left out. The present CS images use more frequencies. [CS guide](../../guides/compressive-sensing.md)
+
 This first test asks whether a sparse distribution of P-wave sources predicts observations at stations excluded from the fit. We used the North American array of 395 stations, the BP MCCC shifts and the same iasp91 grid geometry. The inversion fits complex Fourier coefficients at 0.5 Hz. A penalty on the sum of source magnitudes favors a small number of radiating regions. The original Tohoku study analyzed multiple frequencies and time windows. [Yao, Gerstoft, Shearer and Mecklenbräuker (2011)](https://doi.org/10.1029/2011GL049223) · [Original paper](https://igppweb.ucsd.edu/~shearer/mahi/PDF/2011/Yao_GRL_2011.pdf) · [Recording networks](../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
 ![Two prescribed sources and two observed Tohoku windows imaged by compressive sensing](Tohoku_North_America_compressive_sensing.png)

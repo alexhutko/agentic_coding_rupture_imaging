@@ -1,5 +1,7 @@
 # Wenchuan, China · Truncating the Hann tapers
 
+**In short:** Could we save time by cutting off the ends of the two averaging windows? No. Small cuts save less than half a percent, and larger cuts move some peaks and create new ones. We keep the full windows.
+
 **Keep the full tapers.** On Wenchuan's 100- and 25-station arrays in Europe and Alaska, cutting both tapers at 10% of their peak weight preserved all 31 signed second-root local maxima at the same second and 2 km grid point. The estimated whole-event saving was 0.3 s in a measured 749 s run. Cutting at 20% saved an estimated 3.4 s and moved a European peak 4.45 km on the catalog grid. Apparent rupture velocity was stable even at 50%, but additional local maxima appeared as the averaging windows shortened. [Print report](../../pdfs/validation/hann-trimming/README.pdf)
 
 | Cutoff | Samples kept, 5 s / 10 s | Root peaks >4 km, of 31 | Max. shift (km) | Max. shift (s) | New peaks above 5% | Est. event saving, s (%) |
@@ -43,7 +45,7 @@ At 50% the largest newly visible area occurred at 27 s in both Alaskan station s
 
 The one-CPU catalog receipt for the current Wenchuan settings recorded 749.0 s from cached data through figures and movies. Its six regional arrays spent 97.5 s forming and averaging the observed beams and 39.2 s on their point-source responses. We timed those two stages at all 13 taper configurations, using 4,096 distributed grid points, the complete time interval and the actual 100- and 25-station observations and weights. Six paired repeats reversed control/trial order. Each repeat supplied a median fractional change across the four station sets for each stage, applied to the corresponding measured regional time. The absolute savings in the first table are medians of those six whole-event projections. The other event stages and the global array retain their measured times.
 
-At 10%, the six projections ranged from 2.0 s slower to 5.4 s faster. At 20%, they ranged from 1.2 to 7.3 s faster. All 72 projections of a regional taper change gave less than 1% whole-event saving. The 10% whole-event target is 75 s. These are estimates for one earthquake on a shared CPU host. The complete Wenchuan event was timed with full tapers. [Paired wall times](Wenchuan_paired_scan_times.tsv) · [Whole-event projections](Wenchuan_whole_event_time.tsv)
+At 10%, the six projections ranged from 2.0 s slower to 5.4 s faster. At 20%, they ranged from 1.2 to 7.3 s faster. All 72 projections of a regional taper change gave less than 1% whole-event saving. The 10% whole-event target is 75 s. These are estimates for one earthquake on a shared CPU host. The complete Wenchuan event was timed with full tapers. [Paired elapsed times](Wenchuan_paired_scan_times.tsv) · [Whole-event projections](Wenchuan_whole_event_time.tsv)
 
 ## Separate tests and reproduction
 

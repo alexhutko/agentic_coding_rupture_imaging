@@ -1,5 +1,7 @@
 # Backprojection output and retention
 
+**In short:** A technical record of what is kept on disk. The catalog keeps station lists, peak tables, figures, movies and the seismograms. It does not keep the full image at every second. To get that again, run the earthquake again from its seismograms.
+
 The catalog archives station selections, peak histories, vector figures and movies. Complete time-dependent source grids stay in memory.
 
 ## Production retention
@@ -10,9 +12,9 @@ On 3 December, the largest additional candidates were the **146.92 GB** of full 
 
 The 7,617 numbered local figure PNGs occupy **6.83 GB** and have vector PDF counterparts. The station-map previews, which the publication script reads, are a separate 0.15 GB. An older FDSN response cache occupies **25.51 GB** and merits a coverage comparison before removal. Current catalog MiniSEED and StationXML are the observations and calibrations needed for future methods. They use about **16.94 GB** together. These figures use allocated decimal GB.
 
-A restricted two-array release test produced six native peak histories identical to the retained-file run, two H.264 movies and zero NPZ files. As a separate recovery check, all 36 Gorkha Alaska stations were recovered from MiniSEED and their responses. For ten traces sampling the original range of correlations, the largest difference in normalized first-P amplitude was 0.000014. This permits a new first-P figure from the station roster without a new beam calculation.
+A restricted two-array release test produced six native peak histories identical to the retained-file run, two H.264 movies and zero NPZ files. As a separate recovery check, all 36 Gorkha Alaska stations were recovered from MiniSEED and their responses. For ten traces sampling the original range of correlations, the largest difference in normalized first-P amplitude was 0.000014. This permits a new first-P figure from the station station list without a new beam calculation.
 
-For the catalog Figure 1 color-scale correction, the saved record sections could be retained as vector artwork. The accepted-station roster and signed first-P table supplied the new map. At 150 dpi a sample comparison of the four seismogram panels had a mean absolute pixel difference of 0.00021 on a 0–255 scale. The corresponding four PNG panels were identical pixel for pixel. This also permits a station-map correction after the intermediate arrays have been removed.
+For the catalog Figure 1 color-scale correction, the saved record sections could be retained as vector artwork. The accepted-station station list and signed first-P table supplied the new map. At 150 dpi a sample comparison of the four seismogram panels had a mean absolute pixel difference of 0.00021 on a 0–255 scale. The corresponding four PNG panels were identical pixel for pixel. This also permits a station-map correction after the intermediate arrays have been removed.
 
 ## Contents of the temporary plotting files
 

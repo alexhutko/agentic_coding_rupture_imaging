@@ -30,7 +30,7 @@ Kaikōura, New Zealand. Figure 3. Rupture speed estimate for the event of 2016-1
 
 Movie. Kaikōura, New Zealand. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 285°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3. [BP rupture migration, Australia (azimuth 285°) (N=32)](Kaikoura_anim_AU_az285.mp4)
 
-[Station decisions and shifts, wrapped](stations_AU_az285.md) · [Plain text](stations_AU_az285.txt) · [Broadband onset measurements](onsets_AU_az285.tsv) · [Relative beam power and point-source locations](peaks_AU_az285.txt) · [Figure 4 snapshot times and relative powers](Kaikoura_fig4_snapshot_times_AU_az285.tsv) · [Half-power footprint and location quality](peak-shape_AU_az285_root.tsv)
+[Station decisions and shifts](stations_AU_az285.txt) · [Broadband onset measurements](onsets_AU_az285.tsv) · [Relative beam power and point-source locations](peaks_AU_az285.txt) · [Figure 4 snapshot times and relative powers](Kaikoura_fig4_snapshot_times_AU_az285.tsv) · [Half-power footprint and location quality](peak-shape_AU_az285_root.tsv)
 
 ## EarthScope comparison
 

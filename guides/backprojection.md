@@ -1,57 +1,69 @@
 # Teleseismic P-wave backprojection
 
-Third-root BP tracks coherent P radiation and tests whether the array can resolve the inferred path. Allow about 15–20 s for the cached 46-station Vanuatu example.
+Backprojection (BP) finds where the P waves recorded across an array came from, second by second. For each point on a map around the epicenter, it shifts the seismograms by the predicted P travel times and stacks them. Where the stack is strong, that point was radiating coherent P waves at that time.
 
-**Method and code.** The Python processing follows the investigator-supplied Backprojection code and the IRIS DMC Data Products Team’s EarthScope algorithm. Numba compiles the delay-and-stack loops. Credit Ishii and colleagues for teleseismic rupture tracking and Koper and colleagues for the multi-array application. [Ishii et al. (2005)](https://doi.org/10.1038/nature03675) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576) · [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Pinned EarthScope code](https://github.com/iris-edu/backprojection/tree/f435643bb1be3387d273dae7b6e7ba22bca16eb2)
+**Three cautions before you interpret an image:**
 
-| Measurement | Fast | Full | Data after origin |
-|---|---:|---:|---|
-| BP, Vanuatu | 15 s | 20 s | through about +15 min |
+- The same rupture can radiate differently toward Europe and toward North America. Compare more than one array.
+- With some arrays, the brightest point can move as the P wave train changes, even when the source does not move.
+- A single point source already looks smeared. Figure 4 of each result shows how much.
 
-The two-CPU Vanuatu times include reading cached waveforms, alignment, imaging, figures and movie with ordinary P travel times. A historical download adds about 5 min in a broad federated search. Full may also search for calibration events. [Measured times and recording windows](../validation/timing/method_wall_time.tsv) · [Choose a method](README.md)
+[Ishii et al. (2005), Sumatra–Andaman](https://doi.org/10.1038/nature03675) · [Koper et al. (2012), Maule](https://doi.org/10.1029/2011JB008576)
 
-To judge how trace normalization, station weights and aftershock calibration affect the rupture path, compare the Gorkha maps and synchronized movies on identical stations. [Trace policy](../validation/station-treatments/README.md#bp-trace-policy) · [Station weights](../validation/station-treatments/README.md#station-weights) · [Aftershock correction](../validation/station-treatments/README.md#aftershock-slowness-correction)
+**Time needed.** The Vanuatu example has 46 stations. It takes about 15 s with the fast settings and 20 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [Measured times](../validation/timing/method_wall_time.tsv) · [How to install and run](README.md)
 
-The production stack uses N=3. Figure 1 shows the observed seismograms and their arithmetic mean after first-P alignment. Figures 2–5 and the movie use the third-root beam. In a comparison, the same root is applied to the synthetic point-source pulse. [Peak amplitude and rupture extent for three stacking roots](../validation/bp-roots/README.md) · [First run and presets](README.md)
+## How the image is made
 
-
-Backprojection locates coherent P-wave radiation as a function of time. The same rupture can radiate differently toward Europe and North America. A maximum seen by one array can move as the wave train changes even for a stationary source. Compare the observations with the array response and with independent arrays before interpreting migration. [Ishii et al. (2005), Sumatra–Andaman](https://doi.org/10.1038/nature03675) · [Koper et al. (2012), Maule](https://doi.org/10.1029/2011JB008576)
-
-**Comparison settings.** Full is the default. The three P methods use the same accepted vertical traces. After signed first-P correlation and SNR screening, we retain the better correlated station when two are within **10 km**. The default trace treatment divides by the early P peak and assigns each station weight **1/(1 + N)**, where N counts other retained stations within **250 km**. A slowness correction is used when a calibration passes the independent location test for that earthquake, array and band. The event settings give the correction actually used. Explicit comparisons with published methods retain the authors’ stated choices. [Station selection](station-selection.md)
+1. **Select stations** at 30°–90° in one direction from the earthquake, with one vertical broadband channel each.
+2. **Remove the instrument response and filter.** Regional arrays use 0.25–1 Hz. The global array uses 0.05–0.25 Hz.
+3. **Line up the first P** by cross-correlation. This removes the travel-time error of each station.
+4. **Reject** stations that are noisy or whose first P does not match the others.
+5. **Thin and weight** the stations, so that dense clusters do not dominate.
+6. **Stack** for every point on the map, using the third-root stack.
+7. **Average** the stack's power over time, and find the peaks.
+8. **Repeat for a synthetic point source** with the same stations and weights.
 
 ## Stations and P arrival times
 
-Search all azimuths at epicentral distances of 30°–90° through the EarthScope federation. Request vertical broadband channels from all listed networks. Prefer HHZ when both HHZ and BHZ are available at one station. Remove the instrument response and filter the seismograms. Regional arrays use 0.25–1 Hz. A global array uses 0.05–0.25 Hz and requires particular care where the polarity of P changes across the focal sphere.
+**Stations.** We ask for vertical broadband channels from all networks, at all azimuths, and prefer HHZ over BHZ. Besides the directions with the most stations, the program always tries Japan–Korea, Taiwan, the Caribbean, Southeast Asia and West Asia. [How seismograms are downloaded](data-acquisition.md) · [Five regional arrays](../validation/regional-arrays/README.md)
 
-Peak-normalized counts and corrected velocity placed the two European Wenchuan sources within 1.6 km after repeating station selection. At Maule, small first-P differences changed the sparse GSN station set and shifted the strongest lobe by over 200 km at the same second. The catalog uses response-corrected velocity. [Wenchuan and Maule response-removal tests](../validation/instrument-response/README.md)
+**Predicted times** come from iasp91. [Kennett and Engdahl (1991)](https://doi.org/10.1111/j.1365-246X.1991.tb06724.x) · [Crotwell et al. (1999), TauP](https://doi.org/10.1785/gssrl.70.2.154)
 
-The initial travel times follow iasp91. Cross-correlating the beginnings of the P waves gives a static correction at each station. Inspect the broadband seismograms along with the filtered traces. At Kaikōura a coherent later pulse can mask disagreement over the first arrival. The Antarctic array uses a 0.025–0.25 Hz first pass with a ±7.5 s lag search. Its correlation window must contain at least 25% of the peak absolute low-frequency stack amplitude. A 50% criterion first reached the later rupture at +68.56 s. [Kennett and Engdahl (1991), iasp91](https://doi.org/10.1111/j.1365-246X.1991.tb06724.x) · [Crotwell et al. (1999), TauP](https://doi.org/10.1785/gssrl.70.2.154) · [VanDecar and Crosson (1990), relative arrival times](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39) · [Kaikōura window comparison](../validation/kaikoura/README.md)
+**Aligning the first P.** Multichannel cross-correlation of the beginning of the P wave gives one time correction per station. [VanDecar and Crosson (1990)](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39) Always look at the broadband seismograms too. A strong later pulse can line up well while the first arrivals do not.
 
-After the SNR and onset checks, correlate each aligned first P with the stack of the other stations in the imaging band. Retain correlations of at least 0.55 on regional arrays and 0.45 on the low-frequency global array. In each group of close neighbors, keep the highest correlation first, using SNR to break ties. The catalog default is 10 km minimum station separation. Set `-minspacing KM` to choose it explicitly or `-minspacing 0` for the unthinned quality-passed array. When the automatic default alone would reduce an otherwise usable array below ten stations, the catalog retains the quality-passed set. The array summary records the spacing actually used. At 10 km all six test peaks remained within 3 km and one second of their unthinned positions. Comparing each station set with the next denser set, Mandalay’s weaker source moved 4.07 km from 10 to 5 km. All six sources satisfied the 3 km criterion at every successive step from 5 km through the unthinned control. [Station selections, source maps and timing estimates](../validation/station-spacing/README.md)
+**Accepting a station.** Each aligned first P is correlated with the stack of the other stations, in the band used for the image. The correlation must be at least 0.55 for a regional array, or 0.45 for the global array. Where two stations are within 10 km, the better one is kept. If two are equally good, the one with less noise is kept. [Full description, with figures](station-selection.md)
 
-Figure 1 shows only accepted stations. Its color scale extends from the lowest mapped 0.02–1 Hz first-P correlation to 1. Each trace is correlated with the stack of the other accepted stations. An accepted station with a negative or undefined broadband coefficient is omitted from the map and identified in the figure count. The station tables retain the signed values. The waveform panels and beam retain the complete accepted set. [Catalog first-P sections and window comparisons](../validation/mccc-review/README.md) · [Mandalay station selection](../validation/mandalay-selection/README.md)
+**How close may stations be?** The 10 km spacing was tested on six earthquakes against using every station. All six peaks stayed within 3 km and one second. A weaker source of the Mandalay earthquake moved 4.07 km between 10 and 5 km spacing. If 10 km would leave a usable array with fewer than ten stations, all accepted stations are kept. Use `-minspacing KM` to choose the spacing, or `-minspacing 0` for no thinning. [Spacing tests](../validation/station-spacing/README.md)
 
-Automatic selection also tests Japan–Korea, Taiwan, the Caribbean, Southeast Asia and West Asia in separate azimuth windows. The guide shows the stations that passed waveform selection in each region. [Actual station maps, seismograms and measured widths](../validation/regional-arrays/README.md)
+**Two special cases:**
 
-The Tohoku Alaska comparison selects stations by their geographic distance from central Alaska. A single source-azimuth window from Japan can also contain much of the western United States. Use `-arrays Alaska -nolf` for the independent 1,500 km aperture and repeat the band of interest on the same prepared event. At Tohoku the 0.4–1.5 Hz point-source response is narrower than at 0.25–1 Hz, while some observed maxima have several lobes at the higher frequency. [Stations, seismograms, source times and three movies](../validation/tohoku-alaska/README.md)
+- **Kaikōura from Antarctica.** A strong later pulse hid disagreement about the first arrival. This array is first aligned at 0.025–0.25 Hz, allowing shifts of ±7.5 s. The alignment window must contain at least 25% of the largest low-frequency amplitude. With 50% the window did not close until +68.56 s, in the later part of the rupture. [Kaikōura test](../validation/kaikoura/README.md)
+- **Tohoku from Alaska.** Alaska and the western United States lie in nearly the same direction from Japan. Use `-arrays Alaska -nolf` to take only stations within 1,500 km of central Alaska. At 0.4–1.5 Hz the point-source response is narrower than at 0.25–1 Hz, but some peaks then split into several. [Tohoku from Alaska](../validation/tohoku-alaska/README.md)
+
+**Does the instrument response matter?** For Wenchuan seen from Europe, images from raw counts and from corrected velocity agreed within 1.6 km. For Maule seen from the sparse global network, small changes in the first P changed which stations were accepted, and the strongest peak moved by more than 200 km at the same second. The catalog always uses corrected velocity. [Response tests](../validation/instrument-response/README.md)
 
 ### Station weights
 
-The published MUSIC implementation gives each station equal weight. EarthScope BP downweights clusters using both distance and azimuth. This implementation uses distance alone and gives a station weight of 1/(1 + N), where N is the number of other accepted stations within 250 km. [EarthScope station weights](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/lib/back_projection_lib.py#L357-L412) · [MUSICBP software](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
+Each station has the weight **1/(1 + N)**, where N is the number of other accepted stations within 250 km. A lone station counts fully, and a station in a dense cluster counts for less. The weights are then scaled to add up to 1.
 
-The default trace policy divides each trace by its early-P peak and applies the neighbor weights below. Linear and signed Nth-root BP apply the same station weights. An isolated trace carrying fraction p of the array weight contributes p times its amplitude to the linear stack and p raised to N times its amplitude to the restored Nth-root stack. A pulse identical at every station recovers its full amplitude in both stacks. MUSIC can use the same weights, and BP can use MUSIC's equal weights and standard-deviation normalization. [Worked comparison](README.md#choose-corrections-and-weights) · [Equations](../paper/supporting-information.md#station-influence)
+For example, the Mandalay image from Europe uses 663 stations. WM.AVE has no neighbors and carries 4.36% of the total weight. FR.OGCN has 156 neighbors and carries 0.028%. The median station has 67 neighbors. [Station list](../validation/station-spacing/Mandalay-stations.tsv) · [The calculation](../codes/bp_stack.py#L248-L259)
 
-After station selection, count the other retained stations in the same array within 250 km great-circle distance of each station. With K neighbors, the station receives a weight of 1/(1 + K). Every neighbor inside the radius counts once. Divide the weights by their sum over the array before forming either the linear or the signed Nth-root beam. The synthetic point-source beam uses the same normalized weights. The station table records the weights before normalization. [Weight calculation](../codes/bp_stack.py#L248-L259) · [Weighting radius](../codes/bp_params.py#L46)
+Other programs do this differently. EarthScope's BP lowers the weight of clusters using both distance and azimuth. MUSIC, as published, weights all stations equally. You can use either kind of weight with either method. [EarthScope's weights](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/lib/back_projection_lib.py#L357-L412) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Maps with each choice](../validation/station-treatments/README.md#station-weights) · [Equations](../paper/supporting-information.md#station-influence)
 
-For the Mandalay European array at 70°–90°, 663 stations passed selection with 10 km minimum spacing. The median station had 67 neighbors within 250 km. Station WM.AVE had none and carried 4.36% of the array weight. FR.OGCN had 156 neighbors and carried 0.028%. Each spacing trial repeated the neighbor count on the retained set with the radius fixed at 250 km. [Mandalay station list](../validation/station-spacing/Mandalay-stations.tsv)
+Before stacking, each trace is divided by its early P peak, so that all stations have similar amplitudes.
 
 ## Stacking roots N=1, 2 and 3
 
-With **N=1**, BP shifts the seismograms for each grid point and takes their weighted arithmetic mean. With **N=2** or **N=3**, take the square or cube root of each sample's absolute amplitude, preserve its sign, and average the shifted traces with the same station weights. Raise the absolute value of the mean back to the same power and restore its sign. Arrivals that line up in time and polarity survive. As N increases, arrivals recorded coherently at only part of the array tend to weaken. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x)
+- **N = 1** is the ordinary weighted mean of the shifted seismograms.
+- **N = 2 or 3:** take the square root or cube root of each sample's size and keep its sign. Average the stations, then square or cube the result and restore the sign.
 
-**N=3 is the default** for both the observed seismograms and the point-source test. The first-P record section always shows a linear mean. For Wharton Basin, the European array (747 stations) places a secondary pulse at 101 s with all three roots. Its amplitude relative to the largest pulse falls from 0.82 (N=1) to 0.63 (N=2) and 0.52 (N=3). Changing N can therefore change how much of the rupture passes the plotting threshold. [Peak-amplitude histories, maps and movies](../validation/bp-roots/README.md)
+Arrivals that line up in time and sign at most stations survive. Arrivals seen at only some stations get weaker as N increases. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x)
 
-This command compares all three roots on the same stations.
+**We use N = 3**, the third-root stack, for the data and for the point-source test. Figure 1 always shows an ordinary mean. An arrival that is identical at every station keeps its full amplitude for any N.
+
+The choice affects how strong secondary pulses look. For Wharton Basin seen from Europe (747 stations), a second pulse appears at 101 s with all three roots. Its amplitude, relative to the largest pulse, is 0.82 with N = 1, 0.63 with N = 2 and 0.52 with N = 3. [Comparison of the three roots](../validation/bp-roots/README.md)
+
+To compare all three on the same stations:
 
 ```sh
 python codes/run_rupture_imaging.py --method compare --example --preset full --bp-root-comparison
@@ -59,29 +71,36 @@ python codes/run_rupture_imaging.py --method compare --example --preset full --b
 
 ## Time sampling
 
-After removing the instrument response, preprocessing resamples each seismogram once to 50 samples/s with Lanczos interpolation. Time zero on each station’s record is its predicted P arrival. A low-pass filter precedes downsampling. At each grid point the beam reads the nearest waveform sample after applying the MCCC correction and the differential P travel time. Half-sample ties use the later sample. The stack sampling interval is 0.26 of the shortest period in the array passband. With a high-frequency corner of 1 Hz the regional arrays use 0.26 s. With a high corner of 0.25 Hz the global low-frequency array uses 1.04 s. These intervals correspond to 13 and 52 waveform samples at 50 Hz. For other bands the code rounds down to a whole number of waveform samples. An optional 2 Hz regional band gives 0.12 s at 50 Hz and 0.13 s at 100 Hz. Set `-beamfraction` to change the fraction for both arrays. To reproduce the earlier interpolated regional control, use `-samplerate 25 -delay interpolated -beamfraction 0.08 -nolf`.
+**Seismograms** are resampled once to 50 samples per second. The stack uses the sample nearest to each predicted time. At 75° distance and 10 km depth, the largest rounding error is 0.010 s, which is 0.192 km on the map. [Test at 25, 50 and 100 samples per second](../validation/sampling/README.md)
 
-**Both Hann averages act along time at each grid point.** The first estimates beam power by squaring the signed beam and averaging over 2.5 periods at the geometric center of the passband. This gives a 5 s window for the regional 0.25–1 Hz band and 22.4 s for the global 0.05–0.25 Hz band. The second average smooths the power history **at that same grid point**. Its duration increases with earthquake magnitude and is 10 s for Wenchuan. It suppresses short-lived fluctuations and can merge closely spaced pulses. Both averages use the station stack already calculated. Set `-tavg 0` to omit the second average.
+**The stack** is calculated every 0.26 s for regional arrays (0.25–1 Hz) and every 1.04 s for the global array (0.05–0.25 Hz). That is 0.26 of the shortest period in the band. For Wenchuan, 54 pulse times stayed within 1 s of a much finer calculation. Five pulse positions moved by more than 3 km, and the rupture speeds changed by less than 0.7%. Use `-beamfraction` to change it. [Sampling test](../validation/beam-interval/README.md)
 
-**Each point on the 1D peak beam power curve is the largest value on that second’s map.** The map reports power at each grid point after both averages, interpolated to integer seconds. For each map the code finds its largest power and records the location. Plotting those maxima against time gives the curve. The location that supplies the maximum can change from one second to the next. Adjacent maps share most of the data in their averaging windows.
+**Two averages in time** are made at every map point, both with a Hann window:
 
-In the 0.25–1 Hz Wenchuan test with 25–399 stations, the 0.26 s interval kept all 54 signed second-root pulse times within 1 s of the 0.08 s control. Five pulse positions moved more than 3 km on the regular clock. Fitted speeds on the common rupture track changed by less than 0.7% on either clock. Changing the regional interval alone projected a 17.8% saving for the whole event. [Regional and global beam-interval tests](../validation/beam-interval/README.md)
+1. *Power.* The stack is squared and averaged over 2.5 periods. This is 5 s for regional arrays and 22.4 s for the global array.
+2. *Smoothing.* The power is averaged again over a window that grows with magnitude, 10 s for Wenchuan. This removes brief fluctuations, but it can also merge two pulses that are close in time. Use `-tavg 0` to leave it out.
 
-Both Hann windows retain their full weights. In Wenchuan, cutting both at 10% of peak taper weight left all 31 second-root peaks on the same grid points and seconds, with an estimated saving of 0.3 s for the 749 s event. Higher cutoffs shifted some local maxima and produced additional peaks. [Hann taper experiment and comparison movies](../validation/hann-trimming/README.md)
+**Neighboring one-second maps are not independent**, because they share most of the data in these windows. The maps are one second apart, but the image cannot resolve changes that fast.
 
-At an epicentral distance of 75° and a source depth of 10 km, iasp91 gives 5.778 s/degree, or 0.05196 s/km. At 25 Hz the largest rounding error of 0.020 s corresponds to 0.385 km along the source-to-station azimuth at fixed origin time. At 50 Hz the corresponding values are 0.010 s and 0.192 km. At 100 Hz they are 0.005 s and 0.096 km. The 50 and 100 Hz comparison used nearest-sample station delays and the same 0.08 s regional stack sampling interval. A beam maximum depends on differential delays across the aperture and on the curvature of the power lobe. [Paired earthquake snapshots](../validation/sampling/README.md)
+**The peak-power curve** gives the largest value on each second's map. The place where that largest value occurs can change from one second to the next.
 
-At an epicentral distance of 90°, iasp91 gives 4.639 s/degree for direct P at 10 km depth, or 0.04172 s/km. A 0.040 s sample interval corresponds to 0.96 km of displacement directly toward the station. The nearest-sample error is at most half that interval. The difference in slowness *between stations*, the frequency band and the array aperture determine the horizontal resolving power.
+<details>
+<summary>More measurements of the time sampling</summary>
 
-For Kaikōura, 13 vertical seismograms in the supplied archive had native sampling rates of at least 50 Hz and sufficient P coverage. Nine pairs within 15° of each other had peak correlation ≥0.65 in the 0.25–1 Hz band. Each pair was measured at 25, 40 and 50 Hz after antialias filtering, using a three-point parabolic fit to the correlation maximum. The median and largest absolute lag changes from 50 to 25 Hz were 0.000125 and 0.000198 s. At 40 Hz they were 0.000013 and 0.000024 s. The sample-rate comparison uses the same observations and passband at all three rates. Timing errors from picking different arrivals can be orders of magnitude larger. [Per-pair measurements](../validation/sampling/station-pair-lags.tsv)
+- At 25 samples per second the largest rounding error is 0.020 s or 0.385 km, and at 100 samples per second it is 0.005 s or 0.096 km. iasp91 gives 5.778 s/degree (0.05196 s/km) at 75° and 4.639 s/degree (0.04172 s/km) at 90°, for 10 km depth.
+- For nine pairs of Kaikōura stations, the relative P time changed by at most 0.000198 s between 50 and 25 samples per second, and 0.000024 s between 50 and 40. Picking a different arrival causes errors far larger than these. [Each pair](../validation/sampling/station-pair-lags.tsv)
+- Cutting the tails of both Hann windows at 10% left all 31 Wenchuan peaks in place but saved only 0.3 s, so we keep the full windows. [Test](../validation/hann-trimming/README.md)
+- To repeat an earlier version of the regional calculation, use `-samplerate 25 -delay interpolated -beamfraction 0.08 -nolf`.
+
+</details>
 
 ## Source grid
 
-All arrays for an earthquake use the same horizontal source grid at the catalog depth. Grid points are 2 km apart north–south (0.01799° latitude). The longitude interval is 0.01799° divided by the cosine of the epicentral latitude, giving 2 km east–west at that latitude. The spacing in degrees stays constant across the grid, so the east–west spacing in km varies with latitude. The point-source array response gives the spatial resolution. For example, its half-power footprint for the Mandalay European array at 70°–90° was about 109 × 77 km. [Grid coordinates](../codes/bp_stack.py#L135-L165) · [Mandalay point-source result](../validation/station-spacing/README.md)
+The map points are 2 km apart, at the catalog depth of the earthquake. All arrays for one earthquake use the same points. **The grid spacing is not the resolution.** The point-source response gives that. For Mandalay seen from Europe it is about 109 × 77 km wide at half power. [Grid calculation](../codes/bp_stack.py#L135-L165) · [Mandalay point-source result](../validation/station-spacing/README.md)
 
-The default search extends equally north, south, east and west of the epicenter. Magnitude sets the half-width by linear interpolation between the values below. Magnitudes below 6.5 and above 9.2 use the respective end values. Each boundary rounds outward to the next 2 km grid point when necessary. The width in the last column is the distance from one edge to the other, measured through the epicenter. [Magnitude scaling](../codes/bp_params.py#L162-L192)
+The magnitude sets the size of the map. Values in between are interpolated:
 
-| Magnitude | Nominal half-width (km) | Full width on the grid (km) |
+| Magnitude | From the epicenter to each edge (km) | Full width (km) |
 |---:|---:|---:|
 | 6.5 | 75 | 152 |
 | 7.0 | 105 | 212 |
@@ -91,25 +110,53 @@ The default search extends equally north, south, east and west of the epicenter.
 | 8.8 | 525 | 1,052 |
 | 9.2 | 675 | 1,352 |
 
-The stored M7.5 Palu grid spans 352 × 352 km (177 × 177 points). The M9.1 Tohoku grid spans 1,276 × 1,276 km (639 × 639 points). The M9.1 Sumatra–Andaman grid accommodates the long northward rupture. It extends 480 km west, 280 km east, 240 km south and 1,320 km north of the epicenter, for a total of 760 × 1,560 km (381 × 781 points). [Sumatra–Andaman bounds](../codes/bp_params.py#L249-L265)
-
-The map at each second shows beam **power**, the mean squared stack. The amplitude curve in the three-root comparison takes the square root of that map’s maximum power, then scales to the largest value for that earthquake, array and stacking root. This gives the relative RMS amplitude of the strongest beam. A peak at 25% of maximum power appears at 50% of maximum RMS amplitude. Both peaks occur at the same grid point and second. The archived peak table gives the power directly.
+The M9.1 Sumatra–Andaman map is larger toward the north. It reaches 480 km west, 280 km east, 240 km south and 1,320 km north of the epicenter. [How the size is set](../codes/bp_params.py#L162-L192) · [Sumatra–Andaman map](../codes/bp_params.py#L249-L265)
 
 ## Image sampling and beam power
 
-The linear beam is the weighted sum of the shifted, peak-normalized seismograms. The signed Nth-root beam gives progressively less weight to signals that differ in polarity across the array. Squaring and averaging each beam in time gives beam power. For the array response, each station receives the same bandpassed triangular P pulse at its predicted hypocentral P arrival. Its weight is exactly the weight used in the observed beam. At a trial source, stations with the same rounded delay contribute the same shifted pulse. Their weights can therefore be summed. The earthquake and the point-source calculation use the same time windows. Each output image is one second apart. The Tohoku record extends to 240 s after origin to include the late radiation. [Muirhead and Datt (1976), Nth-root processing](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x)
+**The maps show power**, the mean of the squared stack. Amplitude is the square root of power, so a peak at 25% of the maximum power is at 50% of the maximum amplitude.
 
-## Runtime and inspection
+**The point-source test** gives every station the same simple P pulse at its predicted time. It then uses the same weights, stacking and averaging as the real data.
 
-On four CPUs the complete six-array Palu run took 317 s with the original interpolating loop, 179 s after vectorizing that loop, 176 s with 50 Hz nearest-sample delays, and 172 s with the shared point-source pulse. Those times include figures and movies using cached waveforms. On this short event the original loop was the only change to save over 10% of total elapsed time. Longer events can spend most of their wall time in a single regional array. The local catalog queue admits ready earthquakes individually according to available CPU and RAM. The shared-pulse calculation projects to a further 19% of Wenchuan event time and 11% of Mandalay event time. [Event stage times and complete-event estimates](../validation/timing/README.md)
+Points where P would not be a direct arrival at some stations are left blank.
 
-The [Kaikōura first-arrival comparison](../validation/kaikoura/README.md) illustrates a poorly aligned group of stations and the effect of checking their first P motions. The fixed-input run took 86 s with six CPUs reserved, including 10 s for the figures and 19 s for the movie. Its stored products occupied 188 MiB when measured before final bookkeeping. On a shorter calculation, four CPUs saved 1.01 s per call. The catalog default is one CPU per earthquake. Distribute independent events among the available CPUs. Additional CPUs for one earthquake require a meaningful saving across its repeated stacks or arrays. For the full revised 51-station Kaikōura run, the matched one- and four-CPU times were 157 and 88 s, including both scans, the figures and movie. All four power fields matched bit for bit. Larger maps, longer ruptures and more stations increase the work. The network transfer time depends on the responding data centers. [Detailed timing](../validation/timing/README.md)
+## Reading the figures
 
-Beam-power colors follow the time-integrated maps in Figure 3 of Lay et al. (2016). The marker fill indicates time and the marker outline separates it from the power field. Only single half-power lobes whose footprint agrees with the measured array response receive time symbols above the configured power threshold (default 5%). [Lay et al. (2016), Figure 3](https://doi.org/10.1002/2016GL069931)
+**Figure 1. Stations and seismograms.** Only accepted stations are shown. The colors give the correlation of each first P with the stack of the others, at 0.02–1 Hz. A few accepted stations have no usable value in that wider band. They are left off the map, and the figure says how many. [First-P records for the whole catalog](../validation/mccc-review/README.md)
+
+**Figure 2. The rupture.** Colors give time, and are the same on the map and in the graphs. Thin gray lines mark 2, 3 and 4 km/s. The dashed line is a straight-line fit of distance from the epicenter against time, using stronger peaks more. It uses times after 10 s, needs at least five points, and is drawn only if the rupture length is resolved. If pulses jump from one side of the epicenter to the other, the slope is not a rupture speed. Check the map.
+
+**Figure 3. Along the rupture.** Positions are projected onto the main direction of the rupture. A backward branch gets its own fit if it is longer than a quarter of the rupture. One of its two lines is forced through the origin and the other is not.
+
+**Figure 4. Point-source test.** The left side shows up to six moments from the data and the right side the same from the point source. Use it to judge how much of the apparent size and motion comes from the array.
+
+**Dots on the maps** mark single, isolated peaks above 5% of the maximum power, with a size that fits the point-source response. Use `-peakfraction` to change the 5%. [Station comparison with EarthScope](../validation/earthscope-stations/README.md) · The colors follow [Lay et al. (2016), Figure 3](https://doi.org/10.1002/2016GL069931).
+
+## Resolution of the source extent
+
+A rupture length is called *resolved* when all of these are true:
+
+- It is longer than 1.5 times the width of the point-source response in that direction.
+- The point-source response fits inside the map.
+- The peaks last at least as long as the point source does at 25% of its power.
+
+The factor 1.5 is our working rule, not a theoretical limit. An image can last longer than the point source even when its length is not resolved. Stations can be thinned only as far as the point-source response allows. [Test with 23 to 215 stations](../validation/station-density/README.md)
+
+## Peak tables and plotted times
+
+Each array has a text table in the same style as EarthScope's. Each line is one second after the origin time:
+
+| Column | Meaning |
+|---|---|
+| Latitude, longitude | The strongest point on the map at that second |
+| DataPeak, DataMedian | The largest and the median power on the map |
+| ARFPeak | The largest power for the point source at that second |
+
+The table includes weak times and times before the origin. Check the point-source width before you treat a change of position as rupture. [EarthScope's table for Wenchuan](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/2008.05.12.06.27.BP.N.2.0.25to1.0Hz.EU.PeakAmps.txt)
 
 ## Run an earthquake
 
-From the checkout, the following command processes the catalog origin for Wenchuan. The resource wrapper accounts for the entire process tree and leaves headroom for other users. Provide Python with ObsPy, NumPy, SciPy, Numba, Matplotlib, Pillow and Requests. FFmpeg writes the MP4 movies.
+For most uses, `run_rupture_imaging` is easier. [Examples](README.md#install-and-make-a-first-image) The command below calls the BP program directly, here for Wenchuan. The first line limits it to one processor core and 8 GB of memory, so that it does not slow down other users.
 
 ```sh
 python3 resource_monitoring/resources.py --cpus 1 --ram-gb 8 -- python3 codes/run_BP.py \
@@ -117,22 +164,18 @@ python3 resource_monitoring/resources.py --cpus 1 --ram-gb 8 -- python3 codes/ru
   -mag 7.9 -id 2008_05_12_M7.9_Wenchuan_usp000g650 -ncpu 1
 ```
 
-The production catalog keeps the station decisions and corrections, both peak histories at one-second intervals, figures, captions and movies. During a run, small plotting files hold the selected maps and seismograms until the figures finish. The catalog then deletes them. To make a new beam or change a rupture map later, rerun that earthquake from its local MiniSEED and StationXML with `run_BP.py -prepared` and a separate output directory. A standalone development run keeps its plotting files unless `-discard-plot-files` is given. [Output contents and redraw checks](../validation/timing/compact-output.md)
+The results folder has the station lists with the reason each station was accepted or rejected, the peak tables, figures and movies. `plot_event.py FOLDER` draws the figures again. To change the image itself later, run the earthquake again with `-prepared`, which uses the seismograms on disk. [What is kept](../validation/timing/compact-output.md)
 
-The event directory contains the station maps and seismograms, the signed third-root stack, point-source tests, time histories and per-station quality decisions. Use `-peakfraction 0.05` to set the minimum power for a time symbol. The half-power footprint test still applies. `plot_event.py EVENT_DIRECTORY` redraws completed results. Coastlines are from Natural Earth. The plate boundaries are those distributed with the EarthScope code. [Natural Earth coastline data](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [EarthScope backprojection](https://github.com/iris-edu/backprojection)
+## Runtime and inspection
 
-## Resolution of the source extent
+| Example | Processor cores | Time |
+|---|---:|---:|
+| Kaikōura, 51 stations, with figures and movie | 1 | 157 s |
+| The same | 4 | 88 s |
+| Palu, six arrays, with figures and movies | 4 | 172 s |
 
-Each array has its own point-source test. For a rupture with a measurable track, project the spatial half-power widths of the point source onto that track's axis. We report the spatial extent as resolved when the measured length exceeds 1.5 times this width, the half-power response lies inside the grid, and isolated locations span at least the 25%-power duration of the point source. The factor of 1.5 is an empirical screening convention. The duration of the observed beam can exceed the point-source duration even when the stations do not resolve a rupture length or speed. At trial locations outside the direct-P branch for one or more stations the field is masked.
+More cores help one earthquake only a little, so the catalog gives each earthquake one core and runs many at once. Larger maps, longer ruptures and more stations take longer. [All timings](../validation/timing/README.md)
 
-## Peak tables and plotted times
+## Credit
 
-Each new array run writes an EarthScope-style peak table for the signed third-root beam (N = 3). Older catalog releases also contain a linear peak file. Each line is one source time in seconds from the catalog origin. Latitude and longitude give the position of the strongest observed grid cell. DataPeak and DataMedian give the maximum and spatial median over the grid with direct P coverage. ARFPeak gives the peak for the point-source calculation at the same time. The values retain their calculated scale from peak-normalized traces. The observations and point-source response have separate denominators in the relative-power figures. The files retain weak and pre-origin times. Consult the array’s half-power footprint table before interpreting a position as rupture migration. [EarthScope Wenchuan example](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/2008.05.12.06.27.BP.N.2.0.25to1.0Hz.EU.PeakAmps.txt)
-
-Figure 2 uses the full time-color scale between the first and last isolated one-second locations on the radial distance plot. The map and the power history use the same colors. Thin gray lines mark 2, 3 and 4 km/s. The dashed line fits epicentral distance against time, with a free intercept and each point weighted by relative beam power. It uses times later than 10 s and requires resolved spatial extent and at least five accepted positions. Successive pulses on opposite sides of the epicenter can give a large radial slope. Use the map to see whether the fitted points follow a single rupture front.
-
-Figure 3 projects the locations onto the rupture axis. The backward branch is eligible for a fit when it spans more than a quarter of the measured rupture length. Both backward fits use the same five or more positions from origin time to the first arrival at the measured backward end. One fit passes through the origin and the other estimates an intercept. A positive backward speed denotes increasing distance along the negative side of the axis.
-
-Figure 4 selects up to six local maxima separately from the observed beam-power history and from the synthetic point-source history. Each column includes its own strongest pulse. Additional pulses must follow origin time, reach the plotting threshold and be separated by at least half the averaging window. Open circles below each column mark its snapshot times. A point source with one qualifying peak has one snapshot. The movie shows both maps at the same second for a simultaneous comparison. Figures 2 and 6 label local power peaks in each continuous sequence of isolated positions. [Station-roster comparison](../validation/earthscope-stations/README.md)
-
-The [Wenchuan station-density test](../validation/station-density/README.md) compares matched subsets of 23, 50 and 100 stations with all 215 European stations. The point-source footprint constrains how much station thinning is appropriate for that particular aperture.
+The processing follows the investigator's Backprojection program and EarthScope's algorithm from the IRIS DMC Data Products Team. Ishii and colleagues introduced teleseismic rupture tracking, and Koper and colleagues applied it with several arrays. [Ishii et al. (2005)](https://doi.org/10.1038/nature03675) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576) · [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [EarthScope code, the version we compared with](https://github.com/iris-edu/backprojection/tree/f435643bb1be3387d273dae7b6e7ba22bca16eb2) · Coastlines from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [Print this guide](../pdfs/guides/backprojection.pdf)

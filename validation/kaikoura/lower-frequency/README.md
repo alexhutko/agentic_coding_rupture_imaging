@@ -1,5 +1,7 @@
 # Kaikōura, New Zealand — revised Antarctic-array backprojection
 
+**In short:** Kaikōura seen from Antarctica and southern South America, after aligning the first P at lower frequency. 51 of 57 stations were used, and the strongest P waves came 66 s after the origin time.
+
 The fixed input comprises 57 stations in Antarctica and southern South America. The first MCCC pass used 0.025–0.25 Hz and a ±7.5 s lag search. Its correlation window ran from −5 to +17.12 s relative to predicted P and contained 44.5% of the peak absolute low-frequency stack amplitude. After the regional-band refinement and independent broadband onset checks, 51 stations contributed to the 0.25–1 Hz beam. The signed second-root stack has its largest power at 66 s after origin. Thirty-six one-second samples passed the half-power footprint and 5% tests. Consecutive samples overlap in time because the power is smoothed. [Station decisions](stations_ANT_az160.txt) · [Onset measurements](onsets_ANT_az160.tsv) · [Source times and positions](peaks_ANT_az160.txt)
 
 ![Kaikōura Antarctic and Chilean stations and P seismograms](Kaikoura_fig1_data_ANT_az160.png)

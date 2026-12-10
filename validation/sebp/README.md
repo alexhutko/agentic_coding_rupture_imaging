@@ -1,5 +1,7 @@
 # Calibrating P travel times with nearby earthquakes
 
+**In short:** Nearby earthquakes with known locations show how far an array mislocates a source. We use them to correct P travel times. The tables below leave out one earthquake at a time and ask whether the correction puts it closer to its true location. Usually it does, but not always.
+
 First-P alignment fixes the mainshock hypocenter as a reference. A second earthquake at a known location shows how much the array mislocates a source away from that reference. Several earthquakes spread around the rupture let us estimate how the P time at each station changes as the source moves north and east. The fit can change the length, direction and speed of the imaged rupture. One spatial translation could only move the whole image. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [Authors’ SEBP implementation](https://github.com/lsmeng/MUSICBP/tree/SEBP)
 
 [Test of three correction methods](../location-corrections/README.md) compares station times, a constant map shift and a local map of shifts for six mainshocks and two arrays per event.

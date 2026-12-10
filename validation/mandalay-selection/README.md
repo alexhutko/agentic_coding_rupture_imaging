@@ -1,5 +1,7 @@
 # First-P station selection for Mandalay, Myanmar
 
+**In short:** Some European stations accepted for Mandalay did not match the first P of the others. We repeated the selection with an extra check. 1,369 stations passed instead of 1,383, and 1,327 of them are the same.
+
 The European array recorded a coherent first P during the 28 March 2025 M7.7 Mandalay earthquake. Some accepted stations had negative correlations with the original first-P stack. We repeated the complete M7.7 Mandalay backprojection, using a 30% low-frequency stack-amplitude target and an additional signed first-P correlation test for the European array at azimuth 320°. The revised selection retained **1369 of 2,464 candidates**, spanning 31.6°–89.5°. The original selection retained 1383. The two had 1327 stations in common. [Full event figures and movies](../../catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) · [Catalog first-P review](../mccc-review/README.md) · [Print report](../../pdfs/validation/mandalay-selection/README.pdf)
 
 ![Original and revised Mandalay European P-wave sections on matched time axes](Mandalay_Europe_first_P_before_after.png)

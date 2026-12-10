@@ -1,20 +1,12 @@
 # Imaging coherent P waves with MUSIC
 
-MUSIC tracks the position of coherent P radiation. Allow about 13–17 s for the cached 46-station Vanuatu example.
+MUSIC (multiple signal classification) finds where P waves came from using the **phase differences between stations**. For each second, it searches the map for the point whose predicted phase differences best match the observed ones.
 
-**Method and code.** The Python calculation follows Schmidt’s MUSIC estimator and the teleseismic implementation of Meng, Inbal and Ampuero. Lingsen Meng, Han Bao and Tian Feng distribute the MATLAB MUSICBP code and example records. Our Python implementation uses NumPy/SciPy for spectral analysis and matrix operations and applies the published fixed reference window. [Schmidt (1986)](https://doi.org/10.1109/TAP.1986.1143830) · [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118) · [Reference window](https://doi.org/10.5047/eps.2012.05.010) · [Authors’ MATLAB code](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
+**What it is good for.** MUSIC follows the path of a rupture and can separate sources that BP blurs together.
 
-| Measurement | Fast | Full | Data after origin |
-|---|---:|---:|---|
-| MUSIC, Vanuatu | 13 s | 17 s | through about +15 min |
+**What it cannot tell you.** The height of a MUSIC peak measures how well the phases agree. It does not measure slip, moment or radiated energy. At Tohoku, MUSIC is strongest for the earliest P waves, although BP power peaks much later. [Timing tests](../validation/music-timing/README.md)
 
-The two-CPU Vanuatu times include reading cached waveforms, alignment, imaging, figures and movie with ordinary P travel times. A historical download adds about 5 min in a broad federated search. Full may also search for calibration events. [Measured times and recording windows](../validation/timing/method_wall_time.tsv) · [Choose a method](README.md)
-
-MUSIC estimates where the observed phase differences between stations best fit P waves from a point on the source grid. It is useful for following the rupture path and separating coherent sources in different time windows. The height of its peak has no calibration in slip or seismic moment. At Tohoku the earliest coherent P radiation dominates MUSIC even though BP power peaks much later. [Observed and synthetic timing tests](../validation/music-timing/README.md) · [Meng, Inbal and Ampuero (2011)](https://doi.org/10.1029/2011GL048118)
-
-The paired catalog uses the same signed first-P correlation cutoff for MUSIC and BP. It is 0.55 on regional arrays and 0.45 on the low-frequency global array. The six-event CS comparison uses 0.55 throughout. Each result publishes the accepted stations and their correlations. [First-P selection](../validation/passband-selection/README.md)
-
-**Comparison settings.** Full is the default. The three P methods use the same accepted vertical traces. After signed first-P correlation and SNR screening, we retain the better correlated station when two are within **10 km**. The default trace treatment divides by the early P peak and assigns each station weight **1/(1 + N)**, where N counts other retained stations within **250 km**. A slowness correction is used when a calibration passes the independent location test for that earthquake, array and band. The event settings give the correction actually used. Explicit comparisons with published methods retain the authors’ stated choices. [Station selection](station-selection.md)
+**Time needed.** The Vanuatu example with 46 stations takes about 13 s with the fast settings and 17 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [Measured times](../validation/timing/method_wall_time.tsv)
 
 ## Run MUSIC for an earthquake
 
@@ -23,20 +15,42 @@ run_rupture_imaging --method MUSIC --example --preset fast
 run_rupture_imaging --method MUSIC --example --preset full
 ```
 
-Fast uses a 4 km source grid and ordinary P times. Full uses a 2 km grid and tests whether nearby earthquakes support slowness corrections. Both write one map per second, the station map, MCCC-shifted P arrivals, the rupture summary, an array-response figure and a movie. Replace `--example` with `--event Wenchuan` to search all available arrays. With `--method compare`, BP, MUSIC and CS use the same seismograms, shifts, weights and travel times. [Installation and measured runtimes](README.md) · [Six-earthquake comparison](../paper/comparisons/README.md)
+Fast uses a 4 km source grid and ordinary P travel times. Full uses a 2 km grid and checks whether nearby earthquakes support a slowness correction. Both give one map per second, the stations and aligned P waves, a summary of the rupture, the point-source response and a movie.
+
+For another earthquake, replace `--example` with, for example, `--event Wenchuan`. Use `--method compare` to image the same seismograms with BP, MUSIC and CS. [How to install, and choosing an array](README.md) · [Six earthquakes compared](../paper/comparisons/README.md)
 
 ## Reference windows and apparent source migration
 
-Each station contributes the same part of its seismogram throughout a spatial scan. This fixed P window suppresses the apparent motion sometimes called *swimming*. In a stationary-source test on the Tohoku geometry, a conventional beam with moving windows migrated 24 km. Both fixed-window images retained the prescribed position. We convert the center of the aligned P window to source time separately at each grid point by subtracting its mean differential P travel time. [Measured positions](../validation/music-solver/Tohoku_stationary_pulse_reference_windows.tsv) · [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010) · [Authors’ MUSICBP code](https://github.com/lsmeng/MUSICBP/blob/master/code/runteleBPmusic.m)
+In some array images the source seems to drift, or *swim*, although it is not moving. MUSIC avoids this by using the same part of each seismogram for the whole map. We follow the fixed reference window of Meng and colleagues. [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
+
+We tested it with a synthetic source that does not move, using the Tohoku stations. An ordinary stack with moving windows drifted by 24 km. Both images with fixed windows stayed in place. [Measured positions](../validation/music-solver/Tohoku_stationary_pulse_reference_windows.tsv)
+
+With a fixed window, the time of the source differs slightly from point to point on the map. We correct for this at each point, using its mean P travel time to the array.
 
 ## Common stations and weights
 
-The paired runs start with BP’s MCCC shifts and reject traces with poor signed first-P correlations in the imaging band. This additional check is part of this comparison workflow. The MUSIC estimator itself does not impose a universal CCC cutoff. Use `--trace-policy music` for first-30-s standard-deviation normalization and equal station weights. Use `--trace-policy bp` for early-P peak normalization and lower weights in dense clusters. Override only the weights with `--station-weights equal` or `density`. [Same-station examples and rupture movies](../validation/station-treatments/README.md) · [P arrivals before and after alignment](../validation/music-reference/palu-mccc/README.md)
+In our comparisons, MUSIC uses exactly the same stations, time shifts, weights and travel times as BP and CS. A station's first P must correlate with the stack of the others by at least 0.55, or 0.45 for the global low-frequency array. The six-earthquake comparison with CS uses 0.55 throughout. This limit is our choice. MUSIC itself does not require one. [How stations are selected](station-selection.md) · [First-P selection in each band](../validation/passband-selection/README.md)
+
+| To do this | Add |
+|---|---|
+| Scale and weight as the MUSIC authors do: divide by the standard deviation of the first 30 s, and weight all stations equally | `--trace-policy music` |
+| Scale and weight as in our BP: divide by the early P peak, and give dense clusters less weight | `--trace-policy bp` |
+| Change only the weights | `--station-weights equal` or `density` |
+
+[Maps and movies for each choice](../validation/station-treatments/README.md) · [P waves before and after alignment](../validation/music-reference/palu-mccc/README.md)
 
 ## Aftershock calibration with SEBP
 
-Meng’s group distributes an SEBP branch. Nearby earthquakes at known locations constrain horizontal travel-time gradients across the mainshock rupture. The same station corrections can be applied to BP and MUSIC. Use the full preset and `--calibrators prior` to use only earthquakes preceding the mainshock. [Calibration figure and withheld-event results](../validation/sebp/README.md) · [Authors’ SEBP branch](https://github.com/lsmeng/MUSICBP/tree/SEBP) · [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
+Nearby earthquakes with known locations show how the P travel times to each station change across the source region. Correcting for this is called slowness-enhanced backprojection (SEBP). The same correction works for BP and MUSIC. The full settings use it only when it passes a location test.
+
+Use `--calibrators prior` to use only earthquakes from before the mainshock, as you would have to in real time. [Tests with earthquakes left out](../validation/sebp/README.md) · [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [Authors' SEBP program](https://github.com/lsmeng/MUSICBP/tree/SEBP)
 
 ## Implementation
 
-The Python solver follows the published MUSICBP method. For each frequency it estimates a signal subspace from the station spectra and scans the source grid for phases that fit that subspace. The production comparison uses rank one. For mixed or spatially extended radiation, inspect competing lobes, the array response and a second array before assigning a rupture velocity. Palu is a useful alignment test. Tohoku and Gorkha provide published comparisons on independent arrays. [Original solver comparisons](../validation/music-solver/README.md) · [Two-array P records and maps](../validation/music-arrays/README.md) · [Source code](../codes/music.py) · [Print](../pdfs/guides/music.pdf)
+For each frequency, MUSIC splits the recorded wavefield into signal and noise, then looks for the map point that fits the signal part. We assume **one source at a time** in each window. When two parts of a fault radiate together, or one large area does, this assumption fails. Before you give a rupture speed, look for competing peaks, check the point-source response, and compare with a second array.
+
+Good examples to study: Palu for P-wave alignment, and Tohoku and Gorkha for comparisons with published results on two arrays. [Comparison with the authors' program](../validation/music-solver/README.md) · [Two arrays, P records and maps](../validation/music-arrays/README.md) · [Our program](../codes/music.py)
+
+## Credit
+
+The method is from Schmidt (1986). Meng, Inbal and Ampuero applied it to teleseismic P waves. Lingsen Meng, Han Bao and Tian Feng share their MATLAB program MUSICBP and example records, which our Python program follows. [Schmidt (1986)](https://doi.org/10.1109/TAP.1986.1143830) · [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118) · [MUSICBP, the version we compared with](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Print this guide](../pdfs/guides/music.pdf)

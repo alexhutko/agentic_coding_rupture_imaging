@@ -1,5 +1,7 @@
 # Interstation spacing and P-wave source locations
 
+**In short:** How close together may stations be? We keep only one station within 10 km. On three arrays, this moved the strongest and a weaker pulse by less than 3 km, and their times did not change. The point-source response is tens of kilometers wide or more, so such shifts are small.
+
 The catalog uses **10 km minimum interstation spacing** after waveform quality control. On three continental arrays, this was the largest tested spacing for which the two source positions remained within 3 km of the unthinned control and within one second at every finer spacing. When each station set is compared directly with the next denser set, all six locations stayed within 3 km starting at 5 km spacing. The experiment measures the repeatability of a beam maximum. The point-source responses are tens to more than 100 km wide.
 
 ## Observed sources
@@ -72,6 +74,6 @@ The 10 km estimates are small relative to run-to-run variability on a shared hos
 
 ## Reproducing the experiment
 
-Use the catalog event origin and cached waveforms with `codes/run_BP.py`. For an unthinned control, add `-minspacing 0 -save-spacing-input -narrays 1 -nolf -noanim -prepared` and use a separate output directory. For Elbistan set `-dmin 30 -dmax 50`. For Illapel set `-dmin 70 -dmax 90`. For Mandalay set `-dmin 30 -dmax 90 -stack-distance 70 90`. Then run `python codes/check_station_spacing.py EVENT_DIRECTORY EVENT_NAME OUTPUT_DIRECTORY`. The optional `--subdivisions 8 --spacing 20 10 5 2 1` produces the quarter-kilometer repeats. The station lists give every quality-passed station, its measured correlation and SNR, and its inclusion at each spacing. [Spacing experiment](../../codes/check_station_spacing.py) · [Whole-event timing replay](../../codes/benchmark_station_spacing.py)
+Use the catalog event origin and seismograms on disk with `codes/run_BP.py`. For an unthinned control, add `-minspacing 0 -save-spacing-input -narrays 1 -nolf -noanim -prepared` and use a separate output directory. For Elbistan set `-dmin 30 -dmax 50`. For Illapel set `-dmin 70 -dmax 90`. For Mandalay set `-dmin 30 -dmax 90 -stack-distance 70 90`. Then run `python codes/check_station_spacing.py EVENT_DIRECTORY EVENT_NAME OUTPUT_DIRECTORY`. The optional `--subdivisions 8 --spacing 20 10 5 2 1` produces the quarter-kilometer repeats. The station lists give every quality-passed station, its measured correlation and SNR, and its inclusion at each spacing. [Spacing experiment](../../codes/check_station_spacing.py) · [Whole-event timing replay](../../codes/benchmark_station_spacing.py)
 
 The station counts and peak displacements are measurements made here on three earthquakes. The origins used to construct the source grids are from ComCat. [Elbistan](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jlqa) · [Illapel](https://earthquake.usgs.gov/earthquakes/eventpage/us20003k7a) · [Mandalay](https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s) · [Network datasets for the published station tables](../network_citations.tsv)

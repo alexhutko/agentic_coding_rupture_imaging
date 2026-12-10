@@ -1,5 +1,7 @@
 # Wenchuan, China · Sampling the backprojection beam
 
+**In short:** How often must we calculate the stack? We chose every 0.26 s for regional arrays (0.26 of the shortest period). Compared with every 0.08 s, all 54 Wenchuan pulses kept their time within 1 s, 49 of them stayed within 3 km, and each earthquake takes about 18% less time. This was tested on one earthquake.
+
 **The catalog uses a stack sampling interval of 0.26 of the shortest period in each array passband.** For regional Wenchuan arrays, this gives 0.26 s. Every tested interval coarser than the 0.08 s control displaced at least one signed second-root peak by more than 3 km on the catalog grid. **For rupture migration, 0.26 s was the coarsest tested interval** that kept all 54 pulse times within 1 s, retained all pulses above the 5% threshold, and kept the increase in pre-origin peak power below 10% for all seven station sets. Both initial sample times passed those timing and background checks. The estimated saving is **3 min 52 s per Wenchuan event (17.8%)**. This is a result for the regional 0.25–1 Hz band of one earthquake.
 
 At 0.26 s, 49 of the 54 peak locations were within 3 km of their 0.08 s positions. In the 399-station European array the second-strongest pulse moved from 24 to 23 s and 5.6 km. In the 100-station Alaska array the weaker 101 s pulse retained its time and moved 5.9 km. A finer stack sampling can move a peak too. At 0.04 s, 53 of 54 catalog-grid positions agreed within 3 km. [Signed second-root peaks by station count](Wenchuan_root_peak_shifts.md) · [Print report](../../pdfs/validation/beam-interval/README.pdf)
@@ -83,7 +85,7 @@ The same fraction of the shortest period gives a 1.04 s interval for the 0.05–
 
 All four signed second-root pulses above 5% of maximum were recovered. The strongest remained at 30 s at the same grid point. A weaker pulse (17% of maximum) moved from 62 to 61 s and by 4.0 km. The other two moved one grid cell or less. This comparison uses one earthquake. [Peak times, coordinates and displacements for both stacks](Wenchuan_GSN_peak_comparison.tsv)
 
-## Wall time and reproduction
+## Elapsed time and reproduction
 
 The complete, cached, one-CPU catalog run took 1,301.8 s (21 min 42 s). For timing we used its actual six regional station sets, including 634 stations in the main European array and 102 in Alaska. Each trial re-formed both observed beams and both point-source beams over the full −30 to +150 s imaging interval on 3,072 distributed grid points per regional array. Each paired timing was repeated in reverse order. We scaled the measured full-grid durations of the observed and synthetic scans separately. Preprocessing, MCCC, travel times, the global low-frequency array, writing results, figures and movies retain their measured durations. At 0.26 s this projects to 1,069.8 s (17 min 50 s). The two timing repeats gave whole-event savings of 17.0% and 18.6%. These are projections from measured stages. Waveform downloads preceded the timed catalog run. [Complete-event estimates](Wenchuan_event_time.tsv) · [Timing program](../../codes/time_beam_interval.py)
 

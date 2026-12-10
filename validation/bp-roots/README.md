@@ -1,8 +1,10 @@
 # Effect of the BP stacking root
 
+**In short:** We stack the cube roots of the traces (N = 3). This page compares that with ordinary stacking (N = 1) and square roots (N = 2), on the same seismograms. Higher roots weaken pulses that are seen at only part of the array. They do not change the times and places of strong pulses much.
+
 Each map shows the window-averaged squared stack (beam power). The amplitude curves take the square root of the strongest grid cell’s power at each second, then divide by the largest RMS amplitude for that stacking root. A cell at one-quarter of the maximum power therefore plots at half amplitude. The square root converts power to RMS amplitude for all three stacking roots. It leaves the peak time and location unchanged. The peak tables give relative beam power at every second.
 
-Production uses N=3. Each test below uses identical accepted P records, station weights, shifts, travel times and source grid. Take the signed Nth root of each station amplitude before summing, then restore the signed Nth power of the sum. The root controls the influence of arrivals that disagree across the array. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x) · [Maule backprojection study](https://doi.org/10.1029/2011JB008576) · [EarthScope software](https://github.com/iris-edu/backprojection)
+The catalog uses N=3. Each test below uses identical accepted P records, station weights, shifts, travel times and source grid. Take the signed Nth root of each station amplitude before summing, then restore the signed Nth power of the sum. The root controls the influence of arrivals that disagree across the array. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x) · [Maule backprojection study](https://doi.org/10.1029/2011JB008576) · [EarthScope software](https://github.com/iris-edu/backprojection)
 
 ![Peak amplitude histories for the six reference earthquakes, Haiti, and both Venezuela origins](Reference_Haiti_Venezuela_peak_amplitudes.png)
 
