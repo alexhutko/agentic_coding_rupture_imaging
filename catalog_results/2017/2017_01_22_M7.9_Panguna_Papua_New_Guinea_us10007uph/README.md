@@ -11,26 +11,35 @@ Station coverage for the M7.9 Panguna Papua New Guinea earthquake. Colors identi
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,303 |
-| Stations with a usable record | 430 (33.0%) |
-| Stations without a usable record | 873 (67.0%) |
+| Stations with a usable record | 928 (71.2%) |
+| – downloaded in this search | 498 |
+| – already on disk | 430 |
+| No data at any data center | 375 (28.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 330 |
-| From EarthScope | 383 (89.1%) |
-| From other data centers | 47 (10.9%), 4 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 753 (81.1%) |
+| From other data centers | 175 (18.9%), 6 centers |
+| Download time | 1 min 54 s while data centers were working on requests; 5 min 44 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 1 min 53 s |
+| Single request that took longest | EarthScope, 1 min 1 s for seismograms from 184 stations |
+| Data received | 37 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 383 | 89.1% |
-| SCEDC | 24 | 5.6% |
-| GEOFON | 12 | 2.8% |
-| EPOS-France | 10 | 2.3% |
-| INGV | 1 | 0.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 753 | 81.1% | 16 | 1 min 53 s | 22 MB |
+| GEOFON | 70 | 7.5% | 4 | 21 s | 4 MB |
+| NCEDC | 45 | 4.8% | 5 | 28 s | 9 MB |
+| AusPass | 25 | 2.7% | 2 | 3 s | 2 MB |
+| SCEDC | 24 | 2.6% | 0 | — | — |
+| EPOS-France | 10 | 1.1% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because too many data center requests failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

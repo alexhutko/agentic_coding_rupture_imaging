@@ -11,35 +11,32 @@ Station coverage for the M7.7 Komandorskiye Ostrova Russia region earthquake. Co
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 5,170 |
 | Stations with a usable record | 3,700 (71.6%) |
-| – downloaded in this search | 2,375 |
-| – already on disk | 1,325 |
+| – downloaded in this search | 0 |
+| – already on disk | 3,700 |
 | No data at any data center | 1,431 (27.7%) |
-| Data center failed | 39 (0.8%) |
+| The data center failed | 39 (0.8%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 853 |
 | From EarthScope | 1,623 (43.9%) |
 | From other data centers | 2,077 (56.1%), 15 centers |
-| Download time | 9 min 13 s with requests in progress; 16 min 37 s including waiting |
-| Longest data center | SCEDC, 5 min 10 s |
-| Longest single request | INGV, 2 min 42 s for waveforms from 200 stations |
-| Data received | 271 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 1,623 | 43.9% | 36 | 5 min 3 s | 132 MB |
-| ORFEUS | 446 | 12.1% | 12 | 4 min 52 s | 48 MB |
-| INGV | 278 | 7.5% | 6 | 3 min 26 s | 23 MB |
-| SCEDC | 212 | 5.7% | 28 | 5 min 10 s | 30 MB |
-| GEOFON | 196 | 5.3% | 6 | 38 s | 6 MB |
-| EPOS-France | 184 | 5.0% | 1 | 1 s | 0 kB |
-| NOA | 108 | 2.9% | 1 | 1 s | 0 kB |
-| University of Bergen | 102 | 2.8% | 5 | 9 s | 1 MB |
-| 9 others | 551 | 14.9% | 19 | — | 30 MB |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,623 | 43.9% |
+| ORFEUS | 446 | 12.1% |
+| INGV | 278 | 7.5% |
+| SCEDC | 212 | 5.7% |
+| GEOFON | 196 | 5.3% |
+| EPOS-France | 184 | 5.0% |
+| NOA | 108 | 2.9% |
+| University of Bergen | 102 | 2.8% |
+| 8 others | 551 | 14.9% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

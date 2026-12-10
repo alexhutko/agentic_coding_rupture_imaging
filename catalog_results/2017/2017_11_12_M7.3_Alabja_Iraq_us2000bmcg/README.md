@@ -11,35 +11,32 @@ Station coverage for the M7.3 Alabja Iraq earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,772 |
 | Stations with a usable record | 2,129 (76.8%) |
-| – downloaded in this search | 1,257 |
-| – already on disk | 872 |
+| – downloaded in this search | 0 |
+| – already on disk | 2,129 |
 | No data at any data center | 610 (22.0%) |
-| Data center failed | 33 (1.2%) |
+| The data center failed | 33 (1.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 623 |
 | From EarthScope | 1,040 (48.8%) |
 | From other data centers | 1,089 (51.2%), 10 centers |
-| Download time | 2 min 24 s with requests in progress; 8 min 11 s including waiting |
-| Longest data center | ORFEUS, 1 min 56 s |
-| Longest single request | ORFEUS, 1 min 43 s for waveforms from 200 stations |
-| Data received | 127 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 1,040 | 48.8% | 15 | 1 min 35 s | 51 MB |
-| ORFEUS | 409 | 19.2% | 8 | 1 min 56 s | 26 MB |
-| EPOS-France | 197 | 9.3% | 33 | 1 min 3 s | 47 MB |
-| GEOFON | 121 | 5.7% | 7 | 13 s | 2 MB |
-| University of Bergen | 103 | 4.8% | 2 | 6 s | 1 MB |
-| IGN Spain | 99 | 4.7% | 0 | — | — |
-| ETH Zurich | 57 | 2.7% | 0 | — | — |
-| BGR | 41 | 1.9% | 1 | 1 s | 0 kB |
-| 3 others | 62 | 2.9% | 0 | — | — |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,040 | 48.8% |
+| ORFEUS | 409 | 19.2% |
+| EPOS-France | 197 | 9.3% |
+| GEOFON | 121 | 5.7% |
+| University of Bergen | 103 | 4.8% |
+| IGN Spain | 99 | 4.7% |
+| ETH Zurich | 57 | 2.7% |
+| BGR | 41 | 1.9% |
+| 3 others | 62 | 2.9% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

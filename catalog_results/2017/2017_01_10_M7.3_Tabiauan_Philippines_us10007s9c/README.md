@@ -11,30 +11,37 @@ Station coverage for the M7.3 Tabiauan Philippines earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 1,301 |
-| Stations with a usable record | 120 (9.2%) |
-| Stations without a usable record | 1,181 (90.8%) |
+| Stations with a usable record | 894 (68.7%) |
+| – downloaded in this search | 774 |
+| – already on disk | 120 |
+| No data at any data center | 407 (31.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 23 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 120 (100.0%), 7 centers |
-| Download time | 1 min 49 s with requests in progress |
-| Longest data center | GEOFON, 1 min 14 s |
-| Longest single request | GEOFON, 20 s for responses from 80 stations |
-| Data received | 19 MB |
+| From EarthScope | 581 (65.0%) |
+| From other data centers | 313 (35.0%), 9 centers |
+| Download time | 5 min 20 s while data centers were working on requests; 17 min 40 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 9 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 51 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 52 | 43.3% | 13 | 1 min 14 s | 11 MB |
-| University of Bergen | 41 | 34.2% | 11 | 25 s | 4 MB |
-| NOA | 11 | 9.2% | 3 | 4 s | 865 kB |
-| EPOS-France | 10 | 8.3% | 8 | 9 s | 2 MB |
-| NIEP | 3 | 2.5% | 8 | 6 s | 415 kB |
-| ORFEUS | 2 | 1.7% | 10 | 13 s | 896 kB |
-| INGV | 1 | 0.8% | 4 | 11 s | 74 kB |
-| 2 others | 0 | 0.0% | 7 | — | 0 kB |
+| EarthScope | 581 | 65.0% | 32 | 5 min 9 s | 36 MB |
+| GEOFON | 121 | 13.5% | 9 | 52 s | 4 MB |
+| KOERI | 67 | 7.5% | 2 | 1 min 7 s | 6 MB |
+| EPOS-France | 49 | 5.5% | 3 | 7 s | 3 MB |
+| University of Bergen | 41 | 4.6% | 0 | — | — |
+| AusPass | 18 | 2.0% | 2 | 4 s | 1 MB |
+| NOA | 11 | 1.2% | 0 | — | — |
+| NIEP | 3 | 0.3% | 0 | — | — |
+| 2 others | 3 | 0.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
