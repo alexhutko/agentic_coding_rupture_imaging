@@ -11,33 +11,34 @@ Station coverage for the M7.6 Ohonua Tonga earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,744 |
-| Stations with a usable record | 1,108 (63.5%) |
-| – downloaded in this search | 902 |
-| – already on disk | 206 |
-| No data at any data center | 451 (25.9%) |
-| Data center failed | 26 (1.5%) |
-| Never requested, or cut off | 159 (9.1%) |
+| Stations with a usable record | 1,283 (73.6%) |
+| – downloaded in this search | 175 |
+| – already on disk | 1,108 |
+| No data at any data center | 461 (26.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 104 |
-| From EarthScope | 1,047 (94.5%) |
-| From other data centers | 61 (5.5%), 5 centers |
-| Download time | 6 min 8 s with requests in progress; 7 min 10 s including waiting |
-| Longest data center | SCEDC, 4 min 55 s |
-| Longest single request | SCEDC, 1 min 21 s for responses from 162 stations |
-| Data received | 88 MB |
+| From EarthScope | 1,047 (81.6%) |
+| From other data centers | 236 (18.4%), 7 centers |
+| Download time | 1 min 54 s while data centers were working on requests; 3 min 52 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 49 s |
+| Single request that took longest | SCEDC, 34 s for instrument responses from 20 stations |
+| Data received | 9 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,047 | 94.5% | 44 | 4 min 0 s | 52 MB |
-| NCEDC | 50 | 4.5% | 8 | 1 min 23 s | 7 MB |
-| EPOS-France | 8 | 0.7% | 0 | — | — |
-| GEOFON | 1 | 0.1% | 1 | 1 s | 0 kB |
+| EarthScope | 1,047 | 81.6% | 0 | — | — |
+| SCEDC | 154 | 12.0% | 10 | 1 min 49 s | 8 MB |
+| NCEDC | 50 | 3.9% | 0 | — | — |
+| AusPass | 21 | 1.6% | 2 | 4 s | 1 MB |
+| EPOS-France | 8 | 0.6% | 0 | — | — |
+| GEOFON | 1 | 0.1% | 0 | — | — |
 | INGV | 1 | 0.1% | 0 | — | — |
-| ORFEUS | 1 | 0.1% | 2 | 3 s | 151 kB |
-| SCEDC | 0 | 0.0% | 16 | 4 min 55 s | 29 MB |
+| ORFEUS | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

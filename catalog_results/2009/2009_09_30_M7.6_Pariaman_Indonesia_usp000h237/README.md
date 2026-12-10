@@ -11,35 +11,35 @@ Station coverage for the M7.6 Pariaman Indonesia earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,619 |
-| Stations with a usable record | 1,061 (65.5%) |
-| – downloaded in this search | 669 |
-| – already on disk | 392 |
-| No data at any data center | 530 (32.7%) |
-| Data center failed | 28 (1.7%) |
+| Stations with a usable record | 1,086 (67.1%) |
+| – downloaded in this search | 25 |
+| – already on disk | 1,061 |
+| No data at any data center | 533 (32.9%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 263 |
-| From EarthScope | 599 (56.5%) |
-| From other data centers | 462 (43.5%), 9 centers |
-| Download time | 3 min 1 s with requests in progress; 5 min 46 s including waiting |
-| Longest data center | INGV, 2 min 20 s |
-| Longest single request | INGV, 2 min 3 s for waveforms from 189 stations |
-| Data received | 62 MB |
+| From EarthScope | 599 (55.2%) |
+| From other data centers | 487 (44.8%), 10 centers |
+| Download time | 3 s while data centers were working on requests; 11 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 28 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 599 | 56.5% | 11 | 1 min 41 s | 39 MB |
-| INGV | 143 | 13.5% | 4 | 2 min 20 s | 12 MB |
-| GEOFON | 116 | 10.9% | 2 | 14 s | 1 MB |
-| KOERI | 64 | 6.0% | 2 | 43 s | 8 MB |
+| EarthScope | 599 | 55.2% | 0 | — | — |
+| INGV | 143 | 13.2% | 0 | — | — |
+| GEOFON | 116 | 10.7% | 0 | — | — |
+| KOERI | 64 | 5.9% | 0 | — | — |
 | NOA | 31 | 2.9% | 0 | — | — |
-| BGR | 30 | 2.8% | 2 | 2 s | 50 kB |
-| NIEP | 30 | 2.8% | 1 | 1 s | 0 kB |
-| University of Bergen | 17 | 1.6% | 2 | 5 s | 746 kB |
-| 2 others | 31 | 2.9% | 5 | — | 873 kB |
+| BGR | 30 | 2.8% | 0 | — | — |
+| NIEP | 30 | 2.8% | 0 | — | — |
+| AusPass | 25 | 2.3% | 2 | 3 s | 2 MB |
+| 3 others | 48 | 4.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

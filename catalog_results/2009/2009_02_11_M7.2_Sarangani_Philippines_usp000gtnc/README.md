@@ -11,32 +11,33 @@ Station coverage for the M7.2 Sarangani Philippines earthquake. Colors identify 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 927 |
-| Stations with a usable record | 520 (56.1%) |
-| – downloaded in this search | 69 |
-| – already on disk | 451 |
-| No data at any data center | 398 (42.9%) |
-| Data center failed | 9 (1.0%) |
+| Stations with a usable record | 527 (56.9%) |
+| – downloaded in this search | 7 |
+| – already on disk | 520 |
+| No data at any data center | 400 (43.1%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 324 |
-| From EarthScope | 403 (77.5%) |
-| From other data centers | 117 (22.5%), 5 centers |
-| Download time | 39 s with requests in progress; 7 min 44 s including waiting |
-| Longest data center | EarthScope, 39 s |
-| Longest single request | EarthScope, 38 s for waveforms from 72 stations |
-| Data received | 6 MB |
+| From EarthScope | 403 (76.5%) |
+| From other data centers | 124 (23.5%), 6 centers |
+| Download time | 2 s while data centers were working on requests; 19 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 9 stations |
+| Data received | 459 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 403 | 77.5% | 4 | 39 s | 3 MB |
-| EPOS-France | 46 | 8.8% | 0 | — | — |
-| GEOFON | 43 | 8.3% | 2 | 5 s | 72 kB |
-| KOERI | 26 | 5.0% | 2 | 17 s | 3 MB |
-| INGV | 1 | 0.2% | 1 | 2 s | 0 kB |
+| EarthScope | 403 | 76.5% | 0 | — | — |
+| EPOS-France | 46 | 8.7% | 0 | — | — |
+| GEOFON | 43 | 8.2% | 0 | — | — |
+| KOERI | 26 | 4.9% | 0 | — | — |
+| AusPass | 7 | 1.3% | 2 | 2 s | 459 kB |
+| INGV | 1 | 0.2% | 0 | — | — |
 | University of Bergen | 1 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

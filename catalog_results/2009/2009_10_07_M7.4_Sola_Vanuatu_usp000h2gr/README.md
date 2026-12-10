@@ -11,33 +11,34 @@ Station coverage for the M7.4 Sola Vanuatu earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,282 |
-| Stations with a usable record | 700 (54.6%) |
-| – downloaded in this search | 313 |
-| – already on disk | 387 |
-| No data at any data center | 493 (38.5%) |
-| Data center failed | 25 (2.0%) |
-| Never requested, or cut off | 64 (5.0%) |
+| Stations with a usable record | 781 (60.9%) |
+| – downloaded in this search | 81 |
+| – already on disk | 700 |
+| No data at any data center | 501 (39.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 94 |
-| From EarthScope | 509 (76.9%) |
-| From other data centers | 153 (23.1%), 5 centers |
+| From EarthScope | 509 (68.5%) |
+| From other data centers | 234 (31.5%), 6 centers |
 | Data center not recorded | 38 |
-| Download time | 9 min 53 s with requests in progress; 18 min 56 s including waiting |
-| Longest data center | SCEDC, 8 min 33 s |
-| Longest single request | EarthScope, 2 min 25 s for waveforms from 200 stations |
-| Data received | 67 MB |
+| Download time | 1 min 11 s while data centers were working on requests; 1 min 59 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 8 s |
+| Single request that took longest | SCEDC, 31 s for instrument responses from 20 stations |
+| Data received | 8 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 509 | 76.9% | 17 | 3 min 46 s | 14 MB |
-| SCEDC | 93 | 14.0% | 48 | 8 min 33 s | 46 MB |
-| NCEDC | 52 | 7.9% | 9 | 1 min 29 s | 7 MB |
-| EPOS-France | 6 | 0.9% | 0 | — | — |
-| GEOFON | 1 | 0.2% | 0 | — | — |
-| INGV | 1 | 0.2% | 0 | — | — |
+| EarthScope | 509 | 68.5% | 0 | — | — |
+| SCEDC | 156 | 21.0% | 7 | 1 min 8 s | 7 MB |
+| NCEDC | 52 | 7.0% | 0 | — | — |
+| AusPass | 18 | 2.4% | 2 | 2 s | 1 MB |
+| EPOS-France | 6 | 0.8% | 0 | — | — |
+| GEOFON | 1 | 0.1% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

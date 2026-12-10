@@ -11,36 +11,35 @@ Station coverage for the M7.3 Guanaja Honduras earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,541 |
-| Stations with a usable record | 1,472 (57.9%) |
-| – downloaded in this search | 1,330 |
-| – already on disk | 142 |
-| No data at any data center | 904 (35.6%) |
-| Data center failed | 1 (0.0%) |
-| Never requested, or cut off | 164 (6.5%) |
+| Stations with a usable record | 1,626 (64.0%) |
+| – downloaded in this search | 154 |
+| – already on disk | 1,472 |
+| No data at any data center | 915 (36.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 120 |
-| From EarthScope | 907 (61.6%) |
-| From other data centers | 565 (38.4%), 11 centers |
-| Download time | 6 min 18 s with requests in progress; 11 min 8 s including waiting |
-| Longest data center | SCEDC, 5 min 13 s |
-| Longest single request | INGV, 1 min 59 s for waveforms from 200 stations |
-| Data received | 142 MB |
+| From EarthScope | 907 (55.8%) |
+| From other data centers | 719 (44.2%), 12 centers |
+| Download time | 1 min 38 s while data centers were working on requests; 5 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 37 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 8 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 907 | 61.6% | 33 | 3 min 55 s | 73 MB |
-| INGV | 158 | 10.7% | 6 | 2 min 28 s | 12 MB |
-| GEOFON | 112 | 7.6% | 6 | 27 s | 8 MB |
-| ORFEUS | 79 | 5.4% | 7 | 1 min 7 s | 9 MB |
-| NCEDC | 47 | 3.2% | 8 | 1 min 30 s | 6 MB |
-| EPOS-France | 44 | 3.0% | 8 | 13 s | 5 MB |
-| BGR | 40 | 2.7% | 3 | 3 s | 183 kB |
-| University of Bergen | 26 | 1.8% | 4 | 6 s | 2 MB |
-| SCEDC | 0 | 0.0% | 14 | 5 min 13 s | 24 MB |
-| 6 others | 59 | 4.0% | 13 | — | 3 MB |
+| EarthScope | 907 | 55.8% | 0 | — | — |
+| INGV | 158 | 9.7% | 0 | — | — |
+| SCEDC | 154 | 9.5% | 10 | 1 min 37 s | 8 MB |
+| GEOFON | 112 | 6.9% | 0 | — | — |
+| ORFEUS | 79 | 4.9% | 0 | — | — |
+| NCEDC | 47 | 2.9% | 0 | — | — |
+| EPOS-France | 44 | 2.7% | 0 | — | — |
+| BGR | 40 | 2.5% | 0 | — | — |
+| 6 others | 85 | 5.2% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

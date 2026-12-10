@@ -11,34 +11,34 @@ Station coverage for the M7.0 Kermadec Islands region earthquake. Colors identif
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,207 |
-| Stations with a usable record | 656 (54.3%) |
-| – downloaded in this search | 61 |
-| – already on disk | 595 |
-| No data at any data center | 375 (31.1%) |
-| Data center failed | 26 (2.2%) |
-| Never requested, or cut off | 150 (12.4%) |
+| Stations with a usable record | 817 (67.7%) |
+| – downloaded in this search | 161 |
+| – already on disk | 656 |
+| No data at any data center | 390 (32.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 487 |
-| From EarthScope | 583 (88.9%) |
-| From other data centers | 73 (11.1%), 6 centers |
-| Download time | 4 min 57 s with requests in progress; 5 min 43 s including waiting |
-| Longest data center | SCEDC, 4 min 55 s |
-| Longest single request | SCEDC, 1 min 20 s for responses from 160 stations |
-| Data received | 33 MB |
+| From EarthScope | 583 (71.4%) |
+| From other data centers | 234 (28.6%), 7 centers |
+| Download time | 2 min 5 s while data centers were working on requests; 3 min 47 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 2 s |
+| Single request that took longest | SCEDC, 31 s for instrument responses from 20 stations |
+| Data received | 16 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 583 | 88.9% | 3 | 8 s | 1 MB |
-| NCEDC | 46 | 7.0% | 7 | 1 min 19 s | 6 MB |
-| GEOFON | 9 | 1.4% | 0 | — | — |
-| EPOS-France | 8 | 1.2% | 0 | — | — |
-| SCEDC | 8 | 1.2% | 23 | 4 min 55 s | 27 MB |
-| INGV | 1 | 0.2% | 0 | — | — |
-| ORFEUS | 1 | 0.2% | 2 | 2 s | 146 kB |
-| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
+| EarthScope | 583 | 71.4% | 0 | — | — |
+| SCEDC | 147 | 18.0% | 10 | 2 min 2 s | 14 MB |
+| NCEDC | 46 | 5.6% | 0 | — | — |
+| AusPass | 22 | 2.7% | 2 | 3 s | 1 MB |
+| GEOFON | 9 | 1.1% | 0 | — | — |
+| EPOS-France | 8 | 1.0% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| ORFEUS | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

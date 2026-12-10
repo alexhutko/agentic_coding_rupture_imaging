@@ -11,35 +11,36 @@ Station coverage for the M7.5 Bamboo Flat India earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,966 |
-| Stations with a usable record | 1,080 (54.9%) |
-| – downloaded in this search | 541 |
-| – already on disk | 539 |
-| No data at any data center | 858 (43.6%) |
-| Data center failed | 28 (1.4%) |
+| Stations with a usable record | 1,106 (56.3%) |
+| – downloaded in this search | 26 |
+| – already on disk | 1,080 |
+| No data at any data center | 860 (43.7%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 416 |
-| From EarthScope | 441 (40.8%) |
-| From other data centers | 639 (59.2%), 12 centers |
-| Download time | 3 min 44 s with requests in progress; 6 min 57 s including waiting |
-| Longest data center | INGV, 3 min 13 s |
-| Longest single request | INGV, 2 min 18 s for waveforms from 200 stations |
-| Data received | 71 MB |
+| From EarthScope | 441 (39.9%) |
+| From other data centers | 665 (60.1%), 13 centers |
+| Download time | 5 s while data centers were working on requests; 9 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 5 s |
+| Single request that took longest | AusPass, 3 s for seismograms from 28 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 441 | 40.8% | 12 | 2 min 38 s | 45 MB |
-| INGV | 164 | 15.2% | 6 | 3 min 13 s | 14 MB |
-| ORFEUS | 87 | 8.1% | 5 | 10 s | 894 kB |
-| GEOFON | 85 | 7.9% | 2 | 10 s | 976 kB |
-| KOERI | 58 | 5.4% | 2 | 44 s | 8 MB |
-| EPOS-France | 44 | 4.1% | 7 | 4 s | 54 kB |
-| BGR | 41 | 3.8% | 2 | 2 s | 128 kB |
+| EarthScope | 441 | 39.9% | 0 | — | — |
+| INGV | 164 | 14.8% | 0 | — | — |
+| ORFEUS | 87 | 7.9% | 0 | — | — |
+| GEOFON | 85 | 7.7% | 0 | — | — |
+| KOERI | 58 | 5.2% | 0 | — | — |
+| EPOS-France | 44 | 4.0% | 0 | — | — |
+| BGR | 41 | 3.7% | 0 | — | — |
 | NOA | 35 | 3.2% | 0 | — | — |
-| 5 others | 125 | 11.6% | 6 | — | 2 MB |
+| AusPass | 26 | 2.4% | 2 | 5 s | 2 MB |
+| 5 others | 125 | 11.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
