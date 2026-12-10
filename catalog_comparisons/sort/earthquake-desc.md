@@ -129,7 +129,7 @@ Sorted by earthquake, descending.
 | 2025-10-10 | [Drake Passage](../2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/full/README.md) | 7.6 | 5 |
 | 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 6 |
 | 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md) | 7.9 | 6 |
-| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 4 |
+| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 13 |
 | 2003-07-15 | [Carlsberg Ridge](../2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md) | 7.6 | 5 |
 | 2015-05-30 | [Bonin Islands, Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) | 7.8 | 9 |
 | 2010-12-21 | [Bonin Islands, Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) | 7.4 | 8 |

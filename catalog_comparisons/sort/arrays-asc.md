@@ -196,7 +196,6 @@ Sorted by arrays, ascending.
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 4 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |
 | 2021-05-21 | [Southern Qinghai, China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 4 |
-| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 4 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 4 |
 | 2021-08-14 | [Nippes, Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 4 |
@@ -407,3 +406,4 @@ Sorted by arrays, ascending.
 | 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 10 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 10 |
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
+| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 13 |

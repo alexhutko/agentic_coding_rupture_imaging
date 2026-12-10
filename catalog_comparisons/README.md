@@ -1,10 +1,10 @@
 # Catalog of earthquake rupture images
 
-Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on count of neighboring station within 250 km. Slowness corrections are applied where calibration earthquakes support them. Eight earthquakes also have observed long-period records and a new multi-CMT inversion. [Four methods on six common earthquakes](../paper/comparisons/README.md).
+Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Eight earthquakes also have observed long-period records and a new multi-CMT inversion. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The N=3 edition covers 401 of 401 earthquakes. 395 produced images on 1,840 arrays. 6 earthquakes had too few accepted stations.
+The N=3 edition covers 401 of 401 earthquakes. 395 produced images on 1,849 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 17 of 1,840 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 17 of 1,849 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -332,7 +332,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2021-03-04 | [Kermadec Islands, New Zealand](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 3 |
 | 2021-03-20 | [30 km E of Ishinomaki, Japan](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 5 |
 | 2021-05-21 | [Southern Qinghai, China](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 4 |
-| 2021-07-29 | [Chignik, Alaska](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 4 |
+| 2021-07-29 | [Chignik, Alaska](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 13 |
 | 2021-08-11 | [60 km ENE of Pondaguitan, Philippines](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) | 7.1 | 5 |
 | 2021-08-12 | [South Sandwich Islands region](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 4 |
 | 2021-08-12 | [South Sandwich Islands](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
