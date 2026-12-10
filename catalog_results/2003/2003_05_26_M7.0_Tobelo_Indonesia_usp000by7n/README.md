@@ -11,22 +11,32 @@ Station coverage for the M7.0 Tobelo Indonesia earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 553 |
-| Stations with a usable record | 244 (44.1%) |
-| Stations without a usable record | 309 (55.9%) |
+| Stations with a usable record | 255 (46.1%) |
+| – downloaded in this search | 11 |
+| – already on disk | 244 |
+| No data at any data center | 298 (53.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 144 |
-| From EarthScope | 186 (76.2%) |
-| From other data centers | 58 (23.8%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 186 (72.9%) |
+| From other data centers | 69 (27.1%), 3 centers |
+| Download time | 2 s while data centers were working on requests; 31 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 19 stations |
+| Data received | 509 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 186 | 76.2% |
-| EPOS-France | 51 | 20.9% |
-| GEOFON | 7 | 2.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 186 | 72.9% | 0 | — | — |
+| EPOS-France | 51 | 20.0% | 0 | — | — |
+| AusPass | 11 | 4.3% | 2 | 2 s | 509 kB |
+| GEOFON | 7 | 2.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,23 +11,33 @@ Station coverage for the M7.6 Scotia Sea earthquake. Colors identify the regiona
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 389 |
-| Stations with a usable record | 131 (33.7%) |
-| Stations without a usable record | 258 (66.3%) |
+| Stations with a usable record | 140 (36.0%) |
+| – downloaded in this search | 9 |
+| – already on disk | 131 |
+| No data at any data center | 249 (64.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 54 |
-| From EarthScope | 41 (31.3%) |
-| From other data centers | 90 (68.7%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 41 (29.3%) |
+| From other data centers | 99 (70.7%), 4 centers |
+| Download time | 3 s while data centers were working on requests; 1 min 38 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 17 stations |
+| Data received | 452 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| GEOFON | 57 | 43.5% |
-| EarthScope | 41 | 31.3% |
-| EPOS-France | 18 | 13.7% |
-| University of São Paulo | 15 | 11.5% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 57 | 40.7% | 0 | — | — |
+| EarthScope | 41 | 29.3% | 0 | — | — |
+| EPOS-France | 18 | 12.9% | 0 | — | — |
+| University of São Paulo | 15 | 10.7% | 0 | — | — |
+| AusPass | 9 | 6.4% | 2 | 3 s | 452 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

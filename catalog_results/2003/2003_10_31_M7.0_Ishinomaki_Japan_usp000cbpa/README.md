@@ -11,26 +11,37 @@ Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,477 |
-| Stations with a usable record | 574 (38.9%) |
-| Stations without a usable record | 903 (61.1%) |
+| Stations with a usable record | 786 (53.2%) |
+| – downloaded in this search | 212 |
+| – already on disk | 574 |
+| No data at any data center | 691 (46.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 368 |
-| From EarthScope | 362 (63.1%) |
-| From other data centers | 212 (36.9%), 6 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 362 (46.1%) |
+| From other data centers | 424 (53.9%), 10 centers |
+| Download time | 2 min 33 s while data centers were working on requests; 5 min 49 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 50 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 14 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 362 | 63.1% |
-| GEOFON | 114 | 19.9% |
-| EPOS-France | 40 | 7.0% |
-| ETH Zurich | 26 | 4.5% |
-| ORFEUS | 12 | 2.1% |
-| University of Bergen | 12 | 2.1% |
-| INGV | 8 | 1.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 362 | 46.1% | 0 | — | — |
+| SCEDC | 135 | 17.2% | 8 | 1 min 50 s | 10 MB |
+| GEOFON | 114 | 14.5% | 0 | — | — |
+| EPOS-France | 40 | 5.1% | 0 | — | — |
+| NCEDC | 34 | 4.3% | 5 | 42 s | 2 MB |
+| BGR | 27 | 3.4% | 4 | 11 s | 591 kB |
+| ETH Zurich | 26 | 3.3% | 0 | — | — |
+| AusPass | 16 | 2.0% | 2 | 2 s | 814 kB |
+| 3 others | 32 | 4.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

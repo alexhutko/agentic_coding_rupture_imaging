@@ -11,28 +11,37 @@ Station coverage for the M7.3 Aktash Russia earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,188 |
-| Stations with a usable record | 568 (47.8%) |
-| Stations without a usable record | 620 (52.2%) |
+| Stations with a usable record | 635 (53.5%) |
+| – downloaded in this search | 67 |
+| – already on disk | 568 |
+| No data at any data center | 553 (46.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 286 |
-| From EarthScope | 301 (53.0%) |
-| From other data centers | 267 (47.0%), 9 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 301 (47.4%) |
+| From other data centers | 334 (52.6%), 12 centers |
+| Download time | 44 s while data centers were working on requests; 1 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | NCEDC, 42 s |
+| Single request that took longest | NCEDC, 23 s for instrument responses from 20 stations |
+| Data received | 3 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 301 | 53.0% |
-| GEOFON | 144 | 25.4% |
-| IGN Spain | 31 | 5.5% |
-| ETH Zurich | 26 | 4.6% |
-| EPOS-France | 25 | 4.4% |
-| University of Bergen | 12 | 2.1% |
-| ORFEUS | 11 | 1.9% |
-| INGV | 10 | 1.8% |
-| 2 others | 8 | 1.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 301 | 47.4% | 0 | — | — |
+| GEOFON | 144 | 22.7% | 0 | — | — |
+| NCEDC | 34 | 5.4% | 5 | 42 s | 2 MB |
+| IGN Spain | 31 | 4.9% | 0 | — | — |
+| ETH Zurich | 26 | 4.1% | 0 | — | — |
+| EPOS-France | 25 | 3.9% | 0 | — | — |
+| BGR | 24 | 3.8% | 4 | 18 s | 592 kB |
+| University of Bergen | 12 | 1.9% | 0 | — | — |
+| 5 others | 38 | 6.0% | 2 | — | 435 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

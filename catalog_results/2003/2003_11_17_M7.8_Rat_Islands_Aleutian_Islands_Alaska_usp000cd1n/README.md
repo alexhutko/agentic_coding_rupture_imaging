@@ -11,27 +11,37 @@ Station coverage for the M7.8 Rat Islands Aleutian Islands Alaska earthquake. Co
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,722 |
-| Stations with a usable record | 673 (39.1%) |
-| Stations without a usable record | 1,049 (60.9%) |
+| Stations with a usable record | 886 (51.5%) |
+| – downloaded in this search | 213 |
+| – already on disk | 673 |
+| No data at any data center | 836 (48.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 387 |
-| From EarthScope | 482 (71.6%) |
-| From other data centers | 191 (28.4%), 7 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 482 (54.4%) |
+| From other data centers | 404 (45.6%), 11 centers |
+| Download time | 2 min 32 s while data centers were working on requests; 5 min 31 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 20 s |
+| Single request that took longest | SCEDC, 34 s for instrument responses from 20 stations |
+| Data received | 14 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 482 | 71.6% |
-| GEOFON | 87 | 12.9% |
-| EPOS-France | 37 | 5.5% |
-| ETH Zurich | 26 | 3.9% |
-| IGN Spain | 14 | 2.1% |
-| ORFEUS | 12 | 1.8% |
-| University of Bergen | 12 | 1.8% |
-| INGV | 3 | 0.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 482 | 54.4% | 0 | — | — |
+| SCEDC | 140 | 15.8% | 9 | 2 min 20 s | 11 MB |
+| GEOFON | 87 | 9.8% | 0 | — | — |
+| EPOS-France | 37 | 4.2% | 0 | — | — |
+| NCEDC | 35 | 4.0% | 5 | 42 s | 2 MB |
+| BGR | 27 | 3.0% | 4 | 13 s | 716 kB |
+| ETH Zurich | 26 | 2.9% | 0 | — | — |
+| IGN Spain | 14 | 1.6% | 0 | — | — |
+| 4 others | 38 | 4.3% | 2 | — | 616 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
