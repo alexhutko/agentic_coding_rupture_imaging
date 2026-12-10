@@ -15,14 +15,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 19:40:00 UTC
+RUPTURE IMAGING   2026-12-10 19:50:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $94.14 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 2.77 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 91% | weekly 33% | read 2026-12-10 19:37 UTC
-Opus 5.5, time above 80% of 5-hour limit: high 0.26 h | recorded since 2026-12-10
+Claude, at API prices  $95.20 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 2.80 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 93% | weekly 34% | read 2026-12-10 19:46 UTC
+Opus 5.5, time above 80% of 5-hour limit: high 0.41 h | recorded since 2026-12-10
 Phase                  Full catalog published (December 6 images). New page layout,
                        second arrays and a longer W-phase station list are under
                        review.
