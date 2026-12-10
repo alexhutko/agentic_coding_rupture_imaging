@@ -11,23 +11,33 @@ Station coverage for the M7.7 Singaparna Indonesia earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 603 |
 | Stations with a usable record | 351 (58.2%) |
-| Stations without a usable record | 252 (41.8%) |
+| – downloaded in this search | 0 |
+| – already on disk | 351 |
+| No data at any data center | 252 (41.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 224 |
 | From EarthScope | 270 (76.9%) |
 | From other data centers | 81 (23.1%), 3 centers |
-| Download time | Not recorded for this search |
+| Download time | 1 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, under 1 s |
+| Single request that took longest | AusPass, under 1 s for seismograms from 8 stations |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 270 | 76.9% |
-| GEOFON | 70 | 19.9% |
-| EPOS-France | 10 | 2.8% |
-| NIEP | 1 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 270 | 76.9% | 0 | — | — |
+| GEOFON | 70 | 19.9% | 0 | — | — |
+| EPOS-France | 10 | 2.8% | 0 | — | — |
+| NIEP | 1 | 0.3% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

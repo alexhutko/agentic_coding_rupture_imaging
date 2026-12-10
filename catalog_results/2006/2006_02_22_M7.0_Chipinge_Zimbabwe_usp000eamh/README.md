@@ -11,28 +11,38 @@ Station coverage for the M7.0 Chipinge Zimbabwe earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,062 |
-| Stations with a usable record | 647 (60.9%) |
-| Stations without a usable record | 415 (39.1%) |
+| Stations with a usable record | 652 (61.4%) |
+| – downloaded in this search | 5 |
+| – already on disk | 647 |
+| No data at any data center | 410 (38.6%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 499 |
-| From EarthScope | 278 (43.0%) |
-| From other data centers | 369 (57.0%), 11 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 278 (42.6%) |
+| From other data centers | 374 (57.4%), 12 centers |
+| Download time | 2 s while data centers were working on requests; 1 min 17 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 8 stations |
+| Data received | 278 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 278 | 43.0% |
-| GEOFON | 133 | 20.6% |
-| INGV | 69 | 10.7% |
-| IGN Spain | 36 | 5.6% |
-| BGR | 30 | 4.6% |
-| EPOS-France | 28 | 4.3% |
-| ETH Zurich | 27 | 4.2% |
-| ORFEUS | 16 | 2.5% |
-| 4 others | 30 | 4.6% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 278 | 42.6% | 0 | — | — |
+| GEOFON | 133 | 20.4% | 0 | — | — |
+| INGV | 69 | 10.6% | 0 | — | — |
+| IGN Spain | 36 | 5.5% | 0 | — | — |
+| BGR | 30 | 4.6% | 0 | — | — |
+| EPOS-France | 28 | 4.3% | 0 | — | — |
+| ETH Zurich | 27 | 4.1% | 0 | — | — |
+| ORFEUS | 16 | 2.5% | 0 | — | — |
+| AusPass | 5 | 0.8% | 2 | 2 s | 278 kB |
+| 4 others | 30 | 4.6% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

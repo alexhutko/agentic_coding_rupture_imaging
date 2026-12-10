@@ -11,25 +11,35 @@ Station coverage for the M7.4 East of the South Sandwich Islands earthquake. Col
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 423 |
-| Stations with a usable record | 233 (55.1%) |
-| Stations without a usable record | 190 (44.9%) |
+| Stations with a usable record | 239 (56.5%) |
+| – downloaded in this search | 6 |
+| – already on disk | 233 |
+| No data at any data center | 184 (43.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 124 |
-| From EarthScope | 198 (85.0%) |
-| From other data centers | 35 (15.0%), 5 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 198 (82.8%) |
+| From other data centers | 41 (17.2%), 6 centers |
+| Download time | 9 s while data centers were working on requests; 24 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 8 s |
+| Single request that took longest | AusPass, 4 s for instrument responses from 6 stations |
+| Data received | 266 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 198 | 85.0% |
-| GEOFON | 14 | 6.0% |
-| EPOS-France | 12 | 5.2% |
-| IGN Spain | 5 | 2.1% |
-| University of São Paulo | 3 | 1.3% |
-| INGV | 1 | 0.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 198 | 82.8% | 0 | — | — |
+| GEOFON | 14 | 5.9% | 0 | — | — |
+| EPOS-France | 12 | 5.0% | 0 | — | — |
+| AusPass | 6 | 2.5% | 2 | 8 s | 266 kB |
+| IGN Spain | 5 | 2.1% | 0 | — | — |
+| University of São Paulo | 3 | 1.3% | 0 | — | — |
+| INGV | 1 | 0.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
