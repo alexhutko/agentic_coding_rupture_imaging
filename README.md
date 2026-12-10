@@ -15,13 +15,13 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 18:30:01 UTC
+RUPTURE IMAGING   2026-12-10 18:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $80.12 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 2.16 h | medium (Haiku 5.5) 0.05 h
-Claude current limits used: 5-hour 56% | weekly 29% | read 2026-12-10 18:26 UTC
+Claude, at API prices  $82.34 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 2.21 h | medium (Haiku 5.5) 0.05 h
+Claude current limits used: 5-hour 62% | weekly 29% | read 2026-12-10 18:39 UTC
 Opus 5.5, time above 80% of 5-hour limit: 0.00 h | recorded since 2026-12-10
 Phase                  Full catalog published (December 6 images). New page layout,
                        second arrays and a longer W-phase station list are under
@@ -41,7 +41,7 @@ Current constraint     The catalog images date from December 6. Only the 2021 Ch
 
 ## Usage/resource caps
 
-AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
+AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **600 GB**
 
 **[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. CPU and RAM allocations account for other users and leave at least 20% of the host free. The monitor reads edits every minute. [Formatted limits](USAGE_CAP.md) · [PDF](pdfs/USAGE_CAP.pdf)
 
