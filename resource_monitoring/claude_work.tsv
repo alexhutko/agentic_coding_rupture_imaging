@@ -17,3 +17,5 @@ date	work
 2026-12-10	Tested 50, 100, 150 and 200 stations, longer periods and several sources for the W phase.
 2026-12-10	Put the two-pass W-phase method into the program and calculated all 401 earthquakes again. Magnitudes off by more than 0.15 fell from 56 to 26.
 2026-12-10	Reduced the project on this computer from 481 to 223 GB.
+2026-12-10	Graded MUSIC and CS, rebuilt the multi-CMT method, and solved the station-spacing question on 16 earthquakes. All for review.
+2026-12-10	Started a fresh download of all 401 earthquakes to test the time limits.
