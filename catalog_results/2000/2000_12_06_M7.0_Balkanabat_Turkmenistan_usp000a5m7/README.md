@@ -11,28 +11,37 @@ Station coverage for the M7.0 Balkanabat Turkmenistan earthquake. Colors identif
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 532 |
-| Stations with a usable record | 234 (44.0%) |
-| Stations without a usable record | 298 (56.0%) |
+| Stations with a usable record | 239 (44.9%) |
+| – downloaded in this search | 5 |
+| – already on disk | 234 |
+| No data at any data center | 293 (55.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 171 |
-| From EarthScope | 131 (56.0%) |
-| From other data centers | 103 (44.0%), 8 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 131 (54.8%) |
+| From other data centers | 108 (45.2%), 9 centers |
+| Download time | 2 s while data centers were working on requests; 21 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 6 stations |
+| Data received | 174 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 131 | 56.0% |
-| GEOFON | 25 | 10.7% |
-| BGR | 24 | 10.3% |
-| ETH Zurich | 21 | 9.0% |
-| EPOS-France | 12 | 5.1% |
-| University of Bergen | 11 | 4.7% |
-| INGV | 5 | 2.1% |
-| ICGC | 3 | 1.3% |
-| 1 other | 2 | 0.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 131 | 54.8% | 0 | — | — |
+| GEOFON | 25 | 10.5% | 0 | — | — |
+| BGR | 24 | 10.0% | 0 | — | — |
+| ETH Zurich | 21 | 8.8% | 0 | — | — |
+| EPOS-France | 12 | 5.0% | 0 | — | — |
+| University of Bergen | 11 | 4.6% | 0 | — | — |
+| AusPass | 5 | 2.1% | 2 | 1 s | 174 kB |
+| INGV | 5 | 2.1% | 0 | — | — |
+| 2 others | 5 | 2.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

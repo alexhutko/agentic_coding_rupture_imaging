@@ -11,23 +11,34 @@ Station coverage for the M7.2 San Antonio de los Cobres Argentina earthquake. Co
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 653 |
-| Stations with a usable record | 254 (38.9%) |
-| Stations without a usable record | 399 (61.1%) |
+| Stations with a usable record | 351 (53.8%) |
+| – downloaded in this search | 97 |
+| – already on disk | 254 |
+| No data at any data center | 302 (46.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 145 |
-| From EarthScope | 213 (83.9%) |
-| From other data centers | 41 (16.1%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 213 (60.7%) |
+| From other data centers | 138 (39.3%), 4 centers |
+| Download time | 1 min 41 s while data centers were working on requests; 2 min 24 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 41 s |
+| Single request that took longest | SCEDC, 33 s for instrument responses from 20 stations |
+| Data received | 7 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 213 | 83.9% |
-| NCEDC | 20 | 7.9% |
-| GEOFON | 15 | 5.9% |
-| EPOS-France | 6 | 2.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 213 | 60.7% | 0 | — | — |
+| SCEDC | 97 | 27.6% | 6 | 1 min 41 s | 7 MB |
+| NCEDC | 20 | 5.7% | 0 | — | — |
+| GEOFON | 15 | 4.3% | 0 | — | — |
+| EPOS-France | 6 | 1.7% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

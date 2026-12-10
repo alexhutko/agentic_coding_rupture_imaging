@@ -11,22 +11,32 @@ Station coverage for the M7.9 South Indian Ocean earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 338 |
-| Stations with a usable record | 161 (47.6%) |
-| Stations without a usable record | 177 (52.4%) |
+| Stations with a usable record | 181 (53.6%) |
+| – downloaded in this search | 20 |
+| – already on disk | 161 |
+| No data at any data center | 149 (44.1%) |
+| The data center failed | 8 (2.4%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 100 |
-| From EarthScope | 95 (59.0%) |
-| From other data centers | 66 (41.0%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 115 (63.5%) |
+| From other data centers | 66 (36.5%), 2 centers |
+| Download time | 18 s while data centers were working on requests; 26 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 18 s |
+| Single request that took longest | EarthScope, 13 s for seismograms from 51 stations |
+| Data received | 1 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 95 | 59.0% |
-| GEOFON | 52 | 32.3% |
-| EPOS-France | 14 | 8.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 115 | 63.5% | 4 | 18 s | 1 MB |
+| GEOFON | 52 | 28.7% | 0 | — | — |
+| EPOS-France | 14 | 7.7% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

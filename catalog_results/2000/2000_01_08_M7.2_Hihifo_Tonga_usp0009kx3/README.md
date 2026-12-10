@@ -11,24 +11,34 @@ Station coverage for the M7.2 Hihifo Tonga earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 702 |
-| Stations with a usable record | 314 (44.7%) |
-| Stations without a usable record | 388 (55.3%) |
+| Stations with a usable record | 386 (55.0%) |
+| – downloaded in this search | 72 |
+| – already on disk | 314 |
+| No data at any data center | 316 (45.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 217 |
-| From EarthScope | 228 (72.6%) |
-| From other data centers | 86 (27.4%), 4 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 228 (59.1%) |
+| From other data centers | 158 (40.9%), 4 centers |
+| Download time | 1 min 4 s while data centers were working on requests; 4 min 7 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 3 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 5 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 228 | 72.6% |
-| GEOFON | 45 | 14.3% |
-| NCEDC | 22 | 7.0% |
-| SCEDC | 13 | 4.1% |
-| EPOS-France | 6 | 1.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 228 | 59.1% | 0 | — | — |
+| SCEDC | 85 | 22.0% | 5 | 1 min 3 s | 5 MB |
+| GEOFON | 45 | 11.7% | 0 | — | — |
+| NCEDC | 22 | 5.7% | 0 | — | — |
+| EPOS-France | 6 | 1.6% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 2 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

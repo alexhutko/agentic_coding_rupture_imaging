@@ -11,23 +11,33 @@ Station coverage for the M7.9 Bengkulu Indonesia earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 354 |
 | Stations with a usable record | 197 (55.6%) |
-| Stations without a usable record | 157 (44.4%) |
+| – downloaded in this search | 0 |
+| – already on disk | 197 |
+| No data at any data center | 157 (44.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 125 |
 | From EarthScope | 124 (62.9%) |
 | From other data centers | 73 (37.1%), 3 centers |
-| Download time | Not recorded for this search |
+| Download time | 1 s while data centers were working on requests; 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, under 1 s |
+| Single request that took longest | AusPass, under 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 124 | 62.9% |
-| GEOFON | 57 | 28.9% |
-| EPOS-France | 15 | 7.6% |
-| University of Bergen | 1 | 0.5% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 124 | 62.9% | 0 | — | — |
+| GEOFON | 57 | 28.9% | 0 | — | — |
+| EPOS-France | 15 | 7.6% | 0 | — | — |
+| University of Bergen | 1 | 0.5% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
