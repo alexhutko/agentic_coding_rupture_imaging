@@ -460,11 +460,7 @@ def refresh():
         constraint=info.get("hold_reason", constraint)
     if (STATE / "revision-production-hold").exists():
         phase, constraint = info["phase"], info["hold_reason"]
-    claude_total = claude_usage.usage()
-    claude_top = []
-    if claude_total:
-        hours = sum(g["active_h"] for g in claude_total["groups"].values())
-        claude_top = [f"Claude, at API prices  ${claude_total['dollars']:.2f} | {hours:.2f} h active | since {iso(claude_total['first'])[:10]}"]
+    claude_top = claude_usage.top_lines()
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
         f"Codex dollars, est.    ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",

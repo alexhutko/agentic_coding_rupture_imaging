@@ -39,16 +39,31 @@ def test_replies_count_once_and_only_for_this_project(tmp_path):
     assert c.usage(tmp_path / "none", project) is None
 
 
-def test_limits_are_recorded_and_summed(tmp_path):
+def test_limits_are_recorded_and_summed_by_effort(tmp_path):
     path = tmp_path / "limits.tsv"
-    text = json.dumps(dict(rate_limits=dict(five_hour=dict(used_percentage=85.2, resets_at=1),
-                                            seven_day=dict(used_percentage=40, resets_at=2))))
-    assert c.record(text, path) == "Claude limits used: 5-hour 85% · week 40%"
+    session = dict(model=dict(id="claude-opus-5-5"), effort=dict(level="high"), cwd=str(tmp_path),
+                   rate_limits=dict(five_hour=dict(used_percentage=85.2, resets_at=1),
+                                    seven_day=dict(used_percentage=40, resets_at=2)))
+    assert c.record(json.dumps(session), path, tmp_path) == "Claude limits used: 5-hour 85% · week 40%"
+    assert path.read_text().splitlines()[1].endswith("\t1\tclaude-opus-5-5\thigh\t1")
     assert c.record("{}", path) == ""
-    path.write_text("time\tlimit\tused_percent\tresets_at\n"
-                    "0\tfive_hour\t70\t\n600\tfive_hour\t85\t\n1200\tfive_hour\t90\t\n"
-                    "9000\tfive_hour\t95\t\n9600\tfive_hour\t5\t\n")
+    rows = [(0, 70, "opus-5-5", "high", 1), (600, 85, "opus-5-5", "high", 1), (1200, 90, "opus-5-5", "xhigh", 1),
+            (1500, 91, "haiku-5-5", "high", 1), (1600, 91, "opus-5-5", "high", 0), (1700, 92, "opus-5-5", "high", 1),
+            (9000, 95, "opus-5-5", "high", 1), (9600, 5, "opus-5-5", "high", 1)]
+    path.write_text("time\tlimit\tused_percent\tresets_at\tmodel\teffort\tthis_project\n" + "".join(
+        f"{t}\tfive_hour\t{u}\t\tclaude-{m}\t{e}\t{here}\n" for t, u, m, e, here in rows))
     used = c.limit_summary(path)["five_hour"]
-    # 600–1200 s and 9000–9600 s. The long silence between them is not counted.
-    assert abs(used["above_h"] * 3600 - 1200) < 1e-6
+    # high: 600-1200 and 9000-9600 s. xhigh: 1200-1500 s. The silence from 1700 to
+    # 9000 s, the other model and the other project are not counted.
+    assert {k: round(v * 3600) for k, v in used["above"].items()} == {"high": 1200, "xhigh": 300}
     assert used["highest"] == 95 and used["latest"] == 5
+
+
+def test_top_lines_give_reasoning_levels(tmp_path):
+    logs = tmp_path / "logs/a"
+    logs.mkdir(parents=True)
+    (logs / "s.jsonl").write_text(entry("user", "00:00", c.PROJECT) + reply("36:00", c.PROJECT, "m", 1))
+    top = c.top_lines(tmp_path / "logs", tmp_path / "none.tsv")
+    assert top[1] == "Claude time, est.      high 0.60 h"
+    assert top[2] == "Opus 5.5, time above 80% of 5-hour limit: not recorded yet"
+    assert top[3] == "Opus 5.5, time above 50% of weekly limit: not recorded yet"

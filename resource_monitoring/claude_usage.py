@@ -14,8 +14,10 @@ them, add this to ~/.claude/settings.json (it also shows them in the terminal):
 
   "statusLine": {"type": "command", "command": "python3 PATH/claude_usage.py"}
 
-Readings start then; earlier use cannot be recovered. The limits belong to the
-whole Claude account, so the percentages include work on other projects.
+Readings start then; earlier use cannot be recovered. Claude Code runs the
+program after each reply, so the hours count working time, not nights with an
+open window. The limits belong to the whole Claude account: the percentages
+include work on other projects, but the hours are only this project's.
 """
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -33,6 +35,7 @@ WORK = Path(__file__).with_name("claude_work.tsv")
 # US dollars per million tokens: input, output, cache read, cache write for
 # 5 minutes and for 1 hour. Fast mode costs twice as much.
 PRICES = {"claude-opus-5-5": (4.0, 20.0, 0.20, 5.0, 8.0)}
+MAIN_MODEL = "claude-opus-5-5"
 HIGH = {"five_hour": 80.0, "seven_day": 50.0}
 GAP = 900.0  # a longer silence between two readings is not counted
 
@@ -108,23 +111,58 @@ def usage(logs=LOGS, project=PROJECT):
                 dollars=sum(g["dollars"] for g in groups.values()))
 
 
-def limit_summary(path=READINGS):
-    """Latest and highest reading, and hours spent above the marks, for each limit."""
+def label(model):
+    """claude-opus-5-5 -> Opus 5.5"""
+    name, _, version = model.removeprefix("claude-").partition("-")
+    return f"{name.capitalize()} {'.'.join(version.split('-')[:2])}".strip()
+
+
+def limit_summary(path=READINGS, model=MAIN_MODEL):
+    """For each limit: latest and highest reading, and one model's hours above the mark by effort."""
     if not Path(path).is_file():
         return None
     with Path(path).open() as stream:
-        rows = [(float(r["time"]), r["limit"], float(r["used_percent"]))
-                for r in csv.DictReader(stream, delimiter="\t")]
+        rows = [r for r in csv.DictReader(stream, delimiter="\t") if r["this_project"] == "1"]
     result = {}
     for name, mark in HIGH.items():
-        mine = [(t, used) for t, limit, used in rows if limit == name]
+        mine = [(float(r["time"]), float(r["used_percent"]), r["model"], r["effort"])
+                for r in rows if r["limit"] == name]
         if not mine:
             continue
-        above = sum(min(b[0] - a[0], GAP) for a, b in zip(mine, mine[1:])
-                    if a[1] > mark and b[0] - a[0] <= GAP)
-        result[name] = dict(latest=mine[-1][1], highest=max(u for _, u in mine), since=mine[0][0],
-                            above_h=above / 3600, mark=mark)
+        above = Counter()
+        for a, b in zip(mine, mine[1:]):
+            if a[2] == model and a[1] > mark and b[0] - a[0] <= GAP:
+                above[a[3]] += (b[0] - a[0]) / 3600
+        result[name] = dict(latest=mine[-1][1], highest=max(m[1] for m in mine), since=mine[0][0],
+                            above_h=sum(above.values()), above=dict(above), mark=mark)
     return result or None
+
+
+def top_lines(logs=LOGS, readings=READINGS):
+    """Cost, hours by reasoning level, and hours near the limits, for the top of the Status page."""
+    total = usage(logs)
+    if not total:
+        return []
+
+    def day(t):
+        return datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d")
+
+    groups = sorted(total["groups"].items(), key=lambda x: -x[1]["active_h"])
+    main = label(MAIN_MODEL)
+    parts = [f"{effort}{'' if model == MAIN_MODEL else ' (' + label(model) + ')'} {g['active_h']:.2f} h"
+             for (model, effort), g in groups]
+    out = [f"Claude, at API prices  ${total['dollars']:.2f} cumulative | since {day(total['first'])} | {main}",
+           "Claude time, est.      " + " | ".join(parts)]
+    limits = limit_summary(readings) or {}
+    for name, words in (("five_hour", "80% of 5-hour limit"), ("seven_day", "50% of weekly limit")):
+        start = f"{main}, time above {words}"
+        if name in limits:
+            v = limits[name]
+            levels = " | ".join(f"{e} {h:.2f} h" for e, h in sorted(v["above"].items())) or "0.00 h"
+            out.append(f"{start}: {levels} | now {v['latest']:.0f}% | recorded since {day(v['since'])}")
+        else:
+            out.append(f"{start}: not recorded yet")
+    return out
 
 
 def lines(codex_dollars=None, cap=None, logs=LOGS, readings=READINGS, work=WORK):
@@ -170,20 +208,25 @@ def lines(codex_dollars=None, cap=None, logs=LOGS, readings=READINGS, work=WORK)
     return out
 
 
-def record(text, path=READINGS):
+def record(text, path=READINGS, project=PROJECT):
     """Status-line program: save the limits Claude Code reports and print them."""
-    limits = json.loads(text).get("rate_limits") or {}
+    session = json.loads(text)
+    limits = session.get("rate_limits") or {}
+    model = (session.get("model") or {}).get("id", "")
+    effort = (session.get("effort") or {}).get("level", "not recorded")
+    folder = (session.get("workspace") or {}).get("project_dir") or session.get("cwd")
+    here = int(in_project(folder, project))
     now, rows, shown = time.time(), [], []
     for name, title in (("five_hour", "5-hour"), ("seven_day", "week")):
         used = (limits.get(name) or {}).get("used_percentage")
         if used is not None:
-            rows.append(f"{now:.0f}\t{name}\t{used:g}\t{limits[name].get('resets_at') or ''}\n")
+            rows.append(f"{now:.0f}\t{name}\t{used:g}\t{limits[name].get('resets_at') or ''}\t{model}\t{effort}\t{here}\n")
             shown.append(f"{title} {used:.0f}%")
     last = path.stat().st_mtime if path.is_file() else 0
     if rows and now - last >= 60:
         new = not path.is_file()
         with path.open("a") as stream:
-            stream.write(("time\tlimit\tused_percent\tresets_at\n" if new else "") + "".join(rows))
+            stream.write(("time\tlimit\tused_percent\tresets_at\tmodel\teffort\tthis_project\n" if new else "") + "".join(rows))
         path.chmod(0o600)
     return "Claude limits used: " + " · ".join(shown) if shown else ""
 
