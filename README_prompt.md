@@ -6,27 +6,27 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 20:50:00 UTC
+RUPTURE IMAGING   2026-12-10 21:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $101.17 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 2.96 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 5% | weekly 35% | read 2026-12-10 20:48 UTC
+Claude, at API prices  $102.81 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 2.99 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 9% | weekly 36% | read 2026-12-10 20:59 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.07 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: 0.00 h | recorded since 2026-12-10
-Local CPU              647.9556 core-h | now 25.0 busy | peak 51.9 | cap 50
-CPU allocation         30 reserved (30 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              650.0612 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           314.67 GB | cap 600 GB
+Project disk           237.55 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  Full catalog published (December 6 images). New page layout,
-                       second arrays and a longer W-phase station list are under
-                       review.
+Phase                  Full catalog published (December 6 images). New W-phase
+                       magnitudes published December 10. New page layout, array rules
+                       and station spacing are under review.
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -36,7 +36,7 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
                        rebuilt edition
-W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
+W-phase windows        401/401 earthquakes checked | 393 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
                        event-wide searches
 Data downloads         401 federated inventories | 401 event requests finished
@@ -45,20 +45,20 @@ Native BP in progress  0 imaging | 0 failed requests awaiting selection from dis
 Current constraint     The catalog images date from December 6. Only the 2021 Chignik
                        images use the stations gained on December 9-10 (489,259 to
                        581,570 usable records).
-Questions for operator  1) Make the W-phase magnitudes again with GSN+, a free source,
-                       and longer periods from Mw 8.0? 2) Approve the new event-page
-                       layout (28 examples). 3) Which rupture-speed rule, and no speed
-                       where the dots do not support one? 4) Leave out BP arrays above
-                       40% or 50% clutter? 5) Second arrays: wider spacing under test.
-                       6) Make the catalog images again with the new stations? |
-                       Current_sticking_points.md
+Questions for operator  1) Let the W-phase source move below M7.5 too, for the
+                       magnitude only? 2) Approve the new event-page layout (28
+                       examples). 3) Which rupture-speed rule, and no speed where the
+                       dots do not support one? 4) Three clutter rules, and the
+                       array-size rule? 5) Stations at least 100 km apart in North
+                       America? 6) Make the catalog images again after these
+                       decisions? | Current_sticking_points.md
 Full catalog and validation published.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         After approval: W-phase magnitudes again with GSN+ for all
-                       earthquakes, and the new page layout. The daily waveform test
-                       and ten-minute status updates continue.
+Next milestone         After the decisions below: the catalog images again, with the
+                       new stations, the new page layout and the new array rules. The
+                       daily waveform test and ten-minute status updates continue.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
@@ -75,16 +75,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 20:49 UTC
-Active time            3.03 h, of which 0.93 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 20:59 UTC
+Active time            3.07 h, of which 0.94 h thinking (running commands not
             included)
-Cost at API prices     $101.17 for the tokens used, at published prices
-Commands run           897
-5-hour limit           5% used now | highest 100% | 1.1 h above 80% since 2026-12-10
-Weekly limit           35% used now | highest 35% | 0.0 h above 50% since 2026-12-10
+Cost at API prices     $102.81 for the tokens used, at published prices
+Commands run           909
+5-hour limit           9% used now | highest 100% | 1.1 h above 80% since 2026-12-10
+Weekly limit           36% used now | highest 36% | 0.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               2.96            0.90             $101.17      854
+opus-5-5 / high               2.99            0.91             $102.81      865
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -115,11 +115,16 @@ What Claude did
 2026-12-10  Added a limit for cluttered BP maps, and drew 66 arrays to judge it.
 2026-12-10  Tested 50, 100, 150 and 200 stations, longer periods and several sources
             for the W phase.
+2026-12-10  Put the two-pass W-phase method into the program and calculated all 401
+            earthquakes again. Magnitudes off by more than 0.15 fell from 56 to 26.
+2026-12-10  Reduced the project on this computer from 481 to 223 GB.
 
 
 Resume here
-After approval: W-phase magnitudes again with GSN+ for all earthquakes, and the new page
-    layout. The daily waveform test and ten-minute status updates continue.
+After the decisions below: the catalog images again, with the new stations, the new page
+    layout and the new array rules. The daily waveform test and ten-minute status
+    updates
+    continue.
 Native BP and matched BP, MUSIC and CS on all usable arrays. The root-order review
     covers
     the six reference earthquakes, January 2010 Haiti and both June 2026 Venezuela
