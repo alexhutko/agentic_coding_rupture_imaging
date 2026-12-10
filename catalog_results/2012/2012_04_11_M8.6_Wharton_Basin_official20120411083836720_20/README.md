@@ -11,28 +11,37 @@ Station coverage for the M8.6 Wharton Basin earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,071 |
-| Stations with a usable record | 1,388 (67.0%) |
-| Stations without a usable record | 683 (33.0%) |
+| Stations with a usable record | 1,409 (68.0%) |
+| – downloaded in this search | 21 |
+| – already on disk | 1,388 |
+| No data at any data center | 662 (32.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 948 |
-| From EarthScope | 396 (28.5%) |
-| From other data centers | 992 (71.5%), 13 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 396 (28.1%) |
+| From other data centers | 1,013 (71.9%), 14 centers |
+| Download time | 6 s while data centers were working on requests; 2 min 42 s including time spent waiting for other earthquakes |
+| Data center that took longest | BGR, 5 s |
+| Single request that took longest | BGR, 5 s for seismograms from 23 stations |
+| Data received | 2 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 396 | 28.5% |
-| INGV | 208 | 15.0% |
-| GEOFON | 157 | 11.3% |
-| ORFEUS | 136 | 9.8% |
-| EPOS-France | 134 | 9.7% |
-| NOA | 85 | 6.1% |
-| KOERI | 79 | 5.7% |
-| BGR | 53 | 3.8% |
-| 6 others | 140 | 10.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 396 | 28.1% | 0 | — | — |
+| INGV | 208 | 14.8% | 0 | — | — |
+| GEOFON | 157 | 11.1% | 0 | — | — |
+| ORFEUS | 136 | 9.7% | 0 | — | — |
+| EPOS-France | 134 | 9.5% | 0 | — | — |
+| NOA | 85 | 6.0% | 0 | — | — |
+| KOERI | 79 | 5.6% | 0 | — | — |
+| BGR | 55 | 3.9% | 2 | 5 s | 402 kB |
+| 7 others | 159 | 11.3% | 2 | — | 1 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

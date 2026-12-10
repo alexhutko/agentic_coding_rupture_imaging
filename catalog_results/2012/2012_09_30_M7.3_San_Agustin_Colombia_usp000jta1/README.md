@@ -11,35 +11,36 @@ Station coverage for the M7.3 San Agustin Colombia earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,720 |
 | Stations with a usable record | 2,797 (75.2%) |
-| – downloaded in this search | 2,050 |
-| – already on disk | 747 |
-| No data at any data center | 922 (24.8%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 2,797 |
+| No data at any data center | 923 (24.8%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 544 |
 | From EarthScope | 1,792 (64.1%) |
 | From other data centers | 1,005 (35.9%), 13 centers |
-| Download time | 11 min 2 s with requests in progress; 14 min 40 s including waiting |
-| Longest data center | SCEDC, 6 min 48 s |
-| Longest single request | INGV, 3 min 43 s for waveforms from 200 stations |
-| Data received | 185 MB |
+| Download time | 3 s while data centers were working on requests; 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,792 | 64.1% | 49 | 6 min 44 s | 110 MB |
-| SCEDC | 172 | 6.1% | 31 | 6 min 48 s | 35 MB |
-| EPOS-France | 159 | 5.7% | 1 | 1 s | 0 kB |
-| ORFEUS | 156 | 5.6% | 6 | 1 min 25 s | 10 MB |
-| INGV | 152 | 5.4% | 6 | 4 min 9 s | 12 MB |
-| GEOFON | 67 | 2.4% | 5 | 20 s | 248 kB |
-| University of Bergen | 63 | 2.3% | 3 | 4 s | 707 kB |
-| BGR | 60 | 2.1% | 2 | 2 s | 15 kB |
-| 7 others | 176 | 6.3% | 10 | — | 16 MB |
+| EarthScope | 1,792 | 64.1% | 0 | — | — |
+| SCEDC | 172 | 6.1% | 0 | — | — |
+| EPOS-France | 159 | 5.7% | 0 | — | — |
+| ORFEUS | 156 | 5.6% | 0 | — | — |
+| INGV | 152 | 5.4% | 0 | — | — |
+| GEOFON | 67 | 2.4% | 0 | — | — |
+| University of Bergen | 63 | 2.3% | 0 | — | — |
+| BGR | 60 | 2.1% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 6 others | 176 | 6.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

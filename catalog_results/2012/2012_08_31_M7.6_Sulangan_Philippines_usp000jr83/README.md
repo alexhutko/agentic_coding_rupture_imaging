@@ -11,35 +11,35 @@ Station coverage for the M7.6 Sulangan Philippines earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,237 |
-| Stations with a usable record | 830 (67.1%) |
-| – downloaded in this search | 390 |
-| – already on disk | 440 |
-| No data at any data center | 388 (31.4%) |
-| Data center failed | 19 (1.5%) |
+| Stations with a usable record | 844 (68.2%) |
+| – downloaded in this search | 14 |
+| – already on disk | 830 |
+| No data at any data center | 393 (31.8%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 253 |
-| From EarthScope | 599 (72.2%) |
-| From other data centers | 231 (27.8%), 8 centers |
-| Download time | 1 min 1 s with requests in progress; 15 min 2 s including waiting |
-| Longest data center | EarthScope, 1 min 0 s |
-| Longest single request | EarthScope, 49 s for waveforms from 200 stations |
-| Data received | 44 MB |
+| From EarthScope | 599 (71.0%) |
+| From other data centers | 245 (29.0%), 9 centers |
+| Download time | 3 s while data centers were working on requests; 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 19 stations |
+| Data received | 945 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 599 | 72.2% | 10 | 1 min 0 s | 34 MB |
-| GEOFON | 92 | 11.1% | 2 | 3 s | 409 kB |
-| KOERI | 60 | 7.2% | 2 | 30 s | 8 MB |
-| EPOS-France | 34 | 4.1% | 2 | 2 s | 163 kB |
-| NIEP | 25 | 3.0% | 1 | 1 s | 0 kB |
-| University of Bergen | 16 | 1.9% | 2 | 4 s | 784 kB |
+| EarthScope | 599 | 71.0% | 0 | — | — |
+| GEOFON | 92 | 10.9% | 0 | — | — |
+| KOERI | 60 | 7.1% | 0 | — | — |
+| EPOS-France | 34 | 4.0% | 0 | — | — |
+| NIEP | 25 | 3.0% | 0 | — | — |
+| University of Bergen | 16 | 1.9% | 0 | — | — |
+| AusPass | 14 | 1.7% | 2 | 2 s | 945 kB |
 | ORFEUS | 2 | 0.2% | 0 | — | — |
-| INGV | 1 | 0.1% | 0 | — | — |
-| 1 other | 1 | 0.1% | 0 | — | — |
+| 2 others | 2 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,20 +11,20 @@ Station coverage for the M7.0 San Luis Mexico earthquake. Colors identify the re
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 9, 2026, after 2 rounds |
 | Candidate stations | 2,325 |
 | Stations with a usable record | 1,509 (64.9%) |
 | – downloaded in this search | 608 |
 | – already on disk | 901 |
 | No data at any data center | 816 (35.1%) |
-| Data center failed | 0 (0.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 84 |
 | From EarthScope | 778 (51.6%) |
 | From other data centers | 731 (48.4%), 11 centers |
-| Download time | 6 min 0 s with requests in progress; 11 min 43 s including waiting |
-| Longest data center | EarthScope, 5 min 59 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Download time | 6 min 0 s while data centers were working on requests; 11 min 43 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 59 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
 | Data received | 67 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
@@ -39,7 +39,7 @@ Station coverage for the M7.0 San Luis Mexico earthquake. Colors identify the re
 | ETH Zurich | 36 | 2.4% | 1 | under 1 s | 0 kB |
 | 4 others | 69 | 4.6% | 3 | — | 99 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

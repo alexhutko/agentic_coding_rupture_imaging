@@ -17,14 +17,14 @@ Station coverage for the M7.4 Santiago Llano Grande Mexico earthquake. Colors id
 | – downloaded in this search | 922 |
 | – already on disk | 853 |
 | No data at any data center | 804 (31.2%) |
-| Data center failed | 0 (0.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 599 |
 | From EarthScope | 1,071 (60.3%) |
 | From other data centers | 704 (39.7%), 11 centers |
-| Download time | 4 min 8 s with requests in progress; 21 min 5 s including waiting |
-| Longest data center | EarthScope, 4 min 6 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Download time | 4 min 8 s while data centers were working on requests; 21 min 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 4 min 6 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
 | Data received | 86 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
@@ -39,7 +39,7 @@ Station coverage for the M7.4 Santiago Llano Grande Mexico earthquake. Colors id
 | ETH Zurich | 34 | 1.9% | 1 | 1 s | 0 kB |
 | 4 others | 89 | 5.0% | 3 | — | 62 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

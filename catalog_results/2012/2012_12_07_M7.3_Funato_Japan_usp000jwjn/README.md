@@ -11,35 +11,35 @@ Station coverage for the M7.3 Funato Japan earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,868 |
-| Stations with a usable record | 2,571 (66.5%) |
-| – downloaded in this search | 1,668 |
-| – already on disk | 903 |
-| No data at any data center | 1,106 (28.6%) |
-| Data center failed | 13 (0.3%) |
-| Never requested, or cut off | 178 (4.6%) |
+| Stations with a usable record | 2,752 (71.1%) |
+| – downloaded in this search | 181 |
+| – already on disk | 2,571 |
+| No data at any data center | 1,116 (28.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 633 |
-| From EarthScope | 1,571 (61.1%) |
-| From other data centers | 1,000 (38.9%), 12 centers |
-| Download time | 7 min 38 s with requests in progress; 21 min 53 s including waiting |
-| Longest data center | EarthScope, 5 min 47 s |
-| Longest single request | INGV, 2 min 30 s for waveforms from 200 stations |
-| Data received | 181 MB |
+| From EarthScope | 1,571 (57.1%) |
+| From other data centers | 1,181 (42.9%), 14 centers |
+| Download time | 2 min 16 s while data centers were working on requests; 7 min 44 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 13 s |
+| Single request that took longest | SCEDC, 32 s for seismograms from 178 stations |
+| Data received | 11 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,571 | 61.1% | 46 | 5 min 47 s | 114 MB |
-| GEOFON | 219 | 8.5% | 7 | 19 s | 887 kB |
-| INGV | 162 | 6.3% | 6 | 3 min 20 s | 13 MB |
-| ORFEUS | 101 | 3.9% | 7 | 1 min 16 s | 7 MB |
-| EPOS-France | 97 | 3.8% | 2 | 2 s | 139 kB |
-| NOA | 83 | 3.2% | 1 | 1 s | 0 kB |
-| University of Bergen | 68 | 2.6% | 4 | 5 s | 692 kB |
-| BGR | 64 | 2.5% | 2 | 2 s | 50 kB |
-| 6 others | 206 | 8.0% | 27 | — | 46 MB |
+| EarthScope | 1,571 | 57.1% | 0 | — | — |
+| GEOFON | 219 | 8.0% | 0 | — | — |
+| SCEDC | 172 | 6.2% | 11 | 2 min 13 s | 11 MB |
+| INGV | 162 | 5.9% | 0 | — | — |
+| ORFEUS | 101 | 3.7% | 0 | — | — |
+| EPOS-France | 97 | 3.5% | 0 | — | — |
+| NOA | 83 | 3.0% | 0 | — | — |
+| University of Bergen | 68 | 2.5% | 0 | — | — |
+| 7 others | 279 | 10.1% | 2 | — | 543 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
