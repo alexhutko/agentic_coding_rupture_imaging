@@ -11,28 +11,36 @@ Station coverage for the M7.0 Fiji region earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 2,498 |
-| Stations with a usable record | 45 (1.8%) |
-| Stations without a usable record | 2,453 (98.2%) |
+| Stations with a usable record | 1,813 (72.6%) |
+| – downloaded in this search | 1,768 |
+| – already on disk | 45 |
+| No data at any data center | 685 (27.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 24 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 45 (100.0%), 4 centers |
-| Download time | 2 min 58 s with requests in progress |
-| Longest data center | SCEDC, 1 min 9 s |
-| Longest single request | SCEDC, 20 s for responses from 80 stations |
-| Data received | 21 MB |
+| From EarthScope | 1,353 (74.6%) |
+| From other data centers | 460 (25.4%), 7 centers |
+| Download time | 6 min 14 s while data centers were working on requests; 12 min 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 55 s |
+| Single request that took longest | EarthScope, 1 min 1 s for seismograms from 200 stations |
+| Data received | 123 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 33 | 73.3% | 17 | 55 s | 1 MB |
-| EPOS-France | 10 | 22.2% | 8 | 8 s | 769 kB |
-| INGV | 1 | 2.2% | 7 | 14 s | 69 kB |
-| University of Bergen | 1 | 2.2% | 2 | 2 s | 69 kB |
-| SCEDC | 0 | 0.0% | 9 | 1 min 9 s | 11 MB |
-| 3 others | 0 | 0.0% | 28 | — | 7 MB |
+| EarthScope | 1,353 | 74.6% | 47 | 5 min 55 s | 95 MB |
+| SCEDC | 273 | 15.1% | 19 | 2 min 42 s | 16 MB |
+| NCEDC | 135 | 7.4% | 10 | 1 min 31 s | 11 MB |
+| GEOFON | 33 | 1.8% | 0 | — | — |
+| EPOS-France | 10 | 0.6% | 0 | — | — |
+| AusPass | 7 | 0.4% | 2 | 2 s | 511 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
+| University of Bergen | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

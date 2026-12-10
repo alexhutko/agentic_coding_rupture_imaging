@@ -11,28 +11,37 @@ Station coverage for the M7.0 Bantay Philippines earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 1,070 |
+| Search finished | December 10, 2026, after 2 rounds |
+| Candidate stations | 3,278 |
+| Stations with a usable record | 2,281 (69.6%) |
+| – downloaded in this search | 1,211 |
+| – already on disk | 1,070 |
+| No data at any data center | 989 (30.2%) |
+| The data center failed | 8 (0.2%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 480 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 1,070 (100.0%), 9 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 899 (39.4%) |
+| From other data centers | 1,382 (60.6%), 12 centers |
+| Download time | 5 min 7 s while data centers were working on requests; 7 min 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 4 min 37 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 90 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| ORFEUS | 425 | 39.7% |
-| NIEP | 134 | 12.5% |
-| University of Bergen | 129 | 12.1% |
-| BGR | 104 | 9.7% |
-| INGV | 95 | 8.9% |
-| LMU Munich | 65 | 6.1% |
-| EPOS-France | 58 | 5.4% |
-| NOA | 45 | 4.2% |
-| 1 other | 15 | 1.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 899 | 39.4% | 36 | 4 min 37 s | 67 MB |
+| ORFEUS | 425 | 18.6% | 0 | — | — |
+| NOA | 138 | 6.0% | 2 | 41 s | 6 MB |
+| NIEP | 134 | 5.9% | 0 | — | — |
+| University of Bergen | 129 | 5.7% | 1 | 1 s | 0 kB |
+| GEOFON | 112 | 4.9% | 11 | 1 min 31 s | 7 MB |
+| BGR | 104 | 4.6% | 0 | — | — |
+| KOERI | 104 | 4.6% | 2 | 1 min 16 s | 10 MB |
+| 5 others | 236 | 10.3% | 9 | — | 357 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

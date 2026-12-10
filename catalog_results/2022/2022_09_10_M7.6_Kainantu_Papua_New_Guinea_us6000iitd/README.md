@@ -11,21 +11,32 @@ Station coverage for the M7.6 Kainantu Papua New Guinea earthquake. Color gives 
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 32 |
+| Search finished | December 10, 2026, after 2 rounds |
+| Candidate stations | 1,143 |
+| Stations with a usable record | 778 (68.1%) |
+| – downloaded in this search | 746 |
+| – already on disk | 32 |
+| No data at any data center | 365 (31.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 16 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 32 (100.0%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 711 (91.4%) |
+| From other data centers | 67 (8.6%), 3 centers |
+| Download time | 5 min 33 s while data centers were working on requests; 14 min 27 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 30 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 67 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| GEOFON | 23 | 71.9% |
-| EPOS-France | 9 | 28.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 711 | 91.4% | 38 | 5 min 30 s | 64 MB |
+| EPOS-France | 41 | 5.3% | 2 | 6 s | 3 MB |
+| GEOFON | 23 | 3.0% | 0 | — | — |
+| AusPass | 3 | 0.4% | 2 | 2 s | 406 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

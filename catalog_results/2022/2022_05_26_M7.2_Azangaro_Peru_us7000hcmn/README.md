@@ -11,32 +11,37 @@ Station coverage for the M7.2 Azangaro Peru earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 3,212 |
-| Stations with a usable record | 310 (9.7%) |
-| Stations without a usable record | 2,902 (90.3%) |
+| Stations with a usable record | 2,252 (70.1%) |
+| – downloaded in this search | 1,942 |
+| – already on disk | 310 |
+| No data at any data center | 954 (29.7%) |
+| The data center failed | 6 (0.2%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 189 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 310 (100.0%), 8 centers |
-| Download time | 1 min 56 s with requests in progress |
-| Longest data center | NCEDC, 58 s |
-| Longest single request | NCEDC, 20 s for responses from 58 stations |
-| Data received | 51 MB |
+| From EarthScope | 1,551 (68.9%) |
+| From other data centers | 701 (31.1%), 10 centers |
+| Download time | 6 min 26 s while data centers were working on requests; 9 min 52 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 6 min 17 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 152 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EPOS-France | 127 | 41.0% | 19 | 29 s | 14 MB |
-| IGN Spain | 118 | 38.1% | 7 | 13 s | 7 MB |
-| ICGC | 21 | 6.8% | 7 | 6 s | 2 MB |
-| ORFEUS | 19 | 6.1% | 19 | 25 s | 3 MB |
-| GEOFON | 17 | 5.5% | 5 | 7 s | 2 MB |
-| ETH Zurich | 6 | 1.9% | 8 | 6 s | 819 kB |
-| INGV | 1 | 0.3% | 8 | 16 s | 105 kB |
-| University of Bergen | 1 | 0.3% | 2 | 5 s | 75 kB |
-| NCEDC | 0 | 0.0% | 8 | 58 s | 10 MB |
-| 5 others | 0 | 0.0% | 24 | — | 11 MB |
+| EarthScope | 1,551 | 68.9% | 52 | 6 min 17 s | 126 MB |
+| SCEDC | 263 | 11.7% | 19 | 2 min 48 s | 15 MB |
+| EPOS-France | 127 | 5.6% | 0 | — | — |
+| NCEDC | 124 | 5.5% | 9 | 1 min 9 s | 12 MB |
+| IGN Spain | 118 | 5.2% | 0 | — | — |
+| GEOFON | 21 | 0.9% | 3 | 27 s | 96 kB |
+| ICGC | 21 | 0.9% | 6 | 3 s | 1 kB |
+| ORFEUS | 19 | 0.8% | 0 | — | — |
+| 5 others | 8 | 0.4% | 2 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

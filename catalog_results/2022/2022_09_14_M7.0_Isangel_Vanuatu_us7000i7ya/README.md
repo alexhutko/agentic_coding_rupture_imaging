@@ -11,22 +11,35 @@ Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 34 |
+| Search finished | December 10, 2026, after 2 rounds |
+| Candidate stations | 1,552 |
+| Stations with a usable record | 1,146 (73.8%) |
+| – downloaded in this search | 1,112 |
+| – already on disk | 34 |
+| No data at any data center | 406 (26.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 10 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 34 (100.0%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 706 (61.6%) |
+| From other data centers | 440 (38.4%), 6 centers |
+| Download time | 5 min 29 s while data centers were working on requests; 13 min 15 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 15 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 78 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| GEOFON | 25 | 73.5% |
-| EPOS-France | 8 | 23.5% |
-| University of Bergen | 1 | 2.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 706 | 61.6% | 57 | 5 min 15 s | 51 MB |
+| SCEDC | 271 | 23.6% | 20 | 2 min 42 s | 16 MB |
+| NCEDC | 132 | 11.5% | 10 | 1 min 20 s | 10 MB |
+| GEOFON | 25 | 2.2% | 0 | — | — |
+| EPOS-France | 8 | 0.7% | 0 | — | — |
+| AusPass | 3 | 0.3% | 2 | 2 s | 348 kB |
+| University of Bergen | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

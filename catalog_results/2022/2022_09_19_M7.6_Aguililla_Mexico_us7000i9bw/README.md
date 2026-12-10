@@ -11,31 +11,37 @@ Station coverage for the M7.6 Aguililla Mexico earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 3,573 |
-| Stations with a usable record | 813 (22.8%) |
-| Stations without a usable record | 2,760 (77.2%) |
+| Stations with a usable record | 2,576 (72.1%) |
+| – downloaded in this search | 1,763 |
+| – already on disk | 813 |
+| No data at any data center | 981 (27.5%) |
+| The data center failed | 16 (0.4%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 237 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 813 (100.0%), 10 centers |
-| Download time | 3 min 30 s with requests in progress |
-| Longest data center | ORFEUS, 1 min 51 s |
-| Longest single request | ORFEUS, 40 s for waveforms from 80 stations |
-| Data received | 103 MB |
+| From EarthScope | 1,295 (50.3%) |
+| From other data centers | 1,281 (49.7%), 11 centers |
+| Download time | 5 min 34 s while data centers were working on requests; 14 min 57 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 28 s |
+| Single request that took longest | ORFEUS, 2 min 1 s for seismograms from 200 stations |
+| Data received | 140 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| ORFEUS | 241 | 29.6% | 20 | 1 min 51 s | 44 MB |
-| University of Bergen | 131 | 16.1% | 18 | 39 s | 11 MB |
-| IGN Spain | 115 | 14.1% | 5 | 17 s | 7 MB |
-| GEOFON | 100 | 12.3% | 40 | 46 s | 11 MB |
-| BGR | 91 | 11.2% | 8 | 25 s | 7 MB |
-| University of São Paulo | 71 | 8.7% | 9 | 32 s | 6 MB |
-| ETH Zurich | 36 | 4.4% | 8 | 11 s | 4 MB |
-| ICGC | 22 | 2.7% | 7 | 6 s | 2 MB |
-| 6 others | 6 | 0.7% | 26 | — | 11 MB |
+| EarthScope | 1,295 | 50.3% | 46 | 5 min 28 s | 100 MB |
+| ORFEUS | 513 | 19.9% | 6 | 2 min 7 s | 24 MB |
+| EPOS-France | 196 | 7.6% | 14 | 18 s | 16 MB |
+| University of Bergen | 131 | 5.1% | 0 | — | — |
+| IGN Spain | 115 | 4.5% | 0 | — | — |
+| GEOFON | 100 | 3.9% | 0 | — | — |
+| BGR | 91 | 3.5% | 0 | — | — |
+| University of São Paulo | 71 | 2.8% | 0 | — | — |
+| 4 others | 64 | 2.5% | 6 | — | 1 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
