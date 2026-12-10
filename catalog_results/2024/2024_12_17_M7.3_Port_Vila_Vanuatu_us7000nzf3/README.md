@@ -11,35 +11,35 @@ Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,216 |
-| Stations with a usable record | 1,474 (66.5%) |
-| – downloaded in this search | 978 |
-| – already on disk | 496 |
-| No data at any data center | 542 (24.5%) |
-| Data center failed | 200 (9.0%) |
+| Stations with a usable record | 1,619 (73.1%) |
+| – downloaded in this search | 145 |
+| – already on disk | 1,474 |
+| No data at any data center | 597 (26.9%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 185 |
-| From EarthScope | 947 (64.2%) |
-| From other data centers | 527 (35.8%), 7 centers |
-| Download time | 10 min 58 s with requests in progress; 19 min 7 s including waiting |
-| Longest data center | SCEDC, 7 min 56 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 126 MB |
+| From EarthScope | 947 (58.5%) |
+| From other data centers | 672 (41.5%), 8 centers |
+| Download time | 49 s while data centers were working on requests; 1 min 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 49 s |
+| Single request that took longest | AusPass, 34 s for seismograms from 200 stations |
+| Data received | 28 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 947 | 64.2% | 15 | 1 min 18 s | 44 MB |
-| SCEDC | 300 | 20.4% | 52 | 7 min 56 s | 46 MB |
-| NCEDC | 210 | 14.2% | 31 | 5 min 47 s | 35 MB |
-| GEOFON | 12 | 0.8% | 2 | 5 s | 167 kB |
+| EarthScope | 947 | 58.5% | 0 | — | — |
+| SCEDC | 300 | 18.5% | 0 | — | — |
+| NCEDC | 210 | 13.0% | 0 | — | — |
+| AusPass | 145 | 9.0% | 2 | 49 s | 28 MB |
+| GEOFON | 12 | 0.7% | 0 | — | — |
 | EPOS-France | 2 | 0.1% | 0 | — | — |
-| INGV | 1 | 0.1% | 2 | 4 s | 0 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
 | ORFEUS | 1 | 0.1% | 0 | — | — |
-| University of Bergen | 1 | 0.1% | 0 | — | — |
-| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 1 other | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

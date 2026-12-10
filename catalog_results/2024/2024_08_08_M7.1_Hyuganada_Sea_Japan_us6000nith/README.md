@@ -11,35 +11,36 @@ Station coverage for the M7.1 Hyuganada Sea, Japan earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 5,927 |
-| Stations with a usable record | 4,099 (69.2%) |
-| – downloaded in this search | 2,994 |
-| – already on disk | 1,105 |
-| No data at any data center | 1,615 (27.2%) |
-| Data center failed | 213 (3.6%) |
+| Stations with a usable record | 4,237 (71.5%) |
+| – downloaded in this search | 138 |
+| – already on disk | 4,099 |
+| No data at any data center | 1,690 (28.5%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 801 |
-| From EarthScope | 1,575 (38.4%) |
-| From other data centers | 2,524 (61.6%), 13 centers |
-| Download time | 14 min 18 s with requests in progress; 26 min 1 s including waiting |
-| Longest data center | SCEDC, 8 min 34 s |
-| Longest single request | INGV, 2 min 43 s for waveforms from 200 stations |
-| Data received | 351 MB |
+| From EarthScope | 1,575 (37.2%) |
+| From other data centers | 2,662 (62.8%), 14 centers |
+| Download time | 38 s while data centers were working on requests; 45 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 38 s |
+| Single request that took longest | AusPass, 27 s for seismograms from 200 stations |
+| Data received | 25 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,575 | 38.4% | 32 | 2 min 21 s | 121 MB |
-| ORFEUS | 541 | 13.2% | 11 | 3 min 20 s | 53 MB |
-| INGV | 397 | 9.7% | 8 | 3 min 6 s | 35 MB |
-| SCEDC | 289 | 7.1% | 52 | 8 min 34 s | 46 MB |
-| EPOS-France | 185 | 4.5% | 34 | 1 min 4 s | 43 MB |
-| NCEDC | 183 | 4.5% | 31 | 6 min 4 s | 30 MB |
-| BGR | 159 | 3.9% | 3 | 5 s | 0 kB |
-| NOA | 149 | 3.6% | 1 | 1 s | 0 kB |
-| 7 others | 621 | 15.2% | 20 | — | 24 MB |
+| EarthScope | 1,575 | 37.2% | 0 | — | — |
+| ORFEUS | 541 | 12.8% | 0 | — | — |
+| INGV | 397 | 9.4% | 0 | — | — |
+| SCEDC | 289 | 6.8% | 0 | — | — |
+| EPOS-France | 185 | 4.4% | 0 | — | — |
+| NCEDC | 183 | 4.3% | 0 | — | — |
+| BGR | 159 | 3.8% | 0 | — | — |
+| NOA | 149 | 3.5% | 0 | — | — |
+| AusPass | 138 | 3.3% | 4 | 38 s | 25 MB |
+| 6 others | 621 | 14.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

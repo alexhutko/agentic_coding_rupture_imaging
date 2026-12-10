@@ -11,35 +11,36 @@ Station coverage for the M7.4 Hualien City Taiwan earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,797 |
-| Stations with a usable record | 3,149 (65.6%) |
-| – downloaded in this search | 2,251 |
-| – already on disk | 898 |
-| No data at any data center | 1,471 (30.7%) |
-| Data center failed | 177 (3.7%) |
+| Stations with a usable record | 3,262 (68.0%) |
+| – downloaded in this search | 113 |
+| – already on disk | 3,149 |
+| No data at any data center | 1,535 (32.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 624 |
-| From EarthScope | 1,127 (35.8%) |
-| From other data centers | 2,022 (64.2%), 12 centers |
-| Download time | 5 min 31 s with requests in progress; 10 min 2 s including waiting |
-| Longest data center | INGV, 4 min 2 s |
-| Longest single request | INGV, 2 min 47 s for waveforms from 200 stations |
-| Data received | 224 MB |
+| From EarthScope | 1,127 (34.5%) |
+| From other data centers | 2,135 (65.5%), 13 centers |
+| Download time | 22 s while data centers were working on requests; 51 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 22 s |
+| Single request that took longest | AusPass, 13 s for seismograms from 177 stations |
+| Data received | 17 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,127 | 35.8% | 26 | 2 min 19 s | 100 MB |
-| ORFEUS | 569 | 18.1% | 10 | 2 min 30 s | 40 MB |
-| INGV | 401 | 12.7% | 8 | 4 min 2 s | 34 MB |
-| BGR | 156 | 5.0% | 1 | 1 s | 0 kB |
-| NOA | 152 | 4.8% | 1 | 1 s | 0 kB |
-| University of Bergen | 132 | 4.2% | 4 | 18 s | 5 MB |
-| KOERI | 122 | 3.9% | 2 | 2 min 43 s | 15 MB |
-| GEOFON | 119 | 3.8% | 6 | 54 s | 6 MB |
-| 7 others | 371 | 11.8% | 25 | — | 24 MB |
+| EarthScope | 1,127 | 34.5% | 0 | — | — |
+| ORFEUS | 569 | 17.4% | 0 | — | — |
+| INGV | 401 | 12.3% | 0 | — | — |
+| BGR | 156 | 4.8% | 0 | — | — |
+| NOA | 152 | 4.7% | 0 | — | — |
+| University of Bergen | 132 | 4.0% | 0 | — | — |
+| KOERI | 122 | 3.7% | 0 | — | — |
+| GEOFON | 119 | 3.6% | 0 | — | — |
+| AusPass | 113 | 3.5% | 2 | 22 s | 17 MB |
+| 5 others | 371 | 11.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
