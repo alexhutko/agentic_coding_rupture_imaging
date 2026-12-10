@@ -65,8 +65,14 @@ def test_top_lines_give_reasoning_levels(tmp_path):
     (logs / "s.jsonl").write_text(entry("user", "00:00", c.PROJECT) + reply("36:00", c.PROJECT, "m", 1))
     top = c.top_lines(tmp_path / "logs", tmp_path / "none.tsv")
     assert top[1] == "Claude time, est.      high 0.60 h"
-    assert top[2] == "Opus 5.5, time above 80% of 5-hour limit: not recorded yet"
-    assert top[3] == "Opus 5.5, time above 50% of weekly limit: not recorded yet"
+    assert top[2] == "Claude current limits used: not recorded yet"
+    assert top[3] == "Opus 5.5, time above 80% of 5-hour limit: not recorded yet"
+    assert top[4] == "Opus 5.5, time above 50% of weekly limit: not recorded yet"
+    readings = tmp_path / "limits.tsv"
+    readings.write_text("time\tlimit\tused_percent\tresets_at\tmodel\teffort\tthis_project\n"
+                        "0\tfive_hour\t29.6\t\tclaude-opus-5-5\thigh\t1\n60\tseven_day\t25\t\tclaude-opus-5-5\thigh\t1\n")
+    top = c.top_lines(tmp_path / "logs", readings)
+    assert top[2] == "Claude current limits used: 5-hour 30% | weekly 25% | read 1970-01-01 00:01 UTC"
 
 
 def test_install_keeps_other_settings(tmp_path):

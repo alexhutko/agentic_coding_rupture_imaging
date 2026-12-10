@@ -140,7 +140,7 @@ def limit_summary(path=READINGS, model=MAIN_MODEL):
             if a[2] == model and a[1] > mark and b[0] - a[0] <= GAP:
                 above[a[3]] += (b[0] - a[0]) / 3600
         result[name] = dict(latest=mine[-1][1], highest=max(m[1] for m in mine), since=mine[0][0],
-                            above_h=sum(above.values()), above=dict(above), mark=mark)
+                            read=mine[-1][0], above_h=sum(above.values()), above=dict(above), mark=mark)
     return result or None
 
 
@@ -160,12 +160,18 @@ def top_lines(logs=LOGS, readings=READINGS):
     out = [f"Claude, at API prices  ${total['dollars']:.2f} cumulative | since {day(total['first'])} | {main}",
            "Claude time, est.      " + " | ".join(parts)]
     limits = limit_summary(readings) or {}
+    now = [f"{words} {limits[name]['latest']:.0f}%" for name, words in (("five_hour", "5-hour"), ("seven_day", "weekly"))
+           if name in limits]
+    if now:
+        read = datetime.fromtimestamp(max(v["read"] for v in limits.values()), timezone.utc)
+        now.append(f"read {read:%Y-%m-%d %H:%M UTC}")
+    out.append("Claude current limits used: " + (" | ".join(now) or "not recorded yet"))
     for name, words in (("five_hour", "80% of 5-hour limit"), ("seven_day", "50% of weekly limit")):
         start = f"{main}, time above {words}"
         if name in limits:
             v = limits[name]
             levels = " | ".join(f"{e} {h:.2f} h" for e, h in sorted(v["above"].items())) or "0.00 h"
-            out.append(f"{start}: {levels} | now {v['latest']:.0f}% | recorded since {day(v['since'])}")
+            out.append(f"{start}: {levels} | recorded since {day(v['since'])}")
         else:
             out.append(f"{start}: not recorded yet")
     return out

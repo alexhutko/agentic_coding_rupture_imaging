@@ -540,7 +540,7 @@ def refresh():
             usable=sum(row["minutes"]=="45" and row["status"]=="fit" for row in windows)
             lines.insert(next(i for i,v in enumerate(lines) if v.startswith("Development subsets")),
                          f"W-phase windows        {assessed}/{len(catalog)} earthquakes checked | {usable} accepted at +45 min")
-    simple = wrap_lines("\n".join(lines), width=92, continuation="                       ")
+    simple = wrap_lines("\n".join(lines), width=86, continuation="                       ")
     if info.get("bp_roots_catalog"):
         site = REPO / "validation/bp-roots/catalog"
         rendered = sum(1 for _ in site.glob("[0-9][0-9][0-9][0-9]/*/*/*_BP_root_stations.tsv"))
