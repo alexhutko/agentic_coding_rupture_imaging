@@ -6,11 +6,11 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 16:30:00 UTC
+RUPTURE IMAGING   2026-12-10 16:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $64.26 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 1.79 h | medium (Haiku 5.5) 0.04 h
+Claude, at API prices  $65.04 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.80 h | medium (Haiku 5.5) 0.04 h
 Opus 5.5, time above 80% of 5-hour limit: not recorded yet
 Opus 5.5, time above 50% of weekly limit: not recorded yet
 Local CPU              597.7374 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -77,15 +77,15 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 16:24 UTC
-Active time            1.83 h, of which 0.66 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 16:39 UTC
+Active time            1.84 h, of which 0.66 h thinking (running commands not
             included)
-Cost at API prices     $64.26 for the tokens used, at published prices
-Commands run           671
+Cost at API prices     $65.04 for the tokens used, at published prices
+Commands run           677
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.79            0.64              $64.26      653
+opus-5-5 / high               1.80            0.64              $65.04      658
 haiku-5-5 / medium            0.04            0.01            no price       15
 
 What Claude did
