@@ -294,16 +294,27 @@ def speed_lines(ax, t_hi, s_hi, both_signs=False):
 
 
 def array_arrow(ax, az, label="to array", left=False):
-    """Arrow in the upper right corner pointing from the source toward the array."""
+    """Arrow in the upper right corner pointing from the source toward the array.
+
+    A half-transparent white box, only a little larger than the arrow, keeps it
+    visible where it runs along a coastline. Both lie on top of the map.
+    """
     cx, cy, half = (0.10 if left else 0.89), 0.89, 0.06
     sx, sy = math.sin(math.radians(az)), math.cos(math.radians(az))
+    wide, high = half * abs(sx) + 0.022, half * abs(sy) + 0.022
+    ax.add_patch(
+        matplotlib.patches.Rectangle(
+            (cx - wide, cy - high), 2 * wide, 2 * high,
+            transform=ax.transAxes, facecolor="white", edgecolor="none", alpha=0.5, zorder=19,
+        )
+    )
     ax.annotate(
         "",
         xy=(cx + half * sx, cy + half * sy),
         xytext=(cx - half * sx, cy - half * sy),
         xycoords="axes fraction",
-        arrowprops=dict(arrowstyle="-|>", color="k", lw=1.0),
-        zorder=9,
+        arrowprops=dict(arrowstyle="-|>", color="k", lw=1.0, shrinkA=0, shrinkB=0),
+        zorder=20,
     )
     ax.text(
         cx,
