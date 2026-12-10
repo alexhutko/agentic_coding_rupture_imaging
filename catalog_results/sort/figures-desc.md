@@ -6,6 +6,7 @@ Sorted by figures, descending.
 
 | [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
 |---|---|---:|---:|---:|
+| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 54 | 13 |
 | 2008-03-20 | [Hotan China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | 54 | 13 |
 | 2021-03-04 | [Gisborne New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) | 7.3 | 50 | 12 |
 | 2018-12-05 | [Tadine New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 50 | 12 |
@@ -267,7 +268,6 @@ Sorted by figures, descending.
 | 2022-03-16 | [Namie Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 7.3 | 18 | 4 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 18 | 4 |
 | 2021-08-11 | [Pondaguitan Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 7.1 | 18 | 4 |
-| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 18 | 4 |
 | 2021-05-21 | [Southern Qinghai China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) | 7.3 | 18 | 4 |
 | 2021-02-13 | [Namie Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) | 7.1 | 18 | 4 |
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) | 7.8 | 18 | 4 |

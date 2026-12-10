@@ -353,7 +353,7 @@ Sorted by earthquake, descending.
 | 2012-03-25 | [Constitucion Chile](../2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) | 7.1 | 14 | 3 |
 | 2006-02-22 | [Chipinge Zimbabwe](../2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) | 7.0 | 30 | 7 |
 | 2018-01-23 | [Chiniak Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 42 | 10 |
-| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 18 | 4 |
+| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 54 | 13 |
 | 2012-11-07 | [Champerico Guatemala](../2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/README.md) | 7.4 | 22 | 5 |
 | 2026-06-24 | [Catia La Mar Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/README.md) | 7.5 | 5 | 1 |
 | 2018-08-21 | [Carupano Venezuela](../2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) | 7.3 | 30 | 7 |

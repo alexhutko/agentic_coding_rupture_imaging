@@ -86,7 +86,7 @@ Sorted by date (utc), descending.
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 22 | 5 |
 | 2021-08-12 | [South Sandwich Islands · Too few usable stations for an array](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
 | 2021-08-11 | [Pondaguitan Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 7.1 | 18 | 4 |
-| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 18 | 4 |
+| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 54 | 13 |
 | 2021-05-21 | [Southern Qinghai China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) | 7.3 | 18 | 4 |
 | 2021-03-20 | [Ishinomaki Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 7.0 | 26 | 6 |
 | 2021-03-04 | [Gisborne New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) | 7.3 | 50 | 12 |
