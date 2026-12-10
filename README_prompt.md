@@ -6,17 +6,17 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 06:07:49 UTC
+RUPTURE IMAGING   2026-12-10 06:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $50.91 | 1.47 h active | since 2026-12-08
-Local CPU              591.0671 core-h | now 7.1 busy | peak 51.9 | cap 50
-CPU allocation         13 reserved (13 nice + 0 non-nice) | 50.0 available incl.
+Claude, at API prices  $51.61 | 1.49 h active | since 2026-12-08
+Local CPU              591.3306 core-h | now 12.5 busy | peak 51.9 | cap 50
+CPU allocation         16 reserved (5 nice + 11 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.78 GB | cap 500 GB
+Project disk           468.33 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Active worker groups   13 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -26,7 +26,7 @@ Phase                  Full catalog published. The six-minute download test and
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      400/401 completed | 394 imaged | 6 insufficient recordings | 0
+Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
@@ -39,7 +39,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  1 imaging | 0 failed requests awaiting selection from disk | 27
+Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     All six reference earthquakes have calibration outcomes on two
                        arrays. The catalog and validation pages are available for
@@ -75,16 +75,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 06:07 UTC
-Active time            1.47 h, of which 0.54 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 06:09 UTC
+Active time            1.49 h, of which 0.55 h thinking (running commands not
             included)
-Cost at API prices     $50.91 for the tokens used, at published prices
-Codex and Claude       $973.83 together | project cap $1000
-Commands run           556
+Cost at API prices     $51.61 for the tokens used, at published prices
+Codex and Claude       $974.53 together | project cap $1000
+Commands run           561
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.46            0.54              $50.91      555
+opus-5-5 / high               1.48            0.54              $51.61      559
 haiku-5-5 / medium            0.02            0.01            no price        3
 
 What Claude did
