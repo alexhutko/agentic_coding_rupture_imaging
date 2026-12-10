@@ -5,15 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-10 05:50:00 UTC
+RUPTURE IMAGING   2026-12-10 06:00:00 UTC
 AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              589.3036 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              590.3447 core-h | now 4.7 busy | peak 51.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           467.80 GB | cap 500 GB
+Project disk           468.09 GB | cap 500 GB
 AI estimate through    2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -23,7 +24,7 @@ Phase                  Full catalog published. The six-minute download test and
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
+Native BP rebuild      400/401 completed | 394 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
@@ -36,7 +37,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
+Native BP in progress  1 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     All six reference earthquakes have calibration outcomes on two
                        arrays. The catalog and validation pages are available for
@@ -61,7 +62,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/1,849 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
 max/standard                    27.24              808.69                 7,690
@@ -70,15 +71,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-10 05:50:00 UTC
+RUPTURE IMAGING   2026-12-10 06:00:00 UTC
 AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              589.3036 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              590.3447 core-h | now 4.7 busy | peak 51.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           467.80 GB | cap 500 GB
+Project disk           468.09 GB | cap 500 GB
 AI estimate through    2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -88,7 +90,7 @@ Phase                  Full catalog published. The six-minute download test and
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
+Native BP rebuild      400/401 completed | 394 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
@@ -101,7 +103,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
+Native BP in progress  1 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     All six reference earthquakes have calibration outcomes on two
                        arrays. The catalog and validation pages are available for
@@ -126,7 +128,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/1,849 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
 max/standard                    27.24              808.69                 7,690
@@ -149,15 +151,16 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-10 05:50:00 UTC
+RUPTURE IMAGING   2026-12-10 06:00:00 UTC
 AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              589.3036 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              590.3447 core-h | now 4.7 busy | peak 51.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           467.80 GB | cap 500 GB
+Project disk           468.09 GB | cap 500 GB
 AI estimate through    2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -167,7 +170,7 @@ Phase                  Full catalog published. The six-minute download test and
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
+Native BP rebuild      400/401 completed | 394 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
@@ -180,7 +183,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
+Native BP in progress  1 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     All six reference earthquakes have calibration outcomes on two
                        arrays. The catalog and validation pages are available for
@@ -205,7 +208,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/1,849 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
 max/standard                    27.24              808.69                 7,690
@@ -235,15 +238,16 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-10 05:50:00 UTC
+RUPTURE IMAGING   2026-12-10 06:00:00 UTC
 AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              589.3036 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              590.3447 core-h | now 4.7 busy | peak 51.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           467.80 GB | cap 500 GB
+Project disk           468.09 GB | cap 500 GB
 AI estimate through    2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -253,7 +257,7 @@ Phase                  Full catalog published. The six-minute download test and
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
+Native BP rebuild      400/401 completed | 394 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
@@ -266,7 +270,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
+Native BP in progress  1 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     All six reference earthquakes have calibration outcomes on two
                        arrays. The catalog and validation pages are available for
@@ -291,7 +295,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/1,849 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
 max/standard                    27.24              808.69                 7,690
