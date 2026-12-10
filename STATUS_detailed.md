@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-10 06:20:00 UTC
+RUPTURE IMAGING   2026-12-10 06:23:43 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $54.84 | 1.57 h active | since 2026-12-08
-Local CPU              592.7195 core-h | now 4.0 busy | peak 51.9 | cap 50
-CPU allocation         7 reserved (4 nice + 3 non-nice) | 50.0 available incl. reserved
+Claude, at API prices  $55.75 | 1.59 h active | since 2026-12-08
+Local CPU              592.8657 core-h | now 1.0 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.69 GB | cap 500 GB
+Project disk           468.72 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -73,16 +73,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 06:18 UTC
-Active time            1.57 h, of which 0.56 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 06:23 UTC
+Active time            1.59 h, of which 0.57 h thinking (running commands not
             included)
-Cost at API prices     $54.84 for the tokens used, at published prices
-Codex and Claude       $977.75 together | project cap $1000
-Commands run           585
+Cost at API prices     $55.75 for the tokens used, at published prices
+Codex and Claude       $978.67 together | project cap $1000
+Commands run           591
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.55            0.56              $54.84      580
+opus-5-5 / high               1.57            0.56              $55.75      586
 haiku-5-5 / medium            0.02            0.01            no price        3
 
 What Claude did
@@ -98,20 +98,25 @@ What Claude did
             empty replies from AusPass.
 2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search.
             Usable station records rose from 489,259 to 581,570.
+2026-12-10  Published new images of the 2021 Chignik earthquake, with 13 arrays
+            instead of 4.
+2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
+            download program.
+2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
 
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-10 06:20:00 UTC
+RUPTURE IMAGING   2026-12-10 06:23:43 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $54.84 | 1.57 h active | since 2026-12-08
-Local CPU              592.7195 core-h | now 4.0 busy | peak 51.9 | cap 50
-CPU allocation         7 reserved (4 nice + 3 non-nice) | 50.0 available incl. reserved
+Claude, at API prices  $55.75 | 1.59 h active | since 2026-12-08
+Local CPU              592.8657 core-h | now 1.0 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.69 GB | cap 500 GB
+Project disk           468.72 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -170,16 +175,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 06:18 UTC
-Active time            1.57 h, of which 0.56 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 06:23 UTC
+Active time            1.59 h, of which 0.57 h thinking (running commands not
             included)
-Cost at API prices     $54.84 for the tokens used, at published prices
-Codex and Claude       $977.75 together | project cap $1000
-Commands run           585
+Cost at API prices     $55.75 for the tokens used, at published prices
+Codex and Claude       $978.67 together | project cap $1000
+Commands run           591
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.55            0.56              $54.84      580
+opus-5-5 / high               1.57            0.56              $55.75      586
 haiku-5-5 / medium            0.02            0.01            no price        3
 
 What Claude did
@@ -195,6 +200,11 @@ What Claude did
             empty replies from AusPass.
 2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search.
             Usable station records rose from 489,259 to 581,570.
+2026-12-10  Published new images of the 2021 Chignik earthquake, with 13 arrays
+            instead of 4.
+2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
+            download program.
+2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
 
 Full catalog and validation published.
 
@@ -212,16 +222,16 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-10 06:20:00 UTC
+RUPTURE IMAGING   2026-12-10 06:23:43 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $54.84 | 1.57 h active | since 2026-12-08
-Local CPU              592.7195 core-h | now 4.0 busy | peak 51.9 | cap 50
-CPU allocation         7 reserved (4 nice + 3 non-nice) | 50.0 available incl. reserved
+Claude, at API prices  $55.75 | 1.59 h active | since 2026-12-08
+Local CPU              592.8657 core-h | now 1.0 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.69 GB | cap 500 GB
+Project disk           468.72 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -280,16 +290,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 06:18 UTC
-Active time            1.57 h, of which 0.56 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 06:23 UTC
+Active time            1.59 h, of which 0.57 h thinking (running commands not
             included)
-Cost at API prices     $54.84 for the tokens used, at published prices
-Codex and Claude       $977.75 together | project cap $1000
-Commands run           585
+Cost at API prices     $55.75 for the tokens used, at published prices
+Codex and Claude       $978.67 together | project cap $1000
+Commands run           591
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.55            0.56              $54.84      580
+opus-5-5 / high               1.57            0.56              $55.75      586
 haiku-5-5 / medium            0.02            0.01            no price        3
 
 What Claude did
@@ -305,6 +315,11 @@ What Claude did
             empty replies from AusPass.
 2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search.
             Usable station records rose from 489,259 to 581,570.
+2026-12-10  Published new images of the 2021 Chignik earthquake, with 13 arrays
+            instead of 4.
+2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
+            download program.
+2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
 
 Full catalog and validation published.
 
@@ -329,16 +344,16 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-10 06:20:00 UTC
+RUPTURE IMAGING   2026-12-10 06:23:43 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $54.84 | 1.57 h active | since 2026-12-08
-Local CPU              592.7195 core-h | now 4.0 busy | peak 51.9 | cap 50
-CPU allocation         7 reserved (4 nice + 3 non-nice) | 50.0 available incl. reserved
+Claude, at API prices  $55.75 | 1.59 h active | since 2026-12-08
+Local CPU              592.8657 core-h | now 1.0 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.69 GB | cap 500 GB
+Project disk           468.72 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -397,16 +412,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 06:18 UTC
-Active time            1.57 h, of which 0.56 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 06:23 UTC
+Active time            1.59 h, of which 0.57 h thinking (running commands not
             included)
-Cost at API prices     $54.84 for the tokens used, at published prices
-Codex and Claude       $977.75 together | project cap $1000
-Commands run           585
+Cost at API prices     $55.75 for the tokens used, at published prices
+Codex and Claude       $978.67 together | project cap $1000
+Commands run           591
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.55            0.56              $54.84      580
+opus-5-5 / high               1.57            0.56              $55.75      586
 haiku-5-5 / medium            0.02            0.01            no price        3
 
 What Claude did
@@ -422,6 +437,11 @@ What Claude did
             empty replies from AusPass.
 2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search.
             Usable station records rose from 489,259 to 581,570.
+2026-12-10  Published new images of the 2021 Chignik earthquake, with 13 arrays
+            instead of 4.
+2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
+            download program.
+2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
 
 Full catalog and validation published.
 
