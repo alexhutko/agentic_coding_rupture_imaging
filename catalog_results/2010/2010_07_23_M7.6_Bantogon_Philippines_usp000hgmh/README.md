@@ -11,29 +11,36 @@ Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the s
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,220 |
-| Stations with a usable record | 70 (5.7%) |
-| Stations without a usable record | 1,150 (94.3%) |
+| Stations with a usable record | 803 (65.8%) |
+| – downloaded in this search | 733 |
+| – already on disk | 70 |
+| No data at any data center | 417 (34.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 31 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 70 (100.0%), 5 centers |
-| Download time | 1 min 47 s with requests in progress |
-| Longest data center | INGV, 31 s |
-| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
-| Data received | 9 MB |
+| From EarthScope | 621 (77.3%) |
+| From other data centers | 182 (22.7%), 7 centers |
+| Download time | 1 min 42 s while data centers were working on requests; 2 min 57 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 1 min 41 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 55 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 41 | 58.6% | 18 | 27 s | 4 MB |
-| University of Bergen | 13 | 18.6% | 12 | 21 s | 1 MB |
-| EPOS-France | 6 | 8.6% | 5 | 9 s | 3 MB |
-| NIEP | 6 | 8.6% | 7 | 6 s | 555 kB |
-| ORFEUS | 4 | 5.7% | 7 | 13 s | 1 MB |
-| INGV | 0 | 0.0% | 6 | 31 s | 0 kB |
-| 2 others | 0 | 0.0% | 7 | — | 1 kB |
+| EarthScope | 621 | 77.3% | 19 | 1 min 41 s | 46 MB |
+| KOERI | 54 | 6.7% | 2 | 43 s | 5 MB |
+| EPOS-France | 53 | 6.6% | 5 | 8 s | 4 MB |
+| GEOFON | 41 | 5.1% | 0 | — | — |
+| University of Bergen | 13 | 1.6% | 0 | — | — |
+| AusPass | 11 | 1.4% | 2 | 2 s | 828 kB |
+| NIEP | 6 | 0.7% | 0 | — | — |
+| ORFEUS | 4 | 0.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

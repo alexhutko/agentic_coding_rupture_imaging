@@ -11,33 +11,34 @@ Station coverage for the M7.4 Lebu Chile earthquake. Colors identify the regiona
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,691 |
 | Stations with a usable record | 1,177 (69.6%) |
-| – downloaded in this search | 965 |
-| – already on disk | 212 |
-| No data at any data center | 513 (30.3%) |
-| Data center failed | 1 (0.1%) |
+| – downloaded in this search | 0 |
+| – already on disk | 1,177 |
+| No data at any data center | 514 (30.4%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 79 |
 | From EarthScope | 955 (81.1%) |
 | From other data centers | 222 (18.9%), 6 centers |
-| Download time | 8 min 52 s with requests in progress; 19 min 16 s including waiting |
-| Longest data center | SCEDC, 7 min 9 s |
-| Longest single request | SCEDC, 1 min 22 s for responses from 164 stations |
-| Data received | 97 MB |
+| Download time | 2 s while data centers were working on requests; 9 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 955 | 81.1% | 47 | 5 min 21 s | 47 MB |
-| SCEDC | 148 | 12.6% | 38 | 7 min 9 s | 43 MB |
-| NCEDC | 36 | 3.1% | 7 | 1 min 19 s | 7 MB |
+| EarthScope | 955 | 81.1% | 0 | — | — |
+| SCEDC | 148 | 12.6% | 0 | — | — |
+| NCEDC | 36 | 3.1% | 0 | — | — |
 | EPOS-France | 26 | 2.2% | 0 | — | — |
 | IGN Spain | 7 | 0.6% | 0 | — | — |
-| GEOFON | 4 | 0.3% | 2 | 1 s | 95 kB |
-| University of São Paulo | 1 | 0.1% | 2 | 3 s | 0 kB |
+| GEOFON | 4 | 0.3% | 0 | — | — |
+| University of São Paulo | 1 | 0.1% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

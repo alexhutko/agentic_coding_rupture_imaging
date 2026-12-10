@@ -11,22 +11,33 @@ Station coverage for the M7.0 Methven New Zealand earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 44 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 500 |
+| Stations with a usable record | 323 (64.6%) |
+| – downloaded in this search | 279 |
+| – already on disk | 44 |
+| No data at any data center | 177 (35.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 18 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 44 (100.0%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 260 (80.5%) |
+| From other data centers | 63 (19.5%), 4 centers |
+| Download time | 1 min 13 s while data centers were working on requests; 3 min 28 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 1 min 12 s |
+| Single request that took longest | EarthScope, 45 s for seismograms from 200 stations |
+| Data received | 21 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EPOS-France | 20 | 45.5% |
-| GEOFON | 19 | 43.2% |
-| ORFEUS | 5 | 11.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 260 | 80.5% | 10 | 1 min 12 s | 20 MB |
+| EPOS-France | 20 | 6.2% | 0 | — | — |
+| GEOFON | 20 | 6.2% | 1 | 14 s | 18 kB |
+| AusPass | 18 | 5.6% | 2 | 3 s | 1 MB |
+| ORFEUS | 5 | 1.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

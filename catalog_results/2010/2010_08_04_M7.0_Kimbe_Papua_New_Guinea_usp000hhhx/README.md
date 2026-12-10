@@ -11,23 +11,33 @@ Station coverage for the M7.0 Kimbe Papua New Guinea earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 609 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 948 |
+| Stations with a usable record | 611 (64.5%) |
+| – downloaded in this search | 2 |
+| – already on disk | 609 |
+| No data at any data center | 337 (35.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 386 |
-| From EarthScope | 595 (97.7%) |
-| From other data centers | 14 (2.3%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 595 (97.4%) |
+| From other data centers | 16 (2.6%), 3 centers |
+| Download time | 1 s while data centers were working on requests; 3 min 28 s including time spent waiting for other earthquakes |
+| Data center that took longest | GEOFON, 1 s |
+| Single request that took longest | GEOFON, 1 s for instrument responses from 2 stations |
+| Data received | 14 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 595 | 97.7% |
-| EPOS-France | 6 | 1.0% |
-| GEOFON | 6 | 1.0% |
-| NCEDC | 2 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 595 | 97.4% | 0 | — | — |
+| GEOFON | 8 | 1.3% | 1 | 1 s | 14 kB |
+| EPOS-France | 6 | 1.0% | 0 | — | — |
+| NCEDC | 2 | 0.3% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

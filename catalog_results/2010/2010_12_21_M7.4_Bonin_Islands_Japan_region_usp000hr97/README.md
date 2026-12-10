@@ -11,26 +11,37 @@ Station coverage for the M7.4 Bonin Islands Japan region earthquake. Colors iden
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 1,052 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 2,115 |
+| Stations with a usable record | 1,409 (66.6%) |
+| – downloaded in this search | 357 |
+| – already on disk | 1,052 |
+| No data at any data center | 706 (33.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 748 |
-| From EarthScope | 947 (90.0%) |
-| From other data centers | 105 (10.0%), 6 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,009 (71.6%) |
+| From other data centers | 400 (28.4%), 10 centers |
+| Download time | 2 min 4 s while data centers were working on requests; 3 min 33 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 58 s |
+| Single request that took longest | SCEDC, 31 s for seismograms from 172 stations |
+| Data received | 28 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 947 | 90.0% |
-| GEOFON | 39 | 3.7% |
-| NIEP | 32 | 3.0% |
-| University of Bergen | 27 | 2.6% |
-| EPOS-France | 5 | 0.5% |
-| BGR | 1 | 0.1% |
-| ORFEUS | 1 | 0.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,009 | 71.6% | 5 | 34 s | 3 MB |
+| SCEDC | 155 | 11.0% | 10 | 1 min 58 s | 11 MB |
+| GEOFON | 61 | 4.3% | 2 | 10 s | 1 MB |
+| KOERI | 57 | 4.0% | 2 | 37 s | 5 MB |
+| NCEDC | 47 | 3.3% | 5 | 29 s | 6 MB |
+| NIEP | 32 | 2.3% | 0 | — | — |
+| University of Bergen | 27 | 1.9% | 0 | — | — |
+| AusPass | 14 | 1.0% | 2 | 2 s | 885 kB |
+| 3 others | 7 | 0.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

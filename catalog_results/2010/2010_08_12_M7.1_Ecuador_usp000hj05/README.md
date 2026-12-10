@@ -11,28 +11,37 @@ Station coverage for the M7.1 Ecuador earthquake. Colors identify the regional a
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 321 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 2,762 |
+| Stations with a usable record | 1,908 (69.1%) |
+| – downloaded in this search | 1,587 |
+| – already on disk | 321 |
+| No data at any data center | 854 (30.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 234 |
-| From EarthScope | 68 (21.2%) |
-| From other data centers | 253 (78.8%), 10 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,337 (70.1%) |
+| From other data centers | 571 (29.9%), 12 centers |
+| Download time | 3 min 34 s while data centers were working on requests; 4 min 37 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 3 min 27 s |
+| Single request that took longest | ORFEUS, 58 s for seismograms from 162 stations |
+| Data received | 94 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 68 | 21.2% |
-| GEOFON | 49 | 15.3% |
-| IGN Spain | 46 | 14.3% |
-| INGV | 45 | 14.0% |
-| ETH Zurich | 35 | 10.9% |
-| EPOS-France | 26 | 8.1% |
-| ORFEUS | 22 | 6.9% |
-| BGR | 14 | 4.4% |
-| 3 others | 16 | 5.0% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,337 | 70.1% | 25 | 3 min 27 s | 69 MB |
+| SCEDC | 159 | 8.3% | 11 | 1 min 55 s | 13 MB |
+| ORFEUS | 121 | 6.3% | 4 | 1 min 5 s | 6 MB |
+| GEOFON | 51 | 2.7% | 2 | 2 s | 67 kB |
+| NCEDC | 48 | 2.5% | 5 | 29 s | 5 MB |
+| IGN Spain | 46 | 2.4% | 0 | — | — |
+| INGV | 45 | 2.4% | 0 | — | — |
+| ETH Zurich | 35 | 1.8% | 0 | — | — |
+| 6 others | 66 | 3.5% | 3 | — | 912 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,27 +11,37 @@ Station coverage for the M8.8 Maule, Chile earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,713 |
-| Stations with a usable record | 1,110 (64.8%) |
-| Stations without a usable record | 603 (35.2%) |
+| Stations with a usable record | 1,202 (70.2%) |
+| – downloaded in this search | 92 |
+| – already on disk | 1,110 |
+| No data at any data center | 510 (29.8%) |
+| The data center failed | 1 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 930 |
-| From EarthScope | 867 (78.1%) |
-| From other data centers | 243 (21.9%), 7 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 867 (72.1%) |
+| From other data centers | 335 (27.9%), 7 centers |
+| Download time | 1 min 35 s while data centers were working on requests; 3 min 39 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 32 s |
+| Single request that took longest | SCEDC, 33 s for instrument responses from 20 stations |
+| Data received | 12 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 867 | 78.1% |
-| supplied-public-archive | 164 | 14.8% |
-| NCEDC | 42 | 3.8% |
-| EPOS-France | 19 | 1.7% |
-| GEOFON | 8 | 0.7% |
-| IGN Spain | 6 | 0.5% |
-| ORFEUS | 3 | 0.3% |
-| SCEDC | 1 | 0.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 867 | 72.1% | 0 | — | — |
+| supplied-public-archive | 164 | 13.6% | 0 | — | — |
+| SCEDC | 93 | 7.7% | 8 | 1 min 32 s | 12 MB |
+| NCEDC | 42 | 3.5% | 0 | — | — |
+| EPOS-France | 19 | 1.6% | 0 | — | — |
+| GEOFON | 8 | 0.7% | 2 | 1 s | 0 kB |
+| IGN Spain | 6 | 0.5% | 0 | — | — |
+| ORFEUS | 3 | 0.2% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

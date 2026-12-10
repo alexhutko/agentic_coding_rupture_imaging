@@ -11,35 +11,36 @@ Station coverage for the M7.0 Katsuren haebaru Japan earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,093 |
-| Stations with a usable record | 1,244 (59.4%) |
-| – downloaded in this search | 647 |
-| – already on disk | 597 |
-| No data at any data center | 823 (39.3%) |
-| Data center failed | 26 (1.2%) |
+| Stations with a usable record | 1,266 (60.5%) |
+| – downloaded in this search | 22 |
+| – already on disk | 1,244 |
+| No data at any data center | 827 (39.5%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 377 |
-| From EarthScope | 681 (54.7%) |
-| From other data centers | 563 (45.3%), 11 centers |
-| Download time | 3 min 46 s with requests in progress; 12 min 0 s including waiting |
-| Longest data center | EarthScope, 3 min 38 s |
-| Longest single request | INGV, 1 min 26 s for waveforms from 149 stations |
-| Data received | 70 MB |
+| From EarthScope | 681 (53.8%) |
+| From other data centers | 585 (46.2%), 12 centers |
+| Download time | 4 s while data centers were working on requests; 19 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 4 s |
+| Single request that took longest | AusPass, 3 s for seismograms from 26 stations |
+| Data received | 1 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 681 | 54.7% | 36 | 3 min 38 s | 45 MB |
-| GEOFON | 123 | 9.9% | 4 | 12 s | 735 kB |
-| INGV | 79 | 6.4% | 4 | 2 min 17 s | 9 MB |
-| KOERI | 65 | 5.2% | 2 | 54 s | 8 MB |
-| ORFEUS | 47 | 3.8% | 5 | 10 s | 943 kB |
-| BGR | 46 | 3.7% | 2 | 2 s | 126 kB |
-| EPOS-France | 46 | 3.7% | 0 | — | — |
+| EarthScope | 681 | 53.8% | 0 | — | — |
+| GEOFON | 123 | 9.7% | 0 | — | — |
+| INGV | 79 | 6.2% | 0 | — | — |
+| KOERI | 65 | 5.1% | 0 | — | — |
+| ORFEUS | 47 | 3.7% | 0 | — | — |
+| BGR | 46 | 3.6% | 0 | — | — |
+| EPOS-France | 46 | 3.6% | 0 | — | — |
 | NOA | 45 | 3.6% | 0 | — | — |
-| 4 others | 112 | 9.0% | 13 | — | 6 MB |
+| AusPass | 22 | 1.7% | 2 | 4 s | 1 MB |
+| 4 others | 112 | 8.8% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

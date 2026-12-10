@@ -11,35 +11,36 @@ Station coverage for the M7.2 Meulaboh Indonesia earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,035 |
-| Stations with a usable record | 1,264 (62.1%) |
-| – downloaded in this search | 717 |
-| – already on disk | 547 |
-| No data at any data center | 749 (36.8%) |
-| Data center failed | 22 (1.1%) |
+| Stations with a usable record | 1,284 (63.1%) |
+| – downloaded in this search | 20 |
+| – already on disk | 1,264 |
+| No data at any data center | 751 (36.9%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 396 |
-| From EarthScope | 646 (51.1%) |
-| From other data centers | 618 (48.9%), 13 centers |
-| Download time | 4 min 52 s with requests in progress; 42 min 58 s including waiting |
-| Longest data center | EarthScope, 3 min 58 s |
-| Longest single request | INGV, 2 min 1 s for waveforms from 167 stations |
-| Data received | 77 MB |
+| From EarthScope | 646 (50.3%) |
+| From other data centers | 638 (49.7%), 14 centers |
+| Download time | 6 s while data centers were working on requests; 12 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 4 s |
+| Single request that took longest | AusPass, 2 s for instrument responses from 20 stations |
+| Data received | 1 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 646 | 51.1% | 24 | 3 min 58 s | 51 MB |
-| INGV | 175 | 13.8% | 6 | 2 min 58 s | 9 MB |
-| GEOFON | 128 | 10.1% | 2 | 4 s | 1 MB |
-| EPOS-France | 69 | 5.5% | 8 | 16 s | 6 MB |
-| ORFEUS | 64 | 5.1% | 5 | 11 s | 873 kB |
-| NOA | 50 | 4.0% | 1 | 2 s | 0 kB |
-| BGR | 41 | 3.2% | 2 | 2 s | 90 kB |
-| NIEP | 33 | 2.6% | 1 | 1 s | 0 kB |
-| 7 others | 58 | 4.6% | 6 | — | 9 MB |
+| EarthScope | 646 | 50.3% | 0 | — | — |
+| INGV | 175 | 13.6% | 0 | — | — |
+| GEOFON | 128 | 10.0% | 0 | — | — |
+| EPOS-France | 69 | 5.4% | 0 | — | — |
+| ORFEUS | 64 | 5.0% | 0 | — | — |
+| NOA | 50 | 3.9% | 0 | — | — |
+| BGR | 41 | 3.2% | 0 | — | — |
+| NIEP | 33 | 2.6% | 0 | — | — |
+| AusPass | 20 | 1.6% | 2 | 4 s | 1 MB |
+| 6 others | 58 | 4.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,22 +11,32 @@ Station coverage for the M7.0 Biak Indonesia earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 634 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 970 |
+| Stations with a usable record | 701 (72.3%) |
+| – downloaded in this search | 67 |
+| – already on disk | 634 |
+| No data at any data center | 269 (27.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 241 |
-| From EarthScope | 566 (89.3%) |
-| From other data centers | 68 (10.7%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 629 (89.7%) |
+| From other data centers | 72 (10.3%), 2 centers |
+| Download time | 38 s while data centers were working on requests; 6 min 43 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 38 s |
+| Single request that took longest | EarthScope, 29 s for seismograms from 169 stations |
+| Data received | 3 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 566 | 89.3% |
-| GEOFON | 36 | 5.7% |
-| EPOS-France | 32 | 5.0% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 629 | 89.7% | 6 | 38 s | 3 MB |
+| GEOFON | 40 | 5.7% | 2 | 17 s | 72 kB |
+| EPOS-France | 32 | 4.6% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

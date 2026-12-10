@@ -11,24 +11,36 @@ Station coverage for the M7.3 Gadung Philippines earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 240 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 1,240 |
+| Stations with a usable record | 815 (65.7%) |
+| – downloaded in this search | 575 |
+| – already on disk | 240 |
+| No data at any data center | 425 (34.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 154 |
-| From EarthScope | 155 (64.6%) |
-| From other data centers | 85 (35.4%), 4 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 628 (77.1%) |
+| From other data centers | 187 (22.9%), 7 centers |
+| Download time | 2 min 12 s while data centers were working on requests; 2 min 48 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 2 min 11 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 37 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 155 | 64.6% |
-| EPOS-France | 51 | 21.2% |
-| NIEP | 17 | 7.1% |
-| University of Bergen | 13 | 5.4% |
-| ORFEUS | 4 | 1.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 628 | 77.1% | 17 | 2 min 11 s | 30 MB |
+| KOERI | 58 | 7.1% | 2 | 36 s | 5 MB |
+| EPOS-France | 51 | 6.3% | 0 | — | — |
+| GEOFON | 33 | 4.0% | 4 | 28 s | 2 MB |
+| NIEP | 17 | 2.1% | 0 | — | — |
+| University of Bergen | 13 | 1.6% | 0 | — | — |
+| AusPass | 11 | 1.3% | 2 | 3 s | 779 kB |
+| ORFEUS | 4 | 0.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
