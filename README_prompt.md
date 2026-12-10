@@ -6,13 +6,13 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 17:02:55 UTC
+RUPTURE IMAGING   2026-12-10 17:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $69.56 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 1.90 h | medium (Haiku 5.5) 0.04 h
-Claude current limits used: 5-hour 32% | weekly 26% | read 2026-12-10 17:02 UTC
+Claude, at API prices  $70.84 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.94 h | medium (Haiku 5.5) 0.04 h
+Claude current limits used: 5-hour 35% | weekly 26% | read 2026-12-10 17:08 UTC
 Opus 5.5, time above 80% of 5-hour limit: 0.00 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: 0.00 h | recorded since 2026-12-10
 Local CPU              597.8841 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -72,16 +72,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 17:02 UTC
-Active time            1.94 h, of which 0.71 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 17:08 UTC
+Active time            1.98 h, of which 0.72 h thinking (running commands not
             included)
-Cost at API prices     $69.56 for the tokens used, at published prices
-Commands run           703
-5-hour limit           32% used now | highest 32% | 0.0 h above 80% since 2026-12-10
+Cost at API prices     $70.84 for the tokens used, at published prices
+Commands run           710
+5-hour limit           35% used now | highest 35% | 0.0 h above 80% since 2026-12-10
 Weekly limit           26% used now | highest 26% | 0.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.90            0.69              $69.56      684
+opus-5-5 / high               1.94            0.70              $70.84      690
 haiku-5-5 / medium            0.04            0.02            no price       19
 
 What Claude did
