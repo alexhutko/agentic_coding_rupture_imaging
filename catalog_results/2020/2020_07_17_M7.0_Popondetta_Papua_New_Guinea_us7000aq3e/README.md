@@ -11,29 +11,30 @@ Station coverage for the M7.0 Popondetta Papua New Guinea earthquake. Colors ide
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,122 |
 | Stations with a usable record | 775 (69.1%) |
-| – downloaded in this search | 455 |
-| – already on disk | 320 |
+| – downloaded in this search | 0 |
+| – already on disk | 775 |
 | No data at any data center | 345 (30.7%) |
-| Data center failed | 2 (0.2%) |
+| The data center failed | 2 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 166 |
 | From EarthScope | 713 (92.0%) |
 | From other data centers | 62 (8.0%), 2 centers |
-| Download time | 1 min 18 s with requests in progress; 2 min 16 s including waiting |
-| Longest data center | EarthScope, 1 min 12 s |
-| Longest single request | EarthScope, 38 s for waveforms from 200 stations |
-| Data received | 36 MB |
+| Download time | 2 s while data centers were working on requests; 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 1 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 713 | 92.0% | 16 | 1 min 12 s | 33 MB |
+| EarthScope | 713 | 92.0% | 0 | — | — |
 | EPOS-France | 37 | 4.8% | 0 | — | — |
-| GEOFON | 25 | 3.2% | 11 | 28 s | 3 MB |
+| GEOFON | 25 | 3.2% | 0 | — | — |
+| AusPass | 0 | 0.0% | 3 | 2 s | 1 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

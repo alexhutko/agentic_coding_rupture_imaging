@@ -11,27 +11,38 @@ Station coverage for the M7.7 Lucea Jamaica earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 4,926 |
-| Stations with a usable record | 900 (18.3%) |
-| Stations without a usable record | 4,026 (81.7%) |
+| Stations with a usable record | 3,677 (74.6%) |
+| – downloaded in this search | 2,777 |
+| – already on disk | 900 |
+| No data at any data center | 1,249 (25.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 467 |
-| From EarthScope | 294 (33.9%) |
-| From other data centers | 572 (66.1%), 6 centers |
+| From EarthScope | 1,280 (35.1%) |
+| From other data centers | 2,363 (64.9%), 16 centers |
 | Data center not recorded | 34 |
-| Download time | Not recorded for this search |
+| Download time | 8 min 15 s while data centers were working on requests; 31 min 51 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 4 min 57 s |
+| Single request that took longest | INGV, 3 min 1 s for seismograms from 200 stations |
+| Data received | 262 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 294 | 33.9% |
-| BGR | 119 | 13.7% |
-| University of Bergen | 108 | 12.5% |
-| IGN Spain | 106 | 12.2% |
-| ETH Zurich | 105 | 12.1% |
-| NOA | 85 | 9.8% |
-| NIEP | 49 | 5.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,280 | 35.1% | 31 | 4 min 57 s | 72 MB |
+| ORFEUS | 530 | 14.5% | 12 | 4 min 5 s | 68 MB |
+| INGV | 282 | 7.7% | 8 | 4 min 48 s | 39 MB |
+| SCEDC | 255 | 7.0% | 17 | 2 min 42 s | 18 MB |
+| GEOFON | 209 | 5.7% | 8 | 1 min 5 s | 17 MB |
+| EPOS-France | 189 | 5.2% | 13 | 23 s | 17 MB |
+| LMU Munich | 124 | 3.4% | 3 | 22 s | 10 MB |
+| BGR | 119 | 3.3% | 1 | 1 s | 0 kB |
+| 10 others | 655 | 18.0% | 19 | — | 20 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
