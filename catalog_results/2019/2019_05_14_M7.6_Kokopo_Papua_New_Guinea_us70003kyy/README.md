@@ -11,33 +11,29 @@ Station coverage for the M7.6 Kokopo Papua New Guinea earthquake. Colors identif
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,613 |
 | Stations with a usable record | 1,186 (73.5%) |
-| – downloaded in this search | 711 |
-| – already on disk | 475 |
+| – downloaded in this search | 0 |
+| – already on disk | 1,186 |
 | No data at any data center | 388 (24.1%) |
-| Data center failed | 39 (2.4%) |
+| The data center failed | 39 (2.4%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 277 |
 | From EarthScope | 1,036 (87.4%) |
 | From other data centers | 150 (12.6%), 5 centers |
-| Download time | 2 min 29 s with requests in progress; 7 min 45 s including waiting |
-| Longest data center | NCEDC, 1 min 57 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 62 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 1,036 | 87.4% | 14 | 1 min 26 s | 45 MB |
-| GEOFON | 80 | 6.7% | 10 | 38 s | 6 MB |
-| NCEDC | 54 | 4.6% | 15 | 1 min 57 s | 10 MB |
-| SCEDC | 9 | 0.8% | 2 | 3 s | 0 kB |
-| EPOS-France | 6 | 0.5% | 0 | — | — |
-| INGV | 1 | 0.1% | 0 | — | — |
-| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,036 | 87.4% |
+| GEOFON | 80 | 6.7% |
+| NCEDC | 54 | 4.6% |
+| SCEDC | 9 | 0.8% |
+| EPOS-France | 6 | 0.5% |
+| INGV | 1 | 0.1% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

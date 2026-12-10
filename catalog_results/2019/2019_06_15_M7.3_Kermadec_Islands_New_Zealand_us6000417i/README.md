@@ -11,33 +11,33 @@ Station coverage for the M7.3 Kermadec Islands New Zealand earthquake. Colors id
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,411 |
-| Stations with a usable record | 766 (54.3%) |
-| – downloaded in this search | 352 |
-| – already on disk | 414 |
-| No data at any data center | 336 (23.8%) |
-| Data center failed | 83 (5.9%) |
-| Never requested, or cut off | 226 (16.0%) |
+| Stations with a usable record | 1,023 (72.5%) |
+| – downloaded in this search | 257 |
+| – already on disk | 766 |
+| No data at any data center | 388 (27.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 237 |
-| From EarthScope | 608 (79.4%) |
-| From other data centers | 158 (20.6%), 5 centers |
-| Download time | 6 min 13 s with requests in progress; 10 min 54 s including waiting |
-| Longest data center | SCEDC, 5 min 9 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 70 MB |
+| From EarthScope | 608 (59.4%) |
+| From other data centers | 415 (40.6%), 6 centers |
+| Download time | 2 min 43 s while data centers were working on requests; 5 min 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 41 s |
+| Single request that took longest | SCEDC, 34 s for seismograms from 200 stations |
+| Data received | 15 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 608 | 79.4% | 8 | 57 s | 29 MB |
-| NCEDC | 88 | 11.5% | 15 | 3 min 4 s | 19 MB |
-| GEOFON | 38 | 5.0% | 4 | 20 s | 129 kB |
-| SCEDC | 26 | 3.4% | 22 | 5 min 9 s | 22 MB |
-| EPOS-France | 5 | 0.7% | 0 | — | — |
+| EarthScope | 608 | 59.4% | 0 | — | — |
+| SCEDC | 235 | 23.0% | 16 | 2 min 41 s | 13 MB |
+| NCEDC | 88 | 8.6% | 0 | — | — |
+| AusPass | 48 | 4.7% | 2 | 5 s | 3 MB |
+| GEOFON | 38 | 3.7% | 0 | — | — |
+| EPOS-France | 5 | 0.5% | 0 | — | — |
 | University of Bergen | 1 | 0.1% | 0 | — | — |
-| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

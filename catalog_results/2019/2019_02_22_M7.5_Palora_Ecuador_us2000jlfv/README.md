@@ -11,35 +11,35 @@ Station coverage for the M7.5 Palora Ecuador earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,308 |
 | Stations with a usable record | 3,247 (75.4%) |
-| – downloaded in this search | 2,236 |
-| – already on disk | 1,011 |
-| No data at any data center | 1,055 (24.5%) |
-| Data center failed | 6 (0.1%) |
+| – downloaded in this search | 0 |
+| – already on disk | 3,247 |
+| No data at any data center | 1,061 (24.6%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 567 |
 | From EarthScope | 1,794 (55.3%) |
 | From other data centers | 1,453 (44.7%), 13 centers |
-| Download time | 8 min 35 s with requests in progress; 13 min 13 s including waiting |
-| Longest data center | SCEDC, 7 min 24 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 254 MB |
+| Download time | 3 s while data centers were working on requests; 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 s |
+| Single request that took longest | SCEDC, 1 s for seismograms from 5 stations |
+| Data received | 33 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,794 | 55.3% | 29 | 2 min 26 s | 116 MB |
-| ORFEUS | 434 | 13.4% | 8 | 1 min 53 s | 35 MB |
-| EPOS-France | 236 | 7.3% | 19 | 49 s | 39 MB |
-| SCEDC | 227 | 7.0% | 42 | 7 min 24 s | 35 MB |
+| EarthScope | 1,794 | 55.3% | 0 | — | — |
+| ORFEUS | 434 | 13.4% | 0 | — | — |
+| EPOS-France | 236 | 7.3% | 0 | — | — |
+| SCEDC | 227 | 7.0% | 1 | 1 s | 33 kB |
 | IGN Spain | 106 | 3.3% | 0 | — | — |
-| GEOFON | 103 | 3.2% | 4 | 6 s | 276 kB |
-| ETH Zurich | 98 | 3.0% | 2 | 2 s | 51 kB |
-| NCEDC | 75 | 2.3% | 15 | 2 min 11 s | 24 MB |
-| 8 others | 174 | 5.4% | 8 | — | 5 MB |
+| GEOFON | 103 | 3.2% | 0 | — | — |
+| ETH Zurich | 98 | 3.0% | 0 | — | — |
+| NCEDC | 75 | 2.3% | 0 | — | — |
+| 7 others | 174 | 5.4% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

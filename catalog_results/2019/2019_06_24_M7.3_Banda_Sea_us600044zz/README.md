@@ -11,29 +11,30 @@ Station coverage for the M7.3 Banda Sea earthquake. Colors identify the regional
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,162 |
 | Stations with a usable record | 869 (74.8%) |
-| – downloaded in this search | 237 |
-| – already on disk | 632 |
-| No data at any data center | 288 (24.8%) |
-| Data center failed | 5 (0.4%) |
+| – downloaded in this search | 0 |
+| – already on disk | 869 |
+| No data at any data center | 293 (25.2%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 364 |
 | From EarthScope | 651 (74.9%) |
 | From other data centers | 218 (25.1%), 2 centers |
-| Download time | 55 s with requests in progress; 11 min 32 s including waiting |
-| Longest data center | EarthScope, 41 s |
-| Longest single request | EarthScope, 27 s for waveforms from 200 stations |
-| Data received | 18 MB |
+| Download time | 1 s while data centers were working on requests; 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 5 stations |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 651 | 74.9% | 6 | 41 s | 18 MB |
-| GEOFON | 171 | 19.7% | 9 | 18 s | 108 kB |
+| EarthScope | 651 | 74.9% | 0 | — | — |
+| GEOFON | 171 | 19.7% | 0 | — | — |
 | EPOS-France | 47 | 5.4% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

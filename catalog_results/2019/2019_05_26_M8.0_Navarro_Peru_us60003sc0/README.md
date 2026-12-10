@@ -11,35 +11,36 @@ Station coverage for the M8.0 Northern Peru earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,938 |
 | Stations with a usable record | 2,970 (75.4%) |
-| – downloaded in this search | 2,048 |
-| – already on disk | 922 |
-| No data at any data center | 967 (24.6%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 2,970 |
+| No data at any data center | 968 (24.6%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 657 |
 | From EarthScope | 1,680 (56.6%) |
 | From other data centers | 1,290 (43.4%), 13 centers |
-| Download time | 7 min 59 s with requests in progress; 15 min 44 s including waiting |
-| Longest data center | SCEDC, 6 min 19 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 286 MB |
+| Download time | 1 s while data centers were working on requests; 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,680 | 56.6% | 27 | 2 min 24 s | 121 MB |
-| ORFEUS | 389 | 13.1% | 8 | 2 min 4 s | 32 MB |
-| EPOS-France | 250 | 8.4% | 32 | 1 min 5 s | 54 MB |
-| SCEDC | 232 | 7.8% | 38 | 6 min 19 s | 38 MB |
+| EarthScope | 1,680 | 56.6% | 0 | — | — |
+| ORFEUS | 389 | 13.1% | 0 | — | — |
+| EPOS-France | 250 | 8.4% | 0 | — | — |
+| SCEDC | 232 | 7.8% | 0 | — | — |
 | IGN Spain | 103 | 3.5% | 0 | — | — |
-| GEOFON | 99 | 3.3% | 4 | 20 s | 5 MB |
-| NCEDC | 84 | 2.8% | 15 | 2 min 29 s | 36 MB |
-| ETH Zurich | 70 | 2.4% | 1 | 1 s | 0 kB |
-| 7 others | 63 | 2.1% | 6 | — | 319 kB |
+| GEOFON | 99 | 3.3% | 0 | — | — |
+| NCEDC | 84 | 2.8% | 0 | — | — |
+| ETH Zurich | 70 | 2.4% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 6 others | 63 | 2.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

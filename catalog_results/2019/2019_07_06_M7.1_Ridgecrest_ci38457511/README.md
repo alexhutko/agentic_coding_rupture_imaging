@@ -17,14 +17,14 @@ Station coverage for the M7.1 Ridgecrest Earthquake Sequence earthquake. Colors 
 | – downloaded in this search | 1,486 |
 | – already on disk | 1,426 |
 | No data at any data center | 959 (24.8%) |
-| Data center failed | 0 (0.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 730 |
 | From EarthScope | 1,100 (37.8%) |
 | From other data centers | 1,812 (62.2%), 12 centers |
-| Download time | 3 min 9 s with requests in progress; 10 min 2 s including waiting |
-| Longest data center | ORFEUS, 2 min 40 s |
-| Longest single request | ORFEUS, 1 min 39 s for waveforms from 200 stations |
+| Download time | 3 min 9 s while data centers were working on requests; 10 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | ORFEUS, 2 min 40 s |
+| Single request that took longest | ORFEUS, 1 min 39 s for seismograms from 200 stations |
 | Data received | 145 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
@@ -39,7 +39,7 @@ Station coverage for the M7.1 Ridgecrest Earthquake Sequence earthquake. Colors 
 | BGR | 110 | 3.8% | 2 | 3 s | 240 kB |
 | 5 others | 273 | 9.4% | 2 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
