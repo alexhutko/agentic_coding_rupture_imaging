@@ -11,29 +11,36 @@ Station coverage for the M7.7 Scotia Sea earthquake. Colors identify the regiona
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,206 |
-| Stations with a usable record | 287 (23.8%) |
-| Stations without a usable record | 919 (76.2%) |
+| Stations with a usable record | 549 (45.5%) |
+| – downloaded in this search | 262 |
+| – already on disk | 287 |
+| No data at any data center | 657 (54.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 171 |
-| From EarthScope | 70 (24.4%) |
-| From other data centers | 217 (75.6%), 5 centers |
-| Download time | 3 min 19 s with requests in progress |
-| Longest data center | GEOFON, 2 min 7 s |
-| Longest single request | GEOFON, 34 s for waveforms from 80 stations |
-| Data received | 37 MB |
+| From EarthScope | 320 (58.3%) |
+| From other data centers | 229 (41.7%), 6 centers |
+| Download time | 2 min 9 s while data centers were working on requests; 3 min 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 2 min 7 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 19 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 116 | 40.4% | 28 | 2 min 7 s | 15 MB |
-| EPOS-France | 70 | 24.4% | 13 | 22 s | 9 MB |
-| EarthScope | 70 | 24.4% | 16 | 1 min 50 s | 10 MB |
-| University of São Paulo | 27 | 9.4% | 5 | 15 s | 2 MB |
-| INGV | 2 | 0.7% | 3 | 5 s | 112 kB |
-| ORFEUS | 2 | 0.7% | 6 | 5 s | 165 kB |
-| 1 other | 0 | 0.0% | 2 | 1 s | 0 kB |
+| EarthScope | 320 | 58.3% | 16 | 2 min 7 s | 18 MB |
+| GEOFON | 116 | 21.1% | 0 | — | — |
+| EPOS-France | 70 | 12.8% | 0 | — | — |
+| University of São Paulo | 27 | 4.9% | 0 | — | — |
+| AusPass | 12 | 2.2% | 2 | 2 s | 458 kB |
+| INGV | 2 | 0.4% | 0 | — | — |
+| ORFEUS | 2 | 0.4% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

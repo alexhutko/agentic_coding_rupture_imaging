@@ -11,29 +11,38 @@ Station coverage for the M7.7 Bela Pakistan earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 2,899 |
-| Stations with a usable record | 729 (25.1%) |
-| Stations without a usable record | 2,170 (74.9%) |
+| Stations with a usable record | 1,835 (63.3%) |
+| – downloaded in this search | 1,106 |
+| – already on disk | 729 |
+| No data at any data center | 1,064 (36.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 465 |
-| From EarthScope | 48 (7.0%) |
-| From other data centers | 633 (93.0%), 9 centers |
+| From EarthScope | 530 (29.7%) |
+| From other data centers | 1,257 (70.3%), 13 centers |
 | Data center not recorded | 48 |
-| Download time | Not recorded for this search |
+| Download time | 6 min 47 s while data centers were working on requests; 7 min 46 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 27 s |
+| Single request that took longest | INGV, 3 min 12 s for seismograms from 200 stations |
+| Data received | 88 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| GEOFON | 194 | 28.5% |
-| NOA | 92 | 13.5% |
-| BGR | 73 | 10.7% |
-| EPOS-France | 69 | 10.1% |
-| University of Bergen | 59 | 8.7% |
-| NIEP | 54 | 7.9% |
-| IGN Spain | 50 | 7.3% |
-| EarthScope | 48 | 7.0% |
-| 2 others | 42 | 6.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 530 | 29.7% | 36 | 5 min 27 s | 42 MB |
+| GEOFON | 299 | 16.7% | 6 | 40 s | 7 MB |
+| INGV | 211 | 11.8% | 6 | 3 min 44 s | 17 MB |
+| EPOS-France | 180 | 10.1% | 12 | 15 s | 9 MB |
+| ORFEUS | 123 | 6.9% | 7 | 1 min 2 s | 6 MB |
+| NOA | 92 | 5.1% | 1 | 1 s | 0 kB |
+| BGR | 73 | 4.1% | 1 | 1 s | 0 kB |
+| University of Bergen | 66 | 3.7% | 5 | 5 s | 659 kB |
+| 7 others | 213 | 11.9% | 7 | — | 6 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

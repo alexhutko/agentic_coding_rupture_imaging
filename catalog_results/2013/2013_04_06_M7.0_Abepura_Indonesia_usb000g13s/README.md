@@ -11,31 +11,32 @@ Station coverage for the M7.0 Abepura Indonesia earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 950 |
-| Stations with a usable record | 692 (72.8%) |
-| – downloaded in this search | 237 |
-| – already on disk | 455 |
-| No data at any data center | 247 (26.0%) |
-| Data center failed | 11 (1.2%) |
+| Stations with a usable record | 700 (73.7%) |
+| – downloaded in this search | 8 |
+| – already on disk | 692 |
+| No data at any data center | 250 (26.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 318 |
-| From EarthScope | 467 (67.5%) |
-| From other data centers | 225 (32.5%), 4 centers |
-| Download time | 48 s with requests in progress; 3 min 46 s including waiting |
-| Longest data center | EarthScope, 48 s |
-| Longest single request | EarthScope, 40 s for waveforms from 200 stations |
-| Data received | 19 MB |
+| From EarthScope | 467 (66.7%) |
+| From other data centers | 233 (33.3%), 5 centers |
+| Download time | 8 s while data centers were working on requests; 18 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 8 s |
+| Single request that took longest | AusPass, 6 s for instrument responses from 8 stations |
+| Data received | 510 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 467 | 67.5% | 9 | 48 s | 12 MB |
-| GEOFON | 99 | 14.3% | 2 | 9 s | 69 kB |
-| EPOS-France | 90 | 13.0% | 8 | 17 s | 7 MB |
-| ETH Zurich | 33 | 4.8% | 0 | — | — |
+| EarthScope | 467 | 66.7% | 0 | — | — |
+| GEOFON | 99 | 14.1% | 0 | — | — |
+| EPOS-France | 90 | 12.9% | 0 | — | — |
+| ETH Zurich | 33 | 4.7% | 0 | — | — |
+| AusPass | 8 | 1.1% | 2 | 8 s | 510 kB |
 | INGV | 3 | 0.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

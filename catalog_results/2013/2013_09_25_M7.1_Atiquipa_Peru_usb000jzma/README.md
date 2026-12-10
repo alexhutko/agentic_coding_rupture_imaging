@@ -11,35 +11,36 @@ Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,671 |
 | Stations with a usable record | 2,005 (75.1%) |
-| – downloaded in this search | 1,494 |
-| – already on disk | 511 |
-| No data at any data center | 665 (24.9%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 2,005 |
+| No data at any data center | 666 (24.9%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 225 |
 | From EarthScope | 1,551 (77.4%) |
 | From other data centers | 454 (22.6%), 9 centers |
-| Download time | 7 min 28 s with requests in progress; 21 min 10 s including waiting |
-| Longest data center | SCEDC, 6 min 17 s |
-| Longest single request | SCEDC, 1 min 30 s for responses from 179 stations |
-| Data received | 141 MB |
+| Download time | 5 s while data centers were working on requests; 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,551 | 77.4% | 24 | 2 min 58 s | 91 MB |
-| SCEDC | 171 | 8.5% | 30 | 6 min 17 s | 38 MB |
-| GEOFON | 94 | 4.7% | 2 | 9 s | 216 kB |
-| NCEDC | 61 | 3.0% | 6 | 1 min 26 s | 11 MB |
+| EarthScope | 1,551 | 77.4% | 0 | — | — |
+| SCEDC | 171 | 8.5% | 0 | — | — |
+| GEOFON | 94 | 4.7% | 0 | — | — |
+| NCEDC | 61 | 3.0% | 0 | — | — |
 | IGN Spain | 48 | 2.4% | 0 | — | — |
-| EPOS-France | 43 | 2.1% | 3 | 2 s | 0 kB |
+| EPOS-France | 43 | 2.1% | 0 | — | — |
 | ORFEUS | 29 | 1.4% | 0 | — | — |
 | ICGC | 3 | 0.1% | 0 | — | — |
-| 4 others | 5 | 0.2% | 4 | — | 24 kB |
+| AusPass | 0 | 0.0% | 1 | 2 s | 0 kB |
+| 2 others | 5 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

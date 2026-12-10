@@ -11,35 +11,35 @@ Station coverage for the M7.0 Atka Alaska earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,598 |
-| Stations with a usable record | 3,291 (71.6%) |
-| – downloaded in this search | 2,386 |
-| – already on disk | 905 |
-| No data at any data center | 1,292 (28.1%) |
-| Data center failed | 15 (0.3%) |
+| Stations with a usable record | 3,292 (71.6%) |
+| – downloaded in this search | 1 |
+| – already on disk | 3,291 |
+| No data at any data center | 1,298 (28.2%) |
+| The data center failed | 8 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 491 |
 | From EarthScope | 1,954 (59.4%) |
-| From other data centers | 1,337 (40.6%), 15 centers |
-| Download time | 11 min 20 s with requests in progress; 18 min 48 s including waiting |
-| Longest data center | EarthScope, 7 min 44 s |
-| Longest single request | INGV, 2 min 2 s for waveforms from 200 stations |
-| Data received | 244 MB |
+| From other data centers | 1,338 (40.6%), 15 centers |
+| Download time | 20 s while data centers were working on requests; 21 s including time spent waiting for other earthquakes |
+| Data center that took longest | GEOFON, 19 s |
+| Single request that took longest | GEOFON, 14 s for instrument responses from 1 station |
+| Data received | 573 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,954 | 59.4% | 54 | 7 min 44 s | 148 MB |
-| GEOFON | 215 | 6.5% | 22 | 2 min 13 s | 18 MB |
-| INGV | 169 | 5.1% | 6 | 2 min 58 s | 13 MB |
-| SCEDC | 169 | 5.1% | 33 | 7 min 11 s | 32 MB |
-| EPOS-France | 157 | 4.8% | 2 | 2 s | 216 kB |
-| ORFEUS | 113 | 3.4% | 7 | 1 min 16 s | 9 MB |
-| KOERI | 89 | 2.7% | 2 | 53 s | 11 MB |
+| EarthScope | 1,954 | 59.4% | 0 | — | — |
+| GEOFON | 216 | 6.6% | 5 | 19 s | 573 kB |
+| INGV | 169 | 5.1% | 0 | — | — |
+| SCEDC | 169 | 5.1% | 0 | — | — |
+| EPOS-France | 157 | 4.8% | 0 | — | — |
+| ORFEUS | 113 | 3.4% | 0 | — | — |
+| KOERI | 89 | 2.7% | 0 | — | — |
 | ETH Zurich | 73 | 2.2% | 0 | — | — |
-| 8 others | 352 | 10.7% | 16 | — | 13 MB |
+| 8 others | 352 | 10.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

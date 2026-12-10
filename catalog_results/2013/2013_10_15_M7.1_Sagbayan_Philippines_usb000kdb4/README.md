@@ -11,24 +11,38 @@ Station coverage for the M7.1 Sagbayan Philippines earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,601 |
-| Stations with a usable record | 182 (11.4%) |
-| Stations without a usable record | 1,419 (88.6%) |
+| Stations with a usable record | 1,122 (70.1%) |
+| – downloaded in this search | 940 |
+| – already on disk | 182 |
+| No data at any data center | 479 (29.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 99 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 88 (100.0%), 4 centers |
+| From EarthScope | 635 (61.8%) |
+| From other data centers | 393 (38.2%), 9 centers |
 | Data center not recorded | 94 |
-| Download time | Not recorded for this search |
+| Download time | 2 min 49 s while data centers were working on requests; 14 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 2 min 48 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 67 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| NIEP | 40 | 45.5% |
-| ETH Zurich | 31 | 35.2% |
-| University of Bergen | 10 | 11.4% |
-| NOA | 7 | 8.0% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 635 | 61.8% | 21 | 2 min 48 s | 46 MB |
+| GEOFON | 113 | 11.0% | 5 | 25 s | 6 MB |
+| KOERI | 98 | 9.5% | 2 | 45 s | 8 MB |
+| EPOS-France | 82 | 8.0% | 5 | 9 s | 5 MB |
+| NIEP | 40 | 3.9% | 1 | 1 s | 0 kB |
+| ETH Zurich | 31 | 3.0% | 0 | — | — |
+| University of Bergen | 17 | 1.7% | 4 | 5 s | 582 kB |
+| NOA | 7 | 0.7% | 0 | — | — |
+| 3 others | 5 | 0.5% | 5 | — | 351 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

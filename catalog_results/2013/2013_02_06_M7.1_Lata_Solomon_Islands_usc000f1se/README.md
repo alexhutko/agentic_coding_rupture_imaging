@@ -11,34 +11,34 @@ Station coverage for the M7.1 Lata Solomon Islands earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,512 |
-| Stations with a usable record | 982 (64.9%) |
-| – downloaded in this search | 522 |
-| – already on disk | 460 |
-| No data at any data center | 348 (23.0%) |
-| Data center failed | 13 (0.9%) |
-| Never requested, or cut off | 169 (11.2%) |
+| Stations with a usable record | 1,156 (76.5%) |
+| – downloaded in this search | 174 |
+| – already on disk | 982 |
+| No data at any data center | 356 (23.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 146 |
-| From EarthScope | 820 (83.5%) |
-| From other data centers | 162 (16.5%), 6 centers |
-| Download time | 6 min 25 s with requests in progress; 24 min 49 s including waiting |
-| Longest data center | SCEDC, 4 min 27 s |
-| Longest single request | SCEDC, 1 min 27 s for responses from 173 stations |
-| Data received | 67 MB |
+| From EarthScope | 820 (70.9%) |
+| From other data centers | 336 (29.1%), 7 centers |
+| Download time | 2 min 26 s while data centers were working on requests; 6 min 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 25 s |
+| Single request that took longest | SCEDC, 32 s for instrument responses from 20 stations |
+| Data received | 11 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 820 | 83.5% | 24 | 3 min 13 s | 35 MB |
-| NCEDC | 56 | 5.7% | 9 | 1 min 21 s | 12 MB |
-| GEOFON | 55 | 5.6% | 2 | 9 s | 77 kB |
-| ETH Zurich | 37 | 3.8% | 0 | — | — |
-| EPOS-France | 6 | 0.6% | 1 | 1 s | 0 kB |
-| SCEDC | 5 | 0.5% | 20 | 4 min 27 s | 20 MB |
+| EarthScope | 820 | 70.9% | 0 | — | — |
+| SCEDC | 172 | 14.9% | 11 | 2 min 25 s | 10 MB |
+| NCEDC | 56 | 4.8% | 0 | — | — |
+| GEOFON | 55 | 4.8% | 0 | — | — |
+| ETH Zurich | 37 | 3.2% | 0 | — | — |
+| AusPass | 7 | 0.6% | 2 | 2 s | 460 kB |
+| EPOS-France | 6 | 0.5% | 0 | — | — |
 | INGV | 3 | 0.3% | 0 | — | — |
-| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
