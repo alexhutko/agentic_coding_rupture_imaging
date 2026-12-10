@@ -11,23 +11,33 @@ Station coverage for the M7.4 Gorontalo Indonesia earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 867 |
-| Stations with a usable record | 478 (55.1%) |
-| Stations without a usable record | 389 (44.9%) |
+| Stations with a usable record | 484 (55.8%) |
+| – downloaded in this search | 6 |
+| – already on disk | 478 |
+| No data at any data center | 383 (44.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 265 |
-| From EarthScope | 381 (79.7%) |
-| From other data centers | 97 (20.3%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 381 (78.7%) |
+| From other data centers | 103 (21.3%), 4 centers |
+| Download time | 3 s while data centers were working on requests; 3 min 25 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 7 stations |
+| Data received | 390 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 381 | 79.7% |
-| GEOFON | 51 | 10.7% |
-| EPOS-France | 45 | 9.4% |
-| INGV | 1 | 0.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 381 | 78.7% | 0 | — | — |
+| GEOFON | 51 | 10.5% | 0 | — | — |
+| EPOS-France | 45 | 9.3% | 0 | — | — |
+| AusPass | 6 | 1.2% | 2 | 2 s | 390 kB |
+| INGV | 1 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

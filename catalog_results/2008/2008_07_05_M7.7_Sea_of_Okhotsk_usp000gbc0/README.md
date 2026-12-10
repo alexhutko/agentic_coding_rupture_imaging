@@ -11,36 +11,35 @@ Station coverage for the M7.7 Sea of Okhotsk earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,442 |
-| Stations with a usable record | 2,080 (60.4%) |
-| – downloaded in this search | 83 |
-| – already on disk | 1,997 |
-| No data at any data center | 1,185 (34.4%) |
-| Data center failed | 19 (0.6%) |
-| Never requested, or cut off | 158 (4.6%) |
+| Stations with a usable record | 2,239 (65.0%) |
+| – downloaded in this search | 159 |
+| – already on disk | 2,080 |
+| No data at any data center | 1,199 (34.8%) |
+| The data center failed | 4 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,421 |
-| From EarthScope | 1,406 (67.6%) |
-| From other data centers | 674 (32.4%), 12 centers |
-| Download time | 4 min 15 s with requests in progress; 5 min 13 s including waiting |
-| Longest data center | SCEDC, 4 min 9 s |
-| Longest single request | SCEDC, 1 min 20 s for responses from 160 stations |
-| Data received | 48 MB |
+| From EarthScope | 1,406 (62.8%) |
+| From other data centers | 833 (37.2%), 14 centers |
+| Download time | 1 min 35 s while data centers were working on requests; 6 min 9 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 30 s |
+| Single request that took longest | SCEDC, 29 s for instrument responses from 20 stations |
+| Data received | 9 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,406 | 67.6% | 3 | 31 s | 3 MB |
-| EPOS-France | 134 | 6.4% | 2 | 1 s | 77 kB |
-| INGV | 130 | 6.2% | 2 | 14 s | 904 kB |
-| GEOFON | 127 | 6.1% | 13 | 46 s | 3 MB |
-| ORFEUS | 58 | 2.8% | 3 | 3 s | 20 kB |
-| NCEDC | 50 | 2.4% | 8 | 1 min 28 s | 8 MB |
-| BGR | 36 | 1.7% | 2 | 2 s | 164 kB |
-| IGN Spain | 29 | 1.4% | 0 | — | — |
-| SCEDC | 0 | 0.0% | 20 | 4 min 9 s | 31 MB |
-| 6 others | 110 | 5.3% | 4 | — | 714 kB |
+| EarthScope | 1,406 | 62.8% | 0 | — | — |
+| SCEDC | 148 | 6.6% | 10 | 1 min 30 s | 8 MB |
+| EPOS-France | 134 | 6.0% | 0 | — | — |
+| GEOFON | 130 | 5.8% | 3 | 4 s | 229 kB |
+| INGV | 130 | 5.8% | 0 | — | — |
+| ORFEUS | 58 | 2.6% | 0 | — | — |
+| NCEDC | 50 | 2.2% | 0 | — | — |
+| BGR | 36 | 1.6% | 0 | — | — |
+| 7 others | 147 | 6.6% | 2 | — | 514 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,35 +11,36 @@ Station coverage for the M7.0 Namie Japan earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,962 |
-| Stations with a usable record | 1,961 (66.2%) |
-| – downloaded in this search | 229 |
-| – already on disk | 1,732 |
-| No data at any data center | 986 (33.3%) |
-| Data center failed | 15 (0.5%) |
+| Stations with a usable record | 1,969 (66.5%) |
+| – downloaded in this search | 8 |
+| – already on disk | 1,961 |
+| No data at any data center | 987 (33.3%) |
+| The data center failed | 6 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,409 |
-| From EarthScope | 1,277 (65.1%) |
-| From other data centers | 684 (34.9%), 11 centers |
-| Download time | 7 min 11 s with requests in progress; 27 min 33 s including waiting |
-| Longest data center | SCEDC, 7 min 2 s |
-| Longest single request | SCEDC, 1 min 19 s for responses from 157 stations |
-| Data received | 54 MB |
+| From EarthScope | 1,277 (64.9%) |
+| From other data centers | 692 (35.1%), 12 centers |
+| Download time | 3 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 1 s for instrument responses from 8 stations |
+| Data received | 605 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,277 | 65.1% | 3 | 31 s | 3 MB |
-| SCEDC | 149 | 7.6% | 39 | 7 min 2 s | 43 MB |
-| EPOS-France | 120 | 6.1% | 1 | 1 s | 0 kB |
-| INGV | 110 | 5.6% | 1 | 4 s | 0 kB |
-| GEOFON | 96 | 4.9% | 17 | 33 s | 3 MB |
-| NCEDC | 49 | 2.5% | 10 | 1 min 24 s | 5 MB |
-| BGR | 40 | 2.0% | 2 | 2 s | 127 kB |
+| EarthScope | 1,277 | 64.9% | 0 | — | — |
+| SCEDC | 149 | 7.6% | 0 | — | — |
+| EPOS-France | 120 | 6.1% | 0 | — | — |
+| INGV | 110 | 5.6% | 0 | — | — |
+| GEOFON | 96 | 4.9% | 1 | 1 s | 116 kB |
+| NCEDC | 49 | 2.5% | 0 | — | — |
+| BGR | 40 | 2.0% | 0 | — | — |
 | NOA | 33 | 1.7% | 0 | — | — |
-| 5 others | 87 | 4.4% | 7 | — | 641 kB |
+| AusPass | 8 | 0.4% | 2 | 3 s | 489 kB |
+| 4 others | 87 | 4.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

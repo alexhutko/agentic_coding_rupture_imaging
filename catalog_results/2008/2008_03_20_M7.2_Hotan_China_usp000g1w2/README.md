@@ -11,28 +11,38 @@ Station coverage for the M7.2 Hotan China earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,932 |
-| Stations with a usable record | 1,220 (63.1%) |
-| Stations without a usable record | 712 (36.9%) |
+| Stations with a usable record | 1,230 (63.7%) |
+| – downloaded in this search | 10 |
+| – already on disk | 1,220 |
+| No data at any data center | 700 (36.2%) |
+| The data center failed | 2 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 837 |
-| From EarthScope | 522 (42.8%) |
-| From other data centers | 698 (57.2%), 11 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 522 (42.4%) |
+| From other data centers | 708 (57.6%), 12 centers |
+| Download time | 4 s while data centers were working on requests; 12 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for instrument responses from 10 stations |
+| Data received | 591 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 522 | 42.8% |
-| GEOFON | 221 | 18.1% |
-| INGV | 118 | 9.7% |
-| EPOS-France | 112 | 9.2% |
-| ORFEUS | 59 | 4.8% |
-| IGN Spain | 38 | 3.1% |
-| BGR | 37 | 3.0% |
-| ETH Zurich | 31 | 2.5% |
-| 4 others | 82 | 6.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 522 | 42.4% | 0 | — | — |
+| GEOFON | 221 | 18.0% | 0 | — | — |
+| INGV | 118 | 9.6% | 0 | — | — |
+| EPOS-France | 112 | 9.1% | 0 | — | — |
+| ORFEUS | 59 | 4.8% | 0 | — | — |
+| IGN Spain | 38 | 3.1% | 0 | — | — |
+| BGR | 37 | 3.0% | 0 | — | — |
+| ETH Zurich | 31 | 2.5% | 0 | — | — |
+| AusPass | 10 | 0.8% | 2 | 3 s | 591 kB |
+| 4 others | 82 | 6.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,35 +11,36 @@ Station coverage for the M7.3 Milkovo Russia earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,664 |
-| Stations with a usable record | 2,273 (62.0%) |
-| – downloaded in this search | 325 |
-| – already on disk | 1,948 |
-| No data at any data center | 1,363 (37.2%) |
-| Data center failed | 28 (0.8%) |
+| Stations with a usable record | 2,296 (62.7%) |
+| – downloaded in this search | 23 |
+| – already on disk | 2,273 |
+| No data at any data center | 1,366 (37.3%) |
+| The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,519 |
-| From EarthScope | 1,445 (63.6%) |
-| From other data centers | 828 (36.4%), 13 centers |
-| Download time | 7 min 32 s with requests in progress; 13 min 16 s including waiting |
-| Longest data center | SCEDC, 7 min 22 s |
-| Longest single request | SCEDC, 1 min 20 s for responses from 160 stations |
-| Data received | 61 MB |
+| From EarthScope | 1,445 (62.9%) |
+| From other data centers | 851 (37.1%), 14 centers |
+| Download time | 5 s while data centers were working on requests; 11 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 5 s |
+| Single request that took longest | AusPass, 4 s for seismograms from 25 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,445 | 63.6% | 10 | 1 min 45 s | 11 MB |
-| GEOFON | 144 | 6.3% | 10 | 20 s | 976 kB |
-| SCEDC | 140 | 6.2% | 40 | 7 min 22 s | 38 MB |
-| INGV | 125 | 5.5% | 3 | 59 s | 3 MB |
-| EPOS-France | 112 | 4.9% | 1 | 1 s | 0 kB |
-| ORFEUS | 60 | 2.6% | 3 | 2 s | 20 kB |
-| NCEDC | 50 | 2.2% | 6 | 1 min 32 s | 6 MB |
+| EarthScope | 1,445 | 62.9% | 0 | — | — |
+| GEOFON | 144 | 6.3% | 2 | 2 s | 89 kB |
+| SCEDC | 140 | 6.1% | 0 | — | — |
+| INGV | 125 | 5.4% | 0 | — | — |
+| EPOS-France | 112 | 4.9% | 0 | — | — |
+| ORFEUS | 60 | 2.6% | 0 | — | — |
+| NCEDC | 50 | 2.2% | 0 | — | — |
 | BGR | 43 | 1.9% | 0 | — | — |
-| 7 others | 154 | 6.8% | 5 | — | 2 MB |
+| AusPass | 23 | 1.0% | 2 | 5 s | 1 MB |
+| 6 others | 154 | 6.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
