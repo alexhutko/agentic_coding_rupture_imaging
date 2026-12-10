@@ -42,6 +42,15 @@ READ_TIMEOUT = 40.0
 # proportion for larger requests: a data center can need longer to assemble
 # 200 six-minute records before the first byte arrives.
 REFERENCE_ROWS = 80
+# Instrument responses are asked for separately from the seismograms. Two
+# centers assemble them one station at a time before sending anything: SCEDC
+# takes about 1.4 s per station and NCEDC 1.2 s (2,640 requests on December 9,
+# 2026), so no SCEDC request for more than 30 stations ever finished within the
+# pause limit. Their response requests start at 20 stations. At every center a
+# response request that times out or is too large is split in halves, down to
+# MIN_RESPONSE_ROWS, without counting as a failure of the center.
+RESPONSE_ROWS = {"service.scedc.caltech.edu": 20, "service.ncedc.org": 20}
+MIN_RESPONSE_ROWS = 10
 ROUTE_READ_TIMEOUT = 60.0
 # The stall and budget clocks count only time while at least one of this
 # earthquake's own requests is in flight. Waiting behind other earthquakes for

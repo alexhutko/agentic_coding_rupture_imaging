@@ -11,14 +11,14 @@ For each earthquake we want one continuous vertical P seismogram (HHZ, otherwise
 3. **Order the stations.** First the IU and II stations of the global network. Then one station in every 10 km cell, the spacing kept after quality selection, so every region is covered early. Then the remaining stations in dense clusters such as Texas or Southern California.
 4. **Wait for a download turn.** At most two earthquakes download at the same time on this host. An earthquake waiting for a turn uses none of its network time.
 5. **Check EarthScope.** Download a known minute, IU.MAJO.00.BHZ from 00:00 to 00:01 UTC on June 1, 2025, and check that it decodes without gaps. If EarthScope cannot return it, this pass makes no further requests. After three failed checks in a row on the host, earthquakes that have not started wait until one shared check succeeds. [EarthScope dataselect](https://service.earthscope.org/fdsnws/dataselect/1/)
-6. **Request the seismograms.** Each request asks one data center for up to 200 stations, from 2½ minutes before the predicted P arrival to 1 minute after the end of the imaging window, together with their responses. Requests to EarthScope go first. A station is finished when a usable record arrives.
+6. **Request the seismograms.** Each request asks one data center for up to 200 stations, from 2½ minutes before the predicted P arrival to 1 minute after the end of the imaging window, and then the instrument responses of the stations whose P record arrived complete. Requests to EarthScope go first. A station is finished when a usable record arrives. Responses have their own request size, because two centers assemble them slowly: SCEDC about 1.4 s and NCEDC about 1.2 s per station, so those two are asked for 20 stations at a time. A response request that fails does not discard the other stations' seismograms.
 7. **Handle each reply.**
    - *Data:* keep the record if it covers the P window without gaps and has a response at that time.
    - *No data:* the data center has nothing for that channel and time. This is final. The same channel is not requested again at any data center, in this pass or a later one. The next channel at that station (for example BHZ after HHZ) is still requested.
    - *Whole request timed out:* a data center can take a minute or more to assemble 200 records before it sends anything. When a request of more than 25 stations times out as a whole, its stations are sent again in requests half as large, and the rest of that center's requests in the pass are halved too, down to 25 stations. This is not counted as a failure.
    - *Failure* (timeout of a small request, server error, broken reply): ask once more for just the failed stations, in smaller requests, then try the next data center that holds the station. After three failures a data center is skipped for the rest of the pass, and its unsent stations wait for the next pass.
 8. **End the pass** when every station has a record, has no data on every channel, or has failed at every data center. A pass also ends after 280 s of network time, or after 150 s of network time with no new data from any center.
-9. **Resume if stations were left unsent.** If the time ran out, or a data center was skipped after three failures, the earthquake gives up its turn and waits for another. The next pass asks only for stations not yet requested or whose data center failed, the never-requested ones first. Passes continue until no station is left unsent, a pass adds fewer than 1% of the candidate stations, or six passes have run.
+9. **Resume if stations were left unsent.** If the time ran out, or a data center was skipped after three failures, the earthquake gives up its turn and waits for another. The next pass asks only for stations not yet requested or whose data center failed, the never-requested ones first. Passes continue until no station is left unsent, a pass neither adds nor newly requests at least 1% of the candidate stations, or six passes have run.
 10. **Write the receipts** described below. Station quality checks and array selection then use the records on disk.
 
 ## Downloading several earthquakes
@@ -48,11 +48,13 @@ Every request from every earthquake goes through one queue on the host. Requests
 | Station lists from the federators | 20 s connect, 60 s pause, 80 s total | For the FedCatalog and EIDA routing replies. |
 | Network time per pass | 280 s, plus 20 s for requests under way | Counted only while a request is being transferred. After that, the earthquake waits for another pass. |
 | No new data | 60 s per 80 stations of network time | The pass ends if no data center sends seismograms, responses or station lists for this long: 150 s with 200-station requests. Before December 9, 2026 it was 60 s and ran while the earthquake waited behind others. |
-| Passes | up to 6 | More passes run while each adds at least 1% of the candidate stations. |
+| Passes | up to 6 | More passes run while each adds, or asks for the first time, at least 1% of the candidate stations. |
 | Earthquakes downloading at once | 2 | The others wait for a turn without using their time. |
 | Requests at one data center | 3 at a time, host-wide | Shared by all earthquakes. |
 | Request spacing | at least 0.1 s | Across every request on the host. |
 | Stations per request | 200 | The FDSN limit used here. |
+| Stations per response request | 200; 20 at SCEDC and NCEDC | A request that times out or is too large is sent again in halves, down to 10 stations, and only a timeout at 10 stations counts as a failure. Until December 9, 2026 responses were requested with the seismograms, up to 200 stations at once. None of SCEDC's 667 response requests for more than 30 stations succeeded. |
+| Times in a request | UTC, without a final "Z" | AusPass answers "no data" to every time that ends in "Z". Until December 9, 2026 all times were sent that way, so AusPass never returned a record. |
 | Three failed requests | that data center is skipped for the rest of the pass | "No data" replies do not count as failures. Stations not yet sent there are tried again in the next pass. |
 | "Request too large" (HTTP 413) | split the request in halves until the center accepts it | Not counted as a failure. EPOS-France accepts fewer than 200 stations in one metadata request. |
 | "Too many requests" (HTTP 429) | that data center is dropped for the rest of the catalog run | Also honors the center's Retry-After time, at least 330 s. |
@@ -77,7 +79,7 @@ The files are in `data/backprojection/<earthquake>/` in the project directory.
 
 Each earthquake's [catalog page](../catalog_results/README.md) summarizes these files under "Download statistics": stations obtained, the share from EarthScope, download time, and the data center and single request that took longest. Searches before December 3, 2026 did not log request times. `python3 codes/download_statistics.py` refreshes the summaries.
 
-Older searches (before December 9, 2026) have `search_version` 4 or lower. Their "errors" count also included stations that were never requested.
+`search_version` 6 marks the current rules. Version 5 searches (December 9, 2026) asked for responses in large requests and sent times ending in "Z". Older searches have version 4 or lower. Their "errors" count also included stations that were never requested.
 
 ## How completely was each array downloaded?
 

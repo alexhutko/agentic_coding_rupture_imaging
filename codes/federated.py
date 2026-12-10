@@ -17,12 +17,14 @@ from download_queue import (
     CONNECT_TIMEOUT,
     READ_TIMEOUT,
     REFERENCE_ROWS,
+    MIN_RESPONSE_ROWS,
     ROUTE_READ_TIMEOUT,
 )
 import fcntl
 import hashlib
 import json
 import os
+import re
 import tempfile
 import time
 from contextlib import contextmanager
@@ -226,11 +228,28 @@ async def transfer(url, params, payload, kind, run, count):
                 run.finished_request(record)
 
 
+def plain_times(payload):
+    """Write POST times without the trailing Z, as in the FDSN specification.
+
+    All times are UTC either way. AusPass answers "no data" to every time that
+    ends in Z, so until December 9, 2026 it never returned a record here.
+    """
+    if payload is None:
+        return None
+    return re.sub(rb"(T\d\d:\d\d:\d\d(?:\.\d+)?)Z(?=\s|$)", rb"\1", payload)
+
+
+def splits(kind, count):
+    """Is a request of this size split and sent again after a timeout?"""
+    return count > (MIN_RESPONSE_ROWS if kind == "station" else REFERENCE_ROWS)
+
+
 def exchange(url, params=None, payload=None, *, run, kind, count=0):
     """Every redirect acquires another shared slot. Never retry inside the HTTP library."""
     import asyncio
     import aiohttp
 
+    payload = plain_times(payload)
     for _ in range(6):
         url = certified_url(url)
         center = center_name(url)
@@ -247,7 +266,7 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
         except (aiohttp.ClientError, TimeoutError, OSError) as exc:
             # A large request that times out is split and sent again in smaller
             # requests. Only timeouts of ordinary-size requests count as failures.
-            if not (isinstance(exc, TimeoutError) and count > REFERENCE_ROWS):
+            if not (isinstance(exc, TimeoutError) and splits(kind, count)):
                 run.error(center)
             raise requests.RequestException(
                 f"{center}: {type(exc).__name__} {exc}"
@@ -259,7 +278,7 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
                 # 504 on a large request: the center's own gateway gave up
                 # while it assembled the records (EarthScope stops at 60 s).
                 # Like our own timeout, the stations go again in smaller requests.
-                oversize_gateway = response.status_code == 504 and count > REFERENCE_ROWS
+                oversize_gateway = response.status_code == 504 and splits(kind, count)
                 if response.status_code != 413 and not oversize_gateway:
                     run.error(center)
                 response.raise_for_status()

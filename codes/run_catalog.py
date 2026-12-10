@@ -34,33 +34,54 @@ def event(row):
     )
 
 
-TIME_LIMITED = (
-    "event acquisition budget reached",
-    "time budget reached",
-    # Under the earlier rules this clock also ran while waiting behind other earthquakes.
-    "no data from any center for 60 s",
-)
+# Version 6 (December 9, 2026): response requests have their own size at each
+# center, and times are sent without a trailing Z, which AusPass needs.
+SEARCH_VERSION = 6
+
+
+def read_receipt(path):
+    return dict(
+        line.split("\t", 1) for line in Path(path).read_text().splitlines()[1:] if "\t" in line
+    )
+
+
+def receipt_version(fields):
+    try:
+        return int(fields.get("search_version", "0"))
+    except ValueError:
+        return 0
 
 
 def needs_acquisition(directory):
-    """True when an earthquake has no finished search, or its last search was
-    made under the earlier single-pass rules (search_version 4 or lower) and
-    stopped on the download time limit. A search under the current rules has
-    already repeated passes until they stopped adding stations."""
+    """True when an earthquake has no finished search, when its last search
+    failed before requesting stations, or when a search under earlier rules
+    left stations without an answer. A search under the current rules has
+    already repeated passes until they stopped helping, so it is not repeated."""
     finished = Path(directory) / "acquisition.tsv"
     if not finished.is_file():
         return True
-    fields = dict(
-        line.split("\t", 1) for line in finished.read_text().splitlines()[1:] if "\t" in line
-    )
-    try:
-        version = int(fields.get("search_version", "0").strip())
-    except ValueError:
-        version = 0
-    return version < 5 and (
-        fields.get("download_stop", "").strip() in TIME_LIMITED
-        or fields.get("coverage", "").strip() in TIME_LIMITED
-    )
+    fields = read_receipt(finished)
+    coverage = fields.get("coverage", "").strip()
+    if coverage == "acquisition failed":
+        return True
+    return receipt_version(fields) < SEARCH_VERSION and coverage != "search complete"
+
+
+def forget_auspass_no_data(directory):
+    """Drop AusPass "no data" replies from before version 6. They answered a
+    time format, not the request, and "no data" is otherwise final."""
+    from federated import atomic, exclusive
+
+    index = Path(directory) / "waveforms/index.txt"
+    if not index.is_file():
+        return 0
+    with exclusive(Path(directory) / "index.lock"):
+        lines = index.read_text().splitlines(keepends=True)
+        keep = [l for l in lines
+                if not (l.split()[3:4] == ["nodata"] and "auspass.edu.au" in l)]
+        if len(keep) < len(lines):
+            atomic(index, "".join(keep).encode())
+    return len(lines) - len(keep)
 
 
 def prepare(job):
@@ -100,6 +121,8 @@ def prepare(job):
                 )
                 return True
         resumed = finished.is_file()
+        if resumed and receipt_version(read_receipt(finished)) < SEARCH_VERSION:
+            forget_auspass_no_data(directory)
         from download_queue import RequestQueue, DownloadRun
         from federated import Cache, wait_for_catalog_service
 
@@ -154,7 +177,7 @@ def prepare(job):
                 ev, 30, 90, channels, directory, (distance, tt), par["t_end"], new_cache
             )
             fields = dict(
-                search_version=5,
+                search_version=SEARCH_VERSION,
                 attempt=attempt,
                 resumed_after_time_limit=int(resumed),
                 waveforms_on_disk=len(list((directory / "waveforms").glob("*.mseed"))),
@@ -168,7 +191,7 @@ def prepare(job):
         except Exception as err:
             traceback.print_exc()
             fields = dict(
-                search_version=5,
+                search_version=SEARCH_VERSION,
                 attempt=attempt,
                 coverage="acquisition failed",
                 reason=str(err).splitlines()[0][:240],
@@ -178,7 +201,13 @@ def prepare(job):
             cache.write_receipts(directory)
         fields["utc"] = datetime.now(timezone.utc).isoformat()
         status(previous, **fields)
-        if stage == "prepare":
+        # A search that failed before requesting stations does not replace the
+        # receipt of one that finished. needs_acquisition() still repeats it.
+        failed = fields["coverage"] == "acquisition failed"
+        if stage == "prepare" and not (
+            failed and finished.is_file()
+            and read_receipt(finished).get("coverage") != "acquisition failed"
+        ):
             status(finished, **fields)
         return fields["coverage"] != "acquisition failed"
 

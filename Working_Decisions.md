@@ -1,5 +1,21 @@
 # Working decisions
 
+## 2026-12-10 00:48 UTC · Ask for instrument responses in smaller requests, and write times without "Z"
+
+<!-- response requests 2026-12-10 -->
+Two causes explain most of the stations still missing after the December 9 downloads.
+
+| Cause | Measurement | Change |
+|---|---|---|
+| SCEDC and NCEDC assemble instrument responses slowly | SCEDC takes 1.37 s and NCEDC 1.21 s per station (medians). 703 of 1,780 response requests at SCEDC and 294 of 860 at NCEDC timed out. Timeouts of 80 stations or fewer counted as failures, three failures closed the center for the pass, and the seismograms that had arrived with each request were discarded. | Responses are requested separately, only for stations whose P record is complete, 20 stations at a time at these two centers. A response request that times out is halved, down to 10 stations, without counting as a failure. |
+| AusPass answers "no data" to a time that ends in "Z" | The same request returned a record without the "Z" and an empty reply with it. No earthquake had a record from AusPass, though 1,183 of its stations had been requested. | Every time is sent in UTC without the "Z". Earlier AusPass "no data" replies are forgotten. |
+
+On three earthquakes every candidate station now got an answer in one pass, with no failures: usable stations rose from 854 to 2,571 for the 2017 M8.2 Tehuantepec earthquake, 375 to 1,027 for 2013 M7.4 Tonga, and 3,667 to 3,963 for 2025 M7.6 Cayman Islands.
+
+Searches that left any station unanswered, or that failed before requesting stations, are repeated (investigator request). Passes now also continue while they reach stations not asked before. A failed search no longer replaces the receipt of one that finished.
+
+**Pending:** 373 earthquakes are being downloaded again, started at 00:47 UTC on December 10. The 38 without EarthScope stations and the 21 with failed searches go first. The result will replace this note. [Download guide](guides/data-acquisition.md)
+
 ## 2026-12-09 21:50 UTC · Download statistics on every earthquake page
 
 Each catalog page now lists, below its station map, the stations obtained, the share from EarthScope and from each other data center, the download time, and the data center and single request that took longest (investigator request). A station is credited to the data center that delivered its usable record, not to the one first listed for it. Download time counts seconds with a request in progress; time including waiting is given beside it. Searches before December 3 did not log request times, so their pages say "Not recorded". Where the download was repeated after the images were made, the page says so. [Example: Chignik](catalog_results/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) · [Download guide](guides/data-acquisition.md)

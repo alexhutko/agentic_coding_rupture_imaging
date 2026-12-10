@@ -10,7 +10,7 @@ from pathlib import Path
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from collections import deque
 from threading import Event
-from download_queue import DownloadStopped, PROJECT, center_name
+from download_queue import MIN_RESPONSE_ROWS, RESPONSE_ROWS, DownloadStopped, PROJECT, center_name
 import csv
 from fnmatch import fnmatchcase
 from io import BytesIO
@@ -452,13 +452,95 @@ def cached_p(directory, sid, start, end):
         return False
 
 
+RESPONSE_ERROR = "ERROR response: "
+
+
+def waveform_timeout(log):
+    """Did a seismogram request time out? Response requests keep their own sizes."""
+    return any("Timeout" in line and RESPONSE_ERROR not in line for line in log)
+
+
+def channel_id(row):
+    return "%s.%s.%s.%s" % tuple(row[:4])
+
+
+def request_body(rows):
+    return "".join(
+        " ".join((net, code, loc or "--", cha, str(t1), str(t2))) + "\n"
+        for net, code, loc, cha, t1, t2 in rows
+    )
+
+
+def fetch_responses(client_name, rows, cache):
+    """Instrument responses for the stations whose seismograms arrived.
+
+    Requests start at the size this center has answered before (RESPONSE_ROWS,
+    otherwise CHUNK stations). A request that times out, or that the center
+    finds too large, is split in halves down to MIN_RESPONSE_ROWS, and later
+    response requests to that center keep the smaller size. At most three
+    requests run at once, the limit at any center. The seismograms are kept: a
+    station loses its record only if its own response request fails.
+
+    Returns (list of inventories, {channel ID: exception} for those left without one).
+    """
+    from obspy import read_inventory
+
+    center = center_name(client_name)
+    run = getattr(cache, "run", None)
+    sizes = getattr(run, "response_sizes", None) if run is not None else None
+    if sizes is None:
+        sizes = {}
+        if run is not None:
+            run.response_sizes = sizes
+    inventories, failed = [], {}
+
+    def ask(piece):
+        xml = cache.fetch(
+            client_name + "/fdsnws/station/1/query",
+            body="level=response\n" + request_body(piece),
+            kind="station",
+        )
+        return read_inventory(BytesIO(xml)) if xml else None
+
+    pending = deque([list(rows)])
+    running = {}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        while pending or running:
+            while pending and len(running) < 3:
+                piece = pending.popleft()
+                size = max(1, sizes.get(center, RESPONSE_ROWS.get(center, CHUNK)))
+                if len(piece) > size:
+                    pending.appendleft(piece[size:])
+                    piece = piece[:size]
+                running[pool.submit(ask, piece)] = piece
+            done, _ = wait(running, return_when=FIRST_COMPLETED)
+            for future in done:
+                piece = running.pop(future)
+                try:
+                    inventory = future.result()
+                    if inventory is not None:
+                        inventories.append(inventory)
+                except Exception as err:
+                    text = str(err)
+                    if len(piece) > MIN_RESPONSE_ROWS and any(
+                        k in text for k in ("Timeout", "413 ", "504 ")
+                    ):
+                        half = max(MIN_RESPONSE_ROWS, len(piece) // 2)
+                        sizes[center] = min(sizes.get(center, CHUNK), half)
+                        pending.appendleft(piece)
+                    else:
+                        failed.update((channel_id(row), err) for row in piece)
+    return inventories, failed
+
+
 def fetch_once(client_name, bulk, cache_dir, cache):
     """
-    One bulk request for up to CHUNK stations: waveforms, then responses.
+    One bulk request for up to CHUNK stations: waveforms, then the responses
+    of the stations whose P record is complete.
     bulk is a list of (net, sta, loc, cha, start, end).
     Returns (index_lines, log_lines).  Runs in a worker thread.
     """
-    from obspy import read_inventory, Stream
+    from obspy import Stream
 
     cache = cache or archive_cache(Path(cache_dir).name)
     stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -466,23 +548,9 @@ def fetch_once(client_name, bulk, cache_dir, cache):
     try:
         if len(bulk) > 200:
             raise ValueError("At most 200 channel windows per request")
-        body = "".join(
-            " ".join((net, code, loc or "--", cha, str(t1), str(t2))) + "\n"
-            for net, code, loc, cha, t1, t2 in bulk
-        )
         data = cache.fetch(
-            client_name + "/fdsnws/dataselect/1/query", body=body, kind="waveform"
+            client_name + "/fdsnws/dataselect/1/query", body=request_body(bulk), kind="waveform"
         )
-        xml = (
-            cache.fetch(
-                client_name + "/fdsnws/station/1/query",
-                body="level=response\n" + body,
-                kind="station",
-            )
-            if data
-            else b""
-        )
-        inventory = read_inventory(BytesIO(xml)) if xml else None
         damaged = set()
         with warnings.catch_warnings(record=True) as messages:
             warnings.simplefilter("always")
@@ -500,6 +568,7 @@ def fetch_once(client_name, bulk, cache_dir, cache):
                     raise ValueError(
                         "MiniSEED integrity error without channel identification"
                     )
+        complete = []
         for net, code, loc, cha, t1, t2 in bulk:
             sid = "%s.%s.%s.%s" % (net, code, loc, cha)
             if sid in damaged:
@@ -511,27 +580,37 @@ def fetch_once(client_name, bulk, cache_dir, cache):
                 )
             else:
                 part = []
-            if (
-                not covered(
-                    part,
-                    t1 + T_BEFORE_P - T_GAP_BEFORE,
-                    t2 - T_AFTER_END + T_GAP_AFTER_END,
-                )
-                or inventory is None
+            if not covered(
+                part,
+                t1 + T_BEFORE_P - T_GAP_BEFORE,
+                t2 - T_AFTER_END + T_GAP_AFTER_END,
             ):
+                status[sid] = ("nodata", "no continuous P record")
+                continue
+            complete.append(((net, code, loc, cha, t1, t2), part))
+        inventories, failed = (
+            fetch_responses(client_name, [row for row, _ in complete], cache) if complete else ([], {})
+        )
+        for row, part in complete:
+            net, code, loc, cha, t1, t2 = row
+            sid = channel_id(row)
+            if sid in failed:
+                # The seismogram was requested and arrived, so a response that
+                # was never sent is still an unfinished request.
+                err = failed[sid]
+                kind = stop_outcome(err)
                 status[sid] = (
-                    "nodata",
-                    "no continuous P record and matching inventory",
+                    "cutoff" if kind == "timelimit" else "error" if kind == "closed" else kind,
+                    RESPONSE_ERROR + str(err).strip().split("\n")[0],
                 )
                 continue
-            inv = inventory.select(
-                network=net,
-                station=code,
-                location=loc,
-                channel=cha,
-                time=t1 + T_BEFORE_P,
-            )
+            select = dict(network=net, station=code, location=loc, channel=cha,
+                          time=t1 + T_BEFORE_P)
+            inv = next((found for source in inventories
+                        if len(found := source.select(**select))), None)
             try:
+                if inv is None:
+                    raise ValueError("no matching inventory")
                 response = inv.get_response(sid, t1 + T_BEFORE_P)
                 if not response.response_stages:
                     raise ValueError("empty response")
@@ -614,7 +693,8 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     index, log = fetch_once(client_name, bulk, cache_dir, cache)
     # A center that answers 413 accepts smaller requests: split until it does.
     too_large = [i for i, line in enumerate(index)
-                 if line.split()[3] == "error" and i < len(log) and " 413 " in log[i]]
+                 if line.split()[3] == "error" and i < len(log) and " 413 " in log[i]
+                 and RESPONSE_ERROR not in log[i]]
     if too_large and len(too_large) == len(bulk) and len(bulk) > 10:
         half = len(bulk) // 2
         first, first_log = fetch_chunk(client_name, bulk[:half], cache_dir, cache)
@@ -626,7 +706,7 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     # the next round sends them again in the smaller requests that
     # download_batches now uses for this center.
     if (len(missing) == len(bulk) > MIN_CHUNK
-            and any("Timeout" in line for line in log)):
+            and waveform_timeout(log)):
         for i in missing:
             fields = index[i].split(" ")
             fields[3] = "resize"
@@ -754,7 +834,7 @@ def download_batches(groups, directory, cache):
                 h, batch = running.pop(fut)
                 capacity[h] -= 1
                 results, log = fut.result()
-                if len(batch) > MIN_CHUNK and any("Timeout" in line for line in log):
+                if len(batch) > MIN_CHUNK and waveform_timeout(log):
                     center = center_name(h)
                     sizes[center] = max(MIN_CHUNK, min(sizes.get(center, CHUNK), len(batch) // 2))
                 yield h, batch, results, log
@@ -764,6 +844,7 @@ def download_batches(groups, directory, cache):
 # pass adds fewer than MIN_PASS_GAIN of the candidate stations or MAX_PASSES.
 MAX_PASSES = 6
 MIN_PASS_GAIN = 0.01
+UNSENT = ("not_requested_center_closed", "not_requested_time_budget", "cut_off_at_time_limit")
 TIME_STOPS = ("event acquisition budget reached", "no data from any center", "pass wall-clock limit")
 
 
@@ -782,11 +863,13 @@ def acquire_in_passes(ev, dmin, dmax, channels, directory, table, t_end, new_cac
     directory = Path(directory)
     caches, rows = [], []
     sent = set()
+    unsent = 0
     for number in range(1, max_passes + 1):
         cache = new_cache()
-        # Keep each center's reduced request size from the previous pass.
-        if caches and getattr(caches[-1].run, "batch_sizes", None):
-            cache.run.batch_sizes = dict(caches[-1].run.batch_sizes)
+        # Keep each center's reduced request sizes from the previous pass.
+        for name in ("batch_sizes", "response_sizes"):
+            if caches and getattr(caches[-1].run, name, None):
+                setattr(cache.run, name, dict(getattr(caches[-1].run, name)))
         caches.append(cache)
         try:
             with cache.run.queue.download_turn(cache.run):
@@ -806,7 +889,13 @@ def acquire_in_passes(ev, dmin, dmax, channels, directory, table, t_end, new_cac
         closed = counts["not_requested_center_closed"]
         if not timed and not closed:
             break
-        if number > 1 and counts["received"] < min_gain * counts["wanted"]:
+        # Stop when a pass neither brought in enough stations nor reached enough
+        # of those never asked for. Asking counts: a center that closed early can
+        # work through its stations over several passes.
+        waiting = sum(counts[k] for k in UNSENT)
+        progress = max(counts["received"], unsent - waiting)
+        unsent = waiting
+        if number > 1 and progress < min_gain * counts["wanted"]:
             break
     final = rows[-1]
     summary = {k: final[k] for k in ("wanted", "usable_stations", "no_data", "provider_error",
