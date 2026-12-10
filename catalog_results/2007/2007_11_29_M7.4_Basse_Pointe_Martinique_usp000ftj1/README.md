@@ -11,28 +11,37 @@ Station coverage for the M7.4 Basse Pointe Martinique earthquake. Colors identif
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,261 |
-| Stations with a usable record | 1,808 (55.4%) |
-| Stations without a usable record | 1,453 (44.6%) |
+| Stations with a usable record | 1,966 (60.3%) |
+| – downloaded in this search | 158 |
+| – already on disk | 1,808 |
+| No data at any data center | 1,294 (39.7%) |
+| The data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,525 |
-| From EarthScope | 1,087 (60.1%) |
-| From other data centers | 721 (39.9%), 13 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,087 (55.3%) |
+| From other data centers | 879 (44.7%), 14 centers |
+| Download time | 2 min 25 s while data centers were working on requests; 6 min 52 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 24 s |
+| Single request that took longest | SCEDC, 31 s for instrument responses from 20 stations |
+| Data received | 12 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 1,087 | 60.1% |
-| GEOFON | 337 | 18.6% |
-| EPOS-France | 95 | 5.3% |
-| ORFEUS | 65 | 3.6% |
-| IGN Spain | 39 | 2.2% |
-| INGV | 38 | 2.1% |
-| BGR | 36 | 2.0% |
-| ETH Zurich | 29 | 1.6% |
-| 6 others | 82 | 4.5% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,087 | 55.3% | 0 | — | — |
+| GEOFON | 337 | 17.1% | 0 | — | — |
+| SCEDC | 140 | 7.1% | 8 | 2 min 24 s | 11 MB |
+| EPOS-France | 95 | 4.8% | 0 | — | — |
+| ORFEUS | 65 | 3.3% | 0 | — | — |
+| NCEDC | 43 | 2.2% | 2 | 23 s | 1 MB |
+| IGN Spain | 39 | 2.0% | 0 | — | — |
+| INGV | 38 | 1.9% | 0 | — | — |
+| 8 others | 122 | 6.2% | 3 | — | 64 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

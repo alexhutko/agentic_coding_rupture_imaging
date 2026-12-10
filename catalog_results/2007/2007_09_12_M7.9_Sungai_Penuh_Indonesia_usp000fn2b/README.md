@@ -11,26 +11,36 @@ Station coverage for the M7.9 Sungai Penuh Indonesia earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,451 |
-| Stations with a usable record | 769 (53.0%) |
-| Stations without a usable record | 682 (47.0%) |
+| Stations with a usable record | 777 (53.5%) |
+| – downloaded in this search | 8 |
+| – already on disk | 769 |
+| No data at any data center | 673 (46.4%) |
+| The data center failed | 1 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 567 |
-| From EarthScope | 443 (57.6%) |
-| From other data centers | 326 (42.4%), 6 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 443 (57.0%) |
+| From other data centers | 334 (43.0%), 7 centers |
+| Download time | 4 s while data centers were working on requests; 1 min 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for instrument responses from 8 stations |
+| Data received | 394 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 443 | 57.6% |
-| GEOFON | 207 | 26.9% |
-| EPOS-France | 69 | 9.0% |
-| INGV | 22 | 2.9% |
-| NIEP | 13 | 1.7% |
-| ORFEUS | 13 | 1.7% |
-| University of Bergen | 2 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 443 | 57.0% | 0 | — | — |
+| GEOFON | 207 | 26.6% | 0 | — | — |
+| EPOS-France | 69 | 8.9% | 0 | — | — |
+| INGV | 22 | 2.8% | 0 | — | — |
+| NIEP | 13 | 1.7% | 0 | — | — |
+| ORFEUS | 13 | 1.7% | 0 | — | — |
+| AusPass | 8 | 1.0% | 2 | 3 s | 394 kB |
+| University of Bergen | 2 | 0.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

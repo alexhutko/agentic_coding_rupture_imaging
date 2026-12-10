@@ -11,25 +11,35 @@ Station coverage for the M7.5 Rengasdengklok Indonesia earthquake. Colors identi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,013 |
-| Stations with a usable record | 575 (56.8%) |
-| Stations without a usable record | 438 (43.2%) |
+| Stations with a usable record | 582 (57.5%) |
+| – downloaded in this search | 7 |
+| – already on disk | 575 |
+| No data at any data center | 430 (42.4%) |
+| The data center failed | 1 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 370 |
-| From EarthScope | 413 (71.8%) |
-| From other data centers | 162 (28.2%), 5 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 413 (71.0%) |
+| From other data centers | 169 (29.0%), 6 centers |
+| Download time | 3 s while data centers were working on requests; 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 11 stations |
+| Data received | 303 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 413 | 71.8% |
-| GEOFON | 90 | 15.7% |
-| EPOS-France | 61 | 10.6% |
-| NIEP | 8 | 1.4% |
-| NOA | 2 | 0.3% |
-| INGV | 1 | 0.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 413 | 71.0% | 0 | — | — |
+| GEOFON | 90 | 15.5% | 2 | 1 s | 0 kB |
+| EPOS-France | 61 | 10.5% | 0 | — | — |
+| NIEP | 8 | 1.4% | 0 | — | — |
+| AusPass | 7 | 1.2% | 2 | 3 s | 302 kB |
+| NOA | 2 | 0.3% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

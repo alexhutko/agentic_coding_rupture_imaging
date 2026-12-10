@@ -11,25 +11,36 @@ Station coverage for the M7.5 Volcano Islands Japan region earthquake. Colors id
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,923 |
-| Stations with a usable record | 862 (44.8%) |
-| Stations without a usable record | 1,061 (55.2%) |
+| Stations with a usable record | 1,373 (71.4%) |
+| – downloaded in this search | 511 |
+| – already on disk | 862 |
+| No data at any data center | 550 (28.6%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 629 |
-| From EarthScope | 739 (85.7%) |
-| From other data centers | 123 (14.3%), 5 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,054 (76.8%) |
+| From other data centers | 319 (23.2%), 7 centers |
+| Download time | 2 min 44 s while data centers were working on requests; 5 min 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 57 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 33 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 739 | 85.7% |
-| GEOFON | 63 | 7.3% |
-| EPOS-France | 36 | 4.2% |
-| University of Bergen | 21 | 2.4% |
-| NIEP | 2 | 0.2% |
-| SCEDC | 1 | 0.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,054 | 76.8% | 9 | 1 min 22 s | 18 MB |
+| SCEDC | 145 | 10.6% | 9 | 1 min 57 s | 12 MB |
+| GEOFON | 63 | 4.6% | 0 | — | — |
+| NCEDC | 44 | 3.2% | 4 | 30 s | 3 MB |
+| EPOS-France | 36 | 2.6% | 0 | — | — |
+| University of Bergen | 21 | 1.5% | 0 | — | — |
+| AusPass | 8 | 0.6% | 2 | 2 s | 361 kB |
+| NIEP | 2 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

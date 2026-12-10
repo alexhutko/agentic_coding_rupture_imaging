@@ -11,22 +11,32 @@ Station coverage for the M7.4 Auckland Islands New Zealand region earthquake. Co
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 277 |
-| Stations with a usable record | 64 (23.1%) |
-| Stations without a usable record | 213 (76.9%) |
+| Stations with a usable record | 157 (56.7%) |
+| – downloaded in this search | 93 |
+| – already on disk | 64 |
+| No data at any data center | 118 (42.6%) |
+| The data center failed | 2 (0.7%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 39 |
-| From EarthScope | 50 (78.1%) |
-| From other data centers | 14 (21.9%), 2 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 143 (91.1%) |
+| From other data centers | 14 (8.9%), 2 centers |
+| Download time | 1 min 18 s while data centers were working on requests; 1 min 23 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 1 min 18 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 192 stations |
+| Data received | 9 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 50 | 78.1% |
-| GEOFON | 8 | 12.5% |
-| EPOS-France | 6 | 9.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 143 | 91.1% | 5 | 1 min 18 s | 9 MB |
+| GEOFON | 8 | 5.1% | 0 | — | — |
+| EPOS-France | 6 | 3.8% | 0 | — | — |
+| 1 other | 0 | 0.0% | 3 | 1 s | 1 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

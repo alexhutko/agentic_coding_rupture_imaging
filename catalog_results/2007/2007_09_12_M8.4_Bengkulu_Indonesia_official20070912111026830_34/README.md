@@ -11,27 +11,37 @@ Station coverage for the M8.4 Bengkulu earthquake. Colors identify the regional 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,318 |
-| Stations with a usable record | 764 (58.0%) |
-| Stations without a usable record | 554 (42.0%) |
+| Stations with a usable record | 772 (58.6%) |
+| – downloaded in this search | 8 |
+| – already on disk | 764 |
+| No data at any data center | 544 (41.3%) |
+| The data center failed | 2 (0.2%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 481 |
-| From EarthScope | 474 (62.0%) |
-| From other data centers | 290 (38.0%), 7 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 474 (61.4%) |
+| From other data centers | 298 (38.6%), 8 centers |
+| Download time | 3 s while data centers were working on requests; 34 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | GEOFON, 1 s for seismograms from 2 stations |
+| Data received | 435 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 474 | 62.0% |
-| GEOFON | 175 | 22.9% |
-| EPOS-France | 81 | 10.6% |
-| INGV | 15 | 2.0% |
-| NIEP | 13 | 1.7% |
-| NOA | 3 | 0.4% |
-| ORFEUS | 2 | 0.3% |
-| University of Bergen | 1 | 0.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 474 | 61.4% | 0 | — | — |
+| GEOFON | 175 | 22.7% | 2 | 2 s | 53 kB |
+| EPOS-France | 81 | 10.5% | 0 | — | — |
+| INGV | 15 | 1.9% | 0 | — | — |
+| NIEP | 13 | 1.7% | 0 | — | — |
+| AusPass | 8 | 1.0% | 2 | 2 s | 382 kB |
+| NOA | 3 | 0.4% | 0 | — | — |
+| ORFEUS | 2 | 0.3% | 0 | — | — |
+| 1 other | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

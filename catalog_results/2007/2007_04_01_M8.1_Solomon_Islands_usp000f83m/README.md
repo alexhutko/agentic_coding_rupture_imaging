@@ -11,24 +11,35 @@ Station coverage for the M8.1 Solomon Islands earthquake. Colors identify the re
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 917 |
-| Stations with a usable record | 595 (64.9%) |
-| Stations without a usable record | 322 (35.1%) |
+| Stations with a usable record | 649 (70.8%) |
+| – downloaded in this search | 54 |
+| – already on disk | 595 |
+| No data at any data center | 268 (29.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 398 |
-| From EarthScope | 557 (93.6%) |
-| From other data centers | 38 (6.4%), 4 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 557 (85.8%) |
+| From other data centers | 92 (14.2%), 6 centers |
+| Download time | 30 s while data centers were working on requests; 34 s including time spent waiting for other earthquakes |
+| Data center that took longest | NCEDC, 30 s |
+| Single request that took longest | NCEDC, 24 s for instrument responses from 20 stations |
+| Data received | 4 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 557 | 93.6% |
-| SCEDC | 24 | 4.0% |
-| EPOS-France | 8 | 1.3% |
-| GEOFON | 5 | 0.8% |
-| INGV | 1 | 0.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 557 | 85.8% | 0 | — | — |
+| NCEDC | 41 | 6.3% | 5 | 30 s | 3 MB |
+| SCEDC | 24 | 3.7% | 0 | — | — |
+| AusPass | 13 | 2.0% | 2 | 3 s | 907 kB |
+| EPOS-France | 8 | 1.2% | 0 | — | — |
+| GEOFON | 5 | 0.8% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
