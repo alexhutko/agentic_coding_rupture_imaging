@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-10 12:10:00 UTC
+RUPTURE IMAGING   2026-12-10 12:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Claude, at API prices  $56.10 | 1.59 h active | since 2026-12-08
@@ -107,7 +107,7 @@ What Claude did
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-10 12:10:00 UTC
+RUPTURE IMAGING   2026-12-10 12:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Claude, at API prices  $56.10 | 1.59 h active | since 2026-12-08
@@ -222,7 +222,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-10 12:10:00 UTC
+RUPTURE IMAGING   2026-12-10 12:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Claude, at API prices  $56.10 | 1.59 h active | since 2026-12-08
@@ -344,7 +344,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-10 12:10:00 UTC
+RUPTURE IMAGING   2026-12-10 12:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Claude, at API prices  $56.10 | 1.59 h active | since 2026-12-08
