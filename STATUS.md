@@ -3,14 +3,14 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-10 15:40:00 UTC
+RUPTURE IMAGING   2026-12-10 15:50:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $56.10 | 1.59 h active | since 2026-12-08
+Claude, at API prices  $57.53 | 1.63 h active | since 2026-12-08
 Local CPU              592.8708 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.73 GB | cap 500 GB
+Project disk           468.76 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -71,17 +71,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 06:24 UTC
-Active time            1.59 h, of which 0.57 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 15:49 UTC
+Active time            1.63 h, of which 0.58 h thinking (running commands not
             included)
-Cost at API prices     $56.10 for the tokens used, at published prices
-Codex and Claude       $979.02 together | project cap $1000
-Commands run           592
+Cost at API prices     $57.53 for the tokens used, at published prices
+Codex and Claude       $980.45 together | project cap $1000
+Commands run           610
 5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.58            0.56              $56.10      588
-haiku-5-5 / medium            0.02            0.01            no price        3
+opus-5-5 / high               1.61            0.57              $57.53      598
+haiku-5-5 / medium            0.02            0.01            no price        6
 
 What Claude did
 2026-12-08  Found why 4,046 of 5,726 stations were never requested for the 2021
