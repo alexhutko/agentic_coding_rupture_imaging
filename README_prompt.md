@@ -6,16 +6,16 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 00:30:00 UTC
+RUPTURE IMAGING   2026-12-10 00:40:00 UTC
 AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              587.7745 core-h | now 4.6 busy | peak 51.9 | cap 50
-CPU allocation         22 reserved (22 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              588.0418 core-h | now 6.9 busy | peak 51.9 | cap 50
+CPU allocation         12 reserved (12 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           454.32 GB | cap 500 GB
+Project disk           453.79 GB | cap 500 GB
 AI estimate through    2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
