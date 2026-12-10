@@ -11,31 +11,37 @@ Station coverage for the M7.6 Quellon Chile earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,079 |
-| Stations with a usable record | 138 (6.6%) |
-| Stations without a usable record | 1,941 (93.4%) |
+| Stations with a usable record | 1,369 (65.8%) |
+| – downloaded in this search | 1,231 |
+| – already on disk | 138 |
+| No data at any data center | 710 (34.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 82 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 138 (100.0%), 8 centers |
-| Download time | 2 min 15 s with requests in progress |
-| Longest data center | GEOFON, 1 min 11 s |
-| Longest single request | GEOFON, 20 s for responses from 12 stations |
-| Data received | 27 MB |
+| From EarthScope | 1,005 (73.4%) |
+| From other data centers | 364 (26.6%), 9 centers |
+| Download time | 3 min 41 s while data centers were working on requests; 8 min 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 3 min 18 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 88 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| University of São Paulo | 42 | 30.4% | 5 | 17 s | 3 MB |
-| EPOS-France | 39 | 28.3% | 9 | 11 s | 3 MB |
-| ETH Zurich | 30 | 21.7% | 2 | 8 s | 4 MB |
-| IGN Spain | 8 | 5.8% | 4 | 8 s | 1 MB |
-| NCEDC | 7 | 5.1% | 5 | 12 s | 580 kB |
-| ORFEUS | 7 | 5.1% | 12 | 12 s | 627 kB |
-| GEOFON | 4 | 2.9% | 10 | 1 min 11 s | 2 MB |
-| INGV | 1 | 0.7% | 2 | 4 s | 59 kB |
-| 4 others | 0 | 0.0% | 17 | — | 12 MB |
+| EarthScope | 1,005 | 73.4% | 32 | 3 min 18 s | 74 MB |
+| SCEDC | 222 | 16.2% | 15 | 2 min 55 s | 14 MB |
+| University of São Paulo | 42 | 3.1% | 0 | — | — |
+| EPOS-France | 39 | 2.8% | 0 | — | — |
+| ETH Zurich | 30 | 2.2% | 0 | — | — |
+| GEOFON | 8 | 0.6% | 3 | 23 s | 200 kB |
+| IGN Spain | 8 | 0.6% | 0 | — | — |
+| NCEDC | 7 | 0.5% | 0 | — | — |
+| 4 others | 8 | 0.6% | 2 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

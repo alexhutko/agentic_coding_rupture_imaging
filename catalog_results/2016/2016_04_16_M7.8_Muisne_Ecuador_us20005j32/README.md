@@ -11,36 +11,35 @@ Station coverage for the M7.8 Muisne Ecuador earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,647 |
-| Stations with a usable record | 2,465 (67.6%) |
-| – downloaded in this search | 1,453 |
-| – already on disk | 1,012 |
-| No data at any data center | 981 (26.9%) |
-| Data center failed | 1 (0.0%) |
-| Never requested, or cut off | 200 (5.5%) |
+| Stations with a usable record | 2,662 (73.0%) |
+| – downloaded in this search | 197 |
+| – already on disk | 2,465 |
+| No data at any data center | 985 (27.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 561 |
-| From EarthScope | 1,600 (64.9%) |
-| From other data centers | 865 (35.1%), 13 centers |
-| Download time | 6 min 2 s with requests in progress; 12 min 6 s including waiting |
-| Longest data center | SCEDC, 5 min 7 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 176 MB |
+| From EarthScope | 1,600 (60.1%) |
+| From other data centers | 1,062 (39.9%), 13 centers |
+| Download time | 1 min 53 s while data centers were working on requests; 6 min 52 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 53 s |
+| Single request that took longest | SCEDC, 27 s for instrument responses from 20 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,600 | 64.9% | 39 | 3 min 28 s | 117 MB |
-| ORFEUS | 299 | 12.1% | 0 | — | — |
-| EPOS-France | 122 | 4.9% | 0 | — | — |
-| GEOFON | 87 | 3.5% | 5 | 21 s | 7 MB |
-| IGN Spain | 76 | 3.1% | 0 | — | — |
-| ETH Zurich | 60 | 2.4% | 0 | — | — |
-| NCEDC | 53 | 2.2% | 7 | 1 min 27 s | 14 MB |
-| University of São Paulo | 32 | 1.3% | 0 | — | — |
-| SCEDC | 20 | 0.8% | 17 | 5 min 7 s | 37 MB |
-| 7 others | 116 | 4.7% | 2 | — | 0 kB |
+| EarthScope | 1,600 | 60.1% | 0 | — | — |
+| ORFEUS | 299 | 11.2% | 0 | — | — |
+| SCEDC | 217 | 8.2% | 11 | 1 min 53 s | 2 MB |
+| EPOS-France | 122 | 4.6% | 0 | — | — |
+| GEOFON | 87 | 3.3% | 0 | — | — |
+| IGN Spain | 76 | 2.9% | 0 | — | — |
+| ETH Zurich | 60 | 2.3% | 0 | — | — |
+| NCEDC | 53 | 2.0% | 0 | — | — |
+| 7 others | 148 | 5.6% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

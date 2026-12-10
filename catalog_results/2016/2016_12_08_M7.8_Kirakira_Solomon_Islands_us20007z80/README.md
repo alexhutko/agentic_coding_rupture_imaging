@@ -11,26 +11,35 @@ Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 1,633 |
-| Stations with a usable record | 43 (2.6%) |
-| Stations without a usable record | 1,590 (97.4%) |
+| Stations with a usable record | 1,204 (73.7%) |
+| – downloaded in this search | 1,161 |
+| – already on disk | 43 |
+| No data at any data center | 429 (26.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 32 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 43 (100.0%), 3 centers |
-| Download time | 2 min 5 s with requests in progress |
-| Longest data center | GEOFON, 1 min 23 s |
-| Longest single request | GEOFON, 24 s for waveforms from 80 stations |
-| Data received | 38 MB |
+| From EarthScope | 850 (70.6%) |
+| From other data centers | 354 (29.4%), 6 centers |
+| Download time | 5 min 7 s while data centers were working on requests; 10 min 17 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 4 min 54 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 79 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 34 | 79.1% | 10 | 1 min 23 s | 11 MB |
-| EPOS-France | 8 | 18.6% | 4 | 4 s | 257 kB |
-| INGV | 1 | 2.3% | 2 | 3 s | 64 kB |
-| 3 others | 0 | 0.0% | 17 | — | 27 MB |
+| EarthScope | 850 | 70.6% | 37 | 4 min 54 s | 52 MB |
+| SCEDC | 203 | 16.9% | 14 | 2 min 20 s | 14 MB |
+| GEOFON | 70 | 5.8% | 6 | 1 min 2 s | 4 MB |
+| NCEDC | 54 | 4.5% | 5 | 33 s | 8 MB |
+| AusPass | 18 | 1.5% | 2 | 3 s | 2 MB |
+| EPOS-France | 8 | 0.7% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

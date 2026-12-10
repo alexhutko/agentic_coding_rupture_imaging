@@ -11,20 +11,20 @@ Station coverage for the M7.1 North of Ascension Island earthquake. Colors ident
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 9, 2026, after 2 rounds |
 | Candidate stations | 4,552 |
 | Stations with a usable record | 2,993 (65.8%) |
 | – downloaded in this search | 2,046 |
 | – already on disk | 947 |
 | No data at any data center | 1,559 (34.2%) |
-| Data center failed | 0 (0.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 501 |
 | From EarthScope | 1,251 (41.8%) |
 | From other data centers | 1,742 (58.2%), 14 centers |
-| Download time | 6 min 25 s with requests in progress; 13 min 53 s including waiting |
-| Longest data center | EarthScope, 6 min 14 s |
-| Longest single request | INGV, 2 min 19 s for waveforms from 200 stations |
+| Download time | 6 min 25 s while data centers were working on requests; 13 min 53 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 6 min 14 s |
+| Single request that took longest | INGV, 2 min 19 s for seismograms from 200 stations |
 | Data received | 214 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
@@ -39,7 +39,7 @@ Station coverage for the M7.1 North of Ascension Island earthquake. Colors ident
 | KOERI | 97 | 3.2% | 2 | 1 min 4 s | 12 MB |
 | 7 others | 403 | 13.5% | 3 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

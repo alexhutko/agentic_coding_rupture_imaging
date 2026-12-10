@@ -11,28 +11,37 @@ Station coverage for the M7.2 Milkovo Russia earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 2,611 |
+| Search finished | December 10, 2026, after 2 rounds |
+| Candidate stations | 4,995 |
+| Stations with a usable record | 3,620 (72.5%) |
+| – downloaded in this search | 1,009 |
+| – already on disk | 2,611 |
+| No data at any data center | 1,375 (27.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,852 |
-| From EarthScope | 1,575 (60.3%) |
-| From other data centers | 1,036 (39.7%), 11 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,641 (45.3%) |
+| From other data centers | 1,979 (54.7%), 16 centers |
+| Download time | 5 min 8 s while data centers were working on requests; 8 min 21 s including time spent waiting for other earthquakes |
+| Data center that took longest | INGV, 3 min 41 s |
+| Single request that took longest | INGV, 2 min 56 s for seismograms from 200 stations |
+| Data received | 76 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 1,575 | 60.3% |
-| ORFEUS | 390 | 14.9% |
-| NOA | 106 | 4.1% |
-| University of Bergen | 89 | 3.4% |
-| EPOS-France | 85 | 3.3% |
-| BGR | 76 | 2.9% |
-| LMU Munich | 71 | 2.7% |
-| ETH Zurich | 66 | 2.5% |
-| 4 others | 153 | 5.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,641 | 45.3% | 7 | 42 s | 3 MB |
+| ORFEUS | 391 | 10.8% | 3 | 3 s | 26 kB |
+| GEOFON | 284 | 7.8% | 10 | 2 min 10 s | 18 MB |
+| INGV | 245 | 6.8% | 5 | 3 min 41 s | 16 MB |
+| SCEDC | 211 | 5.8% | 15 | 2 min 17 s | 13 MB |
+| EPOS-France | 134 | 3.7% | 5 | 6 s | 5 MB |
+| NOA | 106 | 2.9% | 0 | — | — |
+| University of Bergen | 100 | 2.8% | 2 | 4 s | 1 MB |
+| 9 others | 508 | 14.0% | 8 | — | 20 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

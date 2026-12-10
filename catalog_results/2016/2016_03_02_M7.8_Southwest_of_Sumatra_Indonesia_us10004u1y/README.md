@@ -11,31 +11,37 @@ Station coverage for the M7.8 Southwest of Sumatra Indonesia earthquake. Colors 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 2,309 |
-| Stations with a usable record | 712 (30.8%) |
-| Stations without a usable record | 1,597 (69.2%) |
+| Stations with a usable record | 1,512 (65.5%) |
+| – downloaded in this search | 800 |
+| – already on disk | 712 |
+| No data at any data center | 794 (34.4%) |
+| The data center failed | 2 (0.1%) |
+| Never requested, or cut off | 1 (0.0%) |
 | Stations used in the images | 495 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 712 (100.0%), 9 centers |
-| Download time | 3 min 26 s with requests in progress |
-| Longest data center | GEOFON, 1 min 32 s |
-| Longest single request | INGV, 40 s for waveforms from 80 stations |
-| Data received | 83 MB |
+| From EarthScope | 472 (31.2%) |
+| From other data centers | 1,040 (68.8%), 12 centers |
+| Download time | 4 min 19 s while data centers were working on requests; 7 min 23 s including time spent waiting for other earthquakes |
+| Data center that took longest | INGV, 3 min 31 s |
+| Single request that took longest | INGV, 2 min 57 s for seismograms from 200 stations |
+| Data received | 69 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 247 | 34.7% | 40 | 1 min 32 s | 28 MB |
-| NOA | 98 | 13.8% | 16 | 33 s | 10 MB |
-| ORFEUS | 88 | 12.4% | 14 | 1 min 15 s | 12 MB |
-| EPOS-France | 75 | 10.5% | 13 | 21 s | 10 MB |
-| LMU Munich | 63 | 8.8% | 3 | 20 s | 7 MB |
-| BGR | 53 | 7.4% | 6 | 25 s | 3 MB |
-| NIEP | 43 | 6.0% | 12 | 13 s | 3 MB |
-| University of Bergen | 29 | 4.1% | 8 | 13 s | 3 MB |
-| 4 others | 16 | 2.2% | 15 | — | 7 MB |
+| EarthScope | 472 | 31.2% | 20 | 2 min 34 s | 40 MB |
+| GEOFON | 247 | 16.3% | 6 | 4 s | 1 kB |
+| INGV | 233 | 15.4% | 5 | 3 min 31 s | 18 MB |
+| NOA | 98 | 6.5% | 0 | — | — |
+| ORFEUS | 88 | 5.8% | 0 | — | — |
+| KOERI | 83 | 5.5% | 2 | 42 s | 9 MB |
+| EPOS-France | 75 | 5.0% | 0 | — | — |
+| LMU Munich | 63 | 4.2% | 0 | — | — |
+| 5 others | 153 | 10.1% | 2 | — | 1 MB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

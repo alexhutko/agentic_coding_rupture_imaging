@@ -11,23 +11,36 @@ Station coverage for the M7.7 Pagan region Northern Mariana Islands earthquake. 
 
 | Measure | Value |
 |---|---|
-| Records on disk | From an earlier search (see below) |
-| Stations with a usable record | 1,381 |
+| Search finished | December 10, 2026 |
+| Candidate stations | 2,231 |
+| Stations with a usable record | 1,757 (78.8%) |
+| – downloaded in this search | 376 |
+| – already on disk | 1,381 |
+| No data at any data center | 474 (21.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,017 |
-| From EarthScope | 1,213 (87.8%) |
-| From other data centers | 168 (12.2%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 1,213 (69.0%) |
+| From other data centers | 544 (31.0%), 7 centers |
+| Download time | 3 min 16 s while data centers were working on requests; 19 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 3 min 9 s |
+| Single request that took longest | SCEDC, 36 s for seismograms from 200 stations |
+| Data received | 35 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 1,213 | 87.8% |
-| GEOFON | 103 | 7.5% |
-| University of Bergen | 47 | 3.4% |
-| EPOS-France | 18 | 1.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,213 | 69.0% | 0 | — | — |
+| SCEDC | 221 | 12.6% | 15 | 3 min 9 s | 16 MB |
+| GEOFON | 147 | 8.4% | 2 | 34 s | 3 MB |
+| NCEDC | 56 | 3.2% | 5 | 35 s | 11 MB |
+| University of Bergen | 47 | 2.7% | 0 | — | — |
+| AusPass | 34 | 1.9% | 2 | 6 s | 3 MB |
+| KOERI | 21 | 1.2% | 2 | 12 s | 2 MB |
+| EPOS-France | 18 | 1.0% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
-**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
