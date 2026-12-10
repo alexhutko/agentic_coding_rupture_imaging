@@ -6,20 +6,19 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 16:50:00 UTC
+RUPTURE IMAGING   2026-12-10 17:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $67.48 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 1.87 h | medium (Haiku 5.5) 0.04 h
-Opus 5.5, time above 80% of 5-hour limit: not recorded yet
-Opus 5.5, time above 50% of weekly limit: not recorded yet
-Local CPU              597.8660 core-h | now 1.0 busy | peak 51.9 | cap 50
-CPU allocation         16 reserved (16 nice + 0 non-nice) | 50.0 available incl.
-    reserved
+Claude, at API prices  $68.86 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.89 h | medium (Haiku 5.5) 0.04 h
+Opus 5.5, time above 80% of 5-hour limit: 0.00 h | now 31% | recorded since 2026-12-10
+Opus 5.5, time above 50% of weekly limit: 0.00 h | now 25% | recorded since 2026-12-10
+Local CPU              597.8841 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           469.10 GB | cap 500 GB
+Project disk           469.44 GB | cap 500 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -78,15 +77,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-10 16:47 UTC
-Active time            1.91 h, of which 0.69 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-10 16:59 UTC
+Active time            1.93 h, of which 0.70 h thinking (running commands not
             included)
-Cost at API prices     $67.48 for the tokens used, at published prices
-Commands run           689
-5-hour, weekly limits  Not recorded: Claude Code does not log these percentages
+Cost at API prices     $68.86 for the tokens used, at published prices
+Commands run           697
+5-hour limit           31% used now | highest 31% | 0.0 h above 80% since 2026-12-10
+Weekly limit           25% used now | highest 25% | 0.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.87            0.68              $67.48      669
+opus-5-5 / high               1.89            0.68              $68.86      680
 haiku-5-5 / medium            0.04            0.01            no price       15
 
 What Claude did
@@ -107,6 +107,8 @@ What Claude did
 2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
             download program.
 2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
+2026-12-10  Removed the first person from every page and bare links to tables from the
+            guides.
 
 
 Resume here
