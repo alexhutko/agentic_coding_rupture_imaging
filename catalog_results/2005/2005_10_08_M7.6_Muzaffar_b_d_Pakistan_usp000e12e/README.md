@@ -11,28 +11,38 @@ Station coverage for the M7.6 Muzaffar b d Pakistan earthquake. Colors identify 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,184 |
-| Stations with a usable record | 617 (52.1%) |
-| Stations without a usable record | 567 (47.9%) |
+| Stations with a usable record | 619 (52.3%) |
+| – downloaded in this search | 2 |
+| – already on disk | 617 |
+| No data at any data center | 565 (47.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 499 |
-| From EarthScope | 290 (47.0%) |
-| From other data centers | 327 (53.0%), 9 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 290 (46.8%) |
+| From other data centers | 329 (53.2%), 10 centers |
+| Download time | 3 s while data centers were working on requests; 2 min 22 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 2 s for instrument responses from 2 stations |
+| Data received | 108 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 290 | 47.0% |
-| GEOFON | 100 | 16.2% |
-| INGV | 66 | 10.7% |
-| IGN Spain | 34 | 5.5% |
-| BGR | 31 | 5.0% |
-| EPOS-France | 27 | 4.4% |
-| ETH Zurich | 26 | 4.2% |
-| University of Bergen | 20 | 3.2% |
-| 2 others | 23 | 3.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 290 | 46.8% | 0 | — | — |
+| GEOFON | 100 | 16.2% | 0 | — | — |
+| INGV | 66 | 10.7% | 0 | — | — |
+| IGN Spain | 34 | 5.5% | 0 | — | — |
+| BGR | 31 | 5.0% | 0 | — | — |
+| EPOS-France | 27 | 4.4% | 0 | — | — |
+| ETH Zurich | 26 | 4.2% | 0 | — | — |
+| University of Bergen | 20 | 3.2% | 0 | — | — |
+| AusPass | 2 | 0.3% | 2 | 2 s | 108 kB |
+| 2 others | 23 | 3.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

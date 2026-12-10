@@ -11,28 +11,37 @@ Station coverage for the M7.5 Yurimaguas Peru earthquake. Colors identify the re
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,528 |
-| Stations with a usable record | 732 (47.9%) |
-| Stations without a usable record | 796 (52.1%) |
+| Stations with a usable record | 917 (60.0%) |
+| – downloaded in this search | 185 |
+| – already on disk | 732 |
+| No data at any data center | 611 (40.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 489 |
-| From EarthScope | 616 (84.2%) |
-| From other data centers | 116 (15.8%), 8 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 616 (67.2%) |
+| From other data centers | 301 (32.8%), 10 centers |
+| Download time | 2 min 28 s while data centers were working on requests; 5 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 27 s |
+| Single request that took longest | SCEDC, 32 s for instrument responses from 20 stations |
+| Data received | 14 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 616 | 84.2% |
-| IGN Spain | 35 | 4.8% |
-| GEOFON | 29 | 4.0% |
-| EPOS-France | 26 | 3.6% |
-| ETH Zurich | 9 | 1.2% |
-| ICGC | 9 | 1.2% |
-| INGV | 4 | 0.5% |
-| ORFEUS | 3 | 0.4% |
-| 1 other | 1 | 0.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 616 | 67.2% | 0 | — | — |
+| SCEDC | 141 | 15.4% | 9 | 2 min 27 s | 11 MB |
+| NCEDC | 44 | 4.8% | 5 | 28 s | 3 MB |
+| IGN Spain | 35 | 3.8% | 0 | — | — |
+| GEOFON | 29 | 3.2% | 0 | — | — |
+| EPOS-France | 26 | 2.8% | 0 | — | — |
+| ETH Zurich | 9 | 1.0% | 0 | — | — |
+| ICGC | 9 | 1.0% | 0 | — | — |
+| 4 others | 8 | 0.9% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

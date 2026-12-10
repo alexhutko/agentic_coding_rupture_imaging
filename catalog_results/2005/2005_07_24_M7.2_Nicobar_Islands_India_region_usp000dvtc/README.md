@@ -11,28 +11,37 @@ Station coverage for the M7.2 Nicobar Islands India region earthquake. Colors id
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 963 |
-| Stations with a usable record | 468 (48.6%) |
-| Stations without a usable record | 495 (51.4%) |
+| Stations with a usable record | 513 (53.3%) |
+| – downloaded in this search | 45 |
+| – already on disk | 468 |
+| No data at any data center | 450 (46.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 326 |
-| From EarthScope | 227 (48.5%) |
-| From other data centers | 241 (51.5%), 8 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 227 (44.2%) |
+| From other data centers | 286 (55.8%), 10 centers |
+| Download time | 39 s while data centers were working on requests; 46 s including time spent waiting for other earthquakes |
+| Data center that took longest | INGV, 37 s |
+| Single request that took longest | INGV, 34 s for seismograms from 56 stations |
+| Data received | 3 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 227 | 48.5% |
-| GEOFON | 88 | 18.8% |
-| BGR | 30 | 6.4% |
-| EPOS-France | 28 | 6.0% |
-| ETH Zurich | 27 | 5.8% |
-| University of Bergen | 20 | 4.3% |
-| IGN Spain | 19 | 4.1% |
-| INGV | 17 | 3.6% |
-| 1 other | 12 | 2.6% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 227 | 44.2% | 0 | — | — |
+| GEOFON | 88 | 17.2% | 0 | — | — |
+| INGV | 48 | 9.4% | 2 | 37 s | 2 MB |
+| BGR | 30 | 5.8% | 0 | — | — |
+| EPOS-France | 28 | 5.5% | 0 | — | — |
+| ETH Zurich | 27 | 5.3% | 1 | 1 s | 0 kB |
+| University of Bergen | 20 | 3.9% | 0 | — | — |
+| IGN Spain | 19 | 3.7% | 0 | — | — |
+| 3 others | 26 | 5.1% | 4 | — | 738 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

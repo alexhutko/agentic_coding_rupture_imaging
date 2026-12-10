@@ -11,25 +11,37 @@ Station coverage for the M7.8 Iquique Chile earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,143 |
-| Stations with a usable record | 505 (44.2%) |
-| Stations without a usable record | 638 (55.8%) |
+| Stations with a usable record | 684 (59.8%) |
+| – downloaded in this search | 179 |
+| – already on disk | 505 |
+| No data at any data center | 459 (40.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 353 |
-| From EarthScope | 438 (86.7%) |
-| From other data centers | 67 (13.3%), 5 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 438 (64.0%) |
+| From other data centers | 246 (36.0%), 7 centers |
+| Download time | 2 min 39 s while data centers were working on requests; 3 min 30 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 15 s |
+| Single request that took longest | SCEDC, 37 s for seismograms from 155 stations |
+| Data received | 20 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 438 | 86.7% |
-| IGN Spain | 34 | 6.7% |
-| GEOFON | 17 | 3.4% |
-| EPOS-France | 10 | 2.0% |
-| ICGC | 4 | 0.8% |
-| University of São Paulo | 2 | 0.4% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 438 | 64.0% | 0 | — | — |
+| SCEDC | 140 | 20.5% | 10 | 2 min 15 s | 17 MB |
+| NCEDC | 39 | 5.7% | 5 | 29 s | 3 MB |
+| IGN Spain | 34 | 5.0% | 0 | — | — |
+| GEOFON | 17 | 2.5% | 0 | — | — |
+| EPOS-France | 10 | 1.5% | 0 | — | — |
+| ICGC | 4 | 0.6% | 0 | — | — |
+| University of São Paulo | 2 | 0.3% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

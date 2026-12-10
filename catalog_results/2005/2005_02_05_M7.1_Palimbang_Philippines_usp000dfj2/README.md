@@ -11,24 +11,34 @@ Station coverage for the M7.1 Palimbang Philippines earthquake. Colors identify 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 597 |
-| Stations with a usable record | 292 (48.9%) |
-| Stations without a usable record | 305 (51.1%) |
+| Stations with a usable record | 302 (50.6%) |
+| – downloaded in this search | 10 |
+| – already on disk | 292 |
+| No data at any data center | 295 (49.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 146 |
-| From EarthScope | 252 (86.3%) |
-| From other data centers | 40 (13.7%), 4 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 252 (83.4%) |
+| From other data centers | 50 (16.6%), 5 centers |
+| Download time | 2 s while data centers were working on requests; 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 18 stations |
+| Data received | 527 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 252 | 86.3% |
-| GEOFON | 15 | 5.1% |
-| EPOS-France | 14 | 4.8% |
-| University of Bergen | 10 | 3.4% |
-| INGV | 1 | 0.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 252 | 83.4% | 0 | — | — |
+| GEOFON | 15 | 5.0% | 0 | — | — |
+| EPOS-France | 14 | 4.6% | 0 | — | — |
+| AusPass | 10 | 3.3% | 2 | 2 s | 527 kB |
+| University of Bergen | 10 | 3.3% | 0 | — | — |
+| INGV | 1 | 0.3% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

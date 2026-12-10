@@ -11,27 +11,37 @@ Station coverage for the M8.6 Nias–Simeulue, Indonesia earthquake. Colors iden
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 861 |
-| Stations with a usable record | 462 (53.7%) |
-| Stations without a usable record | 399 (46.3%) |
+| Stations with a usable record | 473 (54.9%) |
+| – downloaded in this search | 11 |
+| – already on disk | 462 |
+| No data at any data center | 388 (45.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 312 |
-| From EarthScope | 244 (52.8%) |
-| From other data centers | 218 (47.2%), 7 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 244 (51.6%) |
+| From other data centers | 229 (48.4%), 8 centers |
+| Download time | 3 s while data centers were working on requests; 33 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 18 stations |
+| Data received | 661 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 244 | 52.8% |
-| GEOFON | 71 | 15.4% |
-| INGV | 38 | 8.2% |
-| BGR | 27 | 5.8% |
-| ETH Zurich | 26 | 5.6% |
-| EPOS-France | 23 | 5.0% |
-| University of Bergen | 20 | 4.3% |
-| ORFEUS | 13 | 2.8% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 244 | 51.6% | 0 | — | — |
+| GEOFON | 71 | 15.0% | 0 | — | — |
+| INGV | 38 | 8.0% | 0 | — | — |
+| BGR | 27 | 5.7% | 0 | — | — |
+| ETH Zurich | 26 | 5.5% | 0 | — | — |
+| EPOS-France | 23 | 4.9% | 0 | — | — |
+| University of Bergen | 20 | 4.2% | 0 | — | — |
+| ORFEUS | 13 | 2.7% | 0 | — | — |
+| AusPass | 11 | 2.3% | 2 | 2 s | 661 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
