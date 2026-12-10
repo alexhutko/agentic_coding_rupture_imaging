@@ -11,28 +11,37 @@ Station coverage for the M7.9 Denali Fault, Alaska earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,351 |
-| Stations with a usable record | 600 (44.4%) |
-| Stations without a usable record | 751 (55.6%) |
+| Stations with a usable record | 742 (54.9%) |
+| – downloaded in this search | 142 |
+| – already on disk | 600 |
+| No data at any data center | 609 (45.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 482 |
-| From EarthScope | 230 (38.3%) |
-| From other data centers | 370 (61.7%), 11 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 230 (31.0%) |
+| From other data centers | 512 (69.0%), 12 centers |
+| Download time | 2 min 22 s while data centers were working on requests; 7 min 1 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 21 s |
+| Single request that took longest | SCEDC, 34 s for instrument responses from 20 stations |
+| Data received | 11 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 230 | 38.3% |
-| supplied-public-archive | 165 | 27.5% |
-| GEOFON | 91 | 15.2% |
-| ETH Zurich | 24 | 4.0% |
-| BGR | 22 | 3.7% |
-| EPOS-France | 13 | 2.2% |
-| University of Bergen | 12 | 2.0% |
-| ORFEUS | 11 | 1.8% |
-| 4 others | 32 | 5.3% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 230 | 31.0% | 0 | — | — |
+| supplied-public-archive | 165 | 22.2% | 0 | — | — |
+| SCEDC | 142 | 19.1% | 9 | 2 min 21 s | 11 MB |
+| GEOFON | 91 | 12.3% | 0 | — | — |
+| ETH Zurich | 24 | 3.2% | 0 | — | — |
+| BGR | 22 | 3.0% | 0 | — | — |
+| EPOS-France | 13 | 1.8% | 0 | — | — |
+| University of Bergen | 12 | 1.6% | 0 | — | — |
+| 5 others | 43 | 5.8% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

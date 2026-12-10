@@ -11,23 +11,35 @@ Station coverage for the M7.1 Merizo Village Guam earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 660 |
-| Stations with a usable record | 289 (43.8%) |
-| Stations without a usable record | 371 (56.2%) |
+| Stations with a usable record | 439 (66.5%) |
+| – downloaded in this search | 150 |
+| – already on disk | 289 |
+| No data at any data center | 221 (33.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 148 |
-| From EarthScope | 263 (91.0%) |
-| From other data centers | 26 (9.0%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 263 (59.9%) |
+| From other data centers | 176 (40.1%), 6 centers |
+| Download time | 1 min 53 s while data centers were working on requests; 2 min 27 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 21 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 10 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 263 | 91.0% |
-| EPOS-France | 16 | 5.5% |
-| GEOFON | 7 | 2.4% |
-| University of Bergen | 3 | 1.0% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 263 | 59.9% | 0 | — | — |
+| SCEDC | 108 | 24.6% | 7 | 1 min 21 s | 8 MB |
+| NCEDC | 27 | 6.2% | 4 | 44 s | 1 MB |
+| EPOS-France | 16 | 3.6% | 0 | — | — |
+| AusPass | 15 | 3.4% | 2 | 3 s | 514 kB |
+| GEOFON | 7 | 1.6% | 0 | — | — |
+| University of Bergen | 3 | 0.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

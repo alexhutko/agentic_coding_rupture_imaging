@@ -11,22 +11,32 @@ Station coverage for the M7.6 Aitape Papua New Guinea earthquake. Colors identif
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 468 |
 | Stations with a usable record | 215 (45.9%) |
-| Stations without a usable record | 253 (54.1%) |
+| – downloaded in this search | 0 |
+| – already on disk | 215 |
+| No data at any data center | 253 (54.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 156 |
 | From EarthScope | 196 (91.2%) |
 | From other data centers | 19 (8.8%), 2 centers |
-| Download time | Not recorded for this search |
+| Download time | 2 s while data centers were working on requests; 9 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, under 1 s |
+| Single request that took longest | AusPass, under 1 s for seismograms from 3 stations |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 196 | 91.2% |
-| EPOS-France | 17 | 7.9% |
-| GEOFON | 2 | 0.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 196 | 91.2% | 0 | — | — |
+| EPOS-France | 17 | 7.9% | 0 | — | — |
+| GEOFON | 2 | 0.9% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

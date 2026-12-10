@@ -11,28 +11,37 @@ Station coverage for the M7.3 Dongning China earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,174 |
-| Stations with a usable record | 439 (37.4%) |
-| Stations without a usable record | 735 (62.6%) |
+| Stations with a usable record | 655 (55.8%) |
+| – downloaded in this search | 178 |
+| – already on disk | 477 |
+| No data at any data center | 519 (44.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 328 |
-| From EarthScope | 279 (63.6%) |
-| From other data centers | 160 (36.4%), 8 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 294 (44.9%) |
+| From other data centers | 361 (55.1%), 12 centers |
+| Download time | 2 min 47 s while data centers were working on requests; 5 min 45 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 10 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 13 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 279 | 63.6% |
-| GEOFON | 98 | 22.3% |
-| ETH Zurich | 23 | 5.2% |
-| EPOS-France | 14 | 3.2% |
-| University of Bergen | 12 | 2.7% |
-| ICGC | 6 | 1.4% |
-| INGV | 3 | 0.7% |
-| ORFEUS | 3 | 0.7% |
-| 1 other | 1 | 0.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 294 | 44.9% | 0 | — | — |
+| SCEDC | 144 | 22.0% | 9 | 2 min 10 s | 11 MB |
+| GEOFON | 98 | 15.0% | 0 | — | — |
+| NCEDC | 29 | 4.4% | 4 | 36 s | 1 MB |
+| BGR | 23 | 3.5% | 1 | 1 s | 0 kB |
+| ETH Zurich | 23 | 3.5% | 0 | — | — |
+| EPOS-France | 14 | 2.1% | 0 | — | — |
+| University of Bergen | 12 | 1.8% | 0 | — | — |
+| 5 others | 18 | 2.7% | 2 | — | 183 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

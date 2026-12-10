@@ -11,22 +11,32 @@ Station coverage for the M7.6 Manokwari Indonesia earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 412 |
 | Stations with a usable record | 219 (53.2%) |
-| Stations without a usable record | 193 (46.8%) |
+| – downloaded in this search | 0 |
+| – already on disk | 219 |
+| No data at any data center | 193 (46.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 136 |
 | From EarthScope | 198 (90.4%) |
 | From other data centers | 21 (9.6%), 2 centers |
-| Download time | Not recorded for this search |
+| Download time | 3 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 3 stations |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 198 | 90.4% |
-| EPOS-France | 20 | 9.1% |
-| GEOFON | 1 | 0.5% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 198 | 90.4% | 0 | — | — |
+| EPOS-France | 20 | 9.1% | 0 | — | — |
+| GEOFON | 1 | 0.5% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

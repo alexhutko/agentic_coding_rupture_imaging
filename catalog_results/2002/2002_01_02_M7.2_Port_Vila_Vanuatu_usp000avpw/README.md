@@ -11,23 +11,34 @@ Station coverage for the M7.2 Port Vila Vanuatu earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 554 |
-| Stations with a usable record | 197 (35.6%) |
-| Stations without a usable record | 357 (64.4%) |
+| Stations with a usable record | 337 (60.8%) |
+| – downloaded in this search | 140 |
+| – already on disk | 197 |
+| No data at any data center | 217 (39.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 125 |
-| From EarthScope | 165 (83.8%) |
-| From other data centers | 32 (16.2%), 3 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 165 (49.0%) |
+| From other data centers | 172 (51.0%), 5 centers |
+| Download time | 2 min 0 s while data centers were working on requests; 2 min 23 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 53 s |
+| Single request that took longest | SCEDC, 30 s for instrument responses from 20 stations |
+| Data received | 11 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 165 | 83.8% |
-| NCEDC | 20 | 10.2% |
-| EPOS-France | 10 | 5.1% |
-| GEOFON | 2 | 1.0% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 165 | 49.0% | 0 | — | — |
+| SCEDC | 131 | 38.9% | 8 | 1 min 53 s | 10 MB |
+| NCEDC | 25 | 7.4% | 2 | 7 s | 232 kB |
+| EPOS-France | 10 | 3.0% | 0 | — | — |
+| AusPass | 4 | 1.2% | 2 | 2 s | 164 kB |
+| GEOFON | 2 | 0.6% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

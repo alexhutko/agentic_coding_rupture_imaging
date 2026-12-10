@@ -11,28 +11,38 @@ Station coverage for the M7.4 Jurm Afghanistan earthquake. Colors identify the r
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 711 |
 | Stations with a usable record | 341 (48.0%) |
-| Stations without a usable record | 370 (52.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 341 |
+| No data at any data center | 370 (52.0%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 278 |
 | From EarthScope | 171 (50.1%) |
 | From other data centers | 170 (49.9%), 9 centers |
-| Download time | Not recorded for this search |
+| Download time | 1 s while data centers were working on requests; 1 min 39 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, under 1 s |
+| Single request that took longest | AusPass, under 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 171 | 50.1% |
-| GEOFON | 75 | 22.0% |
-| BGR | 25 | 7.3% |
-| ETH Zurich | 24 | 7.0% |
-| University of Bergen | 15 | 4.4% |
-| EPOS-France | 14 | 4.1% |
-| ICGC | 7 | 2.1% |
-| INGV | 6 | 1.8% |
-| 2 others | 4 | 1.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 171 | 50.1% | 0 | — | — |
+| GEOFON | 75 | 22.0% | 0 | — | — |
+| BGR | 25 | 7.3% | 0 | — | — |
+| ETH Zurich | 24 | 7.0% | 0 | — | — |
+| University of Bergen | 15 | 4.4% | 0 | — | — |
+| EPOS-France | 14 | 4.1% | 0 | — | — |
+| ICGC | 7 | 2.1% | 0 | — | — |
+| INGV | 6 | 1.8% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | under 1 s | 0 kB |
+| 2 others | 4 | 1.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
