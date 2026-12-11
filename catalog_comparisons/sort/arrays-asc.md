@@ -101,8 +101,8 @@ Sorted by arrays, ascending.
 | 2000-01-08 | [117 km SSW of Hihifo, Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) | 7.2 | 4 |
 | 2000-05-04 | [89 km E of Luwuk, Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) | 7.6 | 4 |
 | 2000-12-06 | [37 km E of Balkanabat, Turkmenistan](../2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) | 7.0 | 4 |
-| 2001-01-09 | [16 km NE of Port-Olry, Vanuatu](../2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) | 7.1 | 4 |
 | 2001-01-13 | [28 km SSW of Puerto El Triunfo, El Salvador](../2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) | 7.7 | 4 |
+| 2002-03-31 | [67 km ENE of Hualien City, Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) | 7.1 | 4 |
 | 2002-04-26 | [20 km SSW of Merizo Village, Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) | 7.1 | 4 |
 | 2002-06-28 | [50 km SW of Dongning, China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/full/README.md) | 7.3 | 4 |
 | 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/full/README.md) | 7.7 | 4 |
@@ -150,10 +150,10 @@ Sorted by arrays, ascending.
 | 2025-09-13 | [105 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md) | 7.4 | 4 |
 | 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 4 |
 | 2000-06-18 | [South Indian Ocean](../2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/full/README.md) | 7.9 | 5 |
+| 2001-01-09 | [16 km NE of Port-Olry, Vanuatu](../2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) | 7.1 | 5 |
 | 2001-02-13 | [102 km SSE of Bengkulu, Indonesia](../2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md) | 7.4 | 5 |
 | 2001-10-12 | [69 km SSE of Inarajan Village, Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 5 |
 | 2002-03-05 | [Mindanao, Philippines](../2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md) | 7.5 | 5 |
-| 2002-03-31 | [67 km ENE of Hualien City, Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) | 7.1 | 5 |
 | 2002-11-02 | [50 km NW of Sinabang, Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/full/README.md) | 7.4 | 5 |
 | 2002-11-17 | [262 km E of Dolinsk, Russia](../2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md) | 7.3 | 5 |
 | 2003-03-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md) | 7.1 | 5 |
@@ -243,6 +243,7 @@ Sorted by arrays, ascending.
 | 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
 | 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
+| 2004-09-05 | [94 km SE of Shing?, Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) | 7.2 | 7 |
 | 2004-11-28 | [51 km SW of Nemuro, Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) | 7.0 | 7 |
 | 2005-07-24 | [Nicobar Islands, India region](../2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/full/README.md) | 7.2 | 7 |
 | 2005-08-16 | [66 km ESE of Ishinomaki, Japan](../2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/full/README.md) | 7.2 | 7 |
@@ -294,7 +295,6 @@ Sorted by arrays, ascending.
 | 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 8 |
 | 2008-11-16 | [135 km NW of Gorontalo, Indonesia](../2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) | 7.4 | 8 |
 | 2009-01-15 | [east of the Kuril Islands](../2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/full/README.md) | 7.4 | 8 |
-| 2009-02-11 | [196 km SSE of Sarangani, Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) | 7.2 | 8 |
 | 2009-03-19 | [191 km S of ‘Ohonua, Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/full/README.md) | 7.6 | 8 |
 | 2009-08-10 | [266 km N of Bamboo Flat, India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md) | 7.5 | 8 |
 | 2010-05-09 | [45 km SSW of Meulaboh, Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) | 7.2 | 8 |
@@ -328,11 +328,11 @@ Sorted by arrays, ascending.
 | 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 8 |
 | 2026-08-10 | [4 km SSW of San José del Palmar, Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/full/README.md) | 7.4 | 8 |
 | 2026-10-22 | [192 km ENE of Nagqu, China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md) | 7.0 | 8 |
-| 2004-09-05 | [94 km SE of Shing?, Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) | 7.2 | 9 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 9 |
 | 2007-04-01 | [Solomon Islands](../2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) | 8.1 | 9 |
 | 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](../2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 9 |
 | 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 9 |
+| 2009-02-11 | [196 km SSE of Sarangani, Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) | 7.2 | 9 |
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) | 7.0 | 9 |
 | 2010-04-06 | [75 km E of Sinabang, Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md) | 7.8 | 9 |
 | 2011-03-09 | [120 km SE of ?funato, Japan](../2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) | 7.3 | 9 |
@@ -357,7 +357,6 @@ Sorted by arrays, ascending.
 | 2026-04-01 | [129 km ESE of Bitung, Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) | 7.4 | 9 |
 | 2026-04-20 | [102 km ENE of Miyako, Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) | 7.4 | 9 |
 | 2026-06-07 | [25 km SW of Kablalan, Philippines](../2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/README.md) | 7.8 | 9 |
-| 2026-11-30 | [295 km ESE of Attu Station, Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) | 7.4 | 9 |
 | 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 10 |
 | 2009-09-29 | [Samoa](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 10 |
 | 2009-09-30 | [30 km WSW of Pariaman, Indonesia](../2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/full/README.md) | 7.6 | 10 |
@@ -407,3 +406,4 @@ Sorted by arrays, ascending.
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 13 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 13 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
+| 2026-11-30 | [295 km ESE of Attu Station, Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) | 7.4 | 14 |
