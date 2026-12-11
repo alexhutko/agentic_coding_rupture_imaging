@@ -1,0 +1,25 @@
+field	value
+event	2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh
+catalog_id	usp0009sbh
+origin_utc	2000-05-04T04:21:16.210+00:00
+origin_latitude	-1.105
+origin_longitude	123.573
+magnitude	7.6
+Mw	7.67
+grade	B
+letters_lost_for	the source moves 27 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.72
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	25
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	27
+fit_left_out_stations	0.822
+stations	34
+azimuth_gap_deg	63
+km_from_Global_CMT	32
+Mw_minus_Global_CMT	0.15

@@ -1,6 +1,6 @@
 # 2015-04-25 Gorkha, Nepal, M7.8
 
-European P waves follow east-southeastward rupture. The global displacement supports one dominant centroid southeast of the hypocenter at 25 s. [Four-method figure and movie](../../../../paper/comparisons/Gorkha/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Gorkha/README.md)
+European P waves follow east-southeastward rupture. Long waves support one source, 25 s after the origin time, 46 km southeast of the hypocenter (grade A). [Four-method figure and movie](../../../../paper/comparisons/Gorkha/README.md#four-methods) · [Long-period moment tensors](../../../../guides/multi-cmt/events/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)
 
 Alaska (N=36, 0.3–1 Hz) has 19 shared source times. Europe (N=362, 0.3–1 Hz) has 28 shared source times. Speeds are — / 2.11 / 2.35 km/s in BP / MUSIC / CS order.
 

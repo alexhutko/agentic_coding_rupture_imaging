@@ -35,6 +35,8 @@ Rupture migration by array · [BP](2007_12_09_M7.8_South_of_the_Fiji_Islands_usp
 
 [Combined tracks](South_of_the_Fiji_Islands_combined_tracks.tsv) · [Array weights](South_of_the_Fiji_Islands_array_support.tsv) · [Movie](South_of_the_Fiji_Islands_combined_arrays.mp4) · [Movie with rupture velocity](South_of_the_Fiji_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 12 s (78%) and 40 s (22%) of the moment](../../../../guides/multi-cmt/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.pdf)

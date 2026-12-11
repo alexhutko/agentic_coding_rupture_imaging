@@ -1,0 +1,25 @@
+field	value
+event	2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7
+catalog_id	usb000g7x7
+origin_utc	2013-04-16T10:44:20.180+00:00
+origin_latitude	28.033
+origin_longitude	61.996
+magnitude	7.7
+Mw	7.76
+grade	B
+letters_lost_for	only 67% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.67
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	80
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	19
+fit_left_out_stations	0.675
+stations	45
+azimuth_gap_deg	52
+km_from_Global_CMT	50
+Mw_minus_Global_CMT	0.02

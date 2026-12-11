@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_BP
 
 [Combined tracks](Ambon_Indonesia_combined_tracks.tsv) · [Array weights](Ambon_Indonesia_array_support.tsv) · [Movie](Ambon_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Ambon_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/full/README.pdf)

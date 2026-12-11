@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_BP
 
 [Combined tracks](Luwuk_Indonesia_combined_tracks.tsv) · [Array weights](Luwuk_Indonesia_array_support.tsv) · [Movie](Luwuk_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Luwuk_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.pdf)

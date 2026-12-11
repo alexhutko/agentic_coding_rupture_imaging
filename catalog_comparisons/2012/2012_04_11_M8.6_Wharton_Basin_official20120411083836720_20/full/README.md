@@ -26,8 +26,6 @@ Rupture migration by array · [BP](2012_04_11_M8.6_Wharton_Basin_official2012041
 | Global (GSN) (N=28) | 28 | 0.05–0.25 | Ordinary iasp91. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction. | [P records](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_stations_and_P.pdf) · [roster](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_stations.tsv) | [BP](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_BP_fig2_summary.pdf) · [MUSIC](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_MUSIC_fig2_summary.pdf) · [CS](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_CS_fig2_summary.pdf) | [BP](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_BP_fig4_resolution.pdf) · [MUSIC](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_MUSIC_fig4_resolution.pdf) · [CS](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_CS_fig4_resolution.pdf) | [BP](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_BP.mp4) · [MUSIC](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_MUSIC.mp4) · [CS](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_CS.mp4) · [full maps](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_comparison.mp4) · [maps & velocity](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_comparison_velocity.mp4) · [zoom](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_comparison_zoom.mp4) · [zoom & velocity](GLOBAL_LF/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_GLOBAL_LF_comparison_zoom_velocity.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Wharton/README.md)
 [BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/Wharton/README.md)
 
 ## Combined arrays
@@ -35,6 +33,8 @@ Rupture migration by array · [BP](2012_04_11_M8.6_Wharton_Basin_official2012041
 ![Rupture locations from equal and quality-weighted arrays](Wharton_Basin_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Wharton_Basin_combined_tracks.tsv) · [Array weights](Wharton_Basin_array_support.tsv) · [Movie](Wharton_Basin_combined_arrays.mp4) · [Movie with rupture velocity](Wharton_Basin_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade A: two sources, at 32 s (77%) and 122 s (23%) of the moment](../../../../guides/multi-cmt/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
 

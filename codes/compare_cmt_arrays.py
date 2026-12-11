@@ -57,6 +57,13 @@ def passband(tag, array, method, policy):
     return "HF"
 
 
+def cmt_solution(root, tag):
+    """Folder of the published multi-CMT solution of one of the comparison earthquakes."""
+    from run_multi_cmt import reference_event
+
+    return root / "guides/multi-cmt/events" / reference_event(tag)["event_name"]
+
+
 def observations(root, tag, p_results=None, cmt_results=None, policy="method"):
     arrays = []
     for folder in sorted(
@@ -88,7 +95,7 @@ def observations(root, tag, p_results=None, cmt_results=None, policy="method"):
         arrays.append((folder.parent.name, par, series))
     if len(arrays) != 2:
         raise ValueError(tag + " needs both reference arrays")
-    cmt = cmt_results or root / "validation/multi-cmt/events" / tag
+    cmt = cmt_results or cmt_solution(root, tag)
     meta = settings(cmt / "settings.tsv")
     sources = [
         r for r in rows(cmt / "centroids.tsv") if r["model"] == meta["preferred"]
@@ -148,7 +155,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
     start = min(
         -10, int(min(d[key][:, 0].min() for _, _, d in arrays for key in METHODS))
     )
-    cmt_folder = cmt_results or root / "validation/multi-cmt/events" / tag
+    cmt_folder = cmt_results or cmt_solution(root, tag)
     model = rows(cmt_folder / "moment_rate.tsv")
     model_times = np.array([int(r["time_after_origin_s"]) for r in model])
     if not np.all(np.diff(model_times) == 1):
@@ -256,11 +263,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
     a.set(xlabel="", ylabel="", title=f"Multi-CMT  ·  Global (N={par['stations']})")
     a.title.set_fontsize(9)
     a.tick_params(labelsize=7)
-    flagged = sensitive_positions(
-        cmt_results or root / "validation/multi-cmt/events" / tag,
-        src[:, :2],
-        par["period_short_s"],
-    )
+    flagged = sensitive_positions(cmt_folder)
     color = cmap(norm(src[:, 2]))
     mechanisms = mechanism_symbols(a, src[:, 5:], src[:, :2], color)
     width = .22 * (ext[1] - ext[0])
@@ -387,7 +390,6 @@ def suite_command(args, parser):
     """Run all four estimators, or redraw a completed reference comparison."""
     import copy
     from cs_records import CASES
-    from reference_records import cmt_record
     from run_CS import suite_command as p_comparison
     from run_multi_cmt import execute
 
@@ -441,7 +443,7 @@ def suite_command(args, parser):
     out = (args.out or work / "results" / "four-methods" / tag / args.preset).resolve()
     policy = args.band_policy or "method"
     if args.from_results:
-        if any((args.max_sources, args.cmt_greens, args.cmt_records, args.cmt_window)):
+        if any((args.max_sources, args.cmt_greens, args.cmt_records)):
             parser.error(
                 "--from-results draws the measured source positions in the saved tables"
             )
@@ -463,9 +465,6 @@ def suite_command(args, parser):
             pa.cs_band = selected
             pa.array = array.split("_")[0]
             p_comparison(pa, parser)
-    observations = args.cmt_records
-    if not observations and args.cmt_window != "first-hour":
-        observations = cmt_record(work, tag, args.offline)
     execute(
         event,
         work,
@@ -475,8 +474,8 @@ def suite_command(args, parser):
         args.movie,
         args.offline,
         args.cmt_greens,
-        observations,
-        window=args.cmt_window,
+        args.cmt_records,
+        args.cpus,
     )
     figure(work, tag, out, args.movie, p_out, cmt, policy)
     print(out)

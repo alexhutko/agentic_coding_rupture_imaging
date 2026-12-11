@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_
 
 [Combined tracks](Perryville_combined_tracks.tsv) · [Array weights](Perryville_array_support.tsv) · [Movie](Perryville_combined_arrays.mp4) · [Movie with rupture velocity](Perryville_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 27 s](../../../../guides/multi-cmt/events/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.pdf)

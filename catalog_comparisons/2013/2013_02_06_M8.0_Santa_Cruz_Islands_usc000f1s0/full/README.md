@@ -21,6 +21,8 @@ Rupture migration by array · [BP](2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
 
+[Multi-CMT, grade B: three sources, at 12 s (47%), 44 s (12%) and 51 s (40%) of the moment](../../../../guides/multi-cmt/events/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.pdf)

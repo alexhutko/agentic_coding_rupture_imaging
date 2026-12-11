@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_B
 
 [Combined tracks](Mandalay_combined_tracks.tsv) · [Array weights](Mandalay_array_support.tsv) · [Movie](Mandalay_combined_arrays.mp4) · [Movie with rupture velocity](Mandalay_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 14 s (61%) and 46 s (39%) of the moment](../../../../guides/multi-cmt/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.pdf)

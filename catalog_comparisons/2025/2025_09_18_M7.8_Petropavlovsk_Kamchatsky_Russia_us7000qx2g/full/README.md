@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russ
 
 [Combined tracks](Petropavlovsk_Kamchatsky_Russia_combined_tracks.tsv) · [Array weights](Petropavlovsk_Kamchatsky_Russia_array_support.tsv) · [Movie](Petropavlovsk_Kamchatsky_Russia_combined_arrays.mp4) · [Movie with rupture velocity](Petropavlovsk_Kamchatsky_Russia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/full/README.pdf)

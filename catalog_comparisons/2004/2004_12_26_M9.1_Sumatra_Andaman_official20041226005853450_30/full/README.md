@@ -27,13 +27,13 @@ Rupture migration by array · [BP](2004_12_26_M9.1_Sumatra_Andaman_official20041
 ![Mainshock and independent calibration earthquakes · Europe (azimuth 325°)](EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_mainshock_and_calibration.png)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
 
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Sumatra/README.md)
-
 ## Combined arrays
 
 ![Rupture locations from equal and quality-weighted arrays](Great_Sumatra_Andaman_Islands_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Great_Sumatra_Andaman_Islands_combined_tracks.tsv) · [Array weights](Great_Sumatra_Andaman_Islands_array_support.tsv) · [Movie](Great_Sumatra_Andaman_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Great_Sumatra_Andaman_Islands_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade C: five sources, at 81 s (26%), 148 s (33%), 242 s (21%), 344 s (14%) and 462 s (5%) of the moment](../../../../guides/multi-cmt/events/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md)
 

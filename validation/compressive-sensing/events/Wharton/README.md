@@ -1,6 +1,6 @@
 # 2012-04-11 Wharton Basin, Indian Ocean, M8.6
 
-Two long-period episodes progress west-southwest. The two P arrays resolve different bursts between them. [Four-method figure and movie](../../../../paper/comparisons/Wharton/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Wharton/README.md)
+Long waves support two sources: 32 s after the origin time, 59 km southwest of the hypocenter, and 122 s after the origin time, 292 km west of the hypocenter (grade A). The two P arrays resolve different bursts between them. [Four-method figure and movie](../../../../paper/comparisons/Wharton/README.md#four-methods) · [Long-period moment tensors](../../../../guides/multi-cmt/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
 
 Australia (N=64, 0.2–0.6 Hz) has 25 shared source times. Europe (N=744, 0.3–1 Hz) has 22 shared source times.
 

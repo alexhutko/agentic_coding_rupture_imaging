@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_BP_fig5
 
 [Combined tracks](Kh_sh_Iran_combined_tracks.tsv) · [Array weights](Kh_sh_Iran_array_support.tsv) · [Movie](Kh_sh_Iran_combined_arrays.mp4) · [Movie with rupture velocity](Kh_sh_Iran_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.pdf)

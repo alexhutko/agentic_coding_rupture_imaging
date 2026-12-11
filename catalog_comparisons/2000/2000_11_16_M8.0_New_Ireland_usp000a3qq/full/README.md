@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2000_11_16_M8.0_New_Ireland_usp000a3qq_BP_fig
 
 [Combined tracks](New_Ireland_combined_tracks.tsv) · [Array weights](New_Ireland_array_support.tsv) · [Movie](New_Ireland_combined_arrays.mp4) · [Movie with rupture velocity](New_Ireland_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 29 s](../../../../guides/multi-cmt/events/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.pdf)

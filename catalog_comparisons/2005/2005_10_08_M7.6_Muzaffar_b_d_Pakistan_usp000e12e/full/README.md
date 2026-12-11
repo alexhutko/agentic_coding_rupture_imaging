@@ -35,6 +35,8 @@ Rupture migration by array · [BP](2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e
 
 [Combined tracks](Muzaffar_b_d_Pakistan_combined_tracks.tsv) · [Array weights](Muzaffar_b_d_Pakistan_array_support.tsv) · [Movie](Muzaffar_b_d_Pakistan_combined_arrays.mp4) · [Movie with rupture velocity](Muzaffar_b_d_Pakistan_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.pdf)

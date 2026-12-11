@@ -1,0 +1,25 @@
+field	value
+event	2007_01_21_M7.5_Ternate_Indonesia_usp000f34b
+catalog_id	usp000f34b
+origin_utc	2007-01-21T11:27:45.060+00:00
+origin_latitude	1.065
+origin_longitude	126.282
+magnitude	7.5
+Mw	7.47
+grade	C
+letters_lost_for	the source moves 47 km with other stations; no stations in 112° of azimuth
+preferred	shared_1
+sources	1
+first_pass_Mw	7.47
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	23.2
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	47
+fit_left_out_stations	0.855
+stations	37
+azimuth_gap_deg	112
+km_from_Global_CMT	22
+Mw_minus_Global_CMT	0.01

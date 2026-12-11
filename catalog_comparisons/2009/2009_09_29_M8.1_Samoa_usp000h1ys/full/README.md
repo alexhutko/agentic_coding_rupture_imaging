@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2009_09_29_M8.1_Samoa_usp000h1ys_BP_fig5_arra
 
 [Combined tracks](Samoa_combined_tracks.tsv) · [Array weights](Samoa_array_support.tsv) · [Movie](Samoa_combined_arrays.mp4) · [Movie with rupture velocity](Samoa_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 24 s (59%) and 111 s (41%) of the moment](../../../../guides/multi-cmt/events/2009_09_29_M8.1_Samoa_usp000h1ys/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2009_09_29_M8.1_Samoa_usp000h1ys/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.pdf)

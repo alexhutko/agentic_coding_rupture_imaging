@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2021_08_12_M7.5_South_Sandwich_Islands_region
 
 [Combined tracks](South_Sandwich_Islands_region_combined_tracks.tsv) · [Array weights](South_Sandwich_Islands_region_array_support.tsv) · [Movie](South_Sandwich_Islands_region_combined_arrays.mp4) · [Movie with rupture velocity](South_Sandwich_Islands_region_combined_arrays_velocity.mp4)
 
+Multi-CMT: left out, grade D: only 50% fit at left-out stations; 21 stations; sources partly cancel.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.pdf)

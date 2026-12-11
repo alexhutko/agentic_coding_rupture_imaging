@@ -1,6 +1,6 @@
 # Multiple centroid moment tensors: tests of the first method
 
-**These tests belong to the method used until December 2026.** A newer method keeps its sources in place much better. [The newer method, and when to use it](../../guides/multi-cmt.md)
+**These tests belong to the first method, used until December 10, 2026.** The present method keeps its sources in place much better. [Present method](../../guides/multi-cmt.md) · [Present solutions](../../guides/multi-cmt/events/README.md)
 
 **The lesson from eight earthquakes:** the total moment is well known, but the place of a second source often is not. Only the Wharton Basin clearly needs two sources.
 

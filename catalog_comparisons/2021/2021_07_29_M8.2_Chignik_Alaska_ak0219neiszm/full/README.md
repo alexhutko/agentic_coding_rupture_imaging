@@ -39,6 +39,8 @@ Rupture migration by array · [BP](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_B
 
 [Combined tracks](Chignik_combined_tracks.tsv) · [Array weights](Chignik_array_support.tsv) · [Movie](Chignik_combined_arrays.mp4) · [Movie with rupture velocity](Chignik_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 25 s](../../../../guides/multi-cmt/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.pdf)

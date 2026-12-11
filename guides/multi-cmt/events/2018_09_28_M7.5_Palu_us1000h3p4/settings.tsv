@@ -1,0 +1,25 @@
+field	value
+event	2018_09_28_M7.5_Palu_us1000h3p4
+catalog_id	us1000h3p4
+origin_utc	2018-09-28T10:02:45.250+00:00
+origin_latitude	-0.2559
+origin_longitude	119.8462
+magnitude	7.5
+Mw	7.50
+grade	B
+letters_lost_for	the source moves 30 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.77
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	20
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	30
+fit_left_out_stations	0.805
+stations	47
+azimuth_gap_deg	36
+km_from_Global_CMT	28
+Mw_minus_Global_CMT	-0.07

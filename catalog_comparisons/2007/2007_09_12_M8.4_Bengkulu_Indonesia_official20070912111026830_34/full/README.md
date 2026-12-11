@@ -34,6 +34,8 @@ Rupture migration by array · [BP](2007_09_12_M8.4_Bengkulu_Indonesia_official20
 
 [Combined tracks](Bengkulu_combined_tracks.tsv) · [Array weights](Bengkulu_array_support.tsv) · [Movie](Bengkulu_combined_arrays.mp4) · [Movie with rupture velocity](Bengkulu_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 43 s](../../../../guides/multi-cmt/events/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.pdf)

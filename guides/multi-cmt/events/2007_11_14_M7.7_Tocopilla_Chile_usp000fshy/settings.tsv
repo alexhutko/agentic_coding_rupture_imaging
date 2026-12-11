@@ -1,0 +1,25 @@
+field	value
+event	2007_11_14_M7.7_Tocopilla_Chile_usp000fshy
+catalog_id	usp000fshy
+origin_utc	2007-11-14T15:40:50.530+00:00
+origin_latitude	-22.247
+origin_longitude	-69.89
+magnitude	7.7
+Mw	7.75
+grade	B
+letters_lost_for	only 67% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.71
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	40
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	21
+fit_left_out_stations	0.672
+stations	28
+azimuth_gap_deg	60
+km_from_Global_CMT	23
+Mw_minus_Global_CMT	0.03

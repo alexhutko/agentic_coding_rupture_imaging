@@ -21,6 +21,8 @@ Rupture migration by array · [BP](2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg_BP_
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
 
+Multi-CMT: no solution: too few stations with clear records (0).
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.pdf)

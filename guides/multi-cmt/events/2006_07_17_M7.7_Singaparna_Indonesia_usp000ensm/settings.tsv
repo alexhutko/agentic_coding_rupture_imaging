@@ -1,0 +1,25 @@
+field	value
+event	2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm
+catalog_id	usp000ensm
+origin_utc	2006-07-17T08:19:26.680+00:00
+origin_latitude	-9.284
+origin_longitude	107.419
+magnitude	7.7
+Mw	7.54
+grade	B
+letters_lost_for	only 66% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.70
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	20
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	22
+fit_left_out_stations	0.657
+stations	39
+azimuth_gap_deg	50
+km_from_Global_CMT	28
+Mw_minus_Global_CMT	-0.17

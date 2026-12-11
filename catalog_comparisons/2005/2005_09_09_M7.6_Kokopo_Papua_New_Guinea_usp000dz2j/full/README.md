@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp00
 
 [Combined tracks](Kokopo_Papua_New_Guinea_combined_tracks.tsv) · [Array weights](Kokopo_Papua_New_Guinea_array_support.tsv) · [Movie](Kokopo_Papua_New_Guinea_combined_arrays.mp4) · [Movie with rupture velocity](Kokopo_Papua_New_Guinea_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 19 s](../../../../guides/multi-cmt/events/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/full/README.pdf)

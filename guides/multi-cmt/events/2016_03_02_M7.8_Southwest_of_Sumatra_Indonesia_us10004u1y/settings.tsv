@@ -1,0 +1,25 @@
+field	value
+event	2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y
+catalog_id	us10004u1y
+origin_utc	2016-03-02T12:49:48.110+00:00
+origin_latitude	-4.9521
+origin_longitude	94.3299
+magnitude	7.8
+Mw	7.80
+grade	B
+letters_lost_for	sources partly cancel
+preferred	turned_2
+sources	2
+first_pass_Mw	7.78
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	23.2
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	22
+fit_left_out_stations	0.883
+stations	48
+azimuth_gap_deg	28
+km_from_Global_CMT	50
+Mw_minus_Global_CMT	0.02

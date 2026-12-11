@@ -1,0 +1,25 @@
+field	value
+event	2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm
+catalog_id	usp000asvm
+origin_utc	2001-11-14T09:26:10.010+00:00
+origin_latitude	35.946
+origin_longitude	90.541
+magnitude	7.8
+Mw	7.85
+grade	B
+letters_lost_for	a source moves 48 km with other stations
+preferred	shared_2
+sources	2
+first_pass_Mw	7.88
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	48
+fit_left_out_stations	0.888
+stations	35
+azimuth_gap_deg	33
+km_from_Global_CMT	38
+Mw_minus_Global_CMT	0.07

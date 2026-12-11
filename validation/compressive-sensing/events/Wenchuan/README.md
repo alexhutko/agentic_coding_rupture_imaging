@@ -1,6 +1,6 @@
 # 2008-05-12 Wenchuan, China, M7.9
 
-Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. [Four-method figure and movie](../../../../paper/comparisons/Wenchuan/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Wenchuan/README.md)
+Both P arrays follow northeastward rupture at about 3 km/s. Long waves support one source, 31 s after the origin time, 96 km northeast of the hypocenter (grade C). [Four-method figure and movie](../../../../paper/comparisons/Wenchuan/README.md#four-methods) · [Long-period moment tensors](../../../../guides/multi-cmt/events/2008_05_12_M7.9_Wenchuan_usp000g650/README.md)
 
 Alaska (N=102, 0.2–0.6 Hz) has 51 shared source times. Speeds are 2.81 / 2.65 / 2.69 km/s in BP / MUSIC / CS order. Europe (N=611, 0.3–1 Hz) has 49 shared source times. Speeds are 2.76 / 2.90 / 3.01 km/s in BP / MUSIC / CS order.
 

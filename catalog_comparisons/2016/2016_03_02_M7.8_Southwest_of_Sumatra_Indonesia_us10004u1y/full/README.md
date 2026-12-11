@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesi
 
 [Combined tracks](Southwest_of_Sumatra_Indonesia_combined_tracks.tsv) · [Array weights](Southwest_of_Sumatra_Indonesia_array_support.tsv) · [Movie](Southwest_of_Sumatra_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Southwest_of_Sumatra_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 12 s (77%) and 30 s (23%) of the moment](../../../../guides/multi-cmt/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.pdf)

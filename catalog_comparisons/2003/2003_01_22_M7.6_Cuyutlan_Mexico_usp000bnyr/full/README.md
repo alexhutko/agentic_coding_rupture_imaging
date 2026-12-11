@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_BP
 
 [Combined tracks](Cuyutlan_Mexico_combined_tracks.tsv) · [Array weights](Cuyutlan_Mexico_array_support.tsv) · [Movie](Cuyutlan_Mexico_combined_arrays.mp4) · [Movie with rupture velocity](Cuyutlan_Mexico_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 18 s](../../../../guides/multi-cmt/events/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.pdf)

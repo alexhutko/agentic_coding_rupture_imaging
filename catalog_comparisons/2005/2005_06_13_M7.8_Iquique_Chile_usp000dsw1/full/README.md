@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2005_06_13_M7.8_Iquique_Chile_usp000dsw1_BP_f
 
 [Combined tracks](Iquique_Chile_combined_tracks.tsv) · [Array weights](Iquique_Chile_array_support.tsv) · [Movie](Iquique_Chile_combined_arrays.mp4) · [Movie with rupture velocity](Iquique_Chile_combined_arrays_velocity.mp4)
 
+Multi-CMT: left out, grade D: only 53% fit at left-out stations; the source moves 85 km with other stations.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.pdf)

@@ -20,6 +20,8 @@ Rupture migration by array · [BP](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+[Multi-CMT, grade C: three sources, at 12 s (58%), 24 s (20%) and 44 s (23%) of the moment](../../../../guides/multi-cmt/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.pdf)

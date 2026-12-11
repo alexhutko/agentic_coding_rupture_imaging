@@ -1,0 +1,25 @@
+field	value
+event	2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4
+catalog_id	usp0009qb4
+origin_utc	2000-03-28T11:00:22.510+00:00
+origin_latitude	22.338
+origin_longitude	143.73
+magnitude	7.6
+Mw	7.54
+grade	B
+letters_lost_for	only 60% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.56
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	130
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	16
+fit_left_out_stations	0.603
+stations	41
+azimuth_gap_deg	45
+km_from_Global_CMT	30
+Mw_minus_Global_CMT	-0.06

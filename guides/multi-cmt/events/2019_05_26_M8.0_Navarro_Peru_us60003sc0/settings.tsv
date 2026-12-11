@@ -1,0 +1,25 @@
+field	value
+event	2019_05_26_M8.0_Navarro_Peru_us60003sc0
+catalog_id	us60003sc0
+origin_utc	2019-05-26T07:41:15.073+00:00
+origin_latitude	-5.8119
+origin_longitude	-75.2697
+magnitude	8
+Mw	8.02
+grade	B
+letters_lost_for	a source moves 98 km with other stations
+preferred	turned_2
+sources	2
+first_pass_Mw	7.99
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	120
+most_sources_tried	3
+allowed_move_km	100
+largest_move_km	98
+fit_left_out_stations	0.888
+stations	38
+azimuth_gap_deg	53
+km_from_Global_CMT	51
+Mw_minus_Global_CMT	0.03

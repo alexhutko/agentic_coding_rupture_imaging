@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv
 
 [Combined tracks](Bengkulu_Indonesia_combined_tracks.tsv) · [Array weights](Bengkulu_Indonesia_array_support.tsv) · [Movie](Bengkulu_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Bengkulu_Indonesia_combined_arrays_velocity.mp4)
 
+Multi-CMT: left out, grade D: only 65% fit at left-out stations; a source moves 39 km with other stations; sources partly cancel.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/full/README.pdf)

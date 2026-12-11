@@ -2,43 +2,45 @@
 
 A multi-CMT solution describes a large rupture as a few sources. Each has a place, a time, a size and a mechanism. It uses waves of 100 seconds and longer, so it shows where the **moment** was released. BP, MUSIC and CS show where the **short-period P waves** came from. The two need not agree.
 
+**[Solutions for 130 earthquakes of M7.5 and larger](multi-cmt/events/README.md)**
+
 ## One source, two, or several?
 
-Three kinds of solution were compared for 386 earthquakes of M7.0 and larger, with the same 100 stations ([GSN+](wphase.md#number-of-stations)).
+Three kinds of solution were compared for 386 earthquakes, with the same 100 stations ([GSN+](wphase.md#number-of-stations)).
 
-| To know | Use |
-|---|---|
-| The magnitude, the position or the mechanism of the whole earthquake | **[W phase](wphase.md), one source** |
-| The parts of a long rupture, from about M7.7 | **Multi-CMT** |
-| – | W phase with two sources: not recommended, because the two sources move too much when the stations change |
+| Magnitude | Mw and mechanism | Position | Parts of the rupture |
+|---|---|---|---|
+| **7.0–7.4** | [W phase](wphase.md), one source | Hypocenter | No. The earthquake is too small |
+| **7.5–7.6** | W phase, one source | Hypocenter or W phase: equally good | Multi-CMT, only as a hint |
+| **7.7 and larger** | W phase, one source | W phase, one source | **Multi-CMT** |
 
-![One-source W phase, two-source W phase and multi-CMT, for 79 earthquakes of M7.7 and larger](multi-cmt/Wphase_or_multi_CMT.png)
+![Error of Mw, distance from the Global CMT, and grades, by magnitude, for three kinds of solution](multi-cmt/by_magnitude.png)
 
-*79 earthquakes of M7.7 and larger. Grades use the same rules for all three.*
+*Medians, compared with the Global CMT. Small numbers: earthquakes. Grades use the same rules for all three.*
 
-| M7.7 and larger | W phase, one source | W phase, two sources | Multi-CMT |
-|---|---:|---:|---:|
-| Waves needed | 45 min | 45 min | 90 min |
-| Typical error of Mw, against the Global CMT | 0.03 | 0.05 | 0.05 |
-| Distance from the Global CMT position | 30 km | 33 km | 35 km |
-| Grade A or B | 70% | 15% | 81% |
-
-More sources do not make the magnitude better. They show how the rupture was divided. [All results: position, time, share and grade of every source](multi-cmt/results.tsv)
+- **More sources do not make the magnitude or the position better.** They show how the rupture was divided.
+- **The W phase with two sources is not recommended.** Its sources typically move 130 to 430 km when the stations change. One exception, for the magnitude only: from Mw 8.5 the [W-phase program](wphase.md) keeps a second source if it clearly helps, as for 2004 Sumatra.
+- [All results of the comparison](multi-cmt/results.tsv)
 
 ## How it works
 
 1. **Records:** the W phase and the first surface waves, in the first 90 minutes. The surface waves say more about the position.
 2. **Periods** depend on the magnitude, as for the [W phase](wphase.md#two-passes).
-3. **Sources:** one to five are tried. They share one mechanism. Each may turn a little away from it, as a fault bends, if that clearly helps.
-4. **Another source is kept only if it passes three tests:**
+3. **Sources:** one to three are tried, and up to five from Mw 8.4. They share one mechanism. Each may turn a little away from it, as a fault bends, if that clearly helps.
+4. **The stations are divided into two halves,** neighbors in different halves. Everything is calculated with all stations, and again with each half.
+5. **Another source is kept only if it passes three tests:**
 
 | Test | Limit |
 |---|---|
-| It predicts stations that were left out of the fit | at least 2 percentage points better |
-| Each half of the stations puts it in the same place | within 50 km below M8, 100 km for M8, 200 km for M9 |
+| Each half predicts the stations of the other half better | by at least 2 percentage points |
+| Both halves put it in the same place | within 50 km below M8, 100 km for M8, 200 km for M9 |
 | It matters | at least 5% of the moment |
 
-Of 139 earthquakes of M7.5 and larger, 30 need more than one source.
+No published solution is used in the search. **29 of 139 earthquakes of M7.5 and larger need more than one source.**
+
+![Kamchatka 2025: two sources, their moment rate, and the test of their number](multi-cmt/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60_multi_cmt.png)
+
+*2025 Kamchatka, M8.8: two sources, the second about 200 km farther southwest and 65 s later. White circles: the same source from each half of the stations. Diamond: Global CMT. Lower right: with a second source, each half predicts the other much better. More sources add almost nothing.* [The whole page](multi-cmt/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md)
 
 ## How many sources can be seen?
 
@@ -50,84 +52,64 @@ Of 139 earthquakes of M7.5 and larger, 30 need more than one source.
 
 ## Grades
 
-The same letters as for the [rupture images](grades.md). Every solution starts at A.
+The same letters as for the [rupture images](grades.md). Every solution starts at A. **Grade D is left out.**
 
 | Problem | Letters |
 |---|---|
 | Fit at left-out stations below 70%, below 50% | one, two |
-| Sources move by more than half the limit above, by more than the limit | one, two |
+| A source moves by more than half the limit above, by more than the limit | one, two |
 | Fewer than 25 stations | one |
 | No stations in a gap of more than 90° | one |
 | Sources partly cancel: their moments add up to more than 1.3 times the total | one |
 
+| Grade | Earthquakes | Typical distance from the Global CMT |
+|---|---:|---:|
+| A | 54 | 32 km |
+| B | 51 | 33 km |
+| C | 25 | 41 km |
+| D, left out | 9 | 68 km |
+
+Five more earthquakes have too few clear records, mostly because a larger earthquake came shortly before.
+
 ## Cautions
 
-- **Below M7.7, extra sources are often not believable.** They may correct for the simple Earth model.
-- **Both halves of the stations can be wrong in the same way.** For the 2002 Denali earthquake, the third source lies 230 km south of the fault.
-- **Very shallow earthquakes:** long waves hardly feel two parts of the mechanism. It agrees less well with the Global CMT above 15 km depth.
+- **Below M7.7, extra sources are often not real.** For 9 of 12 such solutions the sources partly cancel. They may correct for the simple Earth model.
+- **A solution near a limit can change.** When all 139 earthquakes were calculated a second time with small differences in the program, 5 got a different number of sources, and 11 a different grade, mostly by one letter.
+- **Both halves of the stations can be wrong in the same way,** because both use the same Earth model.
+- **Shallow strike-slip earthquakes:** long waves hardly feel two parts of a shallow mechanism, so a vertical fault can look tilted. The 2002 Denali and 2025 Mandalay earthquakes are examples.
 
 ## Run an earthquake
 
-**The program still uses the earlier method.** It has free mechanisms, its own choice of stations, and 100–500 s for all magnitudes. The method above was run as a test for the whole catalog, and will replace it.
-
-You need Python, FFmpeg and gfortran. [How to install](README.md#install-and-make-a-first-image) Start with Wharton Basin, where separate stations support two sources:
+You need Python, FFmpeg and gfortran. [How to install](README.md#install-and-make-a-first-image) The first earthquake takes longer, because the program for the Green functions must be built.
 
 ```sh
-run_rupture_imaging --method multi-cmt --example --preset full
-run_rupture_imaging --method multi-cmt --event Sumatra --preset full --cmt-window first-hour
-run_rupture_imaging --method multi-cmt --event Sumatra --preset full --cmt-window event
+run_rupture_imaging --method multi-cmt --example --cpus 3
+run_rupture_imaging --method multi-cmt --event Sumatra --cpus 3
 ```
 
-The first command downloads the records and calculates the Green functions. The other two fit the first hour, or all nine hours, of the 2004 Sumatra earthquake. Use a different results folder for each setting you try.
+The example is the 2012 Wharton Basin earthquake. The program downloads the records of the GSN+ stations, calculates the Green functions for the depth, and writes two figures, a movie and tables. With three processors, the calculation takes about 45 seconds for an M7.7 earthquake, and two minutes for an M8.6.
 
 | | Fast | Full |
 |---|---|---|
-| Number of sources tried | 1 and 2 | Up to 5 (3 for Wharton, 4 for Kaikōura) |
-| Depths | One | Several |
-| Repeated with separate stations | No | Yes |
+| Number of sources tried | 1 and 2 | 1 to 3, or 1 to 5 from Mw 8.4 |
+| Search | A few starting points | More starting points, refined longer |
 
 | To do this | Add |
 |---|---|
-| Choose the largest number of sources | `--max-sources 7` |
+| Choose the largest number of sources | `--max-sources 4` |
 | Use Green functions you already calculated | `--cmt-greens FOLDER` |
-| Use the published displacement records | `--cmt-records FILE` |
+| Use displacement records you already prepared | `--cmt-records FILE` |
 
-[Inversion program](../codes/cmt_inversion.py) · [Wharton records](../validation/multi-cmt/events/Wharton/README.md#data-and-reproduction)
+[The method as a program](../codes/cmt_sources.py) · [The inversion](../codes/cmt_inversion.py) · [Tests of the first method, used until December 10, 2026](../validation/multi-cmt/README.md)
 
 ## Read a solution
 
-Look in this order:
+1. **The grade,** and why letters were lost.
+2. **The white circles.** If they are far from the beachball, do not interpret its position.
+3. **Lower right:** does the curve rise clearly up to the circled number of sources, and stay flat after it?
+4. **The seismograms.** They are predicted from the other half of the stations. Do they match at the middle station, not only at the best one?
 
-1. **The station map.** Are there stations all around the earthquake?
-2. **The seismograms.** Do the predicted amplitudes and phases match on all three components, especially at the stations that were left out of the fit?
-3. **The sources.** A dagger (†) marks a source that moves a lot when the stations change. Do not interpret its position.
-
-Beachballs are lower-hemisphere projections. On the maps, their area is proportional to moment. In the movies, it is proportional to moment rate at that second. A movie frame every second does not mean that the data resolve one second.
-
-**How many sources?** The stations are divided by azimuth into three groups: one to fit, one to choose the number of sources, and one for a final test. Another source must reduce the misfit at the second group by at least 5%. Very small sources and sources that cancel each other are limited. [Example: Tohoku](../validation/multi-cmt/events/Tohoku/README.md)
-
-![Long-period station distribution and observed and predicted Wharton displacement](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.png)
-
-**2012-04-11 M8.6 Wharton Basin.** The map shows which stations were used to fit the sources and which to test them. The seismograms compare observed and predicted displacement. The match at the test stations supports two sources. Their positions and their shares of the moment differ from the published solution. [Full-size figure](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.pdf) · [Movie](../validation/multi-cmt/events/Wharton/Wharton_moment_release.mp4)
-
-<details>
-<summary>Results of the earlier method, compared with published models</summary>
-
-![Centroids and moment-rate histories from the Wharton, Kaikōura and Sumatra benchmarks](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.png)
-
-**Sources found here and the published ones.** Squares are published locations. Beachballs are the mechanisms found here, labeled with their time. The lower panels show moment rate, with a different scale for each earthquake. [Print version](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.pdf)
-
-| Earthquake | Sources in the paper | Sources here | What agrees and what does not |
-|---|---:|---:|---|
-| [Wharton Basin](../validation/multi-cmt/events/Wharton/README.md) | 2 | 2 of 3 tested | Both put the later source to the west-southwest. It is 63 s and 303 km from the first one here, and 70 s and 209 km in the paper. The first source here has 51% of the moment, against about 68%. |
-| [Kaikōura](../validation/multi-cmt/events/Kaikoura/README.md) | 4 | 1 of 4 | The data show one main source, to the northeast. The authors also used mapped faults and a 3-D Earth model. These data alone cannot separate the four mechanisms. |
-| [Sumatra–Andaman](../validation/multi-cmt/events/Sumatra/README.md) | 5 | 3 of 5, from nine hours | Both move northward. The solution here ends near 272 s with 4.08 × 10²² N m. The paper continues to 490 s with 1.17 × 10²³ N m. |
-
-**Wenchuan.** Yue and Lay found seven parts, using body waves and a 300 km search along the fault. The test here tried up to seven sources at 100–450 s and still found support for only two. Seven sources fit one group of unused stations better, but only with large moments that cancel each other. [Yue & Lay (2020), Fig. 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [Tests](../validation/multi-cmt/source-tests/README.md#can-wenchuan-resolve-seven-sources)
-
-**Tohoku.** The search chose three sources out of up to five. The last two are only 2 s apart. They moved 251 and 579 km when the stations changed, so they cannot be called two separate parts of the rupture.
-
-</details>
+Beachballs are lower-hemisphere projections. On the maps, their area is proportional to moment. In the movies, it is proportional to moment rate at that second.
 
 ## Compare with P-wave radiation
 
@@ -140,4 +122,4 @@ Both commands show BP, MUSIC and CS from two arrays beside the moment release, o
 
 ## Credit
 
-Tsai, Nettles, Ekström and Dziewonski used five sources for Sumatra–Andaman. Duputel and colleagues fitted two to the W phase of the 2012 Wharton Basin earthquake. Duputel and Rivera used four on known faults for Kaikōura. The inversion here is a separate Python program, not theirs. The source search and station tests were chosen for this project. [Tsai et al. (2005)](https://doi.org/10.1029/2005GL023813) · [Duputel et al. (2012), §5](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Kanamori & Rivera, W phase](https://doi.org/10.1111/j.1365-246X.2008.03887.x) · [Wang et al., QSSP](https://doi.org/10.1093/gji/ggx259) · [QSSP program](https://github.com/pyrocko/fomosto-qssp2017/tree/0b663dcf78ebd451e2c2fb754aaf3879d4901ade) · [Print this guide](../pdfs/guides/multi-cmt.pdf)
+Tsai, Nettles, Ekström and Dziewonski used five sources for Sumatra–Andaman. Duputel and colleagues fitted two to the W phase of the 2012 Wharton Basin earthquake. Duputel and Rivera used four on known faults for Kaikōura. The inversion here is a separate Python program, not theirs. The shared mechanism, the source search, the station tests and the grades were developed for this project. [Tsai et al. (2005)](https://doi.org/10.1029/2005GL023813) · [Duputel et al. (2012), §5](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Kanamori & Rivera, W phase](https://doi.org/10.1111/j.1365-246X.2008.03887.x) · [Wang et al., QSSP](https://doi.org/10.1093/gji/ggx259) · [QSSP program](https://github.com/pyrocko/fomosto-qssp2017/tree/0b663dcf78ebd451e2c2fb754aaf3879d4901ade) · [Print this guide](../pdfs/guides/multi-cmt.pdf)

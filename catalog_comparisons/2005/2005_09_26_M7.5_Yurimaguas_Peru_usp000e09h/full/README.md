@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h_BP
 
 [Combined tracks](Yurimaguas_Peru_combined_tracks.tsv) · [Array weights](Yurimaguas_Peru_array_support.tsv) · [Movie](Yurimaguas_Peru_combined_arrays.mp4) · [Movie with rupture velocity](Yurimaguas_Peru_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.pdf)

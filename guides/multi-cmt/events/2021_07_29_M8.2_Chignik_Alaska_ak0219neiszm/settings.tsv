@@ -1,0 +1,25 @@
+field	value
+event	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm
+catalog_id	ak0219neiszm
+origin_utc	2021-07-29T06:15:49.188+00:00
+origin_latitude	55.3635
+origin_longitude	-157.8876
+magnitude	8.2
+Mw	8.10
+grade	B
+letters_lost_for	only 65% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	8.08
+period_short_s	200
+period_long_s	1000
+minutes_of_records	90
+depth_km	35
+most_sources_tried	3
+allowed_move_km	100
+largest_move_km	8
+fit_left_out_stations	0.647
+stations	56
+azimuth_gap_deg	63
+km_from_Global_CMT	21
+Mw_minus_Global_CMT	-0.15

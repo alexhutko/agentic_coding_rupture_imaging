@@ -1,0 +1,25 @@
+field	value
+event	2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0
+catalog_id	usp0009ut0
+origin_utc	2000-06-18T14:44:13.310+00:00
+origin_latitude	-13.802
+origin_longitude	97.453
+magnitude	7.9
+Mw	7.91
+grade	B
+letters_lost_for	the source moves 40 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.84
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	40
+fit_left_out_stations	0.734
+stations	39
+azimuth_gap_deg	33
+km_from_Global_CMT	33
+Mw_minus_Global_CMT	0.05

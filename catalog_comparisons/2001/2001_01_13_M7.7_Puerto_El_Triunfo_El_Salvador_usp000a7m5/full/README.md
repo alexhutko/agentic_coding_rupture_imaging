@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador
 
 [Combined tracks](Puerto_El_Triunfo_El_Salvador_combined_tracks.tsv) · [Array weights](Puerto_El_Triunfo_El_Salvador_array_support.tsv) · [Movie](Puerto_El_Triunfo_El_Salvador_combined_arrays.mp4) · [Movie with rupture velocity](Puerto_El_Triunfo_El_Salvador_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.pdf)

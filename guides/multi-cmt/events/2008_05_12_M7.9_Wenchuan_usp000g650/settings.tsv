@@ -1,0 +1,25 @@
+field	value
+event	2008_05_12_M7.9_Wenchuan_usp000g650
+catalog_id	usp000g650
+origin_utc	2008-05-12T06:28:01.570+00:00
+origin_latitude	31.002
+origin_longitude	103.322
+magnitude	7.9
+Mw	7.82
+grade	C
+letters_lost_for	only 68% fit at left-out stations; the source moves 25 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.85
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	18.8
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	25
+fit_left_out_stations	0.685
+stations	40
+azimuth_gap_deg	44
+km_from_Global_CMT	25
+Mw_minus_Global_CMT	-0.08

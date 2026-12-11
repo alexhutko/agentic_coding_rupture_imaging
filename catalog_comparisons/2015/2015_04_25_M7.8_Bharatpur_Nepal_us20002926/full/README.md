@@ -26,8 +26,6 @@ Rupture migration by array · [BP](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_BP
 
 ![Mainshock and independent calibration earthquakes · Europe (azimuth 315°)](EU_az315/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_EU_az315_mainshock_and_calibration.png)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
-
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Gorkha/README.md)
 [BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/Gorkha/README.md)
 
 ## Combined arrays
@@ -35,6 +33,8 @@ Rupture migration by array · [BP](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_BP
 ![Rupture locations from equal and quality-weighted arrays](Gorkha_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Gorkha_combined_tracks.tsv) · [Array weights](Gorkha_array_support.tsv) · [Movie](Gorkha_combined_arrays.mp4) · [Movie with rupture velocity](Gorkha_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade A: one source at 25 s](../../../../guides/multi-cmt/events/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)
 

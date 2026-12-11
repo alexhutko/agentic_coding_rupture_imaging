@@ -1,0 +1,25 @@
+field	value
+event	2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27
+catalog_id	official20030925195006360_27
+origin_utc	2003-09-25T19:50:06.360+00:00
+origin_latitude	41.815
+origin_longitude	143.91
+magnitude	8.16
+Mw	8.29
+grade	B
+letters_lost_for	only 69% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	8.19
+period_short_s	200
+period_long_s	1000
+minutes_of_records	90
+depth_km	25
+most_sources_tried	3
+allowed_move_km	100
+largest_move_km	22
+fit_left_out_stations	0.692
+stations	39
+azimuth_gap_deg	40
+km_from_Global_CMT	13
+Mw_minus_Global_CMT	0.04

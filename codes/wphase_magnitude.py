@@ -87,10 +87,8 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
                     record_end_s=60 * minutes,
                     response_periods=ws.FIRST_PERIODS,
                 )
-                first = read_records(source, event, ws.FIRST_PERIODS, "W", minimum_distance=20)
                 bank = ws.green_depth(green_dir, depth)
-                fit = Fit(event, first, Greens(green_dir, ws.FIRST_PERIODS), np.arange(len(first.ids)))
-                first_mw = ws.magnitude(ws.at_position(fit, 0, 0, bank)[2])
+                first, first_mw = ws.first_pass(event, source, green_dir)
                 # Second pass. At longer or shorter periods a few stations can
                 # fail the noise check, so select the stations again.
                 periods = ws.second_periods(first_mw)
@@ -197,29 +195,14 @@ def run_event(event, work, cutoffs, offline=False):
     out = work / "results/wphase" / name
     out.mkdir(parents=True, exist_ok=True)
     if not offline:
-        from requests import RequestException
         from federated import atomic
-        from gsn_plus import download
+        from gsn_plus import request_once
 
-        raw.mkdir(parents=True, exist_ok=True)
-        with (raw / "download.lock").open("a") as guard:
-            fcntl.flock(guard, fcntl.LOCK_EX)
-            requested = 60 * max(cutoffs)
-            marker = raw / "requested_through_s.txt"
-            if not marker.exists() or int(marker.read_text()) < requested:
-                try:
-                    received = download(event, raw, requested)
-                except RequestException as exc:
-                    atomic(
-                        out / "download-result.txt",
-                        (type(exc).__name__ + ": waveform archive unavailable\n").encode(),
-                    )
-                else:
-                    atomic(marker, f"{requested}\n".encode())
-                    if received:
-                        (out / "download-result.txt").unlink(missing_ok=True)
-                    else:
-                        atomic(out / "download-result.txt", b"No listed station returned records\n")
+        problem = request_once(event, raw, 60 * max(cutoffs))
+        if problem:
+            atomic(out / "download-result.txt", (problem + "\n").encode())
+        elif problem == "":
+            (out / "download-result.txt").unlink(missing_ok=True)
     green = work / "data/multicmt/greens"
     green.mkdir(exist_ok=True, parents=True)
     if not (green / "qssp").is_file() and not offline:

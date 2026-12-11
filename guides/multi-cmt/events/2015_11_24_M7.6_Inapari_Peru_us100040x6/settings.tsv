@@ -1,0 +1,25 @@
+field	value
+event	2015_11_24_M7.6_Inapari_Peru_us100040x6
+catalog_id	us100040x6
+origin_utc	2015-11-24T22:50:54.370+00:00
+origin_latitude	-10.0598
+origin_longitude	-71.0184
+magnitude	7.6
+Mw	7.67
+grade	B
+letters_lost_for	only 67% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.68
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	620
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	23
+fit_left_out_stations	0.668
+stations	31
+azimuth_gap_deg	49
+km_from_Global_CMT	56
+Mw_minus_Global_CMT	0.03

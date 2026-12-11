@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2014_04_12_M7.6_Kirakira_Solomon_Islands_usc0
 
 [Combined tracks](Kirakira_Solomon_Islands_combined_tracks.tsv) · [Array weights](Kirakira_Solomon_Islands_array_support.tsv) · [Movie](Kirakira_Solomon_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Kirakira_Solomon_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.pdf)

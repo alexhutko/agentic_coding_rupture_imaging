@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0
 
 [Combined tracks](Sinabang_Indonesia_combined_tracks.tsv) · [Array weights](Sinabang_Indonesia_array_support.tsv) · [Movie](Sinabang_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Sinabang_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.pdf)

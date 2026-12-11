@@ -74,9 +74,9 @@ def earth_model():
     return [f"{len(rows)} 1", *[f"{i} {row}" for i, row in enumerate(rows, 1)]]
 
 
-def parameters(centroid_depth, long_orbit, tensor, stations, make_spectra, name):
+def parameters(centroid_depth, tensor, stations, make_spectra, name):
     """Displacement in metres for a one-second source. Station coordinates are geocentric."""
-    dt, end, fmax = (12.0, 34560.0, 0.009) if long_orbit else (4.0, 5100.0, 0.025)
+    dt, end, fmax = 4.0, 5100.0, 0.025
     lines = [
         "0",
         f"{end} {dt}",
@@ -129,11 +129,11 @@ def run_qssp(executable, directory, text, name):
     return times, np.stack(components, axis=1)  # station, (up, east, north), time
 
 
-def build(executable, root, depth, long_orbit=False):
+def build(executable, root, depth):
     """Save five tensor responses in ZRT on a half-degree epicentral-distance grid."""
     root = Path(root)
     root.mkdir(exist_ok=True, parents=True)
-    output = root / (f"PREM_{depth:g}km" + ("_9h" if long_orbit else "") + ".npz")
+    output = root / f"PREM_{depth:g}km.npz"
     if output.is_file():
         return output
     distances = np.arange(10.0, 126.0, 0.5)
@@ -143,7 +143,7 @@ def build(executable, root, depth, long_orbit=False):
         cols = []
         for k, tensor in enumerate(CANONICAL):
             name = f"b{k}"
-            text = parameters(depth, long_orbit, tensor, stations, k == 0, name)
+            text = parameters(depth, tensor, stations, k == 0, name)
             t, disp = run_qssp(executable, directory, text, name)
             disp[
                 :, 2
@@ -169,8 +169,7 @@ if __name__ == "__main__":
     parser.add_argument("--qssp-source", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--depth", type=float)
-    parser.add_argument("--long-orbit", action="store_true")
     args = parser.parse_args()
     exe = compile_qssp(args.qssp_source, args.out / "qssp")
     if args.depth is not None:
-        print(build(exe, args.out, args.depth, args.long_orbit), flush=True)
+        print(build(exe, args.out, args.depth), flush=True)

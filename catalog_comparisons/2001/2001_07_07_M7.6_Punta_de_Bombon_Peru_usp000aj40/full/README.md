@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj
 
 [Combined tracks](Punta_de_Bombon_Peru_combined_tracks.tsv) · [Array weights](Punta_de_Bombon_Peru_array_support.tsv) · [Movie](Punta_de_Bombon_Peru_combined_arrays.mp4) · [Movie with rupture velocity](Punta_de_Bombon_Peru_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.pdf)

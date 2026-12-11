@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_BP
 
 [Combined tracks](Carlsberg_Ridge_combined_tracks.tsv) · [Array weights](Carlsberg_Ridge_array_support.tsv) · [Movie](Carlsberg_Ridge_combined_arrays.mp4) · [Movie with rupture velocity](Carlsberg_Ridge_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 30 s](../../../../guides/multi-cmt/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.pdf)

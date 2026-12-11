@@ -34,6 +34,8 @@ Rupture migration by array · [BP](2007_04_01_M8.1_Solomon_Islands_usp000f83m_BP
 
 [Combined tracks](Solomon_Islands_combined_tracks.tsv) · [Array weights](Solomon_Islands_array_support.tsv) · [Movie](Solomon_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Solomon_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 37 s](../../../../guides/multi-cmt/events/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.pdf)

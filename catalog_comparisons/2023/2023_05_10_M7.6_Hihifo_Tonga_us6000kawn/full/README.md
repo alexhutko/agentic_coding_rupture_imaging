@@ -20,6 +20,8 @@ Rupture migration by array · [BP](2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_BP_fi
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.pdf)

@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us
 
 [Combined tracks](Kamchatka_Peninsula_combined_tracks.tsv) · [Array weights](Kamchatka_Peninsula_array_support.tsv) · [Movie](Kamchatka_Peninsula_combined_arrays.mp4) · [Movie with rupture velocity](Kamchatka_Peninsula_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: two sources, at 66 s (45%) and 131 s (55%) of the moment](../../../../guides/multi-cmt/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.pdf)

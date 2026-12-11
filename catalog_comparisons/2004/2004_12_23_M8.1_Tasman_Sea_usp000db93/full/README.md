@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2004_12_23_M8.1_Tasman_Sea_usp000db93_BP_fig5
 
 [Combined tracks](Tasman_Sea_combined_tracks.tsv) · [Array weights](Tasman_Sea_array_support.tsv) · [Movie](Tasman_Sea_combined_arrays.mp4) · [Movie with rupture velocity](Tasman_Sea_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 20 s](../../../../guides/multi-cmt/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.pdf)

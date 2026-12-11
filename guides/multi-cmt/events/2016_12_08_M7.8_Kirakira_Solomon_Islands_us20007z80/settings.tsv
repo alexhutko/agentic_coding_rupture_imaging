@@ -1,0 +1,25 @@
+field	value
+event	2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80
+catalog_id	us20007z80
+origin_utc	2016-12-08T17:38:46.280+00:00
+origin_latitude	-10.6812
+origin_longitude	161.3273
+magnitude	7.8
+Mw	7.77
+grade	C
+letters_lost_for	a source moves 35 km with other stations; sources partly cancel
+preferred	turned_3
+sources	3
+first_pass_Mw	7.79
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	40
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	35
+fit_left_out_stations	0.877
+stations	41
+azimuth_gap_deg	51
+km_from_Global_CMT	66
+Mw_minus_Global_CMT	-0.03

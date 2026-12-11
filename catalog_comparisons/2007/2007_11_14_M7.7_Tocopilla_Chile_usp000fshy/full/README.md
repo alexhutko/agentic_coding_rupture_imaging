@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2007_11_14_M7.7_Tocopilla_Chile_usp000fshy_BP
 
 [Combined tracks](Tocopilla_Chile_combined_tracks.tsv) · [Array weights](Tocopilla_Chile_array_support.tsv) · [Movie](Tocopilla_Chile_combined_arrays.mp4) · [Movie with rupture velocity](Tocopilla_Chile_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 17 s](../../../../guides/multi-cmt/events/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/full/README.pdf)

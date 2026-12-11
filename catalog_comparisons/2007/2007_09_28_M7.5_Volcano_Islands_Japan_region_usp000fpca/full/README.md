@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2007_09_28_M7.5_Volcano_Islands_Japan_region_
 
 [Combined tracks](Volcano_Islands_Japan_region_combined_tracks.tsv) · [Array weights](Volcano_Islands_Japan_region_array_support.tsv) · [Movie](Volcano_Islands_Japan_region_combined_arrays.mp4) · [Movie with rupture velocity](Volcano_Islands_Japan_region_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/full/README.pdf)

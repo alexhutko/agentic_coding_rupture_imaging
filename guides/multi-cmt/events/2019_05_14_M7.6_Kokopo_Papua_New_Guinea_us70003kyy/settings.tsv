@@ -1,0 +1,25 @@
+field	value
+event	2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy
+catalog_id	us70003kyy
+origin_utc	2019-05-14T12:58:25.939+00:00
+origin_latitude	-4.051
+origin_longitude	152.5967
+magnitude	7.6
+Mw	7.55
+grade	B
+letters_lost_for	the source moves 46 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.57
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	46
+fit_left_out_stations	0.845
+stations	42
+azimuth_gap_deg	48
+km_from_Global_CMT	41
+Mw_minus_Global_CMT	-0.02

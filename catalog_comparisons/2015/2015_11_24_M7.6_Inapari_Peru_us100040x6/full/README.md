@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2015_11_24_M7.6_Inapari_Peru_us100040x6_BP_fi
 
 [Combined tracks](Inapari_Peru_combined_tracks.tsv) · [Array weights](Inapari_Peru_array_support.tsv) · [Movie](Inapari_Peru_combined_arrays.mp4) · [Movie with rupture velocity](Inapari_Peru_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.pdf)

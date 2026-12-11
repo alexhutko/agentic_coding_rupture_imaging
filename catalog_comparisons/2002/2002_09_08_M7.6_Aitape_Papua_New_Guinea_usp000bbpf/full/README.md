@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp00
 
 [Combined tracks](Aitape_Papua_New_Guinea_combined_tracks.tsv) · [Array weights](Aitape_Papua_New_Guinea_array_support.tsv) · [Movie](Aitape_Papua_New_Guinea_combined_arrays.mp4) · [Movie with rupture velocity](Aitape_Papua_New_Guinea_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.pdf)

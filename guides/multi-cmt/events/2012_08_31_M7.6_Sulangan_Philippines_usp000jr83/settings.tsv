@@ -1,0 +1,25 @@
+field	value
+event	2012_08_31_M7.6_Sulangan_Philippines_usp000jr83
+catalog_id	usp000jr83
+origin_utc	2012-08-31T12:47:33.380+00:00
+origin_latitude	10.811
+origin_longitude	126.638
+magnitude	7.6
+Mw	7.54
+grade	B
+letters_lost_for	sources partly cancel
+preferred	turned_2
+sources	2
+first_pass_Mw	7.63
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	30
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	17
+fit_left_out_stations	0.860
+stations	35
+azimuth_gap_deg	37
+km_from_Global_CMT	28
+Mw_minus_Global_CMT	-0.08

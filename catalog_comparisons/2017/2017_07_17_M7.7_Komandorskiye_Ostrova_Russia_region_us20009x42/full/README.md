@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_
 
 [Combined tracks](Komandorskiye_Ostrova_Russia_region_combined_tracks.tsv) · [Array weights](Komandorskiye_Ostrova_Russia_region_array_support.tsv) · [Movie](Komandorskiye_Ostrova_Russia_region_combined_arrays.mp4) · [Movie with rupture velocity](Komandorskiye_Ostrova_Russia_region_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: two sources, at 12 s (62%) and 63 s (38%) of the moment](../../../../guides/multi-cmt/events/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.pdf)

@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_B
 
 [Combined tracks](Edna_Bay_Alaska_combined_tracks.tsv) · [Array weights](Edna_Bay_Alaska_array_support.tsv) · [Movie](Edna_Bay_Alaska_combined_arrays.mp4) · [Movie with rupture velocity](Edna_Bay_Alaska_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 13 s](../../../../guides/multi-cmt/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.pdf)

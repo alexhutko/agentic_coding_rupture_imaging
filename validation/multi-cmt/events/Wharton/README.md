@@ -1,5 +1,7 @@
 # 2012-04-11 Wharton Basin, M8.6
 
+**This page shows the first method, used until December 10, 2026.** [Present solution](../../../../guides/multi-cmt/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
+
 Both the W-phase inversion and the published two-source model place most of the early moment release east of the later source. The centroids found here are 303 km apart and 63 s apart. Duputel and colleagues obtained 209 km and 70 s. The second centroid moves 143 km with the station set. The direction and order of the two episodes are better constrained than their spacing or an apparent speed. [Duputel, Kanamori, Tsai, Rivera, Meng, Ampuero and Stock (2012), section 5](https://doi.org/10.1016/j.epsl.2012.07.017)
 
 ![Wharton long-period centroid mechanisms, moment rates and model comparison](Wharton_centroids_and_moment.png)

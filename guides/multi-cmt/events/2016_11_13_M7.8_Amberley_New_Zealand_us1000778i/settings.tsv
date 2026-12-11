@@ -1,0 +1,25 @@
+field	value
+event	2016_11_13_M7.8_Amberley_New_Zealand_us1000778i
+catalog_id	us1000778i
+origin_utc	2016-11-13T11:02:56.340+00:00
+origin_latitude	-42.7373
+origin_longitude	173.054
+magnitude	7.8
+Mw	7.87
+grade	B
+letters_lost_for	a source moves 42 km with other stations
+preferred	turned_3
+sources	3
+first_pass_Mw	7.82
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	15
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	42
+fit_left_out_stations	0.889
+stations	32
+azimuth_gap_deg	40
+km_from_Global_CMT	43
+Mw_minus_Global_CMT	0.05

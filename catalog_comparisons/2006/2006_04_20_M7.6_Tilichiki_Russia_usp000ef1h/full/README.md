@@ -35,6 +35,8 @@ Rupture migration by array · [BP](2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h_B
 
 [Combined tracks](Tilichiki_Russia_combined_tracks.tsv) · [Array weights](Tilichiki_Russia_array_support.tsv) · [Movie](Tilichiki_Russia_combined_arrays.mp4) · [Movie with rupture velocity](Tilichiki_Russia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/full/README.pdf)

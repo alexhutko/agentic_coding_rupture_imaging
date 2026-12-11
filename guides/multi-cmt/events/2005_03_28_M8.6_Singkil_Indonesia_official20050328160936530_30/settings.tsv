@@ -1,0 +1,25 @@
+field	value
+event	2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30
+catalog_id	official20050328160936530_30
+origin_utc	2005-03-28T16:09:36.530+00:00
+origin_latitude	2.085
+origin_longitude	97.108
+magnitude	8.6
+Mw	8.50
+grade	B
+letters_lost_for	only 69% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	8.46
+period_short_s	200
+period_long_s	1000
+minutes_of_records	90
+depth_km	30
+most_sources_tried	5
+allowed_move_km	100
+largest_move_km	19
+fit_left_out_stations	0.687
+stations	41
+azimuth_gap_deg	36
+km_from_Global_CMT	38
+Mw_minus_Global_CMT	-0.11

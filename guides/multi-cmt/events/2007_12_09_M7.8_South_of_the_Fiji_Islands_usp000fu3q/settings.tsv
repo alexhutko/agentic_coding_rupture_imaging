@@ -1,0 +1,25 @@
+field	value
+event	2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q
+catalog_id	usp000fu3q
+origin_utc	2007-12-09T07:28:20.820+00:00
+origin_latitude	-25.996
+origin_longitude	-177.514
+magnitude	7.8
+Mw	7.81
+grade	B
+letters_lost_for	sources partly cancel
+preferred	turned_2
+sources	2
+first_pass_Mw	7.80
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	150
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	5
+fit_left_out_stations	0.884
+stations	32
+azimuth_gap_deg	39
+km_from_Global_CMT	23
+Mw_minus_Global_CMT	-0.02

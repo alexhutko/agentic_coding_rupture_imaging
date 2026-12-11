@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2003_09_25_M8.2_Tokachi_Oki_official200309251
 
 [Combined tracks](Tokachi_Oki_combined_tracks.tsv) · [Array weights](Tokachi_Oki_array_support.tsv) · [Movie](Tokachi_Oki_combined_arrays.mp4) · [Movie with rupture velocity](Tokachi_Oki_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 24 s](../../../../guides/multi-cmt/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.pdf)

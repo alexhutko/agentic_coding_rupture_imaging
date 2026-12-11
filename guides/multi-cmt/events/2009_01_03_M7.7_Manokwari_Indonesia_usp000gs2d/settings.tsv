@@ -1,0 +1,25 @@
+field	value
+event	2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d
+catalog_id	usp000gs2d
+origin_utc	2009-01-03T19:43:50.650+00:00
+origin_latitude	-0.414
+origin_longitude	132.885
+magnitude	7.7
+Mw	7.60
+grade	B
+letters_lost_for	the source moves 28 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.50
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	17.4
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	28
+fit_left_out_stations	0.828
+stations	36
+azimuth_gap_deg	45
+km_from_Global_CMT	17
+Mw_minus_Global_CMT	-0.06

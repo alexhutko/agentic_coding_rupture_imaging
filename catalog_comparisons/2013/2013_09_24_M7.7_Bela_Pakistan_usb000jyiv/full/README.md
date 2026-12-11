@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_BP_f
 
 [Combined tracks](Bela_Pakistan_combined_tracks.tsv) · [Array weights](Bela_Pakistan_array_support.tsv) · [Movie](Bela_Pakistan_combined_arrays.mp4) · [Movie with rupture velocity](Bela_Pakistan_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.pdf)

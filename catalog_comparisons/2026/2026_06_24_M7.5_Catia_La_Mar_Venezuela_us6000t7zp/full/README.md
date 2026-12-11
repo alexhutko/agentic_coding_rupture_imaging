@@ -20,6 +20,8 @@ Rupture migration by array · [BP](2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+[Multi-CMT, grade C: two sources, at 8 s (79%) and 28 s (21%) of the moment](../../../../guides/multi-cmt/events/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.pdf)

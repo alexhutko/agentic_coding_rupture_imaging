@@ -44,7 +44,7 @@ Each page answers one question about the data or the settings. You do not need t
 | [Does the MUSIC program match the authors' program?](music-solver/README.md) | Yes, in all 23 windows |
 | [Do the images match published ones?](music-reference/README.md) | Yes for Palu. [P waves of Palu](music-reference/palu-mccc/README.md) |
 | [Why does MUSIC peak so early for Tohoku?](music-timing/README.md) | It measures agreement, not strength |
-| [How many sources can long waves see?](multi-cmt/README.md) | One or two, for most earthquakes. [Newer method](../guides/multi-cmt.md) |
+| [How many sources can long waves see?](multi-cmt/README.md) | One or two, for most earthquakes. First method. [Present method](../guides/multi-cmt.md) |
 
 ## Data and time
 

@@ -1,0 +1,25 @@
+field	value
+event	2001_01_26_M7.7_Bhach_u_India_usp000a8ds
+catalog_id	usp000a8ds
+origin_utc	2001-01-26T03:16:40.500+00:00
+origin_latitude	23.419
+origin_longitude	70.232
+magnitude	7.7
+Mw	7.60
+grade	B
+letters_lost_for	only 62% fit at left-out stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.55
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	15
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	17
+fit_left_out_stations	0.620
+stations	40
+azimuth_gap_deg	45
+km_from_Global_CMT	23
+Mw_minus_Global_CMT	-0.02

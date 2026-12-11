@@ -96,15 +96,13 @@ def bandpass(x, dt, periods):
 
 
 class Greens:
-    def __init__(self, folder, periods, long_orbit=False):
+    def __init__(self, folder, periods):
         self.folder = Path(folder)
         self.periods = periods
-        self.long = long_orbit
 
     @lru_cache(maxsize=3)
     def read(self, depth):
-        suffix = "_9h" if self.long else ""
-        file = self.folder / f"PREM_{depth:g}km{suffix}.npz"
+        file = self.folder / f"PREM_{depth:g}km.npz"
         with np.load(file) as data:
             d, t, green = data["distance"], data["time"], data["green"]
         dt = t[1] - t[0]
@@ -194,18 +192,11 @@ def read_records(file, event, periods, mode, minimum_distance=0, minimum_station
     keep = []
     for i, tr in enumerate(raw):
         good = np.isfinite(tr).all(axis=0)
-        if not np.any(good) or delta[i] < minimum_distance or (mode != "orbits" and delta[i] > 90):
+        if not np.any(good) or delta[i] < minimum_distance or delta[i] > 90:
             continue
         times = t[good]
-        stop = (
-            32400
-            if mode == "orbits"
-            else (
-                min(4400, delta[i] * KM / 3.2 + 260)
-                if mode == "surface"
-                else p[i] + 15 * delta[i]
-            )
-        )
+        # The first surface waves, or the W phase only.
+        stop = min(4400, delta[i] * KM / 3.2 + 260) if mode == "surface" else p[i] + 15 * delta[i]
         if times[0] > p[i] - 180 or times[-1] < stop + 100:
             continue
         filtered = bandpass(tr[:, good], t[1] - t[0], periods)

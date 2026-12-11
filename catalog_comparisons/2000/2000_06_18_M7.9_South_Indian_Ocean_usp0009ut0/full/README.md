@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0
 
 [Combined tracks](South_Indian_Ocean_combined_tracks.tsv) · [Array weights](South_Indian_Ocean_array_support.tsv) · [Movie](South_Indian_Ocean_combined_arrays.mp4) · [Movie with rupture velocity](South_Indian_Ocean_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/full/README.pdf)

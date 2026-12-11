@@ -60,3 +60,26 @@ def download(event, dest, end_s, path=ROSTER):
         return len(came)
     finally:
         cache.write_receipts(dest)
+
+
+def request_once(event, raw, end_s):
+    """Ask for the records through end_s, unless an earlier request reached that far.
+
+    Returns None if nothing was requested, an empty text if records came, or the problem.
+    """
+    import fcntl
+    from requests import RequestException
+
+    raw = Path(raw)
+    raw.mkdir(parents=True, exist_ok=True)
+    marker = raw / "requested_through_s.txt"
+    with (raw / "download.lock").open("a") as guard:
+        fcntl.flock(guard, fcntl.LOCK_EX)
+        if marker.exists() and int(marker.read_text()) >= end_s:
+            return None
+        try:
+            received = download(event, raw, end_s)
+        except RequestException as exc:
+            return type(exc).__name__ + ": waveform archive unavailable"
+        atomic(marker, f"{end_s}\n".encode())
+        return "" if received else "No listed station returned records"

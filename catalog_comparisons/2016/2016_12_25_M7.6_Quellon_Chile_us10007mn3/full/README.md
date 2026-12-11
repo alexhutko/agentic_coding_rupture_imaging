@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2016_12_25_M7.6_Quellon_Chile_us10007mn3_BP_f
 
 [Combined tracks](Quellon_Chile_combined_tracks.tsv) · [Array weights](Quellon_Chile_array_support.tsv) · [Movie](Quellon_Chile_combined_arrays.mp4) · [Movie with rupture velocity](Quellon_Chile_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/full/README.pdf)

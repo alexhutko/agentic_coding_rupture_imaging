@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2013_11_17_M7.7_Scotia_Sea_usb000l0gq_BP_fig5
 
 [Combined tracks](Scotia_Sea_combined_tracks.tsv) · [Array weights](Scotia_Sea_array_support.tsv) · [Movie](Scotia_Sea_combined_arrays.mp4) · [Movie with rupture velocity](Scotia_Sea_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 28 s](../../../../guides/multi-cmt/events/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.pdf)

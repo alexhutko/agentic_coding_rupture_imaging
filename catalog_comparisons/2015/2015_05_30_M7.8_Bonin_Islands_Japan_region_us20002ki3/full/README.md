@@ -35,6 +35,8 @@ Rupture migration by array · [BP](2015_05_30_M7.8_Bonin_Islands_Japan_region_us
 
 [Combined tracks](Bonin_Islands_Japan_region_combined_tracks.tsv) · [Array weights](Bonin_Islands_Japan_region_array_support.tsv) · [Movie](Bonin_Islands_Japan_region_combined_arrays.mp4) · [Movie with rupture velocity](Bonin_Islands_Japan_region_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.pdf)

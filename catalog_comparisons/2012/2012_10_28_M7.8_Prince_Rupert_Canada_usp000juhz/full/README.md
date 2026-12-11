@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2012_10_28_M7.8_Prince_Rupert_Canada_usp000ju
 
 [Combined tracks](Prince_Rupert_Canada_combined_tracks.tsv) · [Array weights](Prince_Rupert_Canada_array_support.tsv) · [Movie](Prince_Rupert_Canada_combined_arrays.mp4) · [Movie with rupture velocity](Prince_Rupert_Canada_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 25 s](../../../../guides/multi-cmt/events/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/full/README.pdf)

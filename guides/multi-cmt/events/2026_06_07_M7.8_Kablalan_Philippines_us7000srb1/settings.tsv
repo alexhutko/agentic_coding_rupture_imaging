@@ -1,0 +1,25 @@
+field	value
+event	2026_06_07_M7.8_Kablalan_Philippines_us7000srb1
+catalog_id	us7000srb1
+origin_utc	2026-06-07T23:37:41.970+00:00
+origin_latitude	5.5994
+origin_longitude	125.056
+magnitude	7.8
+Mw	7.80
+grade	B
+letters_lost_for	the source moves 28 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.73
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	55
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	28
+fit_left_out_stations	0.842
+stations	43
+azimuth_gap_deg	41
+km_from_Global_CMT	23
+Mw_minus_Global_CMT	0.01

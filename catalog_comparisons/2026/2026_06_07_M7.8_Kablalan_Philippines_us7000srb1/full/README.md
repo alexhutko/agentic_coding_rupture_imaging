@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2026_06_07_M7.8_Kablalan_Philippines_us7000sr
 
 [Combined tracks](Kablalan_Philippines_combined_tracks.tsv) · [Array weights](Kablalan_Philippines_array_support.tsv) · [Movie](Kablalan_Philippines_combined_arrays.mp4) · [Movie with rupture velocity](Kablalan_Philippines_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/README.pdf)

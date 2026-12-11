@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2023_02_06_M7.8_Pazarcik_us6000jllz_BP_fig5_a
 
 [Combined tracks](Pazarcik_combined_tracks.tsv) · [Array weights](Pazarcik_array_support.tsv) · [Movie](Pazarcik_combined_arrays.mp4) · [Movie with rupture velocity](Pazarcik_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 26 s](../../../../guides/multi-cmt/events/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.pdf)

@@ -92,7 +92,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **600 GB**
 | Judge whether an image can be trusted | [Grades for BP, MUSIC and CS](guides/grades.md) |
 | See what station weights and travel-time corrections do to an image | [The same seismograms with each choice](validation/station-treatments/README.md) |
 | Download seismograms, or sign in to EarthScope | [Download guide](guides/data-acquisition.md) · [How long to wait for a data center](validation/download-timeouts/README.md) |
-| Find the magnitude, or when and where moment was released | [W phase, one or two sources, or multi-CMT?](guides/multi-cmt.md#one-source-two-or-several) · [Eight earthquakes and three literature benchmarks](validation/multi-cmt/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |
+| Find the magnitude, or when and where moment was released | [W phase, one or two sources, or multi-CMT?](guides/multi-cmt.md#one-source-two-or-several) · [Solutions for 130 earthquakes of M7.5 and larger](guides/multi-cmt/events/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |
 | Read the scientific summary | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the six reference earthquakes | [Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and Maule](paper/comparisons/README.md) |
 | Compare the three P-wave methods | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |

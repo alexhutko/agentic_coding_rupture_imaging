@@ -1,229 +1,22 @@
-"""Download three-component long-period records and remove the instrument response.
+"""Turn three-component long-period records into displacement in metres.
 
 Use one location code per station and read the recorded channel orientations.
 Keep absolute displacement in metres. The inversion uses these amplitudes to
 estimate seismic moment and relative amplitudes between stations.
 """
 
-import argparse
 import csv
 from collections import defaultdict
-from concurrent.futures import ThreadPoolExecutor
-from io import BytesIO, StringIO
+from io import BytesIO
 from pathlib import Path
 
 import numpy as np
 from obspy import UTCDateTime, Inventory, read_inventory
-from obspy.geodetics import locations2degrees, gps2dist_azimuth
+from obspy.geodetics import locations2degrees
 from obspy.signal.rotate import rotate2zne
 from scipy.signal import resample_poly
-import requests
 
-from federated import Cache, Federation, atomic, read_mseed
-from download_queue import PROJECT
-from run_rupture_imaging import catalog_event
-
-EARTH = "https://service.earthscope.org"
-CHANNELS = "LHZ,LHN,LHE,LH1,LH2"
-
-
-def station_order(sites, count, distance_targets=(45, 72, 95)):
-    """Fill azimuth sectors in turn. Within each, sample three distance ranges."""
-    sectors = [[] for _ in range(24)]
-    for site in sites:
-        sectors[int(site["az"] % 360 / 15)].append(site)
-    for sector in sectors:
-        sector.sort(key=lambda s: (s["net"], s["sta"]))
-        available = sector.copy()
-        sector.clear()
-        for k in range(len(available)):
-            target = distance_targets[k % len(distance_targets)]
-            choice = min(available, key=lambda s: abs(s["delta"] - target))
-            available.remove(choice)
-            sector.append(choice)
-    out = []
-    while any(sectors) and len(out) < count:
-        for sector in sectors:
-            if sector and len(out) < count:
-                out.append(sector.pop(0))
-    return out
-
-
-def discover(fed, event, count, wphase=False):
-    origin = UTCDateTime(event["utc"])
-    lat, lon = float(event["lat"]), float(event["lon"])
-    raw = fed.catalog(origin, origin + 60, lat, lon, 20, 90 if wphase else 110, channels=CHANNELS)
-    by_location = {}
-    provider = ""
-    for line in raw.splitlines():
-        if line.startswith("#DATACENTER="):
-            provider = line.split("=", 1)[1].split(",")[0]
-        elif "|" in line and not line.startswith("#"):
-            net, sta, loc, cha, y, x = line.split("|")[:6]
-            if cha not in CHANNELS.split(","):
-                continue
-            host = fed.service(None, None, net, sta, loc, cha, provider)
-            key = net, sta, loc or "--"
-            row = by_location.setdefault(
-                key,
-                dict(
-                    net=net,
-                    sta=sta,
-                    loc=key[2],
-                    lat=float(y),
-                    lon=float(x),
-                    channels=set(),
-                    hosts=set(),
-                ),
-            )
-            row["channels"].add(cha)
-            if host:
-                row["hosts"].add(host.split("/fdsnws/")[0])
-    sites = {}
-    for (net, sta, loc), row in sorted(
-        by_location.items(),
-        key=lambda item: (item[0][2] != "00", item[0][2] != "--", item[0]),
-    ):
-        if (net, sta) in sites or "LHZ" not in row["channels"]:
-            continue
-        pair = next(
-            (p for p in (("LHN", "LHE"), ("LH1", "LH2")) if set(p) <= row["channels"]),
-            None,
-        )
-        if not pair:
-            continue
-        row["channels"] = ("LHZ", *pair)
-        row["az"] = gps2dist_azimuth(lat, lon, row["lat"], row["lon"])[1]
-        row["delta"] = locations2degrees(lat, lon, row["lat"], row["lon"])
-        sites[net, sta] = row
-    return station_order(sites.values(), count, (30, 52, 78) if wphase else (45, 72, 95))
-
-
-def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s=None, available_through=None):
-    """Try EarthScope first, then the other providers advertised for missing stations."""
-    import hashlib
-
-    dest.mkdir(parents=True, exist_ok=True)
-    cache = Cache(PROJECT / "data/restart/fdsn", event="long-period " + event["id"])
-    cache.verify_earthscope()
-    try:
-        sites = discover(Federation(cache), event, count + skip_first, wphase=record_end_s is not None and record_end_s <= 2700)[skip_first:]
-        if not sites:
-            raise ValueError(
-                "No three-component LH stations returned by the federation"
-            )
-        origin = UTCDateTime(event["utc"])
-        end_s = record_end_s or (34000 if long_orbit else 5100)
-        end = str(origin + end_s)
-        cached = available_through or {}
-        def channel_id(site, channel):
-            return ".".join((site["net"], site["sta"], site["loc"].replace("--", ""), channel))
-
-        missing = {k: {ch for ch in site["channels"]
-                       if cached.get(channel_id(site, ch), -1200) < end_s - 2}
-                   for k, site in enumerate(sites)}
-
-        def query(job):
-            host, group, attempt = job
-            lines = []
-            for k in group:
-                site = sites[k]
-                for ch in sorted(missing[k]):
-                    # Request only the missing tail when a rapid estimate is updated.
-                    # The overlap also joins records whose one-second clocks differ slightly.
-                    begin = max(-1200, cached.get(channel_id(site, ch), -1200) - 2)
-                    lines.append((k, ch, " ".join((site["net"], site["sta"], site["loc"],
-                                                   ch, str(origin + begin), end))))
-            if not lines:
-                return {}
-            body = "".join(row + "\n" for _, _, row in lines)
-            ids = {
-                ".".join(
-                    (
-                        sites[k]["net"],
-                        sites[k]["sta"],
-                        sites[k]["loc"].replace("--", ""),
-                        ch,
-                    )
-                ): (k, ch)
-                for k, ch, _ in lines
-            }
-            tag = hashlib.sha256((host + body).encode()).hexdigest()[:20]
-            try:
-                xml = cache.fetch(
-                    host + "/fdsnws/station/1/query",
-                    body="level=response\n" + body,
-                    kind="station",
-                )
-                if not xml:
-                    return {}
-                inv = read_inventory(BytesIO(xml))
-                atomic(dest / (tag + ".xml"), xml)
-                raw = cache.fetch(
-                    host + "/fdsnws/dataselect/1/query", body=body, kind="waveform"
-                )
-                if not raw:
-                    return {}
-                trids = {tr.id for tr in read_mseed(BytesIO(raw), headonly=True)}
-                atomic(dest / (tag + ".mseed"), raw)
-                confirmed = defaultdict(set)
-                for sid in sorted(trids & ids.keys()):
-                    try:
-                        inv.get_response(sid, origin)
-                    except Exception:
-                        continue
-                    k, ch = ids[sid]
-                    confirmed[k].add(ch)
-                return confirmed
-            except (requests.RequestException, ValueError, OSError) as exc:
-                print(host, attempt, str(exc), flush=True)
-                return {}
-
-        hosts = [EARTH, *sorted({h for s in sites for h in s["hosts"] if h != EARTH})]
-        for host in hosts:
-            for attempt, size in enumerate((5 if long_orbit else 10, 2), 1):
-                remaining = [
-                    k
-                    for k, s in enumerate(sites)
-                    if missing[k] and (host == EARTH or host in s["hosts"])
-                ]
-                jobs = [
-                    (host, remaining[i : i + size], attempt)
-                    for i in range(0, len(remaining), size)
-                ]
-                with ThreadPoolExecutor(max_workers=3) as pool:
-                    for receipt in pool.map(query, jobs):
-                        for k, got in receipt.items():
-                            missing[k] -= got
-        buf = StringIO()
-        writer = csv.writer(buf, delimiter="\t", lineterminator="\n")
-        writer.writerow(
-            (
-                "network",
-                "station",
-                "location",
-                "latitude",
-                "longitude",
-                "channels",
-                "missing",
-            )
-        )
-        for k, s in enumerate(sites):
-            writer.writerow(
-                (
-                    s["net"],
-                    s["sta"],
-                    s["loc"],
-                    s["lat"],
-                    s["lon"],
-                    ",".join(s["channels"]),
-                    ",".join(sorted(missing[k])),
-                )
-            )
-        atomic(dest / "request_stations.tsv", buf.getvalue().encode())
-    finally:
-        cache.write_receipts(dest)
-
+from federated import atomic, read_mseed
 
 def response_differences(channels, frequencies):
     """Compare overlapping StationXML epochs in the inversion band and in orientation."""
@@ -248,7 +41,7 @@ def response_differences(channels, frequencies):
     return gain, direction
 
 
-def prepare(event, folders, filename, long_orbit=False, record_end_s=None, response_periods=None, minimum_stations=8):
+def prepare(event, folders, filename, record_end_s, response_periods=None, minimum_stations=8):
     """Merge only contiguous samples. Rotate to geographic ZNE using the reported dips and azimuths."""
     from obspy import Stream
     from obspy.taup import TauPyModel
@@ -260,9 +53,7 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None, respo
     xml = {p.resolve() for folder in folders for p in Path(folder).glob("*.xml")}
     # Several centers can return the same channel. Displacement amplitudes
     # require an unambiguous gain throughout the band used in the inversion.
-    from run_multi_cmt import settings
-
-    periods = response_periods if response_periods is not None else settings(event)[1]
+    periods = response_periods or (100, 500)
     frequencies = 1 / np.array([periods[0], np.sqrt(np.prod(periods)), periods[1]])
     epochs = defaultdict(list)
     for p in sorted(xml):
@@ -280,10 +71,8 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None, respo
             stations[(tr.stats.network, tr.stats.station, tr.stats.location)] += tr
     ids, coords, ptravel, observed = [], [], [], []
     dt = 4.0
-    times = np.arange(-1000, record_end_s or (33301 if long_orbit else 4850), dt)
-    early, late = (-800, 32900) if long_orbit else (-180, 3100)
-    if record_end_s is not None:
-        late = min(late, record_end_s - dt)
+    times = np.arange(-1000, record_end_s, dt)
+    early, late = -180, min(3100, record_end_s - dt)
     taup = TauPyModel("prem")
     used = set()
     excluded = []
@@ -318,8 +107,7 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None, respo
             end = min(min(tr.stats.endtime for tr in parts), origin + times[-1] + 180)
             # Cut the raw counts before response removal. Zero-phase filtering must never
             # import later surface waves into a real-time W-phase estimate.
-            if record_end_s is not None:
-                end = min(end, origin + record_end_s)
+            end = min(end, origin + record_end_s)
             fixed = []
             orientations = []
             for tr in parts:
@@ -405,7 +193,7 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None, respo
         p_time=ptravel,
         time=times,
         displacement=observed,
-        raw_record_end_s=record_end_s or (34000 if long_orbit else 5100),
+        raw_record_end_s=record_end_s,
     )
     with filename.with_suffix(".channels.tsv").open("w") as fp:
         w = csv.writer(fp, delimiter="\t", lineterminator="\n")
@@ -427,28 +215,3 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None, respo
         w.writerows(excluded)
     atomic(filename, buf.getvalue())
     print(event["id"], len(ids), "three-component stations", flush=True)
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("event")
-    parser.add_argument("root", type=Path)
-    parser.add_argument("--long-orbit", action="store_true")
-    parser.add_argument("--count", type=int, default=84)
-    parser.add_argument(
-        "--skip-first",
-        type=int,
-        default=0,
-        help="skip the first part of the station list for an independent replication",
-    )
-    parser.add_argument("--old", type=Path)
-    parser.add_argument("--offline", action="store_true")
-    args = parser.parse_args()
-    e = catalog_event(args.event)
-    root = args.root / e["event_name"]
-    if not args.offline:
-        download(e, root / "FDSN", args.long_orbit, args.count, args.skip_first)
-    folders = [root / "FDSN"]
-    if args.old and not args.long_orbit:
-        folders.append(args.old / e["event_name"])
-    prepare(e, folders, root / "observed.npz", args.long_orbit)

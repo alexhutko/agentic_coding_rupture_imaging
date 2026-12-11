@@ -1,0 +1,25 @@
+field	value
+event	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h
+catalog_id	usp000j48h
+origin_utc	2011-07-06T19:03:18.260+00:00
+origin_latitude	-29.539
+origin_longitude	-176.34
+magnitude	7.6
+Mw	7.55
+grade	B
+letters_lost_for	the source moves 45 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.64
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	17.4
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	45
+fit_left_out_stations	0.800
+stations	30
+azimuth_gap_deg	35
+km_from_Global_CMT	21
+Mw_minus_Global_CMT	-0.04

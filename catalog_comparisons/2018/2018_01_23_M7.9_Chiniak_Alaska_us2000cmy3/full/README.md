@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3_BP_
 
 [Combined tracks](Chiniak_Alaska_combined_tracks.tsv) · [Array weights](Chiniak_Alaska_array_support.tsv) · [Movie](Chiniak_Alaska_combined_arrays.mp4) · [Movie with rupture velocity](Chiniak_Alaska_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 16 s](../../../../guides/multi-cmt/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.pdf)

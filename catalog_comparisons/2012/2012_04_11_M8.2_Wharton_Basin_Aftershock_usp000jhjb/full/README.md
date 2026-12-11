@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp0
 
 [Combined tracks](Wharton_Basin_Aftershock_combined_tracks.tsv) · [Array weights](Wharton_Basin_Aftershock_array_support.tsv) · [Movie](Wharton_Basin_Aftershock_combined_arrays.mp4) · [Movie with rupture velocity](Wharton_Basin_Aftershock_combined_arrays_velocity.mp4)
 
+Multi-CMT: no solution: too few stations with clear records (7).
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/full/README.pdf)

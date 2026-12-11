@@ -1,6 +1,6 @@
 # 2011-03-11 Tohoku, Japan, M9.1
 
-On 148 North American stations at 0.3–1 Hz, MUSIC peaks at 6 s and third-root BP at 91 s. The largest long-period moment centroid is at 60 s. The two late long-period centroids are poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
+On 148 North American stations at 0.3–1 Hz, MUSIC peaks at 6 s and third-root BP at 91 s. Long waves support one source, 60 s after the origin time, 89 km east-southeast of the hypocenter (grade A). [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../../guides/multi-cmt/events/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
 Europe (N=616, 0.3–1 Hz) has 55 shared source times. North America (N=148, 0.3–1 Hz) has 55 shared source times.
 

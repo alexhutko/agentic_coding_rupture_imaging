@@ -1,0 +1,25 @@
+field	value
+event	2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j
+catalog_id	usp000gz8j
+origin_utc	2009-07-15T09:22:29.030+00:00
+origin_latitude	-45.762
+origin_longitude	166.562
+magnitude	7.8
+Mw	7.77
+grade	B
+letters_lost_for	the source moves 39 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.82
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	39
+fit_left_out_stations	0.796
+stations	29
+azimuth_gap_deg	43
+km_from_Global_CMT	9
+Mw_minus_Global_CMT	-0.01

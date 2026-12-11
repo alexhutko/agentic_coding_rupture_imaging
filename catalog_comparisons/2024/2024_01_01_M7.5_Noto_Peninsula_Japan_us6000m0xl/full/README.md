@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0
 
 [Combined tracks](Noto_Peninsula_combined_tracks.tsv) · [Array weights](Noto_Peninsula_array_support.tsv) · [Movie](Noto_Peninsula_combined_arrays.mp4) · [Movie with rupture velocity](Noto_Peninsula_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 21 s](../../../../guides/multi-cmt/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.pdf)

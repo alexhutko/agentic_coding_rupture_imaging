@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2012_08_31_M7.6_Sulangan_Philippines_usp000jr
 
 [Combined tracks](Sulangan_Philippines_combined_tracks.tsv) · [Array weights](Sulangan_Philippines_array_support.tsv) · [Movie](Sulangan_Philippines_combined_arrays.mp4) · [Movie with rupture velocity](Sulangan_Philippines_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 8 s (84%) and 33 s (16%) of the moment](../../../../guides/multi-cmt/events/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/full/README.pdf)

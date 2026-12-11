@@ -1,0 +1,25 @@
+field	value
+event	2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n
+catalog_id	usp000cd1n
+origin_utc	2003-11-17T06:43:06.800+00:00
+origin_latitude	51.146
+origin_longitude	178.65
+magnitude	7.8
+Mw	7.70
+grade	B
+letters_lost_for	the source moves 32 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.77
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	35
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	32
+fit_left_out_stations	0.840
+stations	49
+azimuth_gap_deg	56
+km_from_Global_CMT	32
+Mw_minus_Global_CMT	-0.05

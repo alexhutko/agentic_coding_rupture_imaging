@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2019_05_26_M8.0_Navarro_Peru_us60003sc0_BP_fi
 
 [Combined tracks](Northern_Peru_combined_tracks.tsv) · [Array weights](Northern_Peru_array_support.tsv) · [Movie](Northern_Peru_combined_arrays.mp4) · [Movie with rupture velocity](Northern_Peru_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 23 s (47%) and 43 s (53%) of the moment](../../../../guides/multi-cmt/events/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.pdf)

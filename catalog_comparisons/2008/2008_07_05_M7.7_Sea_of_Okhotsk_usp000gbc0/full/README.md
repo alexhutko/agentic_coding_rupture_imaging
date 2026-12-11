@@ -34,6 +34,8 @@ Rupture migration by array · [BP](2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0_BP_
 
 [Combined tracks](Sea_of_Okhotsk_combined_tracks.tsv) · [Array weights](Sea_of_Okhotsk_array_support.tsv) · [Movie](Sea_of_Okhotsk_combined_arrays.mp4) · [Movie with rupture velocity](Sea_of_Okhotsk_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.pdf)

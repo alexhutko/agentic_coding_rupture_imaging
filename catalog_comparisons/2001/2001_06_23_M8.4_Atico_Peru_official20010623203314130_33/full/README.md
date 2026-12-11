@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2001_06_23_M8.4_Atico_Peru_official2001062320
 
 [Combined tracks](Arequipa_combined_tracks.tsv) · [Array weights](Arequipa_array_support.tsv) · [Movie](Arequipa_combined_arrays.mp4) · [Movie with rupture velocity](Arequipa_combined_arrays_velocity.mp4)
 
+Multi-CMT: left out, grade D: only 62% fit at left-out stations; the source moves 58 km with other stations; 21 stations.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.pdf)

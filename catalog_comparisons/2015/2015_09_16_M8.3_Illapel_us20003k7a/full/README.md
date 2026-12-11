@@ -25,8 +25,6 @@ Rupture migration by array · [BP](2015_09_16_M8.3_Illapel_us20003k7a_BP_fig5_ar
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
-
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Illapel/README.md)
 [BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/Illapel/README.md)
 
 ## Combined arrays
@@ -34,6 +32,8 @@ Rupture migration by array · [BP](2015_09_16_M8.3_Illapel_us20003k7a_BP_fig5_ar
 ![Rupture locations from equal and quality-weighted arrays](Illapel_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Illapel_combined_tracks.tsv) · [Array weights](Illapel_array_support.tsv) · [Movie](Illapel_combined_arrays.mp4) · [Movie with rupture velocity](Illapel_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade A: one source at 44 s](../../../../guides/multi-cmt/events/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
 

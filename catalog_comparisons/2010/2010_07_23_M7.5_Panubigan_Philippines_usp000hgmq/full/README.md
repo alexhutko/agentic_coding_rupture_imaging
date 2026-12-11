@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2010_07_23_M7.5_Panubigan_Philippines_usp000h
 
 [Combined tracks](Panubigan_Philippines_combined_tracks.tsv) · [Array weights](Panubigan_Philippines_array_support.tsv) · [Movie](Panubigan_Philippines_combined_arrays.mp4) · [Movie with rupture velocity](Panubigan_Philippines_combined_arrays_velocity.mp4)
 
+Multi-CMT: no solution: too few stations with clear records (0).
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.pdf)

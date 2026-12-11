@@ -1,0 +1,25 @@
+field	value
+event	2013_11_17_M7.7_Scotia_Sea_usb000l0gq
+catalog_id	usb000l0gq
+origin_utc	2013-11-17T09:04:55.530+00:00
+origin_latitude	-60.2738
+origin_longitude	-46.4011
+magnitude	7.7
+Mw	7.72
+grade	C
+letters_lost_for	the source moves 66 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.68
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	66
+fit_left_out_stations	0.762
+stations	26
+azimuth_gap_deg	43
+km_from_Global_CMT	23
+Mw_minus_Global_CMT	-0.06

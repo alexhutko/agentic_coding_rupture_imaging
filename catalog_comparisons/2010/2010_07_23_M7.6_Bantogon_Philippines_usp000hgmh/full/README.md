@@ -21,6 +21,8 @@ Rupture migration by array · [BP](2010_07_23_M7.6_Bantogon_Philippines_usp000hg
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.pdf)

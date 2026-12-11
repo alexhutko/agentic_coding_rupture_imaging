@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2023_05_19_M7.7_Southeast_of_the_Loyalty_Isla
 
 [Combined tracks](Southeast_of_the_Loyalty_Islands_combined_tracks.tsv) · [Array weights](Southeast_of_the_Loyalty_Islands_array_support.tsv) · [Movie](Southeast_of_the_Loyalty_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Southeast_of_the_Loyalty_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.pdf)

@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2005_03_28_M8.6_Singkil_Indonesia_official200
 
 [Combined tracks](NiasSimeulue_combined_tracks.tsv) · [Array weights](NiasSimeulue_array_support.tsv) · [Movie](NiasSimeulue_combined_arrays.mp4) · [Movie with rupture velocity](NiasSimeulue_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 51 s](../../../../guides/multi-cmt/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/README.pdf)

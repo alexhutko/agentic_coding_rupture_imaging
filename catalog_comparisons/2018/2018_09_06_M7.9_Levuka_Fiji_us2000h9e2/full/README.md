@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2018_09_06_M7.9_Levuka_Fiji_us2000h9e2_BP_fig
 
 [Combined tracks](Levuka_Fiji_combined_tracks.tsv) · [Array weights](Levuka_Fiji_array_support.tsv) · [Movie](Levuka_Fiji_combined_arrays.mp4) · [Movie with rupture velocity](Levuka_Fiji_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.pdf)

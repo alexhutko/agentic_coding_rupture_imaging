@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd_BP_fi
 
 [Combined tracks](Sola_Vanuatu_combined_tracks.tsv) · [Array weights](Sola_Vanuatu_array_support.tsv) · [Movie](Sola_Vanuatu_combined_arrays.mp4) · [Movie with rupture velocity](Sola_Vanuatu_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 17 s](../../../../guides/multi-cmt/events/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/full/README.pdf)

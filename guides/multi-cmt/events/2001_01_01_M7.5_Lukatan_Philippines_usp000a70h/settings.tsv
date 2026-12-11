@@ -1,0 +1,25 @@
+field	value
+event	2001_01_01_M7.5_Lukatan_Philippines_usp000a70h
+catalog_id	usp000a70h
+origin_utc	2001-01-01T06:57:04.170+00:00
+origin_latitude	6.898
+origin_longitude	126.579
+magnitude	7.5
+Mw	7.45
+grade	C
+letters_lost_for	the source moves 76 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.60
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	35
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	76
+fit_left_out_stations	0.842
+stations	34
+azimuth_gap_deg	50
+km_from_Global_CMT	35
+Mw_minus_Global_CMT	0.02

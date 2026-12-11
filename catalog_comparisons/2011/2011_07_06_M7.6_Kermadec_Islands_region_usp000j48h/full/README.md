@@ -6,6 +6,8 @@
 
 No array has sufficient archived waveforms.
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.pdf)

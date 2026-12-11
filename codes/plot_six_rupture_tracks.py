@@ -14,7 +14,7 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 
-from compare_cmt_arrays import EVENTS, METHODS, REGIONS, rows, settings
+from compare_cmt_arrays import EVENTS, METHODS, REGIONS, cmt_solution, rows, settings
 from compare_imaging import REFERENCES
 from cs_figures import AXES
 
@@ -50,7 +50,7 @@ def catalog_tracks(root, tag):
                  and q["touches_boundary"] == "0" and float(q["rival_fraction"]) < .8)
                 for q in pts])
         arrays.append((name, cfg, series))
-    cmt = root / "validation/multi-cmt/events" / tag
+    cmt = cmt_solution(root, tag)
     preferred = settings(cmt / "settings.tsv")["preferred"]
     centroids = [float(row["centroid_s"]) for row in rows(cmt / "centroids.tsv") if row["model"] == preferred]
     return arrays, centroids

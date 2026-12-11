@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2007_08_15_M8.0_San_Vicente_de_Canete_Peru_us
 
 [Combined tracks](Pisco_combined_tracks.tsv) · [Array weights](Pisco_array_support.tsv) · [Movie](Pisco_combined_arrays.mp4) · [Movie with rupture velocity](Pisco_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 20 s (32%) and 72 s (68%) of the moment](../../../../guides/multi-cmt/events/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.pdf)

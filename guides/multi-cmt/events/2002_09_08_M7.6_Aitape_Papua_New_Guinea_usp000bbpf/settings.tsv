@@ -1,0 +1,25 @@
+field	value
+event	2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf
+catalog_id	usp000bbpf
+origin_utc	2002-09-08T18:44:23.710+00:00
+origin_latitude	-3.302
+origin_longitude	142.945
+magnitude	7.6
+Mw	7.52
+grade	B
+letters_lost_for	the source moves 41 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.50
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12.8
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	41
+fit_left_out_stations	0.807
+stations	31
+azimuth_gap_deg	56
+km_from_Global_CMT	41
+Mw_minus_Global_CMT	-0.06

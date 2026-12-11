@@ -6,6 +6,8 @@
 
 No array passed first-P selection.
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/full/README.pdf)

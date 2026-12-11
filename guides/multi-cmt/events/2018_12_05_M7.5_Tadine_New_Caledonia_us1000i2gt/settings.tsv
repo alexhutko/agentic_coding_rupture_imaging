@@ -1,0 +1,25 @@
+field	value
+event	2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt
+catalog_id	us1000i2gt
+origin_utc	2018-12-05T04:18:08.420+00:00
+origin_latitude	-21.9496
+origin_longitude	169.4266
+magnitude	7.5
+Mw	7.50
+grade	B
+letters_lost_for	the source moves 32 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.45
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	32
+fit_left_out_stations	0.802
+stations	36
+azimuth_gap_deg	67
+km_from_Global_CMT	24
+Mw_minus_Global_CMT	-0.04

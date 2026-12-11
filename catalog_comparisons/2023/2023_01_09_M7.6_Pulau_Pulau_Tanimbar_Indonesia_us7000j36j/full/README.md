@@ -20,6 +20,8 @@ Rupture migration by array · [BP](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesi
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.pdf)

@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10
 
 [Combined tracks](Panguna_Papua_New_Guinea_combined_tracks.tsv) · [Array weights](Panguna_Papua_New_Guinea_array_support.tsv) · [Movie](Panguna_Papua_New_Guinea_combined_arrays.mp4) · [Movie with rupture velocity](Panguna_Papua_New_Guinea_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.pdf)

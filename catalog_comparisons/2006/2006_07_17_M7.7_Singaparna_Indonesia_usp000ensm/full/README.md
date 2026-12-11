@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2006_07_17_M7.7_Singaparna_Indonesia_usp000en
 
 [Combined tracks](Singaparna_Indonesia_combined_tracks.tsv) · [Array weights](Singaparna_Indonesia_array_support.tsv) · [Movie](Singaparna_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Singaparna_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 67 s](../../../../guides/multi-cmt/events/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/full/README.pdf)

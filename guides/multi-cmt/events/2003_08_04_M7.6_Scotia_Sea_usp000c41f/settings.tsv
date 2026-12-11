@@ -1,0 +1,25 @@
+field	value
+event	2003_08_04_M7.6_Scotia_Sea_usp000c41f
+catalog_id	usp000c41f
+origin_utc	2003-08-04T04:37:20.130+00:00
+origin_latitude	-60.532
+origin_longitude	-43.411
+magnitude	7.6
+Mw	7.45
+grade	B
+letters_lost_for	23 stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.45
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	7
+fit_left_out_stations	0.810
+stations	23
+azimuth_gap_deg	57
+km_from_Global_CMT	16
+Mw_minus_Global_CMT	-0.11

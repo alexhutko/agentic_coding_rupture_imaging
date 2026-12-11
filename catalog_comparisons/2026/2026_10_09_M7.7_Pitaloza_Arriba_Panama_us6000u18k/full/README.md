@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000
 
 [Combined tracks](Pitaloza_Arriba_Panama_combined_tracks.tsv) · [Array weights](Pitaloza_Arriba_Panama_array_support.tsv) · [Movie](Pitaloza_Arriba_Panama_combined_arrays.mp4) · [Movie with rupture velocity](Pitaloza_Arriba_Panama_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.pdf)

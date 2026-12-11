@@ -1,6 +1,6 @@
 # 2015-09-16 Illapel, Chile, M8.3
 
-Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. [Four-method figure and movie](../../../../paper/comparisons/Illapel/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Illapel/README.md)
+Both arrays record northward radiation. Long waves support one source, 44 s after the origin time, 56 km north of the hypocenter (grade A). [Four-method figure and movie](../../../../paper/comparisons/Illapel/README.md#four-methods) · [Long-period moment tensors](../../../../guides/multi-cmt/events/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
 
 Antarctica (N=94, 0.3–1 Hz) has 32 shared source times. Speeds are -0.87 / -0.63 / — km/s in BP / MUSIC / CS order. North America (N=707, 0.3–1 Hz) has 47 shared source times.
 

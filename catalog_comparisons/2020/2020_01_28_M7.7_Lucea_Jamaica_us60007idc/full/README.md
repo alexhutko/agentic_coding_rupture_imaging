@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_BP_f
 
 [Combined tracks](Lucea_Jamaica_combined_tracks.tsv) · [Array weights](Lucea_Jamaica_array_support.tsv) · [Movie](Lucea_Jamaica_combined_arrays.mp4) · [Movie with rupture velocity](Lucea_Jamaica_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 18 s](../../../../guides/multi-cmt/events/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.pdf)

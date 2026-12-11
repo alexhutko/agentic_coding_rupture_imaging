@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_
 
 [Combined tracks](Sand_Point_combined_tracks.tsv) · [Array weights](Sand_Point_array_support.tsv) · [Movie](Sand_Point_combined_arrays.mp4) · [Movie with rupture velocity](Sand_Point_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.pdf)

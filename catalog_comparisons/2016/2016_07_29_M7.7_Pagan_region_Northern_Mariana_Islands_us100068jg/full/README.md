@@ -35,6 +35,8 @@ Rupture migration by array · [BP](2016_07_29_M7.7_Pagan_region_Northern_Mariana
 
 [Combined tracks](Pagan_region_Northern_Mariana_Islands_combined_tracks.tsv) · [Array weights](Pagan_region_Northern_Mariana_Islands_array_support.tsv) · [Movie](Pagan_region_Northern_Mariana_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Pagan_region_Northern_Mariana_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/full/README.pdf)

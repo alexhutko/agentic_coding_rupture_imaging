@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_
 
 [Combined tracks](Rat_Islands_Aleutian_Islands_Alaska_combined_tracks.tsv) · [Array weights](Rat_Islands_Aleutian_Islands_Alaska_array_support.tsv) · [Movie](Rat_Islands_Aleutian_Islands_Alaska_combined_arrays.mp4) · [Movie with rupture velocity](Rat_Islands_Aleutian_Islands_Alaska_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 16 s](../../../../guides/multi-cmt/events/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.pdf)

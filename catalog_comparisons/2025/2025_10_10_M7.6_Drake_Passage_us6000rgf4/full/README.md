@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2025_10_10_M7.6_Drake_Passage_us6000rgf4_BP_f
 
 [Combined tracks](Drake_Passage_combined_tracks.tsv) · [Array weights](Drake_Passage_array_support.tsv) · [Movie](Drake_Passage_combined_arrays.mp4) · [Movie with rupture velocity](Drake_Passage_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2025_10_10_M7.6_Drake_Passage_us6000rgf4/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2025_10_10_M7.6_Drake_Passage_us6000rgf4/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/full/README.pdf)

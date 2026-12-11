@@ -1,0 +1,25 @@
+field	value
+event	2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5
+catalog_id	usc000phx5
+origin_utc	2014-04-12T20:14:39.300+00:00
+origin_latitude	-11.2701
+origin_longitude	162.1481
+magnitude	7.6
+Mw	7.56
+grade	C
+letters_lost_for	the source moves 77 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.54
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	23.2
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	77
+fit_left_out_stations	0.741
+stations	39
+azimuth_gap_deg	48
+km_from_Global_CMT	55
+Mw_minus_Global_CMT	-0.05

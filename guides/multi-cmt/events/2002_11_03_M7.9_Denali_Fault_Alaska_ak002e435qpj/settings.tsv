@@ -1,0 +1,25 @@
+field	value
+event	2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj
+catalog_id	ak002e435qpj
+origin_utc	2002-11-03T22:12:41.518+00:00
+origin_latitude	63.5141
+origin_longitude	-147.4529
+magnitude	7.9
+Mw	7.81
+grade	C
+letters_lost_for	only 58% fit at left-out stations; the source moves 36 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.96
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	36
+fit_left_out_stations	0.585
+stations	44
+azimuth_gap_deg	57
+km_from_Global_CMT	53
+Mw_minus_Global_CMT	-0.03

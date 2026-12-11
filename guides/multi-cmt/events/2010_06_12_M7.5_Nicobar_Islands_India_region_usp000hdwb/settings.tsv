@@ -1,0 +1,25 @@
+field	value
+event	2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb
+catalog_id	usp000hdwb
+origin_utc	2010-06-12T19:26:50.460+00:00
+origin_latitude	7.881
+origin_longitude	91.936
+magnitude	7.5
+Mw	7.40
+grade	C
+letters_lost_for	only 57% fit at left-out stations; the source moves 31 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.39
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	35
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	31
+fit_left_out_stations	0.574
+stations	49
+azimuth_gap_deg	40
+km_from_Global_CMT	47
+Mw_minus_Global_CMT	-0.06

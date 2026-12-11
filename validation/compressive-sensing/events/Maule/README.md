@@ -1,6 +1,6 @@
 # 2010-02-27 Maule, Chile, M8.8
 
-Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. [Four-method figure and movie](../../../../paper/comparisons/Maule/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Maule/README.md)
+Both P arrays resolve along-strike radiation. Long waves support one source, 57 s after the origin time, 55 km north-northeast of the hypocenter (grade A). [Four-method figure and movie](../../../../paper/comparisons/Maule/README.md#four-methods) · [Long-period moment tensors](../../../../guides/multi-cmt/events/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md)
 
 Antarctica (N=47, 0.3–1 Hz) has 46 shared source times. North America (N=794, 0.3–1 Hz) has 26 shared source times.
 

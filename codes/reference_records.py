@@ -93,15 +93,3 @@ def restore_p(work, name, array, cache, offline=False):
         with ZipFile(archive) as z:
             for item in ("stations.tsv", "records.npy", "input.tsv"):
                 atomic(case / item, z.read(item))
-
-
-def cmt_record(work, name, offline=False):
-    return bundle(
-        "validation/multi-cmt",
-        "rupture_imaging_multicmt",
-        "reference_record_files.tsv",
-        name,
-        "global",
-        work / "long_period/downloads",
-        offline,
-    )

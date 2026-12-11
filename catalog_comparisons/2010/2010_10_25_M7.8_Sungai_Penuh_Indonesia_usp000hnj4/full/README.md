@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000
 
 [Combined tracks](Sungai_Penuh_Indonesia_combined_tracks.tsv) · [Array weights](Sungai_Penuh_Indonesia_array_support.tsv) · [Movie](Sungai_Penuh_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Sungai_Penuh_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 33 s](../../../../guides/multi-cmt/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.pdf)

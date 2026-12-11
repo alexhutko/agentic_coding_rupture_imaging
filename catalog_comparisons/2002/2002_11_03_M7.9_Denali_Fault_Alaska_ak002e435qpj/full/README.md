@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435
 
 [Combined tracks](Denali_combined_tracks.tsv) · [Array weights](Denali_array_support.tsv) · [Movie](Denali_combined_arrays.mp4) · [Movie with rupture velocity](Denali_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 39 s](../../../../guides/multi-cmt/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.pdf)

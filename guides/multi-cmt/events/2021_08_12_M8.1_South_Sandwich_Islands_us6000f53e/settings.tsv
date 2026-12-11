@@ -1,0 +1,23 @@
+field	value
+event	2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e
+catalog_id	us6000f53e
+origin_utc	2021-08-12T18:35:17.231+00:00
+origin_latitude	-58.3753
+origin_longitude	-25.2637
+magnitude	8.1
+Mw	7.90
+grade	C
+letters_lost_for	only 64% fit at left-out stations; 20 stations
+preferred	shared_1
+sources	1
+first_pass_Mw	8.10
+period_short_s	200
+period_long_s	1000
+minutes_of_records	90
+depth_km	23.2
+most_sources_tried	3
+allowed_move_km	100
+largest_move_km	37
+fit_left_out_stations	0.643
+stations	20
+azimuth_gap_deg	65

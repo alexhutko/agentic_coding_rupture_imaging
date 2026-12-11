@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c
 
 [Combined tracks](Barra_Patuca_Honduras_combined_tracks.tsv) · [Array weights](Barra_Patuca_Honduras_array_support.tsv) · [Movie](Barra_Patuca_Honduras_combined_arrays.mp4) · [Movie with rupture velocity](Barra_Patuca_Honduras_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 16 s](../../../../guides/multi-cmt/events/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.pdf)

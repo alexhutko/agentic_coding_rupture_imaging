@@ -405,15 +405,16 @@ def render_event(row, preset, rebuild=False):
     else:
         lines += [reason.rstrip(".") + "."]
     # Long-period records are independent of the common vertical P seismograms.
+    from catalog_multi_cmt import event_line
+
+    if line := event_line(name):
+        lines += ["", line]
     for settings_file in (REPO / "validation/multi-cmt/events").glob("*/settings.tsv"):
         with settings_file.open() as stream:
             inversion = {r["field"]:r["value"] for r in csv.DictReader(stream, delimiter="\t")}
-        if inversion.get("catalog_id") == row["id"]:
-            tag = settings_file.parent.name
-            lines += ["", f"[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/{tag}/README.md)"]
-            page = REPO / "paper/comparisons" / tag / "README.md"
-            if page.exists():
-                lines.append(f"[BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/{tag}/README.md)")
+        page = REPO / "paper/comparisons" / settings_file.parent.name / "README.md"
+        if inversion.get("catalog_id") == row["id"] and page.exists():
+            lines += ["", f"[BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/{page.parent.name}/README.md)"]
             break
     if len(choices)>=2:
         from resource_monitoring.refresh_event_overview import combination_links

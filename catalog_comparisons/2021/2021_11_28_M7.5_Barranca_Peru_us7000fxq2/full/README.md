@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2021_11_28_M7.5_Barranca_Peru_us7000fxq2_BP_f
 
 [Combined tracks](Barranca_Peru_combined_tracks.tsv) · [Array weights](Barranca_Peru_array_support.tsv) · [Movie](Barranca_Peru_combined_arrays.mp4) · [Movie with rupture velocity](Barranca_Peru_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.pdf)

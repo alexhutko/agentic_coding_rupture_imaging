@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2001_11_14_M7.8_Southern_Qinghai_China_usp000
 
 [Combined tracks](Southern_Qinghai_China_combined_tracks.tsv) · [Array weights](Southern_Qinghai_China_array_support.tsv) · [Movie](Southern_Qinghai_China_combined_arrays.mp4) · [Movie with rupture velocity](Southern_Qinghai_China_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 28 s (38%) and 70 s (62%) of the moment](../../../../guides/multi-cmt/events/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.pdf)

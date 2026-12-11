@@ -1,0 +1,6 @@
+model	sources	fit_all_stations	fit_left_out_stations	largest_move_km	smallest_share	moment_sum_over_net	Mw
+shared_1	1	0.8189	0.8022	41.5	1.000	1.000	7.545
+shared_2	2	0.8410	0.8214	168.9	0.000	1.000	7.542
+shared_3	3	0.8410	0.8219	207.5	0.000	1.000	7.542
+turned_2	2	0.8554	0.8171	287.5	0.110	1.264	7.518
+turned_3	3	0.8619	0.8165	245.6	0.102	1.350	7.550

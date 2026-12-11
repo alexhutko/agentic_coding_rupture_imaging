@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0
 
 [Combined tracks](Tehuantepec_combined_tracks.tsv) · [Array weights](Tehuantepec_array_support.tsv) · [Movie](Tehuantepec_combined_arrays.mp4) · [Movie with rupture velocity](Tehuantepec_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 24 s](../../../../guides/multi-cmt/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.pdf)

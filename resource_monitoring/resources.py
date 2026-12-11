@@ -279,6 +279,8 @@ def run(args):
         return child.wait()
     finally:
         if child.poll() is None:
+            # A paused job cannot be stopped. Wake it first.
+            subprocess.run(["systemctl", "--user", "thaw", unit], check=False, capture_output=True)
             subprocess.run(["systemctl", "--user", "stop", unit], check=False)
             child.wait()
         active.unlink(missing_ok=True)

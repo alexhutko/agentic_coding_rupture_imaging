@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2025_12_08_M7.6_Aomori_Prefecture_Japan_us600
 
 [Combined tracks](Aomori_Prefecture_combined_tracks.tsv) · [Array weights](Aomori_Prefecture_array_support.tsv) · [Movie](Aomori_Prefecture_combined_arrays.mp4) · [Movie with rupture velocity](Aomori_Prefecture_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 8 s (82%) and 26 s (18%) of the moment](../../../../guides/multi-cmt/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.pdf)

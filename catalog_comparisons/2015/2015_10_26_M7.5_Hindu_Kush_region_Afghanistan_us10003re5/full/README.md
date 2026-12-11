@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan
 
 [Combined tracks](Hindu_Kush_region_Afghanistan_combined_tracks.tsv) · [Array weights](Hindu_Kush_region_Afghanistan_array_support.tsv) · [Movie](Hindu_Kush_region_Afghanistan_combined_arrays.mp4) · [Movie with rupture velocity](Hindu_Kush_region_Afghanistan_combined_arrays_velocity.mp4)
 
+Multi-CMT: left out, grade D: only 58% fit at left-out stations; the source moves 66 km with other stations.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.pdf)

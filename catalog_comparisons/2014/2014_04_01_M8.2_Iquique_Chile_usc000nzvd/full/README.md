@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_BP_f
 
 [Combined tracks](Iquique_combined_tracks.tsv) · [Array weights](Iquique_array_support.tsv) · [Movie](Iquique_combined_arrays.mp4) · [Movie with rupture velocity](Iquique_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 39 s](../../../../guides/multi-cmt/events/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.pdf)

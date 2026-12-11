@@ -23,7 +23,7 @@ def check(executable, root):
     coords = list(zip(np.degrees(geocentric(sites[:, 0])), sites[:, 1]))
     x = np.array([1.8, -1.1, 0.5, -0.7, 1.3])
     with tempfile.TemporaryDirectory(dir=root) as tmp:
-        inp = parameters(25, False, six(x), coords, True, "direct")
+        inp = parameters(25, six(x), coords, True, "direct")
         inp = inp.replace(
             " 0 0 25 -0.5 1", f" {np.degrees(geocentric(lat))} {lon} 25 -0.5 1"
         )

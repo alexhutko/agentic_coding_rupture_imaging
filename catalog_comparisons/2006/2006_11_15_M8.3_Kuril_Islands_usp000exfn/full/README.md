@@ -36,6 +36,8 @@ Rupture migration by array · [BP](2006_11_15_M8.3_Kuril_Islands_usp000exfn_BP_f
 
 [Combined tracks](Kuril_Islands_combined_tracks.tsv) · [Array weights](Kuril_Islands_array_support.tsv) · [Movie](Kuril_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Kuril_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: two sources, at 31 s (63%) and 76 s (37%) of the moment](../../../../guides/multi-cmt/events/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.pdf)

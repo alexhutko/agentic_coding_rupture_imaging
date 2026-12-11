@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2001_01_01_M7.5_Lukatan_Philippines_usp000a70
 
 [Combined tracks](Lukatan_Philippines_combined_tracks.tsv) · [Array weights](Lukatan_Philippines_array_support.tsv) · [Movie](Lukatan_Philippines_combined_arrays.mp4) · [Movie with rupture velocity](Lukatan_Philippines_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/full/README.pdf)

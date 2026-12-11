@@ -1,5 +1,7 @@
 # 2015-04-25 Gorkha, M7.8
 
+**This page shows the first method, used until December 10, 2026.** [Present solution](../../../../guides/multi-cmt/events/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)
+
 One centroid lies 60 km southeast of the hypocenter at 25 s and moves 13 km in a fit to other stations. A second centroid does not improve the prediction on the 15 new stations. The European P records provide finer timing of east-southeastward migration than the single long-period centroid can supply.
 
 ![Gorkha long-period centroid mechanisms, moment rates and model comparison](Gorkha_centroids_and_moment.png)

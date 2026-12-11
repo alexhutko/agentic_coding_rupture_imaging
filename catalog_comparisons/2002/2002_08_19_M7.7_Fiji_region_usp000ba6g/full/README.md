@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2002_08_19_M7.7_Fiji_region_usp000ba6g_BP_fig
 
 [Combined tracks](Fiji_region_combined_tracks.tsv) · [Array weights](Fiji_region_array_support.tsv) · [Movie](Fiji_region_combined_arrays.mp4) · [Movie with rupture velocity](Fiji_region_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 15 s](../../../../guides/multi-cmt/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/full/README.pdf)

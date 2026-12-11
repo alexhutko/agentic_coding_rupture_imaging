@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2025_02_08_M7.6_George_Town_Cayman_Islands_us
 
 [Combined tracks](George_Town_Cayman_Islands_combined_tracks.tsv) · [Array weights](George_Town_Cayman_Islands_array_support.tsv) · [Movie](George_Town_Cayman_Islands_combined_arrays.mp4) · [Movie with rupture velocity](George_Town_Cayman_Islands_combined_arrays_velocity.mp4)
 
+Multi-CMT: left out, grade D: only 69% fit at left-out stations; the source moves 55 km with other stations.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.pdf)

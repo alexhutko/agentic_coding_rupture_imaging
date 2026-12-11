@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_
 
 [Combined tracks](Gamut_Philippines_combined_tracks.tsv) · [Array weights](Gamut_Philippines_array_support.tsv) · [Movie](Gamut_Philippines_combined_arrays.mp4) · [Movie with rupture velocity](Gamut_Philippines_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.pdf)

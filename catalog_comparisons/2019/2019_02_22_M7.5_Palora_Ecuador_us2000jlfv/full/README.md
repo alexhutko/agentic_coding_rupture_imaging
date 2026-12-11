@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_BP_
 
 [Combined tracks](Palora_Ecuador_combined_tracks.tsv) · [Array weights](Palora_Ecuador_array_support.tsv) · [Movie](Palora_Ecuador_combined_arrays.mp4) · [Movie with rupture velocity](Palora_Ecuador_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 8 s (75%) and 28 s (25%) of the moment](../../../../guides/multi-cmt/events/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.pdf)

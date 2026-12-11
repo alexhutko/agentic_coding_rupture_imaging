@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2002_10_10_M7.6_Manokwari_Indonesia_usp000be5
 
 [Combined tracks](Manokwari_Indonesia_combined_tracks.tsv) · [Array weights](Manokwari_Indonesia_array_support.tsv) · [Movie](Manokwari_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Manokwari_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 12 s (59%) and 41 s (41%) of the moment](../../../../guides/multi-cmt/events/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/full/README.pdf)

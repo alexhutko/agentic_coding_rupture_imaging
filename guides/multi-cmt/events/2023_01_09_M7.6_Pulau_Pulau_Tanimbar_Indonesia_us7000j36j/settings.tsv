@@ -1,0 +1,25 @@
+field	value
+event	2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j
+catalog_id	us7000j36j
+origin_utc	2023-01-09T17:47:35.037+00:00
+origin_latitude	-7.0586
+origin_longitude	130.009
+magnitude	7.6
+Mw	7.61
+grade	B
+letters_lost_for	the source moves 30 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.60
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	100
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	30
+fit_left_out_stations	0.771
+stations	42
+azimuth_gap_deg	41
+km_from_Global_CMT	9
+Mw_minus_Global_CMT	-0.03

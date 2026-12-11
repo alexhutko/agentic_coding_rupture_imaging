@@ -29,13 +29,13 @@ Rupture migration by array · [BP](2016_11_13_M7.8_Amberley_New_Zealand_us100077
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
 
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Kaikoura/README.md)
-
 ## Combined arrays
 
 ![Rupture locations from equal and quality-weighted arrays](Kaikoura_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Kaikoura_combined_tracks.tsv) · [Array weights](Kaikoura_array_support.tsv) · [Movie](Kaikoura_combined_arrays.mp4) · [Movie with rupture velocity](Kaikoura_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade B: three sources, at 23 s (31%), 67 s (52%) and 94 s (17%) of the moment](../../../../guides/multi-cmt/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
 

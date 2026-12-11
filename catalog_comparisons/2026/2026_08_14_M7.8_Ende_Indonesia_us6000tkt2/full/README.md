@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_BP_
 
 [Combined tracks](Ende_Indonesia_combined_tracks.tsv) · [Array weights](Ende_Indonesia_array_support.tsv) · [Movie](Ende_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Ende_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 21 s](../../../../guides/multi-cmt/events/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/full/README.pdf)

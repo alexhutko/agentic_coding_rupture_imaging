@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h_B
 
 [Combined tracks](Poronaysk_Russia_combined_tracks.tsv) · [Array weights](Poronaysk_Russia_array_support.tsv) · [Movie](Poronaysk_Russia_combined_arrays.mp4) · [Movie with rupture velocity](Poronaysk_Russia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/full/README.pdf)

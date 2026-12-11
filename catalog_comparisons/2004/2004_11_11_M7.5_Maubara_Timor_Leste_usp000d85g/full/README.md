@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85
 
 [Combined tracks](Maubara_Timor_Leste_combined_tracks.tsv) · [Array weights](Maubara_Timor_Leste_array_support.tsv) · [Movie](Maubara_Timor_Leste_combined_arrays.mp4) · [Movie with rupture velocity](Maubara_Timor_Leste_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/full/README.pdf)

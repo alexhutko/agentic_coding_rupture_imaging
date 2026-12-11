@@ -26,6 +26,8 @@ Rupture migration by array · [BP](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp
 
 A combined location requires simultaneous isolated peaks on at least two usable arrays.
 
+Multi-CMT: left out, grade D: only 38% fit at left-out stations; the source moves 43 km with other stations; no stations in 96° of azimuth.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.pdf)

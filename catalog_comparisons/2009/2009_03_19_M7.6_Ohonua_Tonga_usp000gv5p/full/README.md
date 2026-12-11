@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p_BP_fi
 
 [Combined tracks](Ohonua_Tonga_combined_tracks.tsv) · [Array weights](Ohonua_Tonga_array_support.tsv) · [Movie](Ohonua_Tonga_combined_arrays.mp4) · [Movie with rupture velocity](Ohonua_Tonga_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/full/README.pdf)

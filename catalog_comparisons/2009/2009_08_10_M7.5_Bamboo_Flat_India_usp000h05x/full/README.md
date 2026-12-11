@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x_
 
 [Combined tracks](Bamboo_Flat_India_combined_tracks.tsv) · [Array weights](Bamboo_Flat_India_array_support.tsv) · [Movie](Bamboo_Flat_India_combined_arrays.mp4) · [Movie with rupture velocity](Bamboo_Flat_India_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 20 s](../../../../guides/multi-cmt/events/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.pdf)

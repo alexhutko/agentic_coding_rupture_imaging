@@ -6,7 +6,7 @@ The first three methods are third-root BP, MUSIC and compressive sensing. The ma
 
 ![Four methods at Wenchuan](Wenchuan/Wenchuan_four_methods.png)
 
-**2008-05-12 M7.9 Wenchuan.** Alaska (N=102) and Europe (N=611) supplied the P waves. Both P arrays follow northeastward migration. The later long-period centroid is also northeast of the hypocenter, but moves 90 km when different stations are fitted. A centroid pair alone would give a misleading impression of the precision of rupture speed. [Wenchuan movie](Wenchuan/Wenchuan_four_methods.mp4) · [Long-period seismograms](../../validation/multi-cmt/events/Wenchuan/README.md)
+**2008-05-12 M7.9 Wenchuan.** Alaska (N=102) and Europe (N=611) supplied the P waves. Both P arrays follow northeastward migration. Long waves support one source, 31 s after the origin time, 96 km northeast of the hypocenter (grade C). It agrees with the direction of the P sources, and cannot give a speed. [Wenchuan movie](Wenchuan/Wenchuan_four_methods.mp4) · [Long-period seismograms](../../guides/multi-cmt/events/2008_05_12_M7.9_Wenchuan_usp000g650/README.md)
 
 [Tohoku](Tohoku/README.md) · [Illapel](Illapel/README.md) · [Gorkha](Gorkha/README.md) · [Wharton Basin](Wharton/README.md) · [Wenchuan](Wenchuan/README.md) · [Maule](Maule/README.md) · [Run a comparison](../../guides/multi-cmt.md#compare-with-p-wave-radiation)
 

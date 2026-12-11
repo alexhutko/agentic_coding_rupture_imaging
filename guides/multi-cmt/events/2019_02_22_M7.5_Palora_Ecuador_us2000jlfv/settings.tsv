@@ -1,0 +1,25 @@
+field	value
+event	2019_02_22_M7.5_Palora_Ecuador_us2000jlfv
+catalog_id	us2000jlfv
+origin_utc	2019-02-22T10:17:23.770+00:00
+origin_latitude	-2.1862
+origin_longitude	-77.0505
+magnitude	7.5
+Mw	7.43
+grade	B
+letters_lost_for	sources partly cancel
+preferred	turned_2
+sources	2
+first_pass_Mw	7.47
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	150
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	21
+fit_left_out_stations	0.885
+stations	37
+azimuth_gap_deg	48
+km_from_Global_CMT	65
+Mw_minus_Global_CMT	-0.05

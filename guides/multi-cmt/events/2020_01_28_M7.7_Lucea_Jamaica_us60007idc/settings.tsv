@@ -1,0 +1,25 @@
+field	value
+event	2020_01_28_M7.7_Lucea_Jamaica_us60007idc
+catalog_id	us60007idc
+origin_utc	2020-01-28T19:10:24.918+00:00
+origin_latitude	19.4193
+origin_longitude	-78.756
+magnitude	7.7
+Mw	7.68
+grade	C
+letters_lost_for	only 70% fit at left-out stations; the source moves 40 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.72
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	15
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	40
+fit_left_out_stations	0.696
+stations	36
+azimuth_gap_deg	40
+km_from_Global_CMT	33
+Mw_minus_Global_CMT	-0.01

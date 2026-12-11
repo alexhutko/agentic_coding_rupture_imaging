@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_B
 
 [Combined tracks](Aguililla_Mexico_combined_tracks.tsv) · [Array weights](Aguililla_Mexico_array_support.tsv) · [Movie](Aguililla_Mexico_combined_arrays.mp4) · [Movie with rupture velocity](Aguililla_Mexico_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 24 s](../../../../guides/multi-cmt/events/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.pdf)

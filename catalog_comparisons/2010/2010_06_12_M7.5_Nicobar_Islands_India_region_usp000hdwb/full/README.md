@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2010_06_12_M7.5_Nicobar_Islands_India_region_
 
 [Combined tracks](Nicobar_Islands_India_region_combined_tracks.tsv) · [Array weights](Nicobar_Islands_India_region_array_support.tsv) · [Movie](Nicobar_Islands_India_region_combined_arrays.mp4) · [Movie with rupture velocity](Nicobar_Islands_India_region_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.pdf)

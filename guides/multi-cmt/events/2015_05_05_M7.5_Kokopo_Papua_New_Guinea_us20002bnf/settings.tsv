@@ -1,0 +1,25 @@
+field	value
+event	2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf
+catalog_id	us20002bnf
+origin_utc	2015-05-05T01:44:06.380+00:00
+origin_latitude	-5.4624
+origin_longitude	151.8751
+magnitude	7.5
+Mw	7.49
+grade	C
+letters_lost_for	only 64% fit at left-out stations; a source moves 26 km with other stations
+preferred	turned_2
+sources	2
+first_pass_Mw	7.45
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	55
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	26
+fit_left_out_stations	0.636
+stations	41
+azimuth_gap_deg	46
+km_from_Global_CMT	52
+Mw_minus_Global_CMT	0.04

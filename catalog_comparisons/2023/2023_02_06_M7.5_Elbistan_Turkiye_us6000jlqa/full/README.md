@@ -35,6 +35,8 @@ Rupture migration by array · [BP](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_B
 
 [Combined tracks](Elbistan_combined_tracks.tsv) · [Array weights](Elbistan_array_support.tsv) · [Movie](Elbistan_combined_arrays.mp4) · [Movie with rupture velocity](Elbistan_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.pdf)

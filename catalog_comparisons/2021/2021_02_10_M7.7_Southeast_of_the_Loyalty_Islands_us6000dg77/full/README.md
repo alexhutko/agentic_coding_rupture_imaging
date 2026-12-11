@@ -20,6 +20,8 @@ Rupture migration by array · [BP](2021_02_10_M7.7_Southeast_of_the_Loyalty_Isla
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+[Multi-CMT, grade B: three sources, at 15 s (44%), 38 s (46%) and 65 s (9%) of the moment](../../../../guides/multi-cmt/events/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.pdf)

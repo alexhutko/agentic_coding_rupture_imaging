@@ -1,0 +1,25 @@
+field	value
+event	2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr
+catalog_id	ak0138esnzr
+origin_utc	2013-01-05T08:58:14.957+00:00
+origin_latitude	55.228
+origin_longitude	-134.8591
+magnitude	7.5
+Mw	7.50
+grade	B
+letters_lost_for	the source moves 45 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.53
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	45
+fit_left_out_stations	0.716
+stations	51
+azimuth_gap_deg	37
+km_from_Global_CMT	42
+Mw_minus_Global_CMT	-0.03

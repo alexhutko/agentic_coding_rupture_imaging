@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp0
 
 [Combined tracks](Rengasdengklok_Indonesia_combined_tracks.tsv) · [Array weights](Rengasdengklok_Indonesia_array_support.tsv) · [Movie](Rengasdengklok_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Rengasdengklok_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: two sources, at 8 s (81%) and 48 s (19%) of the moment](../../../../guides/multi-cmt/events/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/full/README.pdf)

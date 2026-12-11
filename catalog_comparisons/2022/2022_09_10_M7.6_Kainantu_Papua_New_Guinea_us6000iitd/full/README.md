@@ -20,6 +20,8 @@ Rupture migration by array · [BP](2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.pdf)

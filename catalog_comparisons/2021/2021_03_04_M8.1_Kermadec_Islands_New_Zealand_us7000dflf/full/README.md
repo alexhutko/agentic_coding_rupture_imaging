@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2021_03_04_M8.1_Kermadec_Islands_New_Zealand_
 
 [Combined tracks](Kermadec_Islands_combined_tracks.tsv) · [Array weights](Kermadec_Islands_array_support.tsv) · [Movie](Kermadec_Islands_combined_arrays.mp4) · [Movie with rupture velocity](Kermadec_Islands_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 20 s](../../../../guides/multi-cmt/events/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.pdf)

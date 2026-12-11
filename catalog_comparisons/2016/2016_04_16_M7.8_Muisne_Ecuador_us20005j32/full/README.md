@@ -34,6 +34,8 @@ Rupture migration by array · [BP](2016_04_16_M7.8_Muisne_Ecuador_us20005j32_BP_
 
 [Combined tracks](Muisne_Ecuador_combined_tracks.tsv) · [Array weights](Muisne_Ecuador_array_support.tsv) · [Movie](Muisne_Ecuador_combined_arrays.mp4) · [Movie with rupture velocity](Muisne_Ecuador_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 18 s](../../../../guides/multi-cmt/events/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.pdf)

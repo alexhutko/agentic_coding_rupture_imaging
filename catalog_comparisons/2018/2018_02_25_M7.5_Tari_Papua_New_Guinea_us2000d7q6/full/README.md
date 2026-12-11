@@ -33,6 +33,8 @@ Rupture migration by array · [BP](2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d
 
 [Combined tracks](Tari_Papua_New_Guinea_combined_tracks.tsv) · [Array weights](Tari_Papua_New_Guinea_array_support.tsv) · [Movie](Tari_Papua_New_Guinea_combined_arrays.mp4) · [Movie with rupture velocity](Tari_Papua_New_Guinea_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: two sources, at 13 s (67%) and 32 s (33%) of the moment](../../../../guides/multi-cmt/events/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/full/README.pdf)

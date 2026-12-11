@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2007_01_21_M7.5_Ternate_Indonesia_usp000f34b_
 
 [Combined tracks](Ternate_Indonesia_combined_tracks.tsv) · [Array weights](Ternate_Indonesia_array_support.tsv) · [Movie](Ternate_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Ternate_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: one source at 12 s](../../../../guides/multi-cmt/events/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.pdf)

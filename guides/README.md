@@ -43,13 +43,12 @@ For a new earthquake, the first images can be ready after about 30 minutes, and 
 | Compare BP, MUSIC and CS, same stations | 31 s | 39 s | about +15 min |
 | Tohoku CS tutorial, 148 stations and three methods | 35 s | 75 s | released records, about +17 min for comparable live P data |
 | W-phase magnitude, catalog medians on one CPU | 5.1 s | 5.4 s | +20 or +45 min |
-| Multi-CMT, Wharton Basin | 5 s | 13 s | +1 h 25 min |
-| Multi-CMT, Sumatra, first-hour W phase | 10 s | 33 s | +1 h |
-| Multi-CMT, Sumatra, mantle waves | 14 s | 127 s | +9 h 27 min |
+| Multi-CMT, M7.7 Mandalay | 16 s | 44 s | +1 h 30 min |
+| Multi-CMT, M8.6 Wharton Basin | 10 s | 2 min | +1 h 30 min |
 
 The last column is how long you must wait after an earthquake for the waves you need to arrive. The other columns are computing time.
 
-- The P-wave examples used two processor cores. Multi-CMT and W-phase used one.
+- The P-wave examples used two processor cores, multi-CMT three, and the W phase one.
 - The times start with the seismograms already on your disk. Downloading adds about 5 minutes for P waves, or 2½–4 minutes for long-period records.
 - Full can also look for nearby earthquakes to measure a slowness correction, which takes longer.
 

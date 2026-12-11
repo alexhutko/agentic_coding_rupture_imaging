@@ -1,5 +1,7 @@
 # How many moment tensors do these records support?
 
+**These tests used the first method.** The commands on this page work with the [program of December 10, 2026](https://github.com/alexhutko/agentic_coding_rupture_imaging/tree/3f056811f39de5a80215ff3c0c56defbae358cc1). [Present method](../../../guides/multi-cmt.md)
+
 **In short:** How many separate sources do long-period records support? Usually one or two. The tests tried up to five for each earthquake, and only Tohoku went from two to three. Adding sources often improves the fit a little without fixing where they are.
 
 Two was the upper limit in the first five reference runs below. Each search was repeated at orders one through five, keeping its displacement records, passband, PREM Green functions, station groups and source-selection rule fixed. Only Tohoku changed the selected count. The final column uses newly downloaded stations that took no part in the selection. A smaller value means less residual waveform energy.

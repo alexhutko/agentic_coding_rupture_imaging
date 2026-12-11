@@ -1,5 +1,7 @@
 # 2011-03-11 Tohoku, M9.1
 
+**This page shows the first method, used until December 10, 2026.** [Present solution](../../../../guides/multi-cmt/events/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
+
 The main long-period centroid lies 93 km east of the hypocenter at 60 s. Expanding the search from two to five sources selected three. The later two fall at 136 and 138 s. Changing stations moves them 251 and 579 km, and adding the third slightly worsens prediction on both independent groups relative to two. These late positions cannot locate a rupture front. [Source-count experiment](../../source-tests/README.md)
 
 ![Tohoku long-period centroid mechanisms, moment rates and model comparison](Tohoku_centroids_and_moment.png)

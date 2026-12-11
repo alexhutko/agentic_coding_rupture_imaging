@@ -28,6 +28,8 @@ Rupture migration by array · [BP](2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp00
 
 [Combined tracks](Kokopo_Papua_New_Guinea_combined_tracks.tsv) · [Array weights](Kokopo_Papua_New_Guinea_array_support.tsv) · [Movie](Kokopo_Papua_New_Guinea_combined_arrays.mp4) · [Movie with rupture velocity](Kokopo_Papua_New_Guinea_combined_arrays_velocity.mp4)
 
+Multi-CMT: no solution: too few stations with clear records (8).
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.pdf)

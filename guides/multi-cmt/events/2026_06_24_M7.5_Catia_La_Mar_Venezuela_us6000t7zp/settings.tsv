@@ -1,0 +1,25 @@
+field	value
+event	2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp
+catalog_id	us6000t7zp
+origin_utc	2026-06-24T22:05:04.053+00:00
+origin_latitude	10.5955
+origin_longitude	-67.2205
+magnitude	7.5
+Mw	7.61
+grade	C
+letters_lost_for	a source moves 27 km with other stations; sources partly cancel
+preferred	turned_2
+sources	2
+first_pass_Mw	7.55
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	27
+fit_left_out_stations	0.822
+stations	38
+azimuth_gap_deg	57
+km_from_Global_CMT	29
+Mw_minus_Global_CMT	0.11

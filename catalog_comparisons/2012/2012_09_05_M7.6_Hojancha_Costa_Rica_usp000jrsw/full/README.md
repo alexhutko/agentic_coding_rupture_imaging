@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrs
 
 [Combined tracks](Hojancha_Costa_Rica_combined_tracks.tsv) · [Array weights](Hojancha_Costa_Rica_array_support.tsv) · [Movie](Hojancha_Costa_Rica_combined_arrays.mp4) · [Movie with rupture velocity](Hojancha_Costa_Rica_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2012/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/full/README.pdf)

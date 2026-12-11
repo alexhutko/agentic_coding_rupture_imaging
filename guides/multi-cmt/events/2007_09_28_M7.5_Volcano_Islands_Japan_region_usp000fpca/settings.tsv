@@ -1,0 +1,25 @@
+field	value
+event	2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca
+catalog_id	usp000fpca
+origin_utc	2007-09-28T13:38:57.880+00:00
+origin_latitude	22.013
+origin_longitude	142.668
+magnitude	7.5
+Mw	7.42
+grade	B
+letters_lost_for	the source moves 33 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.41
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	260
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	33
+fit_left_out_stations	0.755
+stations	39
+azimuth_gap_deg	56
+km_from_Global_CMT	26
+Mw_minus_Global_CMT	-0.04

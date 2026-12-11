@@ -194,8 +194,6 @@ def print_docs(names):
             extra += "th:first-child,td:first-child{white-space:nowrap}table{margin-bottom:.15in}"
         if name == "guides/README.md":
             extra += "pre,table{break-inside:avoid}td:first-child{min-width:23%}"
-        if name == "guides/multi-cmt.md":
-            extra += "table{table-layout:fixed}th:first-child{width:52%}"
         if name == "paper/comparisons/README.md":
             # Put the six-event portrait figure on the page with its introduction.
             extra += "p>img{display:block;max-height:6.35in;object-fit:contain;margin:auto}"

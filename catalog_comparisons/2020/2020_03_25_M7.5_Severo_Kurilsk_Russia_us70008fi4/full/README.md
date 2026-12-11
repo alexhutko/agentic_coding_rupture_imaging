@@ -30,6 +30,8 @@ Rupture migration by array · [BP](2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008
 
 [Combined tracks](Severo_Kurilsk_Russia_combined_tracks.tsv) · [Array weights](Severo_Kurilsk_Russia_array_support.tsv) · [Movie](Severo_Kurilsk_Russia_combined_arrays.mp4) · [Movie with rupture velocity](Severo_Kurilsk_Russia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade C: three sources, at 8 s (41%), 20 s (36%) and 36 s (23%) of the moment](../../../../guides/multi-cmt/events/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.pdf)

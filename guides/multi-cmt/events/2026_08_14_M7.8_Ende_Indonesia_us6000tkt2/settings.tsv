@@ -1,0 +1,25 @@
+field	value
+event	2026_08_14_M7.8_Ende_Indonesia_us6000tkt2
+catalog_id	us6000tkt2
+origin_utc	2026-08-14T21:58:21.561+00:00
+origin_latitude	-8.3358
+origin_longitude	121.3446
+magnitude	7.8
+Mw	7.70
+grade	B
+letters_lost_for	the source moves 26 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.77
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	26
+fit_left_out_stations	0.909
+stations	34
+azimuth_gap_deg	47
+km_from_Global_CMT	43
+Mw_minus_Global_CMT	-0.06

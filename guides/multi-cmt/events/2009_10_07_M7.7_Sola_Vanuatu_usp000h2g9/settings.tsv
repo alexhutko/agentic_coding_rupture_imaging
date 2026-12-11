@@ -1,0 +1,25 @@
+field	value
+event	2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9
+catalog_id	usp000h2g9
+origin_utc	2009-10-07T22:03:14.470+00:00
+origin_latitude	-13.006
+origin_longitude	166.51
+magnitude	7.7
+Mw	7.60
+grade	C
+letters_lost_for	only 56% fit at left-out stations; the source moves 25 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.58
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	45
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	25
+fit_left_out_stations	0.558
+stations	33
+azimuth_gap_deg	58
+km_from_Global_CMT	20
+Mw_minus_Global_CMT	-0.01

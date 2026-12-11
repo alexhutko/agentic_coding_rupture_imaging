@@ -1,0 +1,25 @@
+field	value
+event	2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g
+catalog_id	usp000d85g
+origin_utc	2004-11-11T21:26:41.150+00:00
+origin_latitude	-8.152
+origin_longitude	124.868
+magnitude	7.5
+Mw	7.41
+grade	B
+letters_lost_for	the source moves 35 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.40
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	35
+fit_left_out_stations	0.850
+stations	30
+azimuth_gap_deg	73
+km_from_Global_CMT	40
+Mw_minus_Global_CMT	-0.08

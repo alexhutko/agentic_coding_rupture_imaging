@@ -34,6 +34,8 @@ Rupture migration by array · [BP](2006_05_03_M8.0_Tonga_usp000eg5g_BP_fig5_arra
 
 [Combined tracks](Tonga_combined_tracks.tsv) · [Array weights](Tonga_array_support.tsv) · [Movie](Tonga_combined_arrays.mp4) · [Movie with rupture velocity](Tonga_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 20 s](../../../../guides/multi-cmt/events/2006_05_03_M8.0_Tonga_usp000eg5g/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2006_05_03_M8.0_Tonga_usp000eg5g/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.pdf)

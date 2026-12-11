@@ -25,6 +25,8 @@ Rupture migration by array · [BP](2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200
 
 A combined location requires simultaneous isolated peaks on at least two usable arrays.
 
+Multi-CMT: left out, grade D: only 57% fit at left-out stations; the source moves 52 km with other stations.
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.pdf)

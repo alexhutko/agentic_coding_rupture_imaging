@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2001_01_26_M7.7_Bhach_u_India_usp000a8ds_BP_f
 
 [Combined tracks](Bhach_u_India_combined_tracks.tsv) · [Array weights](Bhach_u_India_array_support.tsv) · [Movie](Bhach_u_India_combined_arrays.mp4) · [Movie with rupture velocity](Bhach_u_India_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 12 s](../../../../guides/multi-cmt/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.pdf)

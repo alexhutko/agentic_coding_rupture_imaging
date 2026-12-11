@@ -1,5 +1,7 @@
 # 2004-12-26 Sumatra–Andaman, M9.1
 
+**This page shows the first method, used until December 10, 2026.** [Present solution](../../../../guides/multi-cmt/events/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md)
+
 The inversion recovers a north-northwestward progression. The three selected centroids span 658 km over 172 s. Tsai and colleagues followed the rupture farther north, to 13.29°N at 490 s. Their five sources sum to 1.17 × 10²³ N m. The three found here sum to about 4.0 × 10²² N m. Even at their five fixed centroids the inversion recovers only 5.6 × 10²² N m from the nine-hour records. Fitting the minor-arc waves at those same five centroids gives 8.0 × 10²² N m. The later mantle-wave orbits change the moment estimate substantially. The length and moment of the published rupture remain under-recovered with this one-dimensional model. [Tsai, Nettles, Ekström and Dziewonski (2005), Tables 1 and 2](https://doi.org/10.1029/2005GL023813)
 
 ![Sumatra long-period centroid mechanisms, moment rates and model comparison](Sumatra_centroids_and_moment.png)

@@ -32,6 +32,8 @@ Rupture migration by array · [BP](2002_03_05_M7.5_Mindanao_Philippines_usp000az
 
 [Combined tracks](Mindanao_Philippines_combined_tracks.tsv) · [Array weights](Mindanao_Philippines_array_support.tsv) · [Movie](Mindanao_Philippines_combined_arrays.mp4) · [Movie with rupture velocity](Mindanao_Philippines_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.pdf)

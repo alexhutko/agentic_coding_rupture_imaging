@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 
 from cmt_greens import build
-from cmt_inversion import Fit, Greens, moment, solve_order
+from cmt_inversion import Fit, Greens, moment, read_records, solve_order
 
 FIRST_PERIODS = (100, 500)
 # Smallest first-pass Mw and the periods of the second pass (Duputel et al., 2012, Table 2).
@@ -75,6 +75,14 @@ def at_position(fit, east, north, depth):
             if best is None or misfit < best[0]:
                 best = (misfit, source, tensor)
     return best
+
+
+def first_pass(event, record_file, green_dir):
+    """Records at 100-500 s and the magnitude of one source at the hypocenter."""
+    records = read_records(record_file, event, FIRST_PERIODS, "W", minimum_distance=20)
+    depth = green_depth(green_dir, float(event["depth_km"]))
+    fit = Fit(event, records, Greens(green_dir, FIRST_PERIODS), np.arange(len(records.ids)))
+    return records, magnitude(at_position(fit, 0, 0, depth)[2])
 
 
 def move(fit, start, depths):

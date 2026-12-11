@@ -34,6 +34,8 @@ Rupture migration by array · [BP](2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2
 
 [Combined tracks](Tadine_New_Caledonia_combined_tracks.tsv) · [Array weights](Tadine_New_Caledonia_array_support.tsv) · [Movie](Tadine_New_Caledonia_combined_arrays.mp4) · [Movie with rupture velocity](Tadine_New_Caledonia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: one source at 22 s](../../../../guides/multi-cmt/events/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.pdf)

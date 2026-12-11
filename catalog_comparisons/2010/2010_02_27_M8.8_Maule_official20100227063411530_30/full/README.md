@@ -28,8 +28,6 @@ Rupture migration by array · [BP](2010_02_27_M8.8_Maule_official201002270634115
 
 ![Mainshock and independent calibration earthquakes · Africa (azimuth 95°)](AF_az095/2010_02_27_M8.8_Maule_official20100227063411530_30_AF_az095_mainshock_and_calibration.png)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
-
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Maule/README.md)
 [BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/Maule/README.md)
 
 ## Combined arrays
@@ -37,6 +35,8 @@ Rupture migration by array · [BP](2010_02_27_M8.8_Maule_official201002270634115
 ![Rupture locations from equal and quality-weighted arrays](Maule_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Maule_combined_tracks.tsv) · [Array weights](Maule_array_support.tsv) · [Movie](Maule_combined_arrays.mp4) · [Movie with rupture velocity](Maule_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade A: one source at 57 s](../../../../guides/multi-cmt/events/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md)
 

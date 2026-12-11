@@ -39,8 +39,6 @@ Rupture migration by array · [BP](2011_03_11_M9.1_Tohoku_official20110311054624
 
 ![Mainshock and independent calibration earthquakes · Alaska](Alaska/2011_03_11_M9.1_Tohoku_official20110311054624120_30_Alaska_mainshock_and_calibration.png)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
-
-[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Tohoku/README.md)
 [BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/Tohoku/README.md)
 
 ## Combined arrays
@@ -48,6 +46,8 @@ Rupture migration by array · [BP](2011_03_11_M9.1_Tohoku_official20110311054624
 ![Rupture locations from equal and quality-weighted arrays](Great_Tohoku_equal_and_quality_weighted_arrays.png)
 
 [Combined tracks](Great_Tohoku_combined_tracks.tsv) · [Array weights](Great_Tohoku_array_support.tsv) · [Movie](Great_Tohoku_combined_arrays.mp4) · [Movie with rupture velocity](Great_Tohoku_combined_arrays_velocity.mp4)
+
+[Multi-CMT, grade A: one source at 60 s](../../../../guides/multi-cmt/events/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 

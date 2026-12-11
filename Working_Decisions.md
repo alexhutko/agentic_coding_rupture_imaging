@@ -1,5 +1,15 @@
 # Working decisions
 
+## 2026-12-11 07:10 UTC · Multi-CMT: new method and grades in the program
+
+**The new multi-CMT method replaces the first one, for all earthquakes of M7.5 and larger (investigator decision).** It uses the 100 GSN+ stations, the W phase and the first surface waves, and one shared mechanism. It tries one to five sources and tests their number with left-out stations. **Grade D is left out.** Of 144 earthquakes, 130 have a published solution, 9 have grade D, and 5 have too few clear records. [All solutions](guides/multi-cmt/events/README.md) · [Method and grades](guides/multi-cmt.md)
+
+**Which method, by magnitude:** one W-phase source for the magnitude, at every magnitude. Multi-CMT for the parts of a rupture, from M7.7, and only as a hint at M7.5 and 7.6. No W phase with two sources, except the test for the magnitude from Mw 8.5. [Comparison by magnitude](guides/multi-cmt.md#one-source-two-or-several)
+
+**Check of the program:** it was compared with the test that the decision was based on. The number of sources is the same for 134 of 139 earthquakes, and the grade for 128. The others lie near a limit.
+
+The figures with all four methods for six earthquakes use the new solutions. [Four methods](paper/comparisons/README.md)
+
 ## 2026-12-11 06:30 UTC · Only grade A is combined, and one name for the red oval
 
 **Only arrays with grade A are combined (investigator decision).** Before, grades A and B took part. The rule holds for the combined positions of BP, MUSIC and CS, each by its own grade, and for the combined BP map. In the images of December 6, 53% of the earthquakes have at least two such arrays for BP. With more stations it is 88%, for the 225 earthquakes calculated so far. The published images still include all arrays until they are made again. [Effect on Denali and on the catalog](guides/combined-arrays.md#example-the-2002-denali-earthquake)

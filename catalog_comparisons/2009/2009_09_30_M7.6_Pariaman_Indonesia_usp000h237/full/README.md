@@ -31,6 +31,8 @@ Rupture migration by array · [BP](2009_09_30_M7.6_Pariaman_Indonesia_usp000h237
 
 [Combined tracks](Pariaman_Indonesia_combined_tracks.tsv) · [Array weights](Pariaman_Indonesia_array_support.tsv) · [Movie](Pariaman_Indonesia_combined_arrays.mp4) · [Movie with rupture velocity](Pariaman_Indonesia_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade B: two sources, at 8 s (74%) and 25 s (26%) of the moment](../../../../guides/multi-cmt/events/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/full/README.pdf)

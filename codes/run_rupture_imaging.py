@@ -220,13 +220,11 @@ def main(argv=None):
         "--cs-penalty", type=float,
         help="CS damping divided by station count (published value 0.6)",
     )
-    parser.add_argument("--cmt-window", choices=("event", "first-hour"),
-                        help="use the event benchmark window or stop raw data one hour after origin and fit W phase")
     parser.add_argument(
         "--max-sources",
         type=int,
         metavar="N",
-        help="largest number of subevents to test (multi-CMT)",
+        help="largest number of sources to try (multi-CMT)",
     )
     parser.add_argument(
         "--cmt-greens",
@@ -286,7 +284,7 @@ def main(argv=None):
 
         return suite_command(args, parser)
     if args.method != "multi-cmt" and (
-        args.max_sources or args.cmt_greens or args.cmt_records or args.cmt_window
+        args.max_sources or args.cmt_greens or args.cmt_records
     ):
         parser.error("Use CMT options with --method multi-cmt")
     if args.method == "multi-cmt":
@@ -311,7 +309,7 @@ def main(argv=None):
                 "Multi-CMT fits three-component long-period displacement from stations around the earthquake. Use P-array options with BP, MUSIC or CS."
             )
         for name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "NUMBA_NUM_THREADS"):
-            os.environ[name] = str(args.cpus)
+            os.environ[name] = "1"  # the three searches run side by side instead
         from run_multi_cmt import execute, reference_event
 
         coordinates = (
@@ -362,8 +360,6 @@ def main(argv=None):
             args.out
             or args.work / "results" / event["event_name"] / args.preset / "multi-cmt"
         )
-        if args.cmt_window == "first-hour" and not args.out:
-            dest /= "first-hour"
         execute(
             event,
             args.work,
@@ -374,7 +370,7 @@ def main(argv=None):
             args.offline,
             args.cmt_greens,
             args.cmt_records,
-            window=args.cmt_window,
+            args.cpus,
         )
         print(dest)
         return 0

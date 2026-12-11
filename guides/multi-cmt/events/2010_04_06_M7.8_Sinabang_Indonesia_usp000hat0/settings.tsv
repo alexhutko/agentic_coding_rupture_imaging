@@ -1,0 +1,25 @@
+field	value
+event	2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0
+catalog_id	usp000hat0
+origin_utc	2010-04-06T22:15:01.580+00:00
+origin_latitude	2.383
+origin_longitude	97.048
+magnitude	7.8
+Mw	7.65
+grade	B
+letters_lost_for	the source moves 34 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.73
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	30
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	34
+fit_left_out_stations	0.807
+stations	40
+azimuth_gap_deg	43
+km_from_Global_CMT	37
+Mw_minus_Global_CMT	-0.16

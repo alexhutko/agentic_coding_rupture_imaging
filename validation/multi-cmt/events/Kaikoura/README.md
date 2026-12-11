@@ -1,5 +1,7 @@
 # 2016-11-13 Kaikōura, M7.8
 
+**This page shows the first method, used until December 10, 2026.** [Present solution](../../../../guides/multi-cmt/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
+
 One freely located centroid lies about 128 km northeast of the hypocenter, at 55 s. Adding three more free centroids worsens the predictions on the eight new stations. Duputel and Rivera fixed four locations from field and satellite observations and calculated three-dimensional Green functions. At their four fixed centroids the refitted tensors improve the original test error from 0.273 to 0.230, but raise the eight-station error from 0.185 to 0.189. The independent records support a northeastward concentration of moment. They give little leverage on four separate mechanisms in this inversion. [Duputel and Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Supplement, Tables S1–S3](https://ars.els-cdn.com/content/image/1-s2.0-S0031920117300195-mmc1.pdf)
 
 ![Kaikoura long-period centroid mechanisms, moment rates and model comparison](Kaikoura_centroids_and_moment.png)

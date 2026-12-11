@@ -29,6 +29,8 @@ Rupture migration by array · [BP](2026_03_24_M7.5_Neiafu_Tonga_us7000s789_BP_fi
 
 [Combined tracks](Neiafu_Tonga_combined_tracks.tsv) · [Array weights](Neiafu_Tonga_array_support.tsv) · [Movie](Neiafu_Tonga_combined_arrays.mp4) · [Movie with rupture velocity](Neiafu_Tonga_combined_arrays_velocity.mp4)
 
+[Multi-CMT, grade A: one source at 12 s](../../../../guides/multi-cmt/events/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/README.md)
+
 [W-phase magnitude and station fits](../../../../guides/wphase/events/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.pdf)

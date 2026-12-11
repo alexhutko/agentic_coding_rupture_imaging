@@ -1,0 +1,25 @@
+field	value
+event	2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f
+catalog_id	usp000a45f
+origin_utc	2000-11-17T21:01:56.490+00:00
+origin_latitude	-5.496
+origin_longitude	151.781
+magnitude	7.8
+Mw	7.45
+grade	B
+letters_lost_for	the source moves 46 km with other stations
+preferred	shared_1
+sources	1
+first_pass_Mw	7.45
+period_short_s	120
+period_long_s	500
+minutes_of_records	90
+depth_km	35
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	46
+fit_left_out_stations	0.764
+stations	31
+azimuth_gap_deg	55
+km_from_Global_CMT	38
+Mw_minus_Global_CMT	-0.32

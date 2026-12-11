@@ -1,0 +1,25 @@
+field	value
+event	2002_10_10_M7.6_Manokwari_Indonesia_usp000be54
+catalog_id	usp000be54
+origin_utc	2002-10-10T10:50:20.570+00:00
+origin_latitude	-1.757
+origin_longitude	134.297
+magnitude	7.6
+Mw	7.69
+grade	B
+letters_lost_for	a source moves 48 km with other stations
+preferred	turned_2
+sources	2
+first_pass_Mw	7.69
+period_short_s	150
+period_long_s	500
+minutes_of_records	90
+depth_km	12
+most_sources_tried	3
+allowed_move_km	50
+largest_move_km	48
+fit_left_out_stations	0.889
+stations	32
+azimuth_gap_deg	63
+km_from_Global_CMT	107
+Mw_minus_Global_CMT	0.15
