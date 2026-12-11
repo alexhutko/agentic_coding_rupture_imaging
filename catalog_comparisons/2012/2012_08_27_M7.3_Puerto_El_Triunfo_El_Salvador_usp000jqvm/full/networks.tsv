@@ -1,7 +1,34 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 2G	1	Testing of the effectiveness of incorporating seismic data in seismic hazard assessment within a traditional field course	10.7914/SN/2G_2010	https://www.fdsn.org/networks/detail/2G_2010/
-AK	8	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
-AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AV	3	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
-CC	6	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
-CN	11	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+AK	50	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	4	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+BK	15	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CC	8	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+CI	2	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CN	55	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+DK	8	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+FR	1	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+II	1	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IW	9	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+LD	21	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+NC	11	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NE	13	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
+PE	4	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+PO	25	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+TA	88	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+UO	1	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	28	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	4	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	12	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+WU	1	The Southern Ontario Seismic Network		https://www.fdsn.org/networks/detail/WU/
+WY	5	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+X7	1	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/
+X8	8	Deep Structure of Three Continental Sutures in Eastern North America	10.7914/SN/X8_2012	https://www.fdsn.org/networks/detail/X8_2012/
+XB	1	Program to Investigate Convective Alboran Sea System Overturn	10.7914/SN/XB_2009	https://www.fdsn.org/networks/detail/XB_2009/
+XI	54	Superior Province Rifting Earthscope Experiment	10.7914/SN/XI_2011	https://www.fdsn.org/networks/detail/XI_2011/
+XT	44	Deformation and Magmatic Modification of a Steep Continental Margin, Western ID-Eastern OR	10.7914/SN/XT_2011	https://www.fdsn.org/networks/detail/XT_2011/
+XZ	14	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
+YU	3	Northern California Delta	10.7914/SN/YU_2006	https://www.fdsn.org/networks/detail/YU_2006/
