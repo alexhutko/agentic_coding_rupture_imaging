@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000gcaj	26	18	0	0	0	0
-us7000tc8j	26	20	4	4	3	3
-us6000tlt9	26	20	1	1	1	0
-us7000tfum	26	21	3	3	3	3
-us6000gc3a	26	17	0	0	0	0
-us7000gmmj	26	19	0	0	0	0
-usd0015ed7	26	20	6	6	6	5
-us6000u4y1	26	20	1	1	1	0
+us6000gcaj	30	18	0	0	0	0
+us7000gmmj	30	19	0	0	0	0
+us7000tfum	30	21	3	3	3	3
+usd0015ed7	30	20	6	6	6	5
+us7000tc8j	30	20	4	4	3	3
+us6000gc3a	30	17	0	0	0	0
+us6000tlt9	30	20	1	1	1	0
+us6000u4y1	30	20	1	1	1	0
