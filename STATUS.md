@@ -3,7 +3,7 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-11 08:00:00 UTC
+RUPTURE IMAGING   2026-12-11 08:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -13,11 +13,11 @@ Claude current limits used: 5-hour 23% | weekly 10% | read 2026-12-11 07:42 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              813.2411 core-h | now 19.9 busy | peak 51.9 | cap 50
+Local CPU              815.6183 core-h | now 19.9 busy | peak 51.9 | cap 50
 CPU allocation         31 reserved (31 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      132.60 GB | cap 500 GB
-Project disk           298.84 GB | cap 600 GB
+Project disk           300.19 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
