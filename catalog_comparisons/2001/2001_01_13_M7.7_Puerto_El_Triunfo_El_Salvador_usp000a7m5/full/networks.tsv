@@ -1,27 +1,25 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-AK	1	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
-AZ	10	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+AZ	9	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 BK	18	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
 BL	3	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 CH	21	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CI	101	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
 CN	2	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-FR	1	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
 G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GR	22	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 II	5	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
-IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	4	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 NL	3	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
 NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
 NO	5	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
 NS	2	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 US	13	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
 WY	1	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
-XC	31	Geodynamics of the Yellowstone Hotspot from Seismic and GPS imaging	10.7914/SN/XC_2000	https://www.fdsn.org/networks/detail/XC_2000/
-XE	13	Broadband Experiment Across the Alaska Range	10.7914/SN/XE_1999	https://www.fdsn.org/networks/detail/XE_1999/
-XF	6	Laramie Telemetered Broad-band Array	10.7914/SN/XF_2000	https://www.fdsn.org/networks/detail/XF_2000/
+XC	29	Geodynamics of the Yellowstone Hotspot from Seismic and GPS imaging	10.7914/SN/XC_2000	https://www.fdsn.org/networks/detail/XC_2000/
+XE	5	Broadband Experiment Across the Alaska Range	10.7914/SN/XE_1999	https://www.fdsn.org/networks/detail/XE_1999/
+XF	4	Laramie Telemetered Broad-band Array	10.7914/SN/XF_2000	https://www.fdsn.org/networks/detail/XF_2000/
 XJ	1	Eastern Snake River Plain Experiment, Shear-wave Splitting in the Snake River Plain	10.7914/SN/XJ_2000	https://www.fdsn.org/networks/detail/XJ_2000/
 XM	7	Colorado Plateau/Rio Grand Rift/Great Plains Seismic Transect	10.7914/SN/XM_1999	https://www.fdsn.org/networks/detail/XM_1999/
 YC	11	Slab Geometry in the Southern Andes	10.7914/SN/YC_2000	https://www.fdsn.org/networks/detail/YC_2000/

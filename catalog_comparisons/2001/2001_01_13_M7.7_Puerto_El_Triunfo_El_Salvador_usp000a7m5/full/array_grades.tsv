@@ -1,0 +1,5 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	NA_az335	A	A	A	196	36.0	29.1	4.0	30	16	16	none
+yes	EU_az035	B	B	C	66	13.2	42.4	13.1	14	4	3	distance range 13°
+yes	SA_az145	A	A	A	29	33.5	38.9	2.7	13	14	13	none
+yes	SA_az155	A	A	A	27	33.5	34.3	4.4	10	14	9	none
