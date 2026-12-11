@@ -21,7 +21,7 @@ Sorted by date, descending.
 | 2026-03-24 | [158 km W of Neiafu, Tonga](../2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) | 7.5 | 11 |
 | 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 11 |
 | 2025-12-08 | [Aomori Prefecture, Japan](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md) | 7.6 | 10 |
-| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
+| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 11 |
 | 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 8 |
 | 2025-10-10 | [Drake Passage](../2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/full/README.md) | 7.6 | 7 |
 | 2025-09-18 | [140 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/full/README.md) | 7.8 | 10 |
@@ -32,7 +32,7 @@ Sorted by date, descending.
 | 2025-07-20 | [Eastern Kamchatka, Russia](../2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 9 |
 | 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 12 |
 | 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 8 |
-| 2025-03-30 | [61 km SSE of Pangai, Tonga](../2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 2 |
+| 2025-03-30 | [61 km SSE of Pangai, Tonga](../2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 12 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 5 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 9 |
