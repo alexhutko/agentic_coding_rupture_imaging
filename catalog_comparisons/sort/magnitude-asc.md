@@ -14,7 +14,7 @@ Sorted by mag, ascending.
 | 2001-10-31 | [40 km S of Kimbe, Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) | 7.0 | 2 |
 | 2003-05-26 | [27 km SSW of ?funato, Japan](../2003/2003_05_26_M7.0_Funato_Japan_usp000by66/full/README.md) | 7.0 | 7 |
 | 2003-05-26 | [116 km NE of Tobelo, Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 6 |
-| 2003-10-31 | [133 km ESE of Ishinomaki, Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 5 |
+| 2003-10-31 | [133 km ESE of Ishinomaki, Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 6 |
 | 2004-02-05 | [28 km S of Nabire, Indonesia](../2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/full/README.md) | 7.0 | 4 |
 | 2004-10-09 | [43 km SSW of Masachapa, Nicaragua](../2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md) | 7.0 | 2 |
 | 2004-11-28 | [51 km SW of Nemuro, Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) | 7.0 | 7 |
@@ -22,15 +22,15 @@ Sorted by mag, ascending.
 | 2006-02-22 | [160 km SE of Chipinge, Zimbabwe](../2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/full/README.md) | 7.0 | 6 |
 | 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 4 |
 | 2007-09-13 | [153 km SSW of Padang, Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 8 |
-| 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 6 |
+| 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 7 |
 | 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 8 |
 | 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 9 |
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) | 7.0 | 9 |
-| 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 5 |
+| 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 9 |
 | 2010-01-12 | [10 km SE of Léogâne, Haiti](../2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 5 |
 | 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
 | 2010-03-11 | [52 km NW of Santa Cruz, Chile](../2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md) | 7.0 | 4 |
-| 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 5 |
+| 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 3 |
 | 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 6 |
 | 2010-09-03 | [19 km NE of Methven, New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) | 7.0 | 1 |
 | 2010-09-29 | [Near the south coast of Papua, Indonesia](../2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) | 7.0 | 8 |
@@ -132,12 +132,12 @@ Sorted by mag, ascending.
 | 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](../2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 9 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 6 |
 | 2019-11-14 | [141 km NW of Ternate, Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 12 |
-| 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |
+| 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 9 |
 | 2021-08-11 | [60 km ENE of Pondaguitan, Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) | 7.1 | 4 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 6 |
 | 2023-04-24 | [Kermadec Islands, New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 3 |
-| 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 2 |
-| 2023-05-20 | [southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md) | 7.1 | 4 |
+| 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 8 |
+| 2023-05-20 | [southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md) | 7.1 | 9 |
 | 2023-08-28 | [180 km NNE of Gili Air, Indonesia](../2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 8 |
 | 2023-11-08 | [Banda Sea](../2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) | 7.1 | 1 |
 | 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 9 |

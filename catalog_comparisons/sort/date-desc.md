@@ -52,11 +52,11 @@ Sorted by date, descending.
 | 2023-08-28 | [180 km NNE of Gili Air, Indonesia](../2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 8 |
 | 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 12 |
 | 2023-06-15 | [274 km SW of Houma, Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/full/README.md) | 7.2 | 11 |
-| 2023-05-20 | [southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md) | 7.1 | 4 |
+| 2023-05-20 | [southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md) | 7.1 | 9 |
 | 2023-05-19 | [southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.md) | 7.7 | 8 |
 | 2023-05-10 | [82 km WNW of Hihifo, Tonga](../2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) | 7.6 | 11 |
 | 2023-04-24 | [Kermadec Islands, New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 3 |
-| 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 2 |
+| 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 8 |
 | 2023-04-14 | [Java, Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 3 |
 | 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](../2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 1 |
 | 2023-03-16 | [Kermadec Islands region](../2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 3 |
@@ -92,7 +92,7 @@ Sorted by date, descending.
 | 2021-03-04 | [182 km NE of Gisborne, New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 10 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 13 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 8 |
-| 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |
+| 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 9 |
 | 2021-02-10 | [southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) | 7.7 | 4 |
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
@@ -252,7 +252,7 @@ Sorted by date, descending.
 | 2010-07-23 | [61 km W of Bantogon, Philippines](../2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) | 7.6 | 7 |
 | 2010-07-23 | [72 km S of Panubigan, Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) | 7.5 | 6 |
 | 2010-07-18 | [New Britain region, Papua New Guinea](../2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/full/README.md) | 7.3 | 5 |
-| 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 5 |
+| 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 3 |
 | 2010-06-12 | [Nicobar Islands, India region](../2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md) | 7.5 | 10 |
 | 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 7 |
 | 2010-05-09 | [45 km SSW of Meulaboh, Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) | 7.2 | 8 |
@@ -270,7 +270,7 @@ Sorted by date, descending.
 | 2009-10-07 | [143 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) | 7.4 | 2 |
 | 2009-09-30 | [30 km WSW of Pariaman, Indonesia](../2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/full/README.md) | 7.6 | 10 |
 | 2009-09-29 | [Samoa](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 10 |
-| 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 5 |
+| 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 9 |
 | 2009-08-10 | [266 km N of Bamboo Flat, India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md) | 7.5 | 8 |
 | 2009-08-09 | [161 km S of ?yama, Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.md) | 7.1 | 9 |
 | 2009-07-15 | [97 km WSW of Te Anau, New Zealand](../2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/full/README.md) | 7.8 | 5 |
@@ -286,7 +286,7 @@ Sorted by date, descending.
 | 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 9 |
 | 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 8 |
 | 2008-07-05 | [Sea of Okhotsk](../2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.md) | 7.7 | 11 |
-| 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 6 |
+| 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 7 |
 | 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/README.md) | 7.9 | 8 |
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 6 |
 | 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
@@ -351,7 +351,7 @@ Sorted by date, descending.
 | 2004-01-03 | [202 km ESE of Tadine, New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 3 |
 | 2003-12-27 | [201 km ESE of Tadine, New Caledonia](../2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/full/README.md) | 7.3 | 3 |
 | 2003-11-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) | 7.8 | 8 |
-| 2003-10-31 | [133 km ESE of Ishinomaki, Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 5 |
+| 2003-10-31 | [133 km ESE of Ishinomaki, Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 6 |
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
 | 2003-09-25 | [Tokachi-Oki](../2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) | 8.16 | 6 |
 | 2003-09-25 | [119 km ESE of Shizunai-furukawach?, Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) | 7.4 | 4 |
