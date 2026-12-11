@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000aa95	18	17	11	6	0	0
-usp000aa92	18	17	6	5	2	0
-usp000aae1	18	16	4	2	2	0
-usp000aax6	18	14	1	1	1	0
-usp000aa9y	18	17	5	4	0	0
-usp000aatp	18	16	0	0	0	0
-usp000aae3	18	16	1	1	1	0
-usp000aaz8	18	13	0	0	0	0
+usp000aa95	18	12	8	5	1	0
+usp000aa92	18	12	4	3	1	0
+usp000aae1	18	11	3	1	1	0
+usp000aax6	18	9	1	1	1	0
+usp000aa9y	18	12	4	3	1	0
+usp000aatp	18	11	0	0	0	0
+usp000aae3	18	11	1	1	1	0
+usp000aaz8	18	9	0	0	0	0

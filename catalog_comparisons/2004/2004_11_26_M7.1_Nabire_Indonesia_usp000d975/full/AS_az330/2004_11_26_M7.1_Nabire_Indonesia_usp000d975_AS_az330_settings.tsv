@@ -13,6 +13,11 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	0 9.46
 travel_time_model	iasp91
 bounds_lon_lat	134.32262172387834 136.48537827612165 -4.68823374404173 -2.5297662559582696
+calculated_bounds_lon_lat	132.8627610511141 137.9452389488859 -6.145199298498066 -1.0728007015019339
+clutter_percent	0.3
+clutter_drawn_map_percent	1.8
+above_80_percent_level_percent	0.0
+above_80_percent_level_drawn_map_percent	0.2
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.238721138568338
 waveform_dt_s	0.02
@@ -22,7 +27,7 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	92
+accepted_stations	94
 minimum_first_P_CCC	0.55
 reference_window_step_s	1.0
 source_end_s	100.0
@@ -31,4 +36,7 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	sebp.tsv
 primary_travel_times	Aftershock-calibrated
-calibration_assessment	Calibration earthquakes, 6 withheld locations, median error 23.4 to 12.4 km
+calibration_assessment	Calibration earthquakes, 6 withheld locations, median error 18.7 to 11.6 km
+deconvolution_smearing_radius_km	9.4
+deconvolution_spacing_km	4
+deconvolution_stations	94

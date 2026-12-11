@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000d9fy	72	72	66	65	65	65
-usp000d9sd	72	71	63	56	31	31
-usp000d98w	72	72	50	48	47	46
-usp000d9ad	72	72	53	52	51	51
-usp000d9rr	72	72	63	61	59	59
-usp000d9b4	72	72	39	26	2	0
-usp000d9yp	72	69	42	29	27	27
-usp000d9mu	72	72	42	30	16	13
+usp000d9fy	94	69	64	63	63	63
+usp000d98w	94	69	48	46	45	44
+usp000d9sd	94	68	61	54	35	35
+usp000d9rr	94	69	61	59	57	57
+usp000d9ad	94	69	51	50	49	49
+usp000d9b4	94	69	38	27	10	6
+usp000d9yp	94	66	40	27	25	25
+usp000d9mu	94	69	41	30	16	5

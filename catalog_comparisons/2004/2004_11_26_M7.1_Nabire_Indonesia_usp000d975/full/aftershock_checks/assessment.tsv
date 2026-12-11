@@ -1,6 +1,7 @@
 array_or_aftershock	assessment
-AS_az330	Calibration earthquakes, 6 withheld locations, median error 23.4 to 12.4 km
+GLOBAL_LF	Calibration earthquakes, 4 withheld locations, median error 20.7 to 14.3 km
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 8 (Previously selected earthquakes on disk)
+AS_az330	Calibration earthquakes, 6 withheld locations, median error 18.7 to 11.6 km
 AK_az045	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 ANT_az190	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-GLOBAL_LF	Calibration earthquakes, 4 withheld locations, median error 20.7 to 14.3 km
+EA_az344	Differential P times do not resolve the weaker horizontal direction within 20 km

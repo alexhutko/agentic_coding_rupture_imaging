@@ -1,0 +1,104 @@
+array	station	latitude	longitude	reason
+AU_az187	7G.WR08..BHZ	-30.7247	118.3518	array left out, grade D
+AU_az187	7G.WR09..BHZ	-32.0364	122.7921	array left out, grade D
+AU_az187	7G.WR10..BHZ	-32.856	119.6784	array left out, grade D
+AU_az187	7G.WR11..BHZ	-34.0058	116.0545	array left out, grade D
+AU_az187	7G.WT02..BHZ	-31.8453	116.6072	array left out, grade D
+AU_az187	7G.WT03..BHZ	-31.8316	117.2649	array left out, grade D
+AU_az187	7G.WT04..BHZ	-31.5081	117.7736	array left out, grade D
+AU_az187	7G.WT05..BHZ	-31.2958	118.3594	array left out, grade D
+AU_az187	7G.WT06..BHZ	-31.1259	118.939	array left out, grade D
+AU_az187	7G.WT08..BHZ	-31.1275	120.5363	array left out, grade D
+AU_az187	7G.WT09..BHZ	-30.7807	121.7726	array left out, grade D
+AU_az187	7G.WT10..BHZ	-30.4185	122.5106	array left out, grade D
+AU_az187	7G.WX01..BHZ	-31.353	115.7154	array left out, grade D
+AK_az010	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+AU_az200	G.CRZF.00.BHZ	-46.43	51.861	array left out, grade D
+AF_az275	G.HYB..BHZ	17.417	78.553	array left out, grade D
+AU_az200	G.PAF.00.BHZ	-49.351	70.210708	array left out, grade D
+AF_az275	GE.KMBO.10.BHZ	-1.1268	37.2523	array left out, grade D
+AS_az325	II.LVZ.00.BHZ	67.8979	34.6514	ambiguous first P arrival
+AF_az275	IU.FURI.00.BHZ	8.8952	38.6798	array left out, grade D
+AS_az325	KN.AAK..BHZ	42.6333	74.4944	low correlation with aligned P stack
+AS_az325	KN.AML..BHZ	42.1311	73.6941	low correlation with aligned P stack
+AS_az325	KN.EKS2..BHZ	42.6615	73.7772	low correlation with aligned P stack
+AS_az325	KN.KBK..BHZ	42.6564	74.9478	low correlation with aligned P stack
+AS_az325	KN.KZA..BHZ	42.0778	75.2496	low correlation with aligned P stack
+AS_az325	KN.TKM2..BHZ	42.9208	75.5966	low correlation with aligned P stack
+AS_az325	KN.UCH..BHZ	42.2275	74.5134	low correlation with aligned P stack
+AS_az325	KN.USP..BHZ	43.2669	74.4997	low correlation with aligned P stack
+AS_az325	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+AU_az200	PS.SYO..BHZ	-69.0067	39.585	array left out, grade D
+AK_az010	PS.TSK..BHZ	36.2108	140.1097	ambiguous first P arrival
+AS_az325	XC.Y45.01.BHZ	43.7644	108.6762	SNR below 2.0
+AK_az010	XE.WON.01.BHZ	63.4621	-150.8543	polarity reversed
+AU_az155	XH.S23..HHZ	-39.2778	175.6100	polarity reversed
+AU_az155	XH.S24..HHZ	-39.0475	175.3926	polarity reversed
+AU_az155	XH.S25..HHZ	-39.0876	175.8532	low correlation with aligned P stack
+AF_az275	XI.ARBA.02.BHZ	6.067184	37.556408	array left out, grade D
+AF_az275	XI.DMRK.02.BHZ	10.308	37.729	array left out, grade D
+AF_az275	XI.GOBA.02.BHZ	7.027	39.981998	array left out, grade D
+AF_az275	XI.JIMA.02.BHZ	7.684	36.831001	array left out, grade D
+AF_az275	XI.TEND.02.BHZ	11.792539	41.004322	array left out, grade D
+AS_az325	YB.A22.00.BHZ	29.7890	51.7820	low correlation with aligned P stack
+AS_az325	YB.B1.00.BHZ	29.8408	52.5775	low correlation with aligned P stack
+WA_az305	YB.B2.00.BHZ	30.1883	52.5039	array left out, grade D
+WA_az305	YB.B3.00.BHZ	30.1328	53.0561	array left out, grade D
+WA_az305	YB.C2.00.BHZ	32.1487	53.8061	array left out, grade D
+WA_az305	YB.D1.00.BHZ	32.0394	54.5054	array left out, grade D
+WA_az305	YB.D2.00.BHZ	32.4341	54.7063	array left out, grade D
+AS_az325	YB.D3.00.BHZ	32.4066	54.0931	ambiguous first P arrival
+AS_az325	YB.M2.00.BHZ	29.7131	52.2296	low correlation with aligned P stack
+WA_az305	YB.M6.00.BHZ	31.5761	53.8114	array left out, grade D
+WA_az305	YB.M7.00.BHZ	32.599	55.1952	array left out, grade D
+AS_az325	YB.M8.00.BHZ	32.9657	55.4836	low correlation with aligned P stack
+AU_az155	YI.MBL0.01.BHZ	-78.0930	130.2240	SNR below 2.0
+AF_az275	YR.DSS.00.BHZ	11.118	39.6351	array left out, grade D
+AF_az275	YR.SAY.00.BHZ	15.3548	44.1999	array left out, grade D
+AK_az010	YY.004..BHZ	36.4473	119.5626	ambiguous first P arrival
+EA_az352	YY.009..BHZ	36.359001	119.474701	array left out, grade D
+EA_az352	YY.015..BHZ	36.349499	119.354401	array left out, grade D
+AK_az010	YY.021..BHZ	36.3640	119.2335	ambiguous first P arrival
+EA_az352	YY.022..BHZ	36.447701	119.238602	array left out, grade D
+EA_az352	YY.027..BHZ	36.364201	119.106697	array left out, grade D
+AK_az010	YY.028..BHZ	36.4551	119.1305	ambiguous first P arrival
+AS_az325	YY.033..BHZ	36.3768	119.0139	low correlation with aligned P stack
+EA_az352	YY.034..BHZ	36.459301	119.025597	array left out, grade D
+AS_az325	YY.039..BHZ	36.3698	118.8887	low correlation with aligned P stack
+EA_az352	YY.040..BHZ	36.457401	118.892899	array left out, grade D
+EA_az352	YY.045..BHZ	36.389702	118.781799	array left out, grade D
+AS_az325	YY.046..BHZ	36.4516	118.7830	low correlation with aligned P stack
+AS_az325	YY.051..BHZ	36.3698	118.6744	low correlation with aligned P stack
+EA_az352	YY.052..BHZ	36.475201	118.680397	array left out, grade D
+EA_az352	YY.057..BHZ	36.3601	118.578499	array left out, grade D
+EA_az352	YY.058..BHZ	36.460201	118.563103	array left out, grade D
+EA_az352	YY.063..BHZ	36.376801	118.452698	array left out, grade D
+AS_az325	YY.064..BHZ	36.4692	118.4607	low correlation with aligned P stack
+AS_az325	YY.069..BHZ	36.3761	118.3312	low correlation with aligned P stack
+EA_az352	YY.070..BHZ	36.447601	118.374199	array left out, grade D
+EA_az352	YY.071..BHZ	36.563599	118.321198	array left out, grade D
+AS_az325	YY.072..BHZ	36.6265	118.3197	low correlation with aligned P stack
+AS_az325	YY.076..BHZ	36.4614	118.2343	low correlation with aligned P stack
+AS_az325	YY.077..BHZ	36.5799	118.2285	low correlation with aligned P stack
+EA_az352	YY.078..BHZ	36.644299	118.266899	array left out, grade D
+AS_az325	YY.087..BHZ	36.7406	118.3290	low correlation with aligned P stack
+EA_az352	YY.088..BHZ	36.739201	118.199203	array left out, grade D
+EA_az352	YY.095..BHZ	36.831001	118.368103	array left out, grade D
+EA_az352	YY.096..BHZ	36.835899	118.226601	array left out, grade D
+AS_az325	YY.101..BHZ	36.9124	118.3448	low correlation with aligned P stack
+AS_az325	YY.102..BHZ	36.9062	118.2248	low correlation with aligned P stack
+AS_az325	YY.107..BHZ	37.0199	118.3441	low correlation with aligned P stack
+EA_az352	YY.113..BHZ	37.102699	118.3517	array left out, grade D
+EA_az352	YY.120..BHZ	37.195202	118.255898	array left out, grade D
+EA_az352	YY.125..BHZ	37.272301	118.365799	array left out, grade D
+EA_az352	YY.126..BHZ	37.293701	118.236099	array left out, grade D
+EA_az352	YY.131..BHZ	37.376301	118.330498	array left out, grade D
+AS_az325	YY.132..BHZ	37.3734	118.2457	low correlation with aligned P stack
+AS_az325	YY.137..BHZ	37.4575	118.3643	low correlation with aligned P stack
+EA_az352	YY.143..BHZ	37.5303	118.365799	array left out, grade D
+EA_az352	YY.144..BHZ	37.551201	118.228203	array left out, grade D
+WA_az305	ZR.JK01..HHZ	30.7817	35.6068	array left out, grade D
+AF_az275	ZR.JS03..HHZ	29.935	36.1402	array left out, grade D
+AF_az275	ZR.JS05..HHZ	29.433	35.813	array left out, grade D
+AF_az275	ZR.JS06..HHZ	29.5266	35.6	array left out, grade D
+AF_az275	ZR.JS4X..HHZ	29.1917	36.0683	array left out, grade D

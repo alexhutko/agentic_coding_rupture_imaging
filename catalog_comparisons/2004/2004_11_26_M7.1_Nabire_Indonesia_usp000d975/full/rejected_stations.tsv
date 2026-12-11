@@ -1,0 +1,36 @@
+array	station	latitude	longitude	reason
+AS_az330	5G.D02..HHZ	40.9494	125.0183	ambiguous first P arrival
+ANT_az190	7I.GA08..BHZ	-33.7831	135.8374	array left out, grade D
+AK_az045	AK.FIB..BHZ	61.1656	-150.1775	polarity reversed
+AK_az045	AK.PAX..BHZ	62.9699	-145.4699	polarity reversed
+AK_az045	AK.SPIA..BHZ	57.1766	-170.2478	low correlation with aligned P stack
+AK_az045	AT.SMY..BHZ	52.7308	174.1031	SNR below 2.0
+ANT_az190	AU.BLDU..BHZ	-30.6147	116.709099	array left out, grade D
+ANT_az190	AU.KMBL..BHZ	-31.3669	121.8821	array left out, grade D
+ANT_az190	AU.MAW..BHZ	-67.603996	62.870998	array left out, grade D
+ANT_az190	AU.MUN..BHZ	-31.9783	116.208298	array left out, grade D
+AK_az045	AV.AKMO..BHZ	54.0903	-166.0126	polarity reversed
+AK_az045	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+ANT_az190	ER.CON..BHZ	-77.530418	167.139709	array left out, grade D
+AK_az045	GE.MAUI..BHZ	20.7668	-156.2448	SNR below 2.0
+ANT_az190	GT.VNDA.00.BHZ	-77.517242	161.852814	array left out, grade D
+AS_az330	II.ABKT.00.BHZ	37.9304	58.1189	ambiguous first P arrival
+ANT_az190	IU.CASY.00.BHZ	-66.2792	110.5354	array left out, grade D
+AK_az045	IU.MIDW.00.BHZ	28.2153	-177.3697	SNR below 2.0
+ANT_az190	IU.NWAO.00.BHZ	-32.9277	117.239	array left out, grade D
+AK_az045	IU.POHA.00.BHZ	19.7573	-155.5326	SNR below 2.0
+ANT_az190	IU.SBA.00.BHZ	-77.8492	166.7572	array left out, grade D
+AK_az045	IU.WAKE.00.BHZ	19.2834	166.6520	SNR below 2.0
+AS_az330	KZ.BVAR..BHZ	53.0249	70.3885	polarity reversed
+EA_az344	PS.OGS..BHZ	27.0570	142.2030	SNR below 2.0
+AS_az330	TW.PHUB..BHZ	23.5114	119.5801	SNR below 2.0
+AS_az330	TW.RLNB..BHZ	23.8911	120.3594	SNR below 2.0
+AS_az330	TW.SSLB..BHZ	23.7876	120.9540	low correlation with aligned P stack
+AS_az330	XF.H1415.01.BHZ	32.3079	84.2189	ambiguous first P arrival
+ANT_az190	XV.B15A.01.HHZ	-76.900002	168.699997	array left out, grade D
+ANT_az190	XV.RIS1.01.HHZ	-78.127602	-178.496796	array left out, grade D
+AK_az045	YS.BIG2.00.BHZ	19.0790	-155.7730	ambiguous first P arrival
+AK_az045	YS.CCHM.00.BHZ	20.7710	-155.9970	SNR below 2.0
+AK_az045	YS.DLAH.00.BHZ	19.6010	-154.9830	polarity reversed
+AK_az045	YS.LHSM.00.BHZ	20.8910	-156.6580	low-band CC below 0.60
+AK_az045	YS.PHRM.00.BHZ	21.1360	-156.7560	polarity reversed

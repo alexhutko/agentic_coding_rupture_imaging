@@ -1,0 +1,100 @@
+array	station	latitude	longitude	reason
+AU_az155	7H.TA01..BHZ	-40.9743	145.1336	ambiguous first P arrival
+AU_az155	7H.TA07..BHZ	-42.0356	145.5925	polarity reversed
+AU_az155	7H.TA09..BHZ	-42.6319	146.6880	SNR below 2.0
+AU_az155	7H.TB02..BHZ	-38.3535	146.3230	polarity reversed
+AU_az155	7H.TB03..BHZ	-37.0967	145.4098	polarity reversed
+AU_az181	7H.TB04..BHZ	-38.2268	143.7419	SNR below 2.0
+NA_az050	AV.AKT..HHZ	54.1349	-165.7720	low-band CC below 0.60
+NA_az050	BK.BRIB..BHZ	37.9188	-122.1518	ambiguous first P arrival
+NA_az050	BK.BRK..BHZ	37.8735	-122.2610	ambiguous first P arrival
+NA_az050	BK.JCC..BHZ	40.8175	-124.0295	ambiguous first P arrival
+NA_az050	BK.WENL..BHZ	37.6221	-121.7570	ambiguous first P arrival
+NA_az050	CI.ALP..BHZ	34.6871	-118.2995	ambiguous first P arrival
+NA_az050	CI.BAK..BHZ	35.3444	-119.1044	ambiguous first P arrival
+NA_az050	CI.BRE..BHZ	33.8078	-117.9812	ambiguous first P arrival
+NA_az050	CI.CIA..BHZ	33.4019	-118.4150	ambiguous first P arrival
+NA_az050	CI.GOR..BHZ	33.1537	-117.2292	ambiguous first P arrival
+NA_az050	CI.LCG..BHZ	34.0003	-118.3779	ambiguous first P arrival
+NA_az050	CI.LCP..BHZ	34.7355	-120.2800	ambiguous first P arrival
+NA_az050	CI.LFP..BHZ	34.3051	-118.4880	ambiguous first P arrival
+NA_az050	CI.LGB..BHZ	33.9753	-118.1492	ambiguous first P arrival
+NA_az050	CI.LLS..BHZ	33.6845	-117.9430	ambiguous first P arrival
+NA_az050	CI.LRL..BHZ	35.4795	-117.6821	ambiguous first P arrival
+NA_az050	CI.LTP..BHZ	33.8811	-118.1757	ambiguous first P arrival
+NA_az050	CI.MSJ..BHZ	33.8080	-116.9679	ambiguous first P arrival
+NA_az050	CI.OLI..BHZ	33.9454	-117.9237	ambiguous first P arrival
+NA_az050	CI.PDE..BHZ	34.4420	-118.5821	ambiguous first P arrival
+NA_az050	CI.RCT..BHZ	36.3052	-119.2438	ambiguous first P arrival
+NA_az050	CI.RIN..BHZ	34.2820	-118.4792	ambiguous first P arrival
+NA_az050	CI.RSS..BHZ	33.9733	-117.3267	ambiguous first P arrival
+NA_az050	CI.RVR..BHZ	33.9935	-117.3755	ambiguous first P arrival
+NA_az050	CI.SBC..BHZ	34.4408	-119.7149	ambiguous first P arrival
+NA_az050	CI.SDR..BHZ	32.7356	-116.9424	ambiguous first P arrival
+NA_az050	CI.SMS..BHZ	34.0144	-118.4562	ambiguous first P arrival
+NA_az050	CI.SRN..BHZ	33.8285	-117.7894	ambiguous first P arrival
+NA_az050	CI.STG..BHZ	33.6640	-117.7686	ambiguous first P arrival
+NA_az050	CI.TFT..BHZ	35.1459	-119.4195	SNR below 2.0
+NA_az050	CN.LLLB..BHZ	50.6090	-121.8815	ambiguous first P arrival
+NA_az050	G.KIP..BHZ	21.4230	-158.0150	polarity reversed
+NA_az050	GE.MAUI..BHZ	20.7668	-156.2448	ambiguous first P arrival
+NA_az050	H2.H2O.00.HHZ	27.8819	-141.9917	polarity reversed
+AS_az305	II.OBN.00.BHZ	55.1146	36.5674	polarity reversed
+NA_az050	IU.KIP.00.BHZ	21.4200	-158.0112	polarity reversed
+NA_az050	IU.POHA.00.BHZ	19.7573	-155.5326	low-band CC below 0.60
+AS_az305	KZ.CHKZ..BHZ	53.6762	70.6152	polarity reversed
+AS_az305	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+AS_az305	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+AS_az305	KZ.PDG..BHZ	43.3275	79.4850	polarity reversed
+NA_az050	LB.BMN..BHZ	40.4314	-117.2227	ambiguous first P arrival
+NA_az050	LB.TPH..BHZ	38.0750	-117.2225	ambiguous first P arrival
+NA_az050	NC.KCPB..BHZ	39.6863	-123.5824	ambiguous first P arrival
+NA_az050	NC.KCT..BHZ	40.4756	-124.3375	low-band CC below 0.60
+NA_az050	NC.KMPB..BHZ	40.4172	-124.1208	ambiguous first P arrival
+NA_az050	NC.KRP..BHZ	41.1577	-124.0233	low-band CC below 0.60
+AK_az000	NO.SPB4.00.BHZ	78.1789	16.3482	polarity reversed
+AK_az000	NS.BJO1.00.BHZ	74.5037	19.0038	ambiguous first P arrival
+NA_az050	PN.PPUHS..BHZ	45.9160	-119.3350	ambiguous first P arrival
+NA_az050	US.OCWA..BHZ	47.7489	-124.1781	SNR below 2.0
+NA_az050	UW.ELW..HHZ	47.4941	-121.8727	ambiguous first P arrival
+NA_az050	UW.ERW..HHZ	48.4538	-122.6260	ambiguous first P arrival
+NA_az050	UW.LON..BHZ	46.7506	-121.8096	ambiguous first P arrival
+NA_az050	UW.OPC..BHZ	48.1001	-123.4129	ambiguous first P arrival
+NA_az050	UW.RWW..BHZ	46.9647	-123.5434	SNR below 2.0
+NA_az050	UW.SP2..HHZ	47.5563	-122.2492	ambiguous first P arrival
+NA_az050	UW.SQM..BHZ	48.0737	-123.0481	ambiguous first P arrival
+NA_az050	UW.TTW..BHZ	47.6945	-121.6901	ambiguous first P arrival
+NA_az050	XN.AHAB..BHZ	35.9767	-120.5445	ambiguous first P arrival
+NA_az050	XN.ALEX..BHZ	35.9788	-120.4647	ambiguous first P arrival
+NA_az050	XN.BECH..BHZ	35.9509	-120.5475	ambiguous first P arrival
+NA_az050	XN.BUZZ..BHZ	36.0166	-120.6049	SNR below 2.0
+NA_az050	XN.CGAS..BHZ	35.9691	-120.5000	ambiguous first P arrival
+NA_az050	XN.CRAK..BHZ	35.9555	-120.5225	ambiguous first P arrival
+NA_az050	XN.CVCR..BHZ	35.9948	-120.5280	ambiguous first P arrival
+NA_az050	XN.DBLT..BHZ	35.9602	-120.5844	ambiguous first P arrival
+NA_az050	XN.GLEN..BHZ	35.9335	-120.5645	ambiguous first P arrival
+NA_az050	XN.GOBI..BHZ	35.9399	-120.5425	ambiguous first P arrival
+NA_az050	XN.GULY..BHZ	35.9492	-120.5115	ambiguous first P arrival
+NA_az050	XN.HIDE..BHZ	35.9660	-120.5488	ambiguous first P arrival
+NA_az050	XN.KARL..BHZ	36.0052	-120.5177	ambiguous first P arrival
+NA_az050	XN.KOOL..BHZ	36.0032	-120.5469	ambiguous first P arrival
+NA_az050	XN.LEEP..BHZ	35.9929	-120.5066	ambiguous first P arrival
+NA_az050	XN.MRED..BHZ	35.9638	-120.4835	ambiguous first P arrival
+NA_az050	XN.NOXV..BHZ	35.9576	-120.5614	ambiguous first P arrival
+NA_az050	XN.PAKD..BHZ	35.9820	-120.5617	ambiguous first P arrival
+NA_az050	XN.PIES..BHZ	35.9970	-120.5577	ambiguous first P arrival
+NA_az050	XN.PIGH..BHZ	35.9633	-120.5663	ambiguous first P arrival
+NA_az050	XN.POLE..BHZ	36.0055	-120.5744	ambiguous first P arrival
+NA_az050	XN.POND..BHZ	36.0148	-120.5707	ambiguous first P arrival
+NA_az050	XN.POWR..BHZ	36.0077	-120.5342	ambiguous first P arrival
+NA_az050	XN.PRIS..BHZ	35.9782	-120.4893	ambiguous first P arrival
+NA_az050	XN.RAIN..BHZ	35.9842	-120.4857	ambiguous first P arrival
+NA_az050	XN.STGI..BHZ	36.0264	-120.5882	ambiguous first P arrival
+NA_az050	XR.FA28.02.BHZ	50.7609	-111.5238	ambiguous first P arrival
+AU_az155	XT.EUAW.01.BHZ	-21.3773	-174.9571	low correlation with aligned P stack
+AU_az155	XT.NIUT.01.BHZ	-21.1393	-175.0464	SNR below 2.0
+AS_az305	YL.HILE..BHZ	27.0482	87.3242	SNR below 2.0
+AU_az155	YO.MNAT..HHZ	-39.3349	173.9006	SNR below 2.0
+AU_az155	YO.PUET..HHZ	-39.5110	173.9126	SNR below 2.0
+AU_az155	YO.UMWT..HHZ	-39.3931	174.0840	SNR below 2.0
+AS_az305	ZQ.189..BHZ	39.4549	114.5655	SNR below 2.0
