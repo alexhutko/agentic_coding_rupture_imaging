@@ -1,0 +1,10 @@
+trial	method	threshold	raw_above	above	isolated_above	source_times
+common	third_root_BP	0.05	47	47	34	161
+common	third_root_BP	0.1	38	38	30	161
+common	third_root_BP	0.2	23	23	19	161
+common	MUSIC	0.05	161	63	39	161
+common	MUSIC	0.1	161	51	38	161
+common	MUSIC	0.2	57	36	30	161
+common	CS	0.05	38	38	22	161
+common	CS	0.1	35	35	21	161
+common	CS	0.2	21	21	14	161
