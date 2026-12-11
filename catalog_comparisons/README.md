@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 309 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,518 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 314 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,528 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,518 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,528 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -246,7 +246,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2014-10-14 | [74 km S of Intipucá, El Salvador](2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
 | 2014-11-01 | [Fiji region](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 10 |
 | 2014-11-15 | [155 km NW of Ternate, Indonesia](2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/full/README.md) | 7.1 | 12 |
-| 2015-02-13 | [northern Mid-Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 6 |
+| 2015-02-13 | [northern Mid-Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 10 |
 | 2015-02-27 | [150 km NNE of Maumere, Indonesia](2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 7 |
 | 2015-03-29 | [53 km SE of Kokopo, Papua New Guinea](2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/full/README.md) | 7.5 | 7 |
 | 2015-04-25 | [Gorkha, Nepal](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 13 |
@@ -285,7 +285,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2017-01-22 | [35 km WNW of Panguna, Papua New Guinea](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md) | 7.9 | 9 |
 | 2017-07-17 | [Komandorskiye Ostrova, Russia region](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.md) | 7.7 | 9 |
 | 2017-09-08 | [Tehuantepec, Mexico](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 6 |
-| 2017-09-19 | [1 km S of Matzaco, Mexico](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 4 |
+| 2017-09-19 | [1 km S of Matzaco, Mexico](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 8 |
 | 2017-11-12 | [29 km S of ?alabja, Iraq](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
 | 2017-11-19 | [85 km ENE of Tadine, New Caledonia](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 6 |
 | 2018-01-10 | [203 km NNE of Barra Patuca, Honduras](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) | 7.5 | 7 |
@@ -337,7 +337,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2021-08-12 | [South Sandwich Islands region](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 6 |
 | 2021-08-12 | [South Sandwich Islands](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
 | 2021-08-14 | [Nippes, Haiti](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
-| 2021-08-22 | [South Sandwich Islands region](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 4 |
+| 2021-08-22 | [South Sandwich Islands region](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 6 |
 | 2021-09-08 | [Acapulco, Mexico](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
 | 2021-10-02 | [Vanuatu region](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 8 |
 | 2021-11-28 | [43 km NNW of Barranca, Peru](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
