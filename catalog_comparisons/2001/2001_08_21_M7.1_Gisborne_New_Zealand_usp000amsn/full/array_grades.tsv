@@ -1,0 +1,3 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+no	SA_az110	D	D	D	15	10.7	42.4	40.9	0	3	0	15 stations; distance range 11°; the image of one point is larger than the map; clutter 41%; BP and MUSIC never agree
+yes	SA_az130	D	D	D	12	8.5	5.7	44.9	0	9	0	12 stations; distance range 9°; azimuth range 6°; the image of one point is larger than the map; clutter 45%; BP and MUSIC never agree

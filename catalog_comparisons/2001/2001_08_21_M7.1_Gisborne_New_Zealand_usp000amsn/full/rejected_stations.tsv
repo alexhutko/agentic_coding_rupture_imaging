@@ -1,0 +1,21 @@
+array	station	latitude	longitude	reason
+SA_az130	II.EFI.00.BHZ	-51.6753	-58.0637	polarity reversed
+SA_az130	II.HOPE.00.BHZ	-54.2836	-36.4879	ambiguous first P arrival
+SA_az130	IU.LCO..HHZ	-29.0110	-70.7004	polarity reversed
+SA_az110	IU.PAYG.00.BHZ	-0.6742	-90.2861	array left out, grade D
+SA_az130	IU.TRQA.00.BHZ	-38.0568	-61.9787	polarity reversed
+SA_az130	YC.BARD.01.BHZ	-35.7639	-69.5622	polarity reversed
+SA_az130	YC.CONS.01.BHZ	-35.4590	-72.2981	ambiguous first P arrival
+SA_az130	YC.ELBO.01.BHZ	-30.5280	-70.4074	polarity reversed
+SA_az130	YC.HEDI.01.BHZ	-30.1387	-68.5434	polarity reversed
+SA_az130	YC.HURT.01.BHZ	-30.2966	-70.7122	polarity reversed
+SA_az130	YC.NEGR.01.BHZ	-30.3169	-69.7556	polarity reversed
+SA_az130	YC.PICH.01.BHZ	-30.9075	-65.1868	polarity reversed
+SA_az130	YC.RAFA.01.BHZ	-34.7743	-68.4721	polarity reversed
+SA_az110	YH.G06..BHZ	-0.3019	-91.634598	array left out, grade D
+SA_az110	YH.G09..BHZ	0.3195	-89.952797	array left out, grade D
+SA_az110	YH.G10..BHZ	0.5491	-90.737396	array left out, grade D
+SA_az130	ZP.AS11..BHZ	-38.8765	-71.8204	ambiguous first P arrival
+SA_az130	ZP.AS15..BHZ	-38.8245	-71.2812	polarity reversed
+SA_az110	ZP.AS17..BHZ	-38.8961	-71.1	array left out, grade D
+SA_az130	ZP.AS21..BHZ	-38.9721	-69.4147	polarity reversed
