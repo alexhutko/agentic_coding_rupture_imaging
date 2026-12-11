@@ -1,3 +1,16 @@
 array_or_aftershock	assessment
-AU_az280	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-SEA_az274	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+Nearby earthquake search	prior 8 (Previously selected earthquakes on disk), after 0 (Previously selected earthquakes on disk)
+NA_az030	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az255	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+JP_az340	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+JP_az290	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+NA_az055	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+Antarctica_az155	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+SA_az155	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+ANT_az205	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+JK_az321	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+SEA_az282	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+SA_az137	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+EA_az313	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az251	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+GLOBAL_LF	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
