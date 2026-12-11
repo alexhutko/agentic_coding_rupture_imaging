@@ -290,7 +290,7 @@ Sorted by earthquake, ascending.
 | 2009-01-15 | [east of the Kuril Islands](../2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/full/README.md) | 7.4 | 8 |
 | 2006-01-02 | [east of the South Sandwich Islands](../2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/full/README.md) | 7.4 | 3 |
 | 2025-07-20 | [Eastern Kamchatka, Russia](../2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 9 |
-| 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 3 |
+| 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 6 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 8 |
 | 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) | 7.0 | 2 |
 | 2018-08-19 | [Fiji](../2018/2018_08_19_M8.2_Fiji_us1000gcii/full/README.md) | 8.2 | 8 |
@@ -326,7 +326,7 @@ Sorted by earthquake, ascending.
 | 2017-07-17 | [Komandorskiye Ostrova, Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.md) | 7.7 | 9 |
 | 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 11 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 9 |
-| 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 7 |
+| 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 6 |
 | 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 4 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
 | 2010-02-27 | [Maule, Chile](../2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md) | 8.8 | 4 |
