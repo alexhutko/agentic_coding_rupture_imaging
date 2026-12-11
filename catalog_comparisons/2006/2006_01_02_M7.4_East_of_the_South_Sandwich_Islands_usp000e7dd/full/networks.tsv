@@ -1,14 +1,22 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+7J	1	CAPRA - Linkage	10.7914/SN/7J_2005	https://www.fdsn.org/networks/detail/7J_2005/
 8F	9	West--Fissure- and Atacama-Fault Seismic Network, Northern Chile	10.14470/3S7550699980	https://www.fdsn.org/networks/detail/8F_2005/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+AU	5	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+BL	1	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GT	3	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 II	5	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IU	9	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-PR	6	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
-VE	24	Red Sismológica Satelital Nacional	10.7914/SN/VE	https://www.fdsn.org/networks/detail/VE/
-XB	6	Broadband Seismic Investigation of the Cameroon Volcanic Line	10.7914/SN/XB_2005	https://www.fdsn.org/networks/detail/XB_2005/
-XJ	9	Seismic Experiment in the Aisen Region of Chile		https://www.fdsn.org/networks/detail/XJ_2004/
+NU	1	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+NZ	4	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+PR	5	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
+VE	26	Red Sismológica Satelital Nacional	10.7914/SN/VE	https://www.fdsn.org/networks/detail/VE/
+X8	2	Mount Gambier deployment	10.7914/xhzt-cq87	https://www.fdsn.org/networks/detail/X8_2005/
+XB	5	Broadband Seismic Investigation of the Cameroon Volcanic Line	10.7914/SN/XB_2005	https://www.fdsn.org/networks/detail/XB_2005/
+XJ	10	Seismic Experiment in the Aisen Region of Chile		https://www.fdsn.org/networks/detail/XJ_2004/
+XV	1	Collaborative research of the Earth's largest icebergs	10.7914/SN/XV_2003	https://www.fdsn.org/networks/detail/XV_2003/
 YJ	11	Studies of crust and upper mantle structure, mantle flow and geodynamics of the Chile Ridge subduction zone	10.7914/SN/YJ_2004	https://www.fdsn.org/networks/detail/YJ_2004/
-YO	34	Broadband Tomography Under Costa Rica and Nicaragua	10.7914/SN/YO_2003	https://www.fdsn.org/networks/detail/YO_2003/
+YO	32	Broadband Tomography Under Costa Rica and Nicaragua	10.7914/SN/YO_2003	https://www.fdsn.org/networks/detail/YO_2003/
 ZX	1	Costa Rica Poco Sol		https://www.fdsn.org/networks/detail/ZX_2005/

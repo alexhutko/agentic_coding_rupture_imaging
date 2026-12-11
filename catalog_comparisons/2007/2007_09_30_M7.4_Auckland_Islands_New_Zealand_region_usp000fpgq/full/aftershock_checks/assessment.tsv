@@ -1,5 +1,7 @@
 array_or_aftershock	assessment
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 7 (Previously selected earthquakes on disk)
-JP_az310	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
-SEA_az307	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az310	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+SEA_az311	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+EA_az323	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az312	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 GLOBAL_LF	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.

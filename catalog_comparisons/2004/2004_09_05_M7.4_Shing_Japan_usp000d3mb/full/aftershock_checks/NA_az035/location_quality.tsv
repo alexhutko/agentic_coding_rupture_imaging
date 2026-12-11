@@ -1,0 +1,7 @@
+event	coherent_first_P	location_error_km	result
+usp000d3x4	39	10.044896837752809	Used in location test
+usp000d3ns	9	33.11532327151414	Used in location test
+usp000d3vf	46	2.710782302553534	Used in location test
+usp000d40p	0		Fewer than eight accepted first P arrivals
+usp000d3x3	17	15.606321303706519	Used in location test
+usp000d3tz	0		Fewer than eight accepted first P arrivals
