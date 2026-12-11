@@ -1,0 +1,72 @@
+array	station	latitude	longitude	reason
+NA_az345	16.MG10..HHZ	47.4929	-70.2451	SNR below 2.0
+NA_az345	16.MG12..HHZ	47.4301	-70.5189	SNR below 2.0
+EU_az030	4V.UGA11..HHZ	51.7046	-9.0292	SNR below 2.0
+AF_az100	AF.SOE..HHZ	-32.7120	25.5620	polarity reversed
+ANT_az170	AI.ESPZ.04.BHZ	-63.3981	-56.9964	SNR below 2.0
+ANT_az170	AI.ORCD.02.HHZ	-60.7381	-44.7361	polarity reversed
+ANT_az170	AW.VNA1..BHZ	-70.6720	-8.2900	ambiguous first P arrival
+ANT_az170	AW.VNA2..BHZ	-70.9250	-7.3930	SNR below 2.0
+NA_az345	BK.MOD.00.HHZ	41.9025	-120.3029	SNR below 2.0
+ANT_az170	C1.AY02..HHZ	-46.4839	-73.1947	ambiguous first P arrival
+NA_az345	C8.BACQ..HHZ	49.2910	-68.1630	polarity reversed
+EU_az030	CA.CBUD..HHZ	40.7044	0.8263	SNR below 2.0
+EU_az030	CA.CFAR..HHZ	40.5604	0.6614	SNR below 2.0
+NA_az345	CI.DSN5.A0.HHZ	34.1714	-118.1852	SNR below 2.0
+NA_az345	CI.DSN6.A0.HHZ	34.1714	-118.1852	SNR below 2.0
+NA_az345	CN.EFO..HHZ	43.0925	-79.3099	SNR below 2.0
+NA_az345	CY.CBCY.01.HHZ	19.7380	-79.7583	polarity reversed
+EU_az030	ES.CLLA..HHZ	28.6167	-17.9099	ambiguous first P arrival
+EU_az030	ES.EORO..HHZ	42.8915	-1.3110	SNR below 2.0
+EU_az030	G.FDF.00.BHZ	14.7350	-61.1463	low correlation with aligned P stack
+PAC_az295	G.KIP.00.BHZ	21.4200	-158.0112	SNR below 2.0
+EU_az030	GG.SE1.00.HHZ	63.2485	-42.0349	low correlation with aligned P stack
+CAR_az010	GL.CAG.00.HHZ	16.0525	-61.6634	low correlation with aligned P stack
+CAR_az010	GL.CDE.00.HHZ	16.0407	-61.6606	low correlation with aligned P stack
+CAR_az010	GL.LKG.00.HHZ	16.0427	-61.6617	low correlation with aligned P stack
+CAR_az010	GL.MML.00.HHZ	16.0445	-61.6691	low correlation with aligned P stack
+CAR_az010	GL.SCG.00.HHZ	16.0264	-61.6860	low correlation with aligned P stack
+CAR_az010	GL.TAG.00.HHZ	16.0391	-61.6683	low correlation with aligned P stack
+NA_az345	GS.DEC09.01.HHZ	39.8746	-88.9241	SNR below 2.0
+NA_az345	GS.KAN16.01.HHZ	37.2256	-98.0647	SNR below 2.0
+EU_az030	II.BORG.00.BHZ	64.7474	-21.3268	SNR below 2.0
+PAC_az295	IU.KIP.00.BHZ	21.4200	-158.0112	SNR below 2.0
+NA_az345	LD.CUNY..HHZ	40.7349	-73.8176	flat trace
+NA_az345	LD.UNH..HHZ	43.0926	-70.8650	SNR below 2.0
+EU_az030	MC.GERD..BHZ	16.7948	-62.1943	polarity reversed
+EU_az030	MC.OLV1..BHZ	16.7504	-62.2279	polarity reversed
+EU_az030	MC.OLV2..BHZ	16.7504	-62.2279	SNR below 2.0
+EU_az030	MC.TRNT..BHZ	16.7642	-62.1633	polarity reversed
+EU_az030	MQ.LAM.00.HHZ	14.8129	-61.1631	ambiguous first P arrival
+EU_az030	MQ.LPM.00.HHZ	14.5873	-60.9602	polarity reversed
+EU_az030	MQ.MPLM.00.HHZ	14.8064	-61.1783	low correlation with aligned P stack
+CAR_az010	MQ.TRM.00.HHZ	14.5363	-61.0512	low correlation with aligned P stack
+NA_az345	MU.MUG1..HHZ	40.1112	-81.2935	SNR below 2.0
+NA_az345	N4.656A..HHZ	29.3689	-82.5348	SNR below 2.0
+NA_az345	NC.PAGB..HHZ	35.7307	-120.2499	SNR below 2.0
+NA_az345	NV.CQS64.B1.HHZ	48.6999	-126.8721	SNR below 2.0
+NA_az345	NV.NC89..HHZ	48.6705	-126.8488	SNR below 2.0
+NA_az345	NV.NCBC..HHZ	48.4275	-126.1752	SNR below 2.0
+NA_az345	OK.NOKA..HHZ	36.6347	-98.9319	SNR below 2.0
+NA_az345	OK.X37A..BHZ	34.5892	-95.3713	polarity reversed
+EU_az030	OR.KOLDU.00.HHZ	64.0902	-21.2700	ambiguous first P arrival
+NA_az345	PB.B084..HHZ	33.6116	-116.4564	polarity reversed
+EU_az030	PM.PMOZ..HHZ	32.8230	-17.1972	response removal failed
+EU_az030	PM.ROSA..BHZ	38.7208	-28.2470	SNR below 2.0
+EU_az030	PR.CRPR..BHZ	18.0064	-67.1096	polarity reversed
+PAC_az295	PT.KHLH..HHZ	20.8972	-156.4264	SNR below 2.0
+PAC_az295	PT.OPA..HHZ	21.6872	-158.0097	SNR below 2.0
+NA_az345	SV.PACA..HHZ	13.4690	-88.3233	polarity reversed
+NA_az345	UW.UGP4..HHZ	46.5302	-120.4464	SNR below 2.0
+EU_az030	WI.ABD.00.HHZ	16.4744	-61.4881	SNR below 2.0
+NA_az345	X7.WA16..HHZ	45.7920	-117.2652	flat trace
+NA_az345	Y9.FW10..HHZ	36.5060	-98.7185	flat trace
+NA_az345	YN.GVAR1..HHZ	33.6663	-116.7066	polarity reversed
+NA_az345	YN.JORD..HHZ	33.4722	-116.6450	SNR below 2.0
+NA_az345	YN.TFRD..HHZ	33.4948	-116.6022	ambiguous first P arrival
+ANT_az170	YT.EAGL..HHZ	-80.8944	-22.3098	SNR below 2.0
+ANT_az170	YT.THUR..BHZ	-72.5301	-97.5606	SNR below 2.0
+NA_az345	ZC.MIDR..BHZ	18.9833	-69.0498	low correlation with aligned P stack
+NA_az345	ZP.SC09..HHZ	34.5451	-97.3657	flat trace
+NA_az345	ZP.SC12..HHZ	34.9217	-99.3547	flat trace
+NA_az345	ZP.SC15..HHZ	35.6066	-99.5006	flat trace

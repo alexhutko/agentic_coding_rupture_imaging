@@ -13,6 +13,11 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-1 10
 travel_time_model	iasp91
 bounds_lon_lat	125.44187701470051 127.60152298529948 0.8136662559582697 2.9721337440417304
+calculated_bounds_lon_lat	123.98411598454621 129.05928401545378 -0.6432992984980661 4.429099298498066
+clutter_percent	0.6
+clutter_drawn_map_percent	3.4
+above_80_percent_level_percent	0.1
+above_80_percent_level_drawn_map_percent	0.5
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.238721138568338
 waveform_dt_s	0.02
@@ -22,7 +27,7 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	28
+accepted_stations	45
 minimum_first_P_CCC	0.45
 reference_window_step_s	1.0
 source_end_s	100.0
