@@ -181,7 +181,7 @@ def grade_folder(folder, event, record=None):
             "stations": shape[0], "distance_range_deg": round(shape[1], 1), "azimuth_range_deg": round(shape[2], 1),
             "clutter_percent": round(100 * clutter, 1), "BP_MUSIC_agree_s": seconds["BP", "MUSIC"],
             "MUSIC_CS_agree_s": seconds["MUSIC", "CS"], "BP_CS_agree_s": seconds["BP", "CS"],
-            "BP_reasons": "; ".join(reasons)}
+            "BP_reasons": "; ".join(reasons) or "none"}
 
 
 SHOWN_WHEN_ALL_FAIL = 1  # arrays that stay on the page of an earthquake without any good one
