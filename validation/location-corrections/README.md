@@ -1,16 +1,20 @@
-# Correcting rupture locations with nearby earthquakes
+# Three ways to correct positions with nearby earthquakes
 
-**In short:** This test compared three ways to correct source locations: correcting the P time at each station, shifting the whole map, and shifting each part of the map differently. A shift of the whole map cannot change the length or speed of a rupture. The other two can.
+| Correction | Can it change the length or speed of a rupture? |
+|---|---|
+| **P time at each station** (SEBP) | Yes |
+| **Shift of the whole map** | No. It only moves the rupture |
+| **A shift that changes across the map** | Yes |
 
-Each of the six mainshocks was tested with two arrays. Each calibration earthquake was removed in turn before fitting the corrections or identifying unusual locations. Its catalog epicenter provides an independent check.
+Six mainshocks were tested, with two arrays each. Each nearby earthquake was left out once, then located with the correction from the others. Its catalog position is the check.
 
-![Location errors for each earthquake, array and method](withheld_location_errors.png)
+![Errors of the positions for each earthquake, array and correction](withheld_location_errors.png)
 
-Third-root BP and MUSIC image the first P from each nearby earthquake at its catalog depth. The station travel-time correction changes the predicted arrival at each station before the mainshock is imaged. A single map shift translates all ordinary source locations equally. A smoothed map lets the translation change along the rupture. A single shift preserves rupture extent and speed exactly. A spatially varying correction can change both. [Slowness-enhanced backprojection, Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
+**No correction wins everywhere.** The program uses the P-time correction, and only where it passes its own test. [When it is used](../sebp/README.md#when-is-a-correction-used)
 
-The default search used 12 candidate earthquakes for each mainshock and up to 100 stations per small earthquake. The mainshock station list is unchanged. Fewer than eight coherent P arrivals or a first-P image at the search boundary excludes a small earthquake.
+**Are there enough nearby earthquakes for a detailed map?** No. For Tohoku, 30 were tried. Europe could locate 13 of them and North America 11. None had three others within 100 km. [Figure](calibration_earthquake_density.png) · [Distances for Tohoku](Tohoku/additional_recordings/earthquake_spacing.tsv)
 
-## Locations and mainshock rupture
+## Each mainshock
 
 - **2015-04-25 M7.8 Gorkha** · [Europe (N=361)](Gorkha/EU_az315/README.md) / [Australia (N=48)](Gorkha/AU_az130/README.md)
 - **2008-05-12 M7.9 Wenchuan** · [Europe (N=634)](Wenchuan/EU_az320/README.md) / [Alaska (N=101)](Wenchuan/AK_az020/README.md)
@@ -19,20 +23,6 @@ The default search used 12 candidate earthquakes for each mainshock and up to 10
 - **2002-11-03 M7.9 Denali** · [Europe (N=213)](Denali/EU_az020/README.md) / [N. America (N=111)](Denali/NA_az110/README.md)
 - **2025-03-28 M7.7 Mandalay** · [Europe (N=1354)](Mandalay/EU_az320/README.md) / [Alaska (N=232)](Mandalay/AK_az040/README.md)
 
-## Earthquake spacing
+More earthquakes: [Maule](Maule/NA_az345/README.md) · [Wharton](Wharton/EU_az325/README.md) · [Illapel](Illapel/NA_az345/README.md) · [A wider search](extended/README.md)
 
-![Withheld earthquake errors for two spatial smoothing lengths](calibration_earthquake_density.png)
-
-BP had 1 paired tests, with median errors of 2.1 and 2.3 km at 50 and 100 km. MUSIC had no withheld locations supported at both distances. The plotted errors measure agreement with the catalog. A sparse array of calibration earthquakes gives little evidence about how path corrections vary along the rupture.
-
-For Tohoku the test checked records from 18 additional earthquakes. The European array located 13 of the 30 earthquakes tested, and North America located 11. When each was withheld, none had three others within 100 km. [Distance to the third earthquake](Tohoku/additional_recordings/earthquake_spacing.png) · [Individual distances](Tohoku/additional_recordings/earthquake_spacing.tsv)
-
-The local map averages apparent-to-catalog displacement vectors with Gaussian weights. At least three other earthquakes must lie within the smoothing distance. The 50 or 100 km distance is chosen on the training earthquakes alone. With six or more training events, a vector is flagged if its disagreement with its three nearest neighbors exceeds both 10 km and the median disagreement plus three scaled median absolute deviations. The held-out earthquake never influences that decision. Measured offsets can include path structure, source complexity and catalog error.
-
-[Station travel-time correction](../sebp/README.md) · [Earthquake-by-earthquake measurements](withheld_summary.tsv) · [50 and 100 km tests](smoothing_lengths.tsv)
-
-· [Additional Maule calibration](Maule/NA_az345/README.md)
-· [Additional Wharton calibration](Wharton/EU_az325/README.md)
-· [Additional Illapel calibration](Illapel/NA_az345/README.md)
-
-[Additional recorded earthquakes and the wider calibration search](extended/README.md)
+[All measurements](withheld_summary.tsv) · [Smoothing over 50 and 100 km](smoothing_lengths.tsv) · [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)

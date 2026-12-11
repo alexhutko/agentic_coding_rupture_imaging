@@ -6,7 +6,7 @@ At M7.5 Palu, the original first MCCC window ended 5.64 s after predicted P. An 
 
 ![Original and revised shifts on 26 labeled Palu seismograms](Palu_MCCC_window_comparison.png)
 
-**Figure 1.** Shading marks the OOD template in the unshifted panel and the first MCCC window in each aligned panel. Vertical P seismograms at 0.25–1 Hz. The circles follow one positive crest through all three panels. The 11 nearer and 15 more distant stations have median crest delays of 0.95 s before alignment, 4.35 s with the original MCCC shifts and 0.01 s with the revised shifts, distant minus near. Both AU and S1 occur in both groups. Traces retain their polarity and their amplitude scale across panels. [Vector figure](Palu_MCCC_window_comparison.pdf) · [Palu network credits](../README.md#palu-indonesia)
+**Figure 1.** Shading marks the OOD template in the unshifted panel and the first MCCC window in each aligned panel. Vertical P seismograms at 0.25–1 Hz. The circles follow one positive crest through all three panels. The 11 nearer and 15 more distant stations have median crest delays of 0.95 s before alignment, 4.35 s with the original MCCC shifts and 0.01 s with the revised shifts, distant minus near. Both AU and S1 occur in both groups. Traces retain their polarity and their amplitude scale across panels. [Vector figure](Palu_MCCC_window_comparison.pdf) · [Palu network credits](../README.md#palu)
 
 ## What was measured
 

@@ -1,26 +1,21 @@
-# Why MUSIC peaks early at Tohoku
+# Why does MUSIC peak so early for Tohoku?
 
-**In short:** MUSIC is strongest at about 6 s for Tohoku, although BP peaks near 91 s. This is not an error. MUSIC measures how well the phases agree, and they agree best for the first P, before waves from different places overlap. Do not read the height of a MUSIC peak as radiated energy.
+**Because MUSIC measures how well the phases agree, not how strong the waves are.** They agree best for the very first P, before waves from different places overlap. This is not an error.
 
-At the 2011-03-11 M9.1 Tohoku earthquake, the same North American stations give different times of strongest radiation. At 0.3–1 Hz (N=148), MUSIC peaks at 6 s, CS at 79 s and third-root BP at 91 s. At 0.1–0.2 Hz (N=144), MUSIC peaks at 8 s, CS at 116 s and third-root BP at 113 s. First-P alignment favors the first coherent arrival. Later radiation can be stronger at each station while sources at different locations overlap. [Tohoku stations and images](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702)
+| 2011 M9.1 Tohoku, from North America, 0.3–1 Hz | Strongest at | Signal above noise there | Energy that fits one point source |
+|---|---:|---:|---:|
+| MUSIC | **6 s** | 10 times | 88% |
+| CS | 79 s | 165 times | 19% |
+| BP (N=3) | **91 s** | 197 times | 46% |
 
-![Measured Tohoku histories and timing checks](Tohoku_MUSIC_timing.png)
+At 0.1–0.2 Hz it is the same: MUSIC peaks at 8 s, BP at 113 s and CS at 116 s.
 
-**Top row.** A prescribed 30 s pulse is recorded on 50 North American stations with the Tohoku geometry. Solid lines use the original seismograms. Dashed lines delay signal and noise by 12 s. At the epicenter and 80 km east, 40 km north, both measured peaks move exactly 12 s. BP recovers the input peak at both locations. With its 10 s window MUSIC locates the maximum at 32 and 29 s. The off-epicenter calculation includes the −3.88 s mean differential P time. **Bottom row.** Observed peak strengths are divided by each method’s own post-origin maximum. Ten seconds before origin show the rise into the first P. The 30 s low-frequency window overlaps the origin even at −10 s. [Vector figure](Tohoku_MUSIC_timing.pdf) · [Synthetic measurements](prescribed_pulse.tsv) · [Complete pulse histories](pulse_curves.tsv)
+![A synthetic pulse, and the strength of each method through time for Tohoku](Tohoku_MUSIC_timing.png)
 
-## Was the early signal stronger relative to the noise?
+*Top: a synthetic pulse at 30 s (solid), and the same 12 s later (dashed). Both methods move by exactly 12 s, so their clocks are right. Bottom: Tohoku. Each curve is divided by its own maximum.* [Print version](Tohoku_MUSIC_timing.pdf)
 
-At 0.3–1 Hz the median station SNR is 10 at the 6 s MUSIC peak and 197 at the 91 s BP peak. The fraction of spectral energy consistent with a single point source falls from 0.88 to 0.46. The early signal is weaker but more coherent across the array.
+**Another check:** all seismograms were multiplied by seven. BP power grew 49 times. MUSIC did not change at all.
 
-| Band and station count | Peak of | Time after origin | Median station RMS SNR | Fraction of energy matching a point source |
-|---|---|---:|---:|---:|
-| 0.3–1 Hz (N=148) | Third-root BP | 91 s | 197.1 | 0.46 |
-| 0.3–1 Hz (N=148) | MUSIC | 6 s | 10.0 | 0.88 |
-| 0.3–1 Hz (N=148) | CS | 79 s | 164.7 | 0.19 |
-| 0.1–0.2 Hz (N=144) | Third-root BP | 113 s | 160.0 | 0.81 |
-| 0.1–0.2 Hz (N=144) | MUSIC | 8 s | 19.5 | 0.88 |
-| 0.1–0.2 Hz (N=144) | CS | 116 s | 163.0 | 0.75 |
+**So:** use MUSIC for the position of the source, and BP for how much short-period energy came out when.
 
-SNR is the RMS waveform amplitude in the analysis window divided by the RMS from −33 to −12 s on the same station. Each row uses its peak location and the nearest aligned-P window. The energy fraction is the squared projection onto that location’s normalized steering vector, summarized across frequencies. [All measurements and coordinates](Tohoku_observed_SNR.tsv)
-
-Multiplying every seismogram, including the noise, by seven left the MUSIC spectrum unchanged. BP power increased 49-fold. Higher signal-to-noise ratio can improve the MUSIC peak by making the phases more consistent. This gain test holds signal-to-noise ratio fixed. The prescribed signals constrain any fixed offset to at most two seconds in this test. [Timing test](../../codes/check_music_clock.py) · [Rank-one MUSIC calculation](../../codes/music.py) · [Print](../../pdfs/validation/music-timing/README.pdf)
+[Signal, noise and position of each peak](Tohoku_observed_SNR.tsv) · [Synthetic pulses](prescribed_pulse.tsv) · [The test as a program](../../codes/check_music_clock.py) · [Tohoku results](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702) · [Print this page](../../pdfs/validation/music-timing/README.pdf)

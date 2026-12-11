@@ -165,31 +165,46 @@ def review():
         prior.index("| Earthquake and array |") : prior.index("\nThe top maps")
     ]
     body = [
-        "# Effect of the BP stacking root", "", "**In short:** BP here stacks the cube roots of the traces (N = 3). This page compares that with ordinary stacking (N = 1) and square roots (N = 2), on the same seismograms. Higher roots weaken pulses that are seen at only part of the array. They do not change the times and places of strong pulses much.",
+        "# Which stacking root for BP: 1, 2 or 3?",
         "",
-        "Production uses N=3. Each test below uses identical accepted P records, station weights, shifts, travel times and source grid. Take the signed Nth root of each station amplitude before summing, then restore the signed Nth power of the sum. The root controls the influence of arrivals that disagree across the array. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x) · [Maule backprojection study](https://doi.org/10.1029/2011JB008576) · [EarthScope software](https://github.com/iris-edu/backprojection)",
+        "**The catalog uses the third root (N = 3).** It weakens pulses that only part of the array sees. "
+        "Strong pulses keep their time and place.",
         "",
-        "![Peak amplitude histories for the six reference earthquakes, Haiti, and both Venezuela origins](Reference_Haiti_Venezuela_peak_amplitudes.png)",
+        "Before stacking, the Nth root of each sample is taken and its sign kept. The stack is then raised to the power N again. "
+        "N = 1 is an ordinary mean. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x)",
         "",
-        "[Print figure](Reference_Haiti_Venezuela_peak_amplitudes.pdf) · [Measurements for every array in these earthquakes](stacking_root_measurements.tsv)",
+        "![Peak amplitude through time for N = 1, 2 and 3, for nine earthquakes](Reference_Haiti_Venezuela_peak_amplitudes.png)",
         "",
-        "| Earthquake | Array (stations) | Isolated seconds N=2 / 3 | Seconds in common | Median shift (km) | 95th percentile distance N=2 / 3 (km) | All three roots |",
+        "*Each curve is divided by its own maximum. Stations, weights and shifts are the same.* "
+        "[Print version](Reference_Haiti_Venezuela_peak_amplitudes.pdf)",
+        "",
+        "**Examples**",
+        "",
+        "- **Wharton Basin, from Europe:** a second pulse comes at 101 s with every root. Compared with the first pulse, "
+        "its amplitude is 0.82 with N = 1, 0.63 with N = 2 and 0.52 with N = 3.",
+        "- **Haiti, from Europe:** N = 2 and N = 3 agree in the same second, but the farthest sources differ by 39 km. "
+        "So the length of a rupture depends more on the root than the strongest pulses do.",
+        "",
+        "## Second and third root compared",
+        "",
+        "| Earthquake | Array (stations) | Seconds with one clear source, N=2 / 3 | Seconds in common | Typical shift (km) | "
+        "Farthest sources from the epicenter, N=2 / 3 (km) | All three roots |",
         "|---|---|---:|---:|---:|---:|---|",
         *lines,
         "",
-        "Distances are measured from the hypocenter to isolated interior maxima above 5% of peak power. The same N=2 point-source contour is used for all three roots in this experiment. Position shifts use only seconds retained by both stacks. The distance percentile describes the imaged radiation and can depend on array direction. The table of measurements also gives the radial speed fitted after 10 s on the common times when sufficient peaks span at least 10 s.",
+        "*Farthest sources: 95% of the clear sources are closer than this. Shifts use only the seconds in common.* "
+        "[All arrays of these earthquakes](stacking_root_measurements.tsv)",
         "",
-        "At Wharton the European array places a secondary pulse at 101 s with all three roots. Its relative amplitude falls from 0.82 (N=1) to 0.63 (N=2) and 0.52 (N=3). At Haiti the European N=2 and N=3 stacks have a median separation of 0 km on 16 shared seconds, yet their 95th percentile distances differ by 39 km. Agreement at the strongest pulses alone can conceal a difference in the inferred rupture extent.",
+        "The two Venezuela earthquakes are 32 s apart. A late pulse after the first one can belong to the second.",
         "",
-        "The M7.2 San Felipe and M7.5 Catia La Mar origins are 32 s apart. A late pulse timed from the first origin can include radiation from the second earthquake.",
-        "",
-        "## Additional array examples",
+        "## More arrays",
         "",
         examples.strip(),
         "",
-        "The top maps integrate beam power through time. The middle panels plot radial migration. The lower panels give relative RMS peak beam amplitude. Movies zoom to the retained locations when at least two stacks have ten isolated peaks spanning 10 s.",
+        "The top maps show the power summed over the rupture. Below are the distance from the "
+        "epicenter and the peak amplitude through time.",
         "",
-        "[All catalog earthquakes and arrays](catalog/README.md) · [BP guide](../../guides/backprojection.md)",
+        "[All earthquakes and arrays](catalog/README.md) · [BP guide](../../guides/backprojection.md)",
     ]
     page.write_text("\n".join(body) + "\n")
 
