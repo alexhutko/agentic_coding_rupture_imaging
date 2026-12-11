@@ -57,7 +57,7 @@ Sorted by mag, ascending.
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 7 |
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 10 |
 | 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 6 |
-| 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
+| 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 13 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 8 |
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 11 |
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 8 |
@@ -142,7 +142,7 @@ Sorted by mag, ascending.
 | 2023-11-08 | [Banda Sea](../2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) | 7.1 | 1 |
 | 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 9 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 9 |
-| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
+| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 9 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 9 |
 | 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 11 |
 | 2000-01-08 | [117 km SSW of Hihifo, Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) | 7.2 | 4 |

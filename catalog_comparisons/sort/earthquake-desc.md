@@ -106,7 +106,7 @@ Sorted by earthquake, descending.
 | 2023-04-14 | [Java, Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 8 |
 | 2014-04-01 | [Iquique, Chile](../2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.md) | 8.2 | 4 |
 | 2015-09-16 | [Illapel, Chile](../2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md) | 8.3 | 7 |
-| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
+| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 9 |
 | 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
 | 2015-10-26 | [Hindu Kush region, Afghanistan](../2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) | 7.5 | 12 |
 | 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md) | 9.1 | 11 |
@@ -146,7 +146,7 @@ Sorted by earthquake, descending.
 | 2009-07-15 | [97 km WSW of Te Anau, New Zealand](../2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/full/README.md) | 7.8 | 5 |
 | 2007-09-02 | [97 km S of Lata, Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 5 |
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 10 |
-| 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
+| 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 13 |
 | 2004-09-05 | [94 km SE of Shing?, Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) | 7.2 | 7 |
 | 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 1 |
 | 2014-04-12 | [93 km SSE of Kirakira, Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.md) | 7.6 | 9 |

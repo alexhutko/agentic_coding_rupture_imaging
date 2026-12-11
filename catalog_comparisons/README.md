@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 393 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,781 arrays. 3 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 395 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,795 arrays. 3 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,781 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,795 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -316,7 +316,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2019-07-14 | [155 km SSE of Sofifi, Indonesia](2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 9 |
 | 2019-11-14 | [141 km NW of Ternate, Indonesia](2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 12 |
 | 2020-01-28 | [123 km NNW of Lucea, Jamaica](2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md) | 7.7 | 4 |
-| 2020-02-13 | [95 km ENE of Kuril’sk, Russia](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
+| 2020-02-13 | [95 km ENE of Kuril’sk, Russia](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 13 |
 | 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 12 |
 | 2020-06-18 | [south of the Kermadec Islands](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) | 7.4 | 10 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
@@ -379,7 +379,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 9 |
 | 2024-07-19 | [41 km ESE of San Pedro de Atacama, Chile](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) | 7.4 | 4 |
-| 2024-08-08 | [Hyuganada Sea, Japan](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
+| 2024-08-08 | [Hyuganada Sea, Japan](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 9 |
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 7 |
 | 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
