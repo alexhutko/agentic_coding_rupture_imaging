@@ -441,7 +441,16 @@ def prepare_array(job):
         "fmax": fmax,
     }
     apar["xc_maxlag"] = lag
-    if fraction is None:
+    core = None
+    if not is_global:
+        # Evenly spread stations decide what the P wave looks like. Every station is
+        # then compared with their stack, so no dense network dominates the choice.
+        core, res["core_km"] = bp_align.core_stations(sta["lat"], sta["lon"], snr, keep, par["core_km"])
+        res["n_core"] = int(core.sum())
+        apar["core_cc"] = par["core_cc"]
+        ali = bp_align.align_to_core(tr_lo, tr_bp, t0, dt, keep, apar, core, refine=not par["norefine"])
+        first_window_end = apar["xc_win_lo"] - bp_align.WIN_LEAD_LO
+    elif fraction is None:
         ali = bp_align.align_array(
             tr_lo,
             tr_bp,
@@ -485,17 +494,18 @@ def prepare_array(job):
     for k in range(n_sta):
         if reason[k] == "" and ali["reason"][k] != "":
             reason[k] = ali["reason"][k]
+    late_vote = None if core is None else np.where(core, 1.0, 1e-9)
     # Check the initial P motion independently in two broadband windows.
     initial = ali["keep"].copy()
     ali["shift"], keep, checks, onset = bp_align.check_first_arrivals(
-        tr_bb, t0, dt, ali["shift"], ali["pol"], initial, is_global
+        tr_bb, t0, dt, ali["shift"], ali["pol"], initial, is_global, late_vote
     )
     reason[initial & ~keep] = "ambiguous first P arrival"
     sta["onset_cc"] = checks[:, 2]
     # Correlate the corrected first P with the other stations before testing
     # interstation spacing. An incoherent close neighbor cannot remove a good record.
     stack_cc = bp_align.correlation_with_p_stack(
-        tr_bp, t0, dt, ali["shift"], ali["pol"], keep, onset, is_global
+        tr_bp, t0, dt, ali["shift"], ali["pol"], keep, onset, is_global, late_vote
     )
     coherent = np.isfinite(stack_cc) & (stack_cc >= apar["ccmin"])
     reason[keep & ~coherent] = "low correlation with aligned P stack"
@@ -1047,6 +1057,8 @@ def main():
         args.firstfraction,
     )
     par["ccmin"] = args.ccmin if args.ccmin is not None else bp_params.CC_MIN_REGIONAL
+    par["core_km"] = bp_params.CORE_SPACING_KM
+    par["core_cc"] = args.ccmin if args.ccmin is not None else bp_params.CC_MIN_CORE
     par["ccmin_global"] = (
         args.ccmin if args.ccmin is not None else bp_params.CC_MIN_GLOBAL
     )

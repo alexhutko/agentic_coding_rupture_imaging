@@ -287,7 +287,107 @@ def align_array(tr_lo, tr_bp, t0, dt, keep_in, par, allow_flip, refine=True):
     return out
 
 
-def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=False):
+def core_stations(lat, lon, snr, keep, spacing_km, least=10):
+    """Evenly spread stations that decide what the P wave looks like. True for each of them.
+
+    Take the clearest record first, and skip stations within spacing_km of one already
+    taken. Halve the distance until there are enough.
+    """
+    xyz = np.array([np.cos(np.radians(lat)) * np.cos(np.radians(lon)),
+                    np.cos(np.radians(lat)) * np.sin(np.radians(lon)), np.sin(np.radians(lat))]).T
+    order = [i for i in np.argsort(-np.nan_to_num(snr)) if keep[i]]
+    while True:
+        chosen = []
+        for i in order:
+            if not chosen or np.max(xyz[chosen] @ xyz[i]) < np.cos(spacing_km / 6371.0):
+                chosen.append(i)
+        if len(chosen) >= min(least, len(order)) or spacing_km < 5:
+            mask = np.zeros(len(keep), bool)
+            mask[chosen] = True
+            return mask, spacing_km
+        spacing_km /= 2
+
+
+def match_stack(tr, t0, dt, win_start, win_len, max_lag, shifts, members, stations):
+    """Lag and correlation of each station with the stack of the members (without itself)."""
+    n_win = int(round(win_len / dt)) + 1
+    n_lag = int(round(max_lag / dt))
+    taper = signal.windows.tukey(n_win, 0.2)
+    time = t0 + dt * np.arange(tr.shape[1])
+    grid = win_start + dt * np.arange(-n_lag, n_win + n_lag)
+
+    def cut(i, shift):
+        return np.interp(grid + shift, time, tr[i])
+
+    waves = {}
+    for i in members:
+        w = cut(i, shifts[i])[n_lag:n_lag + n_win]
+        w = (w - w.mean()) * taper
+        waves[i] = w / max(np.linalg.norm(w), 1e-30)
+    total = np.sum(list(waves.values()), axis=0)
+    lag, cc, flipped = (np.zeros(len(stations)) for _ in range(3))
+    for k, i in enumerate(stations):
+        ref = total - waves[i] if i in waves else total
+        ref = ref / max(np.linalg.norm(ref), 1e-30)
+        section = np.lib.stride_tricks.sliding_window_view(cut(i, shifts[i]), n_win)
+        w = (section - section.mean(axis=1, keepdims=True)) * taper
+        c = (w @ ref) / np.maximum(np.linalg.norm(w, axis=1), 1e-30)
+        m, peak = parabola_peak(c[None, :])
+        lag[k], cc[k] = (m[0] - n_lag) * dt, peak[0]
+        flipped[k] = parabola_peak(-c[None, :])[1][0]
+    return lag, cc, flipped
+
+
+def align_to_core(tr_lo, tr_bp, t0, dt, keep_in, par, core, refine=True):
+    """Match the core stations with each other, and then every station with their stack.
+
+    The core is evenly spread, so no dense network decides which P waves are accepted.
+    """
+    out = align_array(tr_lo, tr_bp, t0, dt, np.asarray(keep_in, bool) & core, par, False, refine)
+    members = np.flatnonzero(out["keep"])
+    if len(members) < 3:
+        return out
+    stations = np.flatnonzero(keep_in)
+    start = np.zeros(len(core))
+    start[members] = out["shift"][members]
+    limit = par.get("core_cc", par["ccmin"])
+    lag, cc, flip = match_stack(tr_lo, t0, dt, -WIN_LEAD_LO, par["xc_win_lo"], par["xc_maxlag"], start, members, stations)
+    out["keep"][:] = False
+    out["reason"][:] = ""
+    out["cc_lo"][:] = np.nan
+    out["cc_lo"][stations] = cc
+    upside = (flip > cc) & (flip >= limit)
+    low = ~upside & (cc < limit)
+    out["reason"][stations[upside]] = "polarity reversed"
+    out["reason"][stations[low]] = "low-band CC below %.2f" % limit
+    good = stations[~upside & ~low]
+    out["keep"][good] = True
+    out["n_polarity"], out["n_lowcc"] = int(upside.sum()), int(low.sum())
+    shift = start.copy()
+    shift[stations] += lag
+    if refine and out["pass2"] == "used" and len(good) >= 3:
+        fc = np.sqrt(par["fmin"] * par["fmax"])
+        lag2, cc2, _ = match_stack(tr_bp, t0, dt, -WIN_LEAD_HI, par["xc_win_hi"], 0.5 / fc, shift,
+                                   [i for i in members if out["keep"][i]], good)
+        ok = cc2 >= bp_params.CC_MIN_REFINE
+        shift[good[ok]] += lag2[ok]
+        out["cc_hi"][:] = np.nan
+        out["cc_hi"][good] = cc2
+        out["n_pass2_ok"] = int(ok.sum())
+    out["shift"][:] = 0.0
+    out["shift"][good] = shift[good] - shift[good].mean()
+    return out
+
+
+def weighted_median(values, weights):
+    """Median over the first axis, where each row counts by its weight."""
+    order = np.argsort(values, axis=0)
+    total = np.cumsum(weights[order], axis=0)
+    k = np.argmax(total >= 0.5 * total[-1], axis=0)
+    return np.take_along_axis(values, np.take_along_axis(order, k[None], axis=0), axis=0)[0]
+
+
+def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=False, vote=None):
     """Check whether two windows on the first broadband P arrival give the same delay.
 
     Measure each residual lag against a median stack of the other stations.
@@ -313,7 +413,8 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
         aligned[k] = np.interp(t + shifts[i], original, wave)
         peak = np.max(abs(aligned[k, (t >= -4) & (t <= 13)]))
         aligned[k] /= max(peak, np.finfo(float).tiny)
-    envelope = np.median(abs(signal.hilbert(aligned, axis=1)), axis=0)
+    votes = None if vote is None else np.asarray(vote, dtype=float)[idx]
+    envelope = np.median(abs(signal.hilbert(aligned, axis=1)), axis=0) if votes is None else weighted_median(abs(signal.hilbert(aligned, axis=1)), votes)
     noise = np.median(envelope[(t >= -14) & (t <= -7)])
     threshold = max(3 * noise, 0.14 * np.max(envelope[(t >= -2) & (t <= 12)]))
     duration = max(1, round(0.6 / dt))
@@ -338,6 +439,7 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
     mid = len(idx) // 2
     ordered_data = np.take_along_axis(aligned, ordered, axis=0)
     rank = np.argsort(ordered, axis=0)
+    everyone = None if votes is None else weighted_median(aligned, votes)
     for k, i in enumerate(idx):
         # Exact median excluding the station under test; time samples in
         # the template may come from different stations.
@@ -348,6 +450,14 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
                 np.where(rank[k] < mid, ordered_data[mid], ordered_data[mid - 1])
                 + np.where(rank[k] <= mid, ordered_data[mid + 1], ordered_data[mid])
             )
+        if votes is not None:
+            # A station with a negligible vote need not be taken out of its own reference.
+            if votes[k] < 0.01 * votes.sum():
+                ref = everyone
+            else:
+                without = votes.copy()
+                without[k] = 0.0
+                ref = weighted_median(aligned, without)
         measures = []
         for sample in masks:
             refcut = ref[sample] - ref[sample].mean()
@@ -387,7 +497,7 @@ def p_correlation_window(onset, global_array=False):
     return min(0., onset + begin), onset + end
 
 
-def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, global_array=False):
+def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, global_array=False, vote=None):
     """Correlate each MCCC-shifted first P wave with the stack of the other stations.
 
     Measure the zero-lag correlation in the BP band, using the extended first-P
@@ -405,7 +515,8 @@ def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, glob
     waves -= waves.mean(axis=1, keepdims=True)
     energy = np.linalg.norm(waves, axis=1)
     waves /= np.maximum(energy[:, None], np.finfo(float).tiny)
-    other = waves.sum(axis=0) - waves
+    votes = np.ones(len(ids)) if vote is None else np.asarray(vote, dtype=float)[ids]
+    other = (votes[:, None] * waves).sum(axis=0) - votes[:, None] * waves
     norm = np.linalg.norm(other, axis=1)
     good = (energy > 0.) & (norm > 0.)
     cc[ids[good]] = np.clip(np.sum(waves[good] * other[good], axis=1) / norm[good], -1., 1.)

@@ -131,7 +131,7 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 
 Full is the default. All three P-wave methods then treat the data in the same way:
 
-1. The first P of each station must stand above the noise and correlate with the stack of the other stations.
+1. The first P of each station must stand above the noise and correlate with the stack of evenly spread stations, at least 100 km apart.
 2. Where two stations are within **10 km**, the one with the better correlation is kept.
 3. Each trace is divided by its early P peak.
 4. Stations in dense clusters count for less. The weight is **1/(1 + N)**, where N is the number of other stations within **250 km**.

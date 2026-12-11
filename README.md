@@ -1,5 +1,7 @@
 # Earthquake rupture imaging
 
+> **In development.** The methods, images and grades are still being tested and can change. Since December 11, 2026, all images are being made again, so some pages are newer than others.
+
 Images of how 401 large earthquakes ruptured, made from teleseismic P waves. Three methods use the same seismograms: backprojection (BP), MUSIC and compressive sensing (CS). They show the path, length and apparent speed of each rupture. Long-period waves give the magnitude (W phase), and for some earthquakes when and where moment was released (multi-CMT).
 
 AI wrote the programs and these pages, directed by the investigator. All seismograms are public.

@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-11 15:10 UTC · Evenly spread stations define the P wave
+
+**Stations at least 100 km apart now decide what the first P looks like, and every station is compared with their stack (investigator's proposal).** Before, every station had one vote, so a dense network could decide alone. For Chignik, 241 of 287 stations were in or near California.
+
+Tested on 40 earthquakes with 338 arrays, against no change, one vote per region, and distances of 50 and 250 km. Most arrays hardly change. Where the list of stations changes by more than 10% (62 arrays), BP and MUSIC agree for 11% more seconds, and 12% more BP sources are confirmed by the largest array in another region. Arrays with grade D fall from 40 to 30. Arrays are still thinned to 10 km afterwards. [How stations are chosen](guides/station-selection.md#step-by-step)
+
+**All catalog images are being made again (investigator decision)** with the stations gained on December 9 to 11, this rule, and the grades. The landing page says that the project is in development.
+
 ## 2026-12-11 10:00 UTC · Grade D is left out, a new CPU rule, and the word smearing
 
 **Arrays with BP grade D are left out of the catalog (investigator decision).** If no array of an earthquake is better, the one whose methods agree longest stays, with a note. The rule that an array gets a D when the ARF, at 50% of its peak, is larger than the map is confirmed. [Grades](guides/grades.md#bp)

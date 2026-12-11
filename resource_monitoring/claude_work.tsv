@@ -33,3 +33,5 @@ date	work
 2026-12-11	Compared the W-phase magnitude with a fixed and a free source for all 401 earthquakes, against the USGS W phase and the Global CMT.
 2026-12-11	Finished the images of all 401 earthquakes with the new stations for the paper statistics: 3,150 arrays instead of 1,640.
 2026-12-11	Changed the CPU rule so that jobs are started by measured use.
+2026-12-11	Tested seven ways to match the P waves on 40 earthquakes, and put the investigator's proposal into the program.
+2026-12-11	Started the recalculation of all catalog images with the new stations, matching rule and grades.

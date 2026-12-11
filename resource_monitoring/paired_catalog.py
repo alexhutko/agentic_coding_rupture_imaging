@@ -37,7 +37,7 @@ from resource_monitoring.common import (
 # catalog has separate measurements, station lists, receipts and restart state.
 INCLUDE_CS = os.environ.get("RUPTURE_CATALOG_INCLUDE_CS") == "1"
 RUN = STATE / ("full-comparison-catalog" if INCLUDE_CS else "paired-catalog")
-EDITION = "full-2026-12-06-N3"
+EDITION = "full-2026-12-11"
 PUBLIC = REPO / ("catalog_comparisons" if INCLUDE_CS else "paired_results")
 DATA = PROJECT / "data/backprojection"
 PAST = PROJECT / "results/backprojection"
@@ -541,10 +541,11 @@ def index(catalog):
              "The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, "
              "10 km minimum station separation, and weights based on neighbors within 250 km. "
              "Slowness corrections are applied where calibration earthquakes support them. "
-             "Eight earthquakes also have observed long-period records and a new multi-CMT inversion. "
+             "Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). "
+             "[Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. "
              "[Four methods on six common earthquakes](../paper/comparisons/README.md).", "",
-             f"The N=3 edition covers {len(finished)} of {len(catalog)} earthquakes. "
-             + ("Earlier event pages identify their original stacking root. " if len(finished)<len(receipts) else "") +
+             f"The edition of December 11, 2026 covers {len(finished)} of {len(catalog)} earthquakes. "
+             + ("The other pages still show the images of December 6. " if len(finished)<len(receipts) else "") +
              f"{imaged} produced images on {sum(arrays.values()):,} arrays. "
              f"{len(receipts)-imaged} earthquakes had too few accepted stations.", "",
              "[Methods and settings](../guides/README.md)", "",
@@ -611,7 +612,8 @@ def run():
     from resource_monitoring.resources import active_reservations, expected_cpus, headroom, reading
     catalog = events()
     (RUN / "logs").mkdir(parents=True, exist_ok=True)
-    limit = max(1, min(50, int(caps().get("CPUS", 50))))
+    # RUPTURE_CATALOG_JOBS leaves room for other work while the catalog runs.
+    limit = max(1, min(int(os.environ.get("RUPTURE_CATALOG_JOBS", 50)), int(caps().get("CPUS", 50))))
     with (lock(RUN / "controller.lock"), ThreadPoolExecutor(max_workers=limit) as pool,
           ThreadPoolExecutor(max_workers=1) as publisher):
         for preset in ("full",):
@@ -633,9 +635,9 @@ def run():
                     # Upload closed event directories while new earthquakes enter the CPU queue.
                     release = publisher.submit(publish_with_guard)
                     last_publish = now
-                waiting = [
-                    n for n in catalog if not complete(n, preset)
-                ]
+                # The largest earthquakes take longest, so they start first.
+                waiting = sorted((n for n in catalog if not complete(n, preset)),
+                                 key=lambda n: -float(catalog[n]["mag"]))
                 if not waiting and not active:
                     break
                 sample = reading()

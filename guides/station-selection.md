@@ -11,11 +11,15 @@ A rupture image is only as good as the alignment of its first P waves. This page
 1. **Find stations** at 30°–90°, where P is a direct arrival. Keep one vertical channel per station, HHZ if there is one, otherwise BHZ. [Stations that returned data last week](station-availability.md)
 2. **Group them by direction** from the earthquake. Each group is one array. One direction can include stations on two continents, so look at the map.
 3. **Reject noisy stations**, whose first P does not stand out from the noise before it.
-4. **Line up the first P** with multichannel cross-correlation (MCCC), in two passes:
+4. **Line up the first P** with multichannel cross-correlation (MCCC), in two steps. So a dense network cannot decide alone what the P wave looks like:
+   - **The core:** stations at least 100 km apart, the clearest records first, are matched with each other. Their stack is the reference.
+   - **Every station** is then compared with this stack. Its correlation must be at least 0.6.
+
+   Both steps have two passes:
    - First at 0.05–0.25 Hz, with shifts up to ±5 s.
    - Then in the band used for the image. For 0.25–1 Hz, the second shift is at most ±1 s, which is half a period at 0.5 Hz. This limit keeps the alignment from jumping a whole cycle.
-5. **Check the first P** in two time windows. If they give different arrival times, the station is rejected as ambiguous.
-6. **Compare each station with the stack of the others**, in the band used for the image. The correlation must be at least 0.55 for regional arrays, or 0.45 for the low-frequency global array.
+5. **Check the first P** in two time windows. The reference is the median of the core. If the two windows give different arrival times, the station is rejected as ambiguous.
+6. **Compare each station with the stack of the core**, in the band used for the image. The correlation must be at least 0.55 for regional arrays, or 0.45 for the low-frequency global array.
 7. **Thin dense clusters.** Where two stations are within 10 km, keep the one with the better correlation.
 
 [VanDecar and Crosson (1990), BSSA 80, 150–169. VanDecar's own account is in chapter 3.](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39) · [The program](../codes/bp_align.py)

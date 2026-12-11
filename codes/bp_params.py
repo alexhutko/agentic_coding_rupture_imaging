@@ -63,6 +63,11 @@ SNR_MIN = 2.0
 CC_MIN_REGIONAL = 0.55
 CC_MIN_GLOBAL = 0.45
 CC_MIN_REFINE = 0.60  # second alignment pass (BP band)
+# Stations this far apart decide what the first P looks like, so that no dense
+# network dominates. Every station is then compared with their stack (tested on
+# 40 earthquakes with distances of 50, 100 and 250 km).
+CORE_SPACING_KM = 100.0
+CC_MIN_CORE = 0.60
 XC_MAX_LAG = 5.0  # largest time shift searched in pass 1 (s)
 
 # Signed stacking root used for the production data and synthetic array response.
