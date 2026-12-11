@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 363 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,640 arrays. 3 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 367 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,654 arrays. 3 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,640 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,654 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -193,7 +193,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2011-07-10 | [177 km ESE of Ishinomaki, Japan](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 3 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 5 |
 | 2011-08-20 | [64 km S of Port-Vila, Vanuatu](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 6 |
-| 2011-08-24 | [64 km ESE of Contamana, Peru](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) | 7.0 | 2 |
+| 2011-08-24 | [64 km ESE of Contamana, Peru](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) | 7.0 | 5 |
 | 2011-09-03 | [133 km SSE of Isangel, Vanuatu](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) | 7.0 | 9 |
 | 2011-09-15 | [Fiji region](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) | 7.3 | 8 |
 | 2011-10-21 | [Kermadec Islands region](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md) | 7.4 | 7 |
@@ -270,7 +270,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2016-03-02 | [southwest of Sumatra, Indonesia](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.md) | 7.8 | 8 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
 | 2016-04-16 | [27 km SSE of Muisne, Ecuador](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md) | 7.8 | 8 |
-| 2016-04-28 | [3 km NW of Norsup, Vanuatu](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 3 |
+| 2016-04-28 | [3 km NW of Norsup, Vanuatu](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 8 |
 | 2016-05-28 | [South Sandwich Islands region](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) | 7.2 | 7 |
 | 2016-07-29 | [Pagan region, Northern Mariana Islands](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/full/README.md) | 7.7 | 10 |
 | 2016-08-12 | [southeast of the Loyalty Islands](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) | 7.2 | 7 |
@@ -287,7 +287,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2017-09-08 | [Tehuantepec, Mexico](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 6 |
 | 2017-09-19 | [1 km S of Matzaco, Mexico](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 8 |
 | 2017-11-12 | [29 km S of ?alabja, Iraq](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
-| 2017-11-19 | [85 km ENE of Tadine, New Caledonia](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 6 |
+| 2017-11-19 | [85 km ENE of Tadine, New Caledonia](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 9 |
 | 2018-01-10 | [203 km NNE of Barra Patuca, Honduras](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) | 7.5 | 7 |
 | 2018-01-14 | [37 km W of Atiquipa, Peru](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) | 7.1 | 7 |
 | 2018-01-23 | [261 km SE of Chiniak, Alaska](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.md) | 7.9 | 12 |
@@ -300,7 +300,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2018-09-06 | [45 km S of Levuka, Fiji](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.md) | 7.9 | 10 |
 | 2018-09-28 | [Palu, Indonesia](2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md) | 7.5 | 8 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
-| 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 10 |
+| 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 13 |
 | 2018-12-05 | [166 km ESE of Tadine, New Caledonia](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md) | 7.5 | 10 |
 | 2018-12-11 | [South Sandwich Islands region](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) | 7.1 | 10 |
 | 2018-12-20 | [187 km SE of Ust’-Kamchatsk Staryy, Russia](2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/full/README.md) | 7.3 | 12 |
