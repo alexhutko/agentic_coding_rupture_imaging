@@ -1,22 +1,22 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-11 09:40:00 UTC
+RUPTURE IMAGING   2026-12-11 09:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $210.09 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 1.30 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 64% | weekly 16% | read 2026-12-11 09:11 UTC
+Claude, at API prices  $212.18 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 2.14 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 68% | weekly 16% | read 2026-12-11 09:48 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              859.7453 core-h | now 11.1 busy | peak 61.2 | cap 50
-CPU allocation         58 reserved (58 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              863.5980 core-h | now 42.0 busy | peak 61.2 | cap 50
+CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           328.90 GB | cap 600 GB
+Project disk           329.38 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  Full catalog published (December 6 images). Grades for BP,
@@ -73,17 +73,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 09:11 UTC
-Active time            5.42 h, of which 1.60 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 09:49 UTC
+Active time            6.27 h, of which 1.61 h thinking (running commands not
             included)
-Cost at API prices     $210.09 for the tokens used, at published prices
-Commands run           1,557
-5-hour limit           64% used now | highest 100% | 1.7 h above 80% since 2026-12-10
+Cost at API prices     $212.18 for the tokens used, at published prices
+Commands run           1,575
+5-hour limit           68% used now | highest 100% | 1.7 h above 80% since 2026-12-10
 Weekly limit           16% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              1.30            0.44              $68.07      342
+opus-5-5 / xhigh              2.14            0.44              $70.15      355
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -140,27 +140,32 @@ What Claude did
             earthquakes of M7.5 and larger, and published 130 solutions with grades.
 2026-12-11  Drew the red oval (ARF at 25% of its peak) on the maps of all 395
             earthquakes, and changed the program, guides and review pages to match.
+2026-12-11  Compared the W-phase magnitude with a fixed and a free source for all 401
+            earthquakes, against the USGS W phase and the Global CMT.
+2026-12-11  Finished the images of all 401 earthquakes with the new stations for the
+            paper statistics: 3,150 arrays instead of 1,640.
+2026-12-11  Changed the CPU rule so that jobs are started by measured use.
 
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-11 09:40:00 UTC
+RUPTURE IMAGING   2026-12-11 09:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $210.09 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 1.30 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 64% | weekly 16% | read 2026-12-11 09:11 UTC
+Claude, at API prices  $212.18 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 2.14 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 68% | weekly 16% | read 2026-12-11 09:48 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              859.7453 core-h | now 11.1 busy | peak 61.2 | cap 50
-CPU allocation         58 reserved (58 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              863.5980 core-h | now 42.0 busy | peak 61.2 | cap 50
+CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           328.90 GB | cap 600 GB
+Project disk           329.38 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  Full catalog published (December 6 images). Grades for BP,
@@ -217,17 +222,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 09:11 UTC
-Active time            5.42 h, of which 1.60 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 09:49 UTC
+Active time            6.27 h, of which 1.61 h thinking (running commands not
             included)
-Cost at API prices     $210.09 for the tokens used, at published prices
-Commands run           1,557
-5-hour limit           64% used now | highest 100% | 1.7 h above 80% since 2026-12-10
+Cost at API prices     $212.18 for the tokens used, at published prices
+Commands run           1,575
+5-hour limit           68% used now | highest 100% | 1.7 h above 80% since 2026-12-10
 Weekly limit           16% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              1.30            0.44              $68.07      342
+opus-5-5 / xhigh              2.14            0.44              $70.15      355
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -284,6 +289,11 @@ What Claude did
             earthquakes of M7.5 and larger, and published 130 solutions with grades.
 2026-12-11  Drew the red oval (ARF at 25% of its peak) on the maps of all 395
             earthquakes, and changed the program, guides and review pages to match.
+2026-12-11  Compared the W-phase magnitude with a fixed and a free source for all 401
+            earthquakes, against the USGS W phase and the Global CMT.
+2026-12-11  Finished the images of all 401 earthquakes with the new stations for the
+            paper statistics: 3,150 arrays instead of 1,640.
+2026-12-11  Changed the CPU rule so that jobs are started by measured use.
 
 Full catalog and validation published.
 
@@ -301,23 +311,23 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-11 09:40:00 UTC
+RUPTURE IMAGING   2026-12-11 09:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $210.09 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 1.30 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 64% | weekly 16% | read 2026-12-11 09:11 UTC
+Claude, at API prices  $212.18 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 2.14 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 68% | weekly 16% | read 2026-12-11 09:48 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              859.7453 core-h | now 11.1 busy | peak 61.2 | cap 50
-CPU allocation         58 reserved (58 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              863.5980 core-h | now 42.0 busy | peak 61.2 | cap 50
+CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           328.90 GB | cap 600 GB
+Project disk           329.38 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  Full catalog published (December 6 images). Grades for BP,
@@ -374,17 +384,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 09:11 UTC
-Active time            5.42 h, of which 1.60 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 09:49 UTC
+Active time            6.27 h, of which 1.61 h thinking (running commands not
             included)
-Cost at API prices     $210.09 for the tokens used, at published prices
-Commands run           1,557
-5-hour limit           64% used now | highest 100% | 1.7 h above 80% since 2026-12-10
+Cost at API prices     $212.18 for the tokens used, at published prices
+Commands run           1,575
+5-hour limit           68% used now | highest 100% | 1.7 h above 80% since 2026-12-10
 Weekly limit           16% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              1.30            0.44              $68.07      342
+opus-5-5 / xhigh              2.14            0.44              $70.15      355
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -441,6 +451,11 @@ What Claude did
             earthquakes of M7.5 and larger, and published 130 solutions with grades.
 2026-12-11  Drew the red oval (ARF at 25% of its peak) on the maps of all 395
             earthquakes, and changed the program, guides and review pages to match.
+2026-12-11  Compared the W-phase magnitude with a fixed and a free source for all 401
+            earthquakes, against the USGS W phase and the Global CMT.
+2026-12-11  Finished the images of all 401 earthquakes with the new stations for the
+            paper statistics: 3,150 arrays instead of 1,640.
+2026-12-11  Changed the CPU rule so that jobs are started by measured use.
 
 Full catalog and validation published.
 
@@ -465,23 +480,23 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-11 09:40:00 UTC
+RUPTURE IMAGING   2026-12-11 09:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $210.09 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 1.30 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 64% | weekly 16% | read 2026-12-11 09:11 UTC
+Claude, at API prices  $212.18 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 2.14 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 68% | weekly 16% | read 2026-12-11 09:48 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              859.7453 core-h | now 11.1 busy | peak 61.2 | cap 50
-CPU allocation         58 reserved (58 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              863.5980 core-h | now 42.0 busy | peak 61.2 | cap 50
+CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           328.90 GB | cap 600 GB
+Project disk           329.38 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  Full catalog published (December 6 images). Grades for BP,
@@ -538,17 +553,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 09:11 UTC
-Active time            5.42 h, of which 1.60 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 09:49 UTC
+Active time            6.27 h, of which 1.61 h thinking (running commands not
             included)
-Cost at API prices     $210.09 for the tokens used, at published prices
-Commands run           1,557
-5-hour limit           64% used now | highest 100% | 1.7 h above 80% since 2026-12-10
+Cost at API prices     $212.18 for the tokens used, at published prices
+Commands run           1,575
+5-hour limit           68% used now | highest 100% | 1.7 h above 80% since 2026-12-10
 Weekly limit           16% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              1.30            0.44              $68.07      342
+opus-5-5 / xhigh              2.14            0.44              $70.15      355
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -605,6 +620,11 @@ What Claude did
             earthquakes of M7.5 and larger, and published 130 solutions with grades.
 2026-12-11  Drew the red oval (ARF at 25% of its peak) on the maps of all 395
             earthquakes, and changed the program, guides and review pages to match.
+2026-12-11  Compared the W-phase magnitude with a fixed and a free source for all 401
+            earthquakes, against the USGS W phase and the Global CMT.
+2026-12-11  Finished the images of all 401 earthquakes with the new stations for the
+            paper statistics: 3,150 arrays instead of 1,640.
+2026-12-11  Changed the CPU rule so that jobs are started by measured use.
 
 Full catalog and validation published.
 
