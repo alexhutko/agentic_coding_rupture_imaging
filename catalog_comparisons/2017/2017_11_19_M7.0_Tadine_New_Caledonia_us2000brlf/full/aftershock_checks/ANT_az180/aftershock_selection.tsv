@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us1000azi3	22	21	20	19	19	19
-us200064rn	22	10	6	2	2	0
-us2000btjy	22	20	3	0	0	0
-us2000c4ki	22	20	9	8	6	4
-us2000bie2	22	7	0	0	0	0
-us2000bu12	22	20	5	5	4	4
-us1000azmn	22	20	1	1	1	0
-us2000bvhn	22	20	1	1	1	0
+us1000azi3	53	21	20	19	19	19
+us200064rn	53	10	6	2	2	0
+us2000bie2	53	7	0	0	0	0
+us2000c4ki	53	20	9	8	6	4
+us1000azmn	53	20	1	1	1	0
+us2000bvhn	53	20	1	1	1	0
+us2000bu12	53	20	5	5	4	4
+us2000btjy	53	20	3	0	0	0

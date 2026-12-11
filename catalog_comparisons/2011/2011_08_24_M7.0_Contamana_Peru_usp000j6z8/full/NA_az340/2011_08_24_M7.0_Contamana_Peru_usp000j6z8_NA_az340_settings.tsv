@@ -1,0 +1,42 @@
+quantity	value
+event	2011_08_24_M7.0_Contamana_Peru_usp000j6z8
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	-1.6600000000000001
+clock	catalog origin and full-array mean differential P time
+depth_km	147.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	-2.46 5.34
+travel_time_model	iasp91
+bounds_lon_lat	-75.48686387057921 -73.5631361294208 -8.594323140570195 -6.687676859429805
+calculated_bounds_lon_lat	-77.08392086323904 -71.96607913676097 -10.177199298498067 -5.104800701501934
+clutter_percent	0.9
+clutter_drawn_map_percent	6.2
+above_80_percent_level_percent	0.1
+above_80_percent_level_drawn_map_percent	0.9
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	1.8545056280219834
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	1283
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	0 eligible nearby earthquakes in the available archived records
+deconvolution_smearing_radius_km	10.2
+deconvolution_spacing_km	4
+deconvolution_stations	150

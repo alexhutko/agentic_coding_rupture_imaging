@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-ak018fe5jk85	72	64	28	13	0	0
-ak018fcpk9xi	72	66	24	15	0	0
-ak018fe58vlz	72	62	15	6	0	0
-ak0191pccr7	72	56	5	2	2	0
-ak019lrs7iu	72	61	18	11	0	0
+ak018fe5jk85	100	19	9	5	0	0
+ak018fcpk9xi	100	22	6	5	4	0
+ak018fe58vlz	100	20	5	1	1	0
+ak0191pccr7	100	18	2	2	2	0
+ak019lrs7iu	100	21	7	1	1	0
