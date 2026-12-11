@@ -1,0 +1,74 @@
+array	station	latitude	longitude	reason
+AU_az175	7I.TL14..BHZ	-29.8200	141.9250	SNR below 2.0
+AU_az175	7I.TL18..BHZ	-32.5109	138.8831	polarity reversed
+NA_az035	AK.SPIA..BHZ	57.1766	-170.2478	unreadable file
+NA_az035	AV.AKT..HHZ	54.1349	-165.7720	SNR below 2.0
+NA_az035	AZ.SMER2.50.HHZ	33.4577	-117.1708	SNR below 2.0
+NA_az035	AZ.TRIL..HHZ	33.6118	-116.4597	polarity reversed
+EU_az320	CH.FUORN..HHZ	46.6203	10.2635	ambiguous first P arrival
+NA_az035	CI.BBS..BHZ	33.9214	-116.9806	low correlation with aligned P stack
+NA_az035	CI.GOR..BHZ	33.1537	-117.2292	ambiguous first P arrival
+NA_az035	CI.SCI..BHZ	32.9799	-118.5470	SNR below 2.0
+NA_az035	CN.FRB..BHZ	63.7469	-68.5451	ambiguous first P arrival
+NA_az035	CN.RES..BHZ	74.6892	-94.8962	ambiguous first P arrival
+NA_az035	CN.SCHQ..BHZ	54.8324	-66.8332	ambiguous first P arrival
+EU_az320	EI.DSB..HHZ	53.2452	-6.3762	polarity reversed
+EU_az320	FR.STET.00.HHZ	44.2595	6.9287	SNR below 2.0
+AU_az175	G.PVC..BHZ	-17.7400	168.3120	ambiguous first P arrival
+EU_az320	GE.DSB..HHZ	53.2452	-6.3762	polarity reversed
+EU_az320	GE.HLG..BHZ	54.1847	7.8839	ambiguous first P arrival
+EU_az320	GE.JER..BHZ	31.7719	35.1972	polarity reversed
+AU_az185	GE.PMG.00.BHZ	-9.4047	147.1597	low correlation with aligned P stack
+EU_az320	GR.GRA1..BHZ	49.6919	11.2217	ambiguous first P arrival
+AS_az270	IC.WMQ.00.BHZ	43.8141	87.7045	ambiguous first P arrival
+EU_az320	II.ARU.00.BHZ	56.4302	58.5625	ambiguous first P arrival
+EU_az320	II.KURK.00.BHZ	50.7154	78.6202	ambiguous first P arrival
+EU_az320	IS.JER..BHZ	31.7719	35.1972	polarity reversed
+NA_az035	IU.BILL.00.BHZ	68.0653	166.4531	ambiguous first P arrival
+AU_az175	IU.HNR.00.BHZ	-9.4387	159.9475	SNR below 2.0
+EU_az000	IU.TIXI.00.BHZ	71.6341	128.8667	polarity reversed
+EU_az320	KN.AAK..BHZ	42.6333	74.4944	polarity reversed
+EU_az320	KN.EKS2..BHZ	42.6615	73.7772	polarity reversed
+EU_az320	KN.KBK..BHZ	42.6564	74.9478	polarity reversed
+EU_az320	KN.ULHL..BHZ	42.2456	76.2417	polarity reversed
+EU_az320	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+EU_az320	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+EU_az320	MN.AIO..HHZ	37.9712	15.2330	polarity reversed
+EU_az320	NL.WIT..BHZ	52.8135	6.6695	polarity reversed
+NA_az035	PN.PURD..BHZ	40.4380	-86.9462	response removal failed
+NA_az035	US.ELK..BHZ	40.7448	-115.2388	ambiguous first P arrival
+NA_az035	US.WVOR..BHZ	42.4339	-118.6367	SNR below 2.0
+NA_az035	UW.SEA..HHZ	47.6542	-122.3094	polarity reversed
+AS_az270	XF.H0080.01.BHZ	27.1661	84.9840	SNR below 2.0
+AS_az270	XF.H0655.01.BHZ	28.8953	85.3824	SNR below 2.0
+EU_az320	XH.AKH.01.BHZ	38.9149	27.8081	SNR below 2.0
+EU_az320	XK.ALTA.02.BHZ	58.2859	-4.4126	SNR below 2.0
+EU_az320	XK.KYLE.02.BHZ	57.2610	-5.4905	polarity reversed
+EU_az320	XK.MILN.02.BHZ	56.2778	-3.4548	polarity reversed
+NA_az035	XL.KITT1.00.BHZ	31.9500	-111.5830	SNR below 2.0
+NA_az035	XL.SQRL.00.BHZ	32.7020	-109.8910	SNR below 2.0
+NA_az035	XQ.OT01.01.BHZ	45.0403	-123.6367	bad values
+NA_az035	XQ.OT03.01.BHZ	44.4072	-122.4669	bad values
+NA_az035	XQ.OT04.01.BHZ	44.1791	-122.0653	bad values
+NA_az035	XQ.OT05.01.BHZ	43.8565	-121.4771	bad values
+NA_az035	XQ.OT09.01.BHZ	42.6844	-119.1918	bad values
+NA_az035	XQ.OT10.01.BHZ	42.4027	-118.7601	bad values
+NA_az035	XQ.OT12.01.BHZ	41.7351	-117.6942	bad values
+AS_az270	YT.ALTA.00.BHZ	44.7019	100.3330	ambiguous first P arrival
+EU_az320	YT.BAYN.00.HHZ	48.4356	101.2940	polarity reversed
+EU_az320	YT.BUMB.00.BHZ	46.1343	100.8070	ambiguous first P arrival
+EU_az320	YT.HURE.00.BHZ	50.1123	101.5730	SNR below 2.0
+EU_az320	YT.KIRN.00.BHZ	51.8202	102.1350	ambiguous first P arrival
+EU_az320	YT.OVGO.00.HHZ	46.6034	100.9350	polarity reversed
+EU_az320	YT.SHAR.00.BHZ	49.1322	101.4240	polarity reversed
+EU_az320	YT.TSET.00.BHZ	47.4823	101.4470	polarity reversed
+EU_az320	YT.TUSG.00.BHZ	47.0692	100.9530	low correlation with aligned P stack
+EU_az320	YT.UULA.00.BHZ	45.7126	100.7270	polarity reversed
+AS_az270	ZD.MHDLB..BHZ	-4.6258	55.4261	ambiguous first P arrival
+EU_az320	ZH.E4.00.BHZ	32.8477	48.2596	SNR below 2.0
+EU_az320	ZH.E5.00.BHZ	33.4439	49.0121	SNR below 2.0
+EU_az320	ZH.Z5.00.BHZ	34.7521	50.8244	gap
+EU_az320	ZV.BG20..HHZ	50.8852	12.6796	ambiguous first P arrival
+EU_az320	ZZ.KIMO..HHZ	36.7950	24.5680	polarity reversed
+EU_az320	ZZ.MILE..HHZ	36.7320	24.4990	polarity reversed
+EU_az320	ZZ.SANN..HHZ	36.4600	25.3940	polarity reversed

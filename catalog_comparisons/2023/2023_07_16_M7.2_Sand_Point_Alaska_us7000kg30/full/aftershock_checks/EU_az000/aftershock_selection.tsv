@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000b56k	72	43	35	34	34	32
-ak020dgx8guc	72	44	21	13	0	0
-us6000c5zm	72	40	34	34	34	34
-us7000ghrq	72	48	13	11	9	8
-us2000g83v	72	33	24	23	23	23
-us7000c7v4	72	45	7	4	0	0
-us7000kxbh	72	63	3	0	0	0
-us6000b9r9	72	42	7	2	2	0
+us6000b56k	100	17	14	12	12	12
+ak020dgx8guc	100	13	5	3	3	2
+us6000c5zm	100	8	6	6	6	5
+us2000g83v	100	10	7	7	6	6
+us7000ghrq	100	10	1	1	1	0
+us6000b9r9	100	9	1	1	1	0
+us7000c7v4	100	9	1	1	1	0
+us7000kxbh	100	11	0	0	0	0
