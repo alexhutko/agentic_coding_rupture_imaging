@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us10001nab	72	44	37	36	32	29
-us1000e1ub	72	48	5	2	2	0
-us1000bmby	72	55	2	2	2	0
-us2000e0mq	72	55	39	33	0	0
-us10007t9u	72	49	10	2	2	0
-usc000t4ij	72	44	3	0	0	0
-usc000t4qz	72	46	23	15	7	5
-usc000t8wc	72	46	3	1	1	0
+us10001nab	100	24	21	20	20	19
+us2000e0mq	100	27	18	16	8	5
+usc000t4qz	100	31	21	14	9	7
+us10007t9u	100	25	8	4	3	3
+us1000e1ub	100	22	4	2	2	0
+usc000t4ij	100	23	3	0	0	0
+us1000bmby	100	26	2	2	2	0
+usc000t8wc	100	25	2	2	2	0

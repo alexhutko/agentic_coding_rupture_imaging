@@ -1,16 +1,20 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+7G	1	West Australian Cratons	10.7914/SN/7G_2000	https://www.fdsn.org/networks/detail/7G_2000/
+7I	5	TASMAL	10.7914/SN/7I_2003	https://www.fdsn.org/networks/detail/7I_2003/
 AK	14	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 IC	7	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
-II	13	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+II	14	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
-IU	16	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	17	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 KN	10	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 KZ	5	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 XG	8	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XZ	9	DHOFAR Seismic Experiment	10.7914/SN/XZ_2003	https://www.fdsn.org/networks/detail/XZ_2003/
 YT	11	MOBAL 03	10.15778/RESIF.YT2003	https://www.fdsn.org/networks/detail/YT_2003/
 ZD	5	SEISM Seychelles		https://www.fdsn.org/networks/detail/ZD_2003/
-ZH	19	NW Zagros Transet	10.15778/RESIF.ZH2003	https://www.fdsn.org/networks/detail/ZH_2003/
-ZX	18	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/
+ZH	20	NW Zagros Transet	10.15778/RESIF.ZH2003	https://www.fdsn.org/networks/detail/ZH_2003/
+ZX	21	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/

@@ -1,0 +1,87 @@
+array	station	latitude	longitude	reason
+AU_az180	7G.WP15..BHZ	-31.2135	121.0932	polarity reversed
+AU_az180	7G.WP16..BHZ	-30.2113	121.0848	polarity reversed
+AU_az180	7G.WP17..BHZ	-31.0137	122.5985	polarity reversed
+AU_az180	7I.TL14..BHZ	-29.8200	141.9250	SNR below 2.0
+AU_az180	7I.TL18..BHZ	-32.5109	138.8831	polarity reversed
+AK_az010	AK.SPIA..BHZ	57.1766	-170.2478	unreadable file
+AU_az180	AU.MAW..BHZ	-67.6040	62.8710	ambiguous first P arrival
+AK_az010	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+AF_az270	G.ATD..BHZ	11.530725	42.846634	array left out, grade D
+AS_az325	IC.KMI.00.BHZ	25.1483	102.7475	ambiguous first P arrival
+AS_az325	IU.CHTO.00.BHZ	18.8141	98.9443	ambiguous first P arrival
+AU_az180	IU.NWAO.00.BHZ	-32.9277	117.2390	ambiguous first P arrival
+AS_az325	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+AS_az325	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+AK_az010	PS.TSK..BHZ	36.2108	140.1097	low correlation with aligned P stack
+AS_az325	XF.H0010.01.BHZ	26.9833	84.8932	ambiguous first P arrival
+AS_az325	XF.H0020.01.BHZ	27.0176	84.9050	ambiguous first P arrival
+AS_az325	XF.H0050.01.BHZ	27.0871	84.9533	ambiguous first P arrival
+AS_az325	XF.H0070.01.BHZ	27.1344	84.9699	ambiguous first P arrival
+AS_az325	XF.H0080.01.BHZ	27.1661	84.9840	SNR below 2.0
+AS_az325	XF.H0130.01.BHZ	27.3152	85.0081	ambiguous first P arrival
+AS_az325	XF.H0150.01.BHZ	27.3698	85.0137	ambiguous first P arrival
+AS_az325	XF.H0190.01.BHZ	27.4717	85.0422	ambiguous first P arrival
+AS_az325	XF.H0200.01.BHZ	27.4990	85.0450	ambiguous first P arrival
+AS_az325	XF.H0210.01.BHZ	27.5287	85.0470	ambiguous first P arrival
+AS_az325	XF.H0220.01.BHZ	27.5583	85.0697	ambiguous first P arrival
+AS_az325	XF.H0230.01.BHZ	27.5800	85.0733	ambiguous first P arrival
+AS_az325	XF.H0240.01.BHZ	27.6078	85.1070	ambiguous first P arrival
+AS_az325	XF.H0250.01.BHZ	27.6312	85.1009	ambiguous first P arrival
+AS_az325	XF.H0260.01.BHZ	27.6733	85.0928	ambiguous first P arrival
+AS_az325	XF.H0270.01.BHZ	27.6957	85.0902	ambiguous first P arrival
+AS_az325	XF.H0360.01.BHZ	27.9445	85.1645	ambiguous first P arrival
+AS_az325	XF.H0370.01.BHZ	27.9725	85.1863	ambiguous first P arrival
+AS_az325	XF.H0380.01.BHZ	27.9950	85.2069	ambiguous first P arrival
+AS_az325	XF.H0400.01.BHZ	28.0572	85.2267	ambiguous first P arrival
+AS_az325	XF.H0410.01.BHZ	28.0798	85.2568	ambiguous first P arrival
+AS_az325	XF.H0420.01.BHZ	28.1070	85.2883	ambiguous first P arrival
+AS_az325	XF.H0460.01.BHZ	28.2151	85.3574	ambiguous first P arrival
+AS_az325	XF.H0480.01.BHZ	28.2708	85.3793	ambiguous first P arrival
+AS_az325	XF.H0490.01.BHZ	28.3057	85.3464	ambiguous first P arrival
+AS_az325	XF.H0500.01.BHZ	28.3410	85.3524	ambiguous first P arrival
+AS_az325	XF.H0510.01.BHZ	28.3863	85.3487	ambiguous first P arrival
+AS_az325	XF.H0520.01.BHZ	28.4085	85.3129	ambiguous first P arrival
+AS_az325	XF.H0530.01.BHZ	28.4537	85.2448	ambiguous first P arrival
+AS_az325	XF.H0540.01.BHZ	28.4920	85.2224	ambiguous first P arrival
+AS_az325	XF.H0550.01.BHZ	28.5169	85.2161	ambiguous first P arrival
+AS_az325	XF.H0560.01.BHZ	28.5620	85.2465	ambiguous first P arrival
+AS_az325	XF.H0570.01.BHZ	28.5948	85.2598	ambiguous first P arrival
+AS_az325	XF.H0580.01.BHZ	28.6322	85.2700	ambiguous first P arrival
+AS_az325	XF.H0600.01.BHZ	28.7113	85.2803	ambiguous first P arrival
+AS_az325	XF.H0610.01.BHZ	28.7485	85.3037	ambiguous first P arrival
+AS_az325	XF.H0620.01.BHZ	28.7859	85.2959	ambiguous first P arrival
+AS_az325	XF.H0630.01.BHZ	28.8196	85.2939	ambiguous first P arrival
+AS_az325	XF.H0641.01.BHZ	28.8562	85.2939	ambiguous first P arrival
+AS_az325	XF.H0650.01.BHZ	28.8955	85.3274	ambiguous first P arrival
+AS_az325	XF.H0655.01.BHZ	28.8953	85.3824	SNR below 2.0
+AS_az325	XF.H0660.01.BHZ	28.9169	85.4189	ambiguous first P arrival
+AS_az325	XF.H0670.01.BHZ	28.9431	85.4383	ambiguous first P arrival
+AS_az325	XF.H0680.01.BHZ	28.9838	85.4409	ambiguous first P arrival
+AS_az325	XF.H0700.01.BHZ	29.0559	85.4215	ambiguous first P arrival
+AS_az325	XF.H0710.01.BHZ	29.0859	85.3756	ambiguous first P arrival
+AS_az325	XF.H0720.01.BHZ	29.1366	85.3643	ambiguous first P arrival
+AS_az325	XF.H0730.01.BHZ	29.1721	85.3646	ambiguous first P arrival
+AS_az325	XF.H0740.01.BHZ	29.2015	85.3565	ambiguous first P arrival
+AS_az325	XF.H0750.01.BHZ	29.2348	85.3141	ambiguous first P arrival
+AS_az325	XF.H0760.01.BHZ	29.2713	85.2431	ambiguous first P arrival
+AS_az325	XG.XZHOU.01.HHZ	38.4230	113.0025	SNR below 2.0
+AF_az270	XZ.S01..BHZ	17.027	54.112999	array left out, grade D
+AF_az270	XZ.S02..BHZ	17.125999	53.995998	array left out, grade D
+AF_az270	XZ.S03..BHZ	17.25	54.084	array left out, grade D
+AF_az270	XZ.S04..BHZ	17.444	54.042	array left out, grade D
+AF_az270	XZ.S06..BHZ	17.621	54.050999	array left out, grade D
+AF_az270	XZ.S07..BHZ	17.254999	54.487999	array left out, grade D
+AF_az270	XZ.S08..BHZ	17.113001	54.522999	array left out, grade D
+AF_az270	XZ.S09..BHZ	16.986	54.696999	array left out, grade D
+AF_az270	XZ.S10..BHZ	17.503	54.203999	array left out, grade D
+AS_az325	YT.BADR.00.HHZ	49.6086	102.0050	SNR below 2.0
+AS_az325	YT.HURE.00.BHZ	50.1123	101.5730	SNR below 2.0
+AF_az270	ZD.ALPLB..BHZ	-7.00944	52.72799	array left out, grade D
+AF_az270	ZD.CTVPS..BHZ	-7.14119	56.27457	array left out, grade D
+AF_az270	ZD.MHDLB..BHZ	-4.62578	55.42615	array left out, grade D
+AF_az270	ZD.PRTLB..BHZ	-4.3073	55.70685	array left out, grade D
+AF_az270	ZD.SLHLB..BHZ	-4.48158	55.2463	array left out, grade D
+AS_az325	ZH.E5.00.BHZ	33.4439	49.0121	SNR below 2.0
+AS_az325	ZH.Z6.00.BHZ	34.9372	50.8760	SNR below 2.0
+EA_az347	ZX.247..BHZ	43.0508	118.3375	low correlation with aligned P stack
