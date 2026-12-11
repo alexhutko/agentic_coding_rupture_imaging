@@ -1,0 +1,5 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	EA_az355	A	A	A	39	27.8	35.4	4.9	30	13	29	none
+yes	AS_az340	A	A	A	35	40.8	39.2	3.6	20	15	25	none
+yes	GLOBAL_LF	B	A	A	29	56.7	113.2	10.1	32	31	24	weak signal
+yes	PAC_az045	C	B	C	15	51.7	48.0	19.2	12	7	9	15 stations; second alignment failed
