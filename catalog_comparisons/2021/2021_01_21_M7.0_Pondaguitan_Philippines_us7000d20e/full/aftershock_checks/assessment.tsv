@@ -1,6 +1,13 @@
 array_or_aftershock	assessment
-AK_az010	2 eligible nearby earthquakes
-EU_az320	2 eligible nearby earthquakes
-AF_az255	2 eligible nearby earthquakes
-AU_az150	2 eligible nearby earthquakes
-WA_az304	2 eligible nearby earthquakes
+Nearby earthquake search	prior 2 (Previously selected earthquakes on disk), after 0 (Previously selected earthquakes on disk)
+AK_az010	2 eligible nearby earthquakes in the available archived records
+EU_az320	2 eligible nearby earthquakes in the available archived records
+AU_az150	2 eligible nearby earthquakes in the available archived records
+AF_az270	2 eligible nearby earthquakes in the available archived records
+PAC_az090	2 eligible nearby earthquakes in the available archived records
+AU_az200	2 eligible nearby earthquakes in the available archived records
+JK_az014	2 eligible nearby earthquakes in the available archived records
+WA_az308	2 eligible nearby earthquakes in the available archived records
+EA_az004	2 eligible nearby earthquakes in the available archived records
+EA_az311	2 eligible nearby earthquakes in the available archived records
+AU_az167	2 eligible nearby earthquakes in the available archived records

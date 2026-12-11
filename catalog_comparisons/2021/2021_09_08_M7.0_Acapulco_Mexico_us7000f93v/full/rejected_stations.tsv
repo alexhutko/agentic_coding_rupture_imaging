@@ -1,0 +1,877 @@
+array	station	latitude	longitude	reason
+SA_az140	3Y.SC10.00.HHZ	-30.4406	-71.1246	polarity reversed
+EU_az040	8C.CI20.00.HHZ	45.8203	6.9635	ambiguous first P arrival
+EU_az040	8R.BTAO..HHZ	46.5296	8.5903	low correlation with aligned P stack
+EU_az040	8R.GSF03..HHZ	46.5774	8.3910	low correlation with aligned P stack
+SA_az140	AI.JUBA.02.HHZ	-62.2373	-58.6627	SNR below 2.0
+SA_az140	AI.ORCD.02.HHZ	-60.7381	-44.7361	polarity reversed
+AK_az340	AK.A19K..BHZ	70.2043	-161.0713	SNR below 2.0
+AK_az340	AK.GAMB..BHZ	63.7758	-171.7036	SNR below 2.0
+AK_az340	AK.P08K..BHZ	56.6011	-169.5484	SNR below 2.0
+AK_az340	AK.PS05..BHZ	66.8133	-150.6646	low correlation with aligned P stack
+AK_az340	AK.PS07..BHZ	65.3106	-148.2791	SNR below 2.0
+AK_az340	AK.PS09..BHZ	63.9299	-145.7682	SNR below 2.0
+AK_az340	AK.Q23K..BHZ	59.4296	-146.3399	ambiguous first P arrival
+AK_az340	AK.U33K..BHZ	56.1146	-133.1210	ambiguous first P arrival
+AK_az340	AT.SMY..BHZ	52.7308	174.1031	ambiguous first P arrival
+AK_az340	AV.AKGG..BHZ	54.1979	-165.9936	ambiguous first P arrival
+AK_az340	AV.AKS..BHZ	54.1105	-165.6969	ambiguous first P arrival
+AK_az340	AV.AMKA..BHZ	51.3784	179.3019	polarity reversed
+AK_az340	AV.AUCH..BHZ	59.3626	-153.4447	ambiguous first P arrival
+AK_az340	AV.AUL..BHZ	59.3822	-153.4376	ambiguous first P arrival
+AK_az340	AV.AUW..BHZ	59.3694	-153.4729	ambiguous first P arrival
+AK_az340	AV.AUWS..BHZ	59.3585	-153.4612	ambiguous first P arrival
+AK_az340	AV.BOGO..BHZ	53.9291	-168.0347	ambiguous first P arrival
+AK_az340	AV.CEPE..BHZ	51.9644	179.6473	ambiguous first P arrival
+AK_az340	AV.CERB..BHZ	51.9302	179.6278	ambiguous first P arrival
+AK_az340	AV.CESW..BHZ	51.8999	179.5613	ambiguous first P arrival
+AK_az340	AV.CETU..BHZ	51.9649	179.4922	ambiguous first P arrival
+AK_az340	AV.DEER..BHZ	54.9713	-162.3244	ambiguous first P arrival
+AK_az340	AV.GAKI..BHZ	51.5534	-178.8140	ambiguous first P arrival
+AK_az340	AV.GANE..BHZ	51.8178	-178.7786	ambiguous first P arrival
+AK_az340	AV.GANO..BHZ	51.8192	-178.8058	ambiguous first P arrival
+AK_az340	AV.GSMY..BHZ	52.0431	-176.0568	ambiguous first P arrival
+AK_az340	AV.GSTR..BHZ	52.0944	-176.0589	ambiguous first P arrival
+AK_az340	AV.ILNE..BHZ	60.0573	-153.0636	ambiguous first P arrival
+AK_az340	AV.KICM..BHZ	51.9190	-177.1956	ambiguous first P arrival
+AK_az340	AV.KIKV..BHZ	51.8785	-177.1706	ambiguous first P arrival
+AK_az340	AV.KIMD..BHZ	51.7615	-177.2352	ambiguous first P arrival
+AK_az340	AV.KOFP..BHZ	52.2740	-174.0992	ambiguous first P arrival
+AK_az340	AV.KOKL..BHZ	52.3221	-174.2022	ambiguous first P arrival
+AK_az340	AV.KONE..BHZ	52.3925	-174.1216	ambiguous first P arrival
+AK_az340	AV.KOSE..BHZ	52.3447	-174.0505	ambiguous first P arrival
+AK_az340	AV.LSPA..BHZ	51.9558	178.5714	low correlation with aligned P stack
+AK_az340	AV.MAPS..BHZ	53.8081	-166.9406	ambiguous first P arrival
+AK_az340	AV.MTBL..BHZ	53.9678	-166.6813	ambiguous first P arrival
+AK_az340	AV.PLK1..BHZ	57.8012	-156.6093	ambiguous first P arrival
+AK_az340	AV.Q20K..BHZ	58.6097	-152.3942	ambiguous first P arrival
+AK_az340	AV.SSLN..BHZ	54.8114	-163.9986	ambiguous first P arrival
+AK_az340	AV.TAFP..BHZ	51.8991	-177.9853	ambiguous first P arrival
+AK_az340	AV.TANO..BHZ	51.9146	-178.1227	ambiguous first P arrival
+AK_az340	AV.TASE..BHZ	51.8349	-178.0372	ambiguous first P arrival
+AK_az340	BK.BARR.00.HHZ	39.3048	-123.1975	flat trace
+AK_az340	BK.BJES.00.HHZ	40.5436	-123.8800	SNR below 2.0
+AK_az340	BK.DCMP.00.HHZ	39.4690	-123.3375	ambiguous first P arrival
+AK_az340	BK.LCOW.00.HHZ	40.6426	-122.1852	ambiguous first P arrival
+AK_az340	BK.PETL.00.HHZ	40.2884	-124.3426	SNR below 2.0
+AK_az340	BK.PETY.00.HHZ	40.1766	-122.7884	ambiguous first P arrival
+AK_az340	BK.SCOT.00.HHZ	41.3920	-122.8538	ambiguous first P arrival
+AK_az340	BK.TRIN.00.HHZ	40.9741	-122.7050	ambiguous first P arrival
+AK_az340	BK.TULE.00.HHZ	41.9647	-121.4673	ambiguous first P arrival
+AK_az340	BK.WEAV.00.HHZ	40.7458	-122.9840	ambiguous first P arrival
+AK_az340	BK.YBH.00.HHZ	41.7320	-122.7104	ambiguous first P arrival
+SA_az140	BR.JANB..HHZ	-15.0581	-44.3112	SNR below 2.0
+EU_az040	BW.HROE..HHZ	50.5366	10.1573	low correlation with aligned P stack
+SA_az140	C.GO09..BHZ	-51.2707	-72.3381	polarity reversed
+SA_az140	C.GO10..BHZ	-53.1546	-71.0498	polarity reversed
+SA_az140	C1.AY03..HHZ	-47.2530	-72.5908	ambiguous first P arrival
+SA_az140	C1.AY04..HHZ	-46.5826	-71.6909	ambiguous first P arrival
+SA_az140	C1.AY05..HHZ	-45.1510	-73.5117	low correlation with aligned P stack
+SA_az140	C1.BI04..HHZ	-38.4116	-73.8862	SNR below 2.0
+SA_az140	C1.BO04..HHZ	-33.9888	-70.6090	polarity reversed
+SA_az140	C1.IN44..HHZ	-62.4787	-59.6640	SNR below 2.0
+SA_az140	C1.LL02..HHZ	-43.1906	-71.8484	low correlation with aligned P stack
+SA_az140	C1.LL06..HHZ	-42.2151	-73.6283	SNR below 2.0
+SA_az140	C1.LL07..HHZ	-42.8323	-73.4779	SNR below 2.0
+SA_az140	C1.LR04..HHZ	-39.8802	-73.4258	ambiguous first P arrival
+SA_az140	C1.LR05..HHZ	-40.2300	-72.0044	polarity reversed
+SA_az140	C1.MG02..HHZ	-52.7808	-69.2242	low correlation with aligned P stack
+SA_az140	C1.MG03..HHZ	-53.8480	-70.4627	polarity reversed
+SA_az140	C1.MG05..HHZ	-51.6784	-72.5032	SNR below 2.0
+SA_az140	C1.MT01..HHZ	-33.8641	-71.2509	polarity reversed
+SA_az140	C1.MT18..HHZ	-33.4631	-70.6644	low-band CC below 0.60
+SA_az140	C1.VA04..HHZ	-33.6427	-78.8299	SNR below 2.0
+SA_az140	C1.VA06..HHZ	-32.5612	-71.2977	SNR below 2.0
+EU_az040	C8.SVNB..HHZ	46.1630	-64.8750	SNR below 2.0
+EU_az040	CA.CBUD..HHZ	40.7044	0.8263	low correlation with aligned P stack
+EU_az040	CA.CGAR..HHZ	41.2933	1.9137	polarity reversed
+EU_az040	CA.CLLI..HHZ	42.4781	1.9730	polarity reversed
+EU_az040	CA.CORG..HHZ	42.2291	1.3165	polarity reversed
+EU_az040	CA.CPAL..HHZ	42.3105	3.1624	polarity reversed
+EU_az040	CA.CSOR..HHZ	42.3744	1.1327	low correlation with aligned P stack
+AK_az340	CC.BRSP..BHZ	45.4016	-121.7084	ambiguous first P arrival
+AK_az340	CC.HIYU..BHZ	45.4352	-121.8074	ambiguous first P arrival
+AK_az340	CC.SHRK..BHZ	45.4644	-121.5288	ambiguous first P arrival
+EU_az040	CH.ACB..HHZ	47.5877	8.2547	low correlation with aligned P stack
+EU_az040	CH.BALST..HHZ	47.3360	7.6948	ambiguous first P arrival
+EU_az040	CH.BERGE..BHZ	47.8716	8.1780	low correlation with aligned P stack
+EU_az040	CH.BNALP..HHZ	46.8703	8.4249	low correlation with aligned P stack
+EU_az040	CH.FUSIO..HHZ	46.4548	8.6629	low correlation with aligned P stack
+EU_az040	CH.GRIMS..HHZ	46.5781	8.3189	low correlation with aligned P stack
+EU_az040	CH.HASLI..HHZ	46.7568	8.1512	low correlation with aligned P stack
+EU_az040	CH.HAUIG..HHZ	47.6604	7.7002	low correlation with aligned P stack
+EU_az040	CH.LAUCH..HHZ	46.4155	7.7717	low correlation with aligned P stack
+EU_az040	CH.LKBD2..HHZ	46.3745	7.6443	low correlation with aligned P stack
+EU_az040	CH.METMA..HHZ	47.7122	8.2526	low correlation with aligned P stack
+EU_az040	CH.MFERR..HHZ	45.9510	7.1123	low correlation with aligned P stack
+EU_az040	CH.MMK..HHZ	46.0507	7.9641	low correlation with aligned P stack
+EU_az040	CH.MUTEZ..HHZ	47.5065	7.6488	low correlation with aligned P stack
+EU_az040	CH.NALPS..HHZ	46.5951	8.7483	low correlation with aligned P stack
+EU_az040	CH.SAIRA..HHZ	47.3027	7.0865	low correlation with aligned P stack
+EU_az040	CH.SULZ..HHZ	47.5275	8.1119	low correlation with aligned P stack
+EU_az040	CH.TRULL..HHZ	47.6487	8.6816	low correlation with aligned P stack
+EU_az040	CH.WALHA..HHZ	47.7528	9.1231	low correlation with aligned P stack
+EU_az040	CH.WILA..HHZ	47.4148	8.9077	low correlation with aligned P stack
+EU_az040	CH.WIMIS..HHZ	46.6649	7.6242	low correlation with aligned P stack
+EU_az040	CH.WOLEN.BT.HHZ	46.9978	7.3688	low correlation with aligned P stack
+AK_az000	CN.ATKO..HHZ	48.8231	-91.6004	array left out, grade D
+AK_az340	CN.BBB..BHZ	52.1847	-128.1133	ambiguous first P arrival
+AK_az340	CN.BPEB..HHZ	50.1566	-127.7719	ambiguous first P arrival
+AK_az000	CN.CLRN..HHZ	70.4743	-68.5871	array left out, grade D
+AK_az000	CN.EPLO..HHZ	49.6737	-93.7258	array left out, grade D
+AK_az000	CN.ILON..HHZ	69.3712	-81.8243	array left out, grade D
+AK_az340	CN.MOBC..HHZ	53.1437	-131.9663	ambiguous first P arrival
+AK_az340	CN.PACB..HHZ	50.4355	-127.4925	ambiguous first P arrival
+AK_az000	CN.PKLO..HHZ	51.4987	-90.3522	array left out, grade D
+AK_az000	CN.POIN..HHZ	72.7012	-77.962	array left out, grade D
+AK_az000	CN.SOLO..HHZ	50.0215	-92.0808	array left out, grade D
+AK_az000	CN.TBO..HHZ	48.6472	-89.4085	array left out, grade D
+SA_az140	CX.PB14..HHZ	-24.6260	-70.4038	polarity reversed
+EU_az040	DK.COP.00.HHZ	55.6853	12.4325	ambiguous first P arrival
+AK_az000	DK.DAG..HHZ	76.7713	-18.655	array left out, grade D
+AK_az000	DK.NEEM.10.BHZ	77.444702	-51.073799	array left out, grade D
+AK_az000	DK.NOR..BHZ	81.604698	-16.6609	array left out, grade D
+EU_az040	DK.SCO..HHZ	70.4856	-21.9497	low correlation with aligned P stack
+EU_az040	DK.SUMG..BHZ	72.5743	-38.4624	SNR below 2.0
+AK_az000	DK.TULEG..HHZ	76.537399	-68.8237	array left out, grade D
+AK_az000	DY.TH01..HHZ	76.664587	-68.748145	array left out, grade D
+AK_az000	DY.TH02..HHZ	76.653333	-67.976944	array left out, grade D
+SA_az090	ES.CCAL..HHZ	27.7128	-18.1472	low correlation with aligned P stack
+EU_az040	ES.CGAR.1K.HHZ	28.3419	-16.7626	low correlation with aligned P stack
+EU_az040	ES.CINF.1K.HHZ	28.1275	-16.7240	SNR below 2.0
+EU_az040	ES.CLGU.1K.HHZ	28.3645	-16.6466	low correlation with aligned P stack
+EU_az040	ES.CMIR.1K.HHZ	28.6975	-17.8621	ambiguous first P arrival
+EU_az040	ES.CPIT.1K.HHZ	28.4018	-16.3920	polarity reversed
+EU_az040	ES.CREA.1K.HHZ	28.3529	-16.5807	ambiguous first P arrival
+EU_az040	ES.CTFS..HHZ	28.0848	-16.6331	low correlation with aligned P stack
+EU_az040	ES.EARI..HHZ	43.3012	-5.2099	low correlation with aligned P stack
+EU_az040	ES.EBAJ..HHZ	28.5399	-16.3434	SNR below 2.0
+EU_az040	ES.EGOM..HHZ	28.1594	-17.2096	SNR below 2.0
+EU_az040	ES.ELOR.00.HHZ	37.6391	-1.7453	low correlation with aligned P stack
+EU_az040	ES.EMLI..HHZ	35.2949	-2.9578	low correlation with aligned P stack
+EU_az040	ES.GGC..HHZ	28.1216	-15.6374	low correlation with aligned P stack
+EU_az040	ES.TBT..HHZ	28.6809	-17.9165	low correlation with aligned P stack
+EU_az040	ES.TLOR..HHZ	37.6552	-1.6886	low correlation with aligned P stack
+EU_az040	ES.VPORT..HHZ	36.9859	-25.1261	low correlation with aligned P stack
+EU_az040	FN.MSF..BHZ	65.9113	29.0402	SNR below 2.0
+EU_az040	FN.OUL..BHZ	65.0859	25.8926	low correlation with aligned P stack
+EU_az040	FN.RNF..BHZ	66.6122	26.0107	SNR below 2.0
+EU_az040	FN.SGF..BHZ	67.4421	26.5261	SNR below 2.0
+EU_az040	FR.BIMF.00.HHZ	47.3266	-3.2016	low correlation with aligned P stack
+EU_az040	FR.CFF.00.HHZ	45.7630	3.1111	low correlation with aligned P stack
+EU_az040	FR.HOHE.00.HHZ	48.6587	7.4843	low correlation with aligned P stack
+EU_az040	FR.OGJA.00.HHZ	44.9103	6.7097	low correlation with aligned P stack
+EU_az040	FR.RESF.00.HHZ	42.8070	0.3379	low correlation with aligned P stack
+EU_az040	FR.STR.00.HHZ	48.5799	7.7633	low correlation with aligned P stack
+EU_az040	FR.SURF.00.HHZ	44.4809	6.8117	low correlation with aligned P stack
+EU_az040	FR.SZBH.02.HHZ	48.9325	7.8630	low correlation with aligned P stack
+EU_az040	FR.WALT.00.HHZ	47.9657	7.2765	low correlation with aligned P stack
+PAC_az260	G.KIP.10.BHZ	21.42	-158.0112	array left out, grade D
+EU_az040	GE.SUMG..BHZ	72.5743	-38.4624	SNR below 2.0
+CAR_az085	GL.MOG.00.HHZ	16.05804	-61.71545	array left out, grade D
+EU_az040	GR.GTTG..HHZ	51.5464	9.9642	low correlation with aligned P stack
+EU_az040	GR.MILB..HHZ	49.8284	9.2923	low correlation with aligned P stack
+EU_az040	GR.TNS..HHZ	50.2236	8.4489	low correlation with aligned P stack
+SA_az090	GS.PR01.00.HHZ	18.0347	-67.0678	low correlation with aligned P stack
+SA_az090	GS.PR03.00.HHZ	18.0665	-66.9378	low correlation with aligned P stack
+SA_az090	GS.PR04.00.HHZ	17.9783	-66.6706	low correlation with aligned P stack
+SA_az090	GS.PR05.00.HHZ	18.0467	-66.8606	low correlation with aligned P stack
+AK_az340	GS.TAUL1..HHZ	45.5228	-123.0542	SNR below 2.0
+AK_az340	GS.TAUL2..HHZ	45.5189	-123.1099	ambiguous first P arrival
+AK_az340	GS.TAUL3..HHZ	45.4979	-122.9627	ambiguous first P arrival
+AK_az340	GS.TAUL7..HHZ	45.6088	-122.8697	ambiguous first P arrival
+EU_az040	GU.BLANC..HHZ	45.8444	6.9340	low correlation with aligned P stack
+EU_az040	GU.LSD..HHZ	45.4596	7.1339	low correlation with aligned P stack
+EU_az040	GU.PZZ..HHZ	44.5065	7.1157	low correlation with aligned P stack
+EU_az040	GU.TRAV..HHZ	45.5122	7.7461	low correlation with aligned P stack
+EU_az040	HE.HEF..HHZ	68.4062	23.6643	low correlation with aligned P stack
+EU_az040	HE.KEF..HHZ	62.1667	24.8670	SNR below 2.0
+EU_az040	HE.KEV..HHZ	69.7565	27.0036	ambiguous first P arrival
+EU_az040	HE.KU6..HHZ	66.0255	29.8907	SNR below 2.0
+EU_az040	HE.OUF..HHZ	64.3673	24.7314	ambiguous first P arrival
+EU_az040	HE.PVF..HHZ	69.7565	27.0036	SNR below 2.0
+EU_az040	HE.RAF..HHZ	61.0224	21.7646	ambiguous first P arrival
+EU_az040	HE.TOF..HHZ	66.0777	24.3320	ambiguous first P arrival
+EU_az040	HE.VAF..HHZ	63.0471	22.6683	SNR below 2.0
+EU_az040	HE.VRF..HHZ	67.7480	29.6090	SNR below 2.0
+EU_az040	HS.DREI..HHZ	50.0243	8.7457	low correlation with aligned P stack
+EU_az040	HS.EBSD..HHZ	50.7027	8.8691	low correlation with aligned P stack
+EU_az040	HS.GODD..HHZ	49.8252	8.5167	SNR below 2.0
+EU_az040	HS.GWBC..HHZ	50.3926	8.2687	polarity reversed
+EU_az040	HS.GWBO..HHZ	49.9360	7.9876	low correlation with aligned P stack
+EU_az040	HS.RIED..HHZ	49.8384	8.3977	low correlation with aligned P stack
+EU_az040	HS.WBBU..HHZ	49.6228	8.4938	ambiguous first P arrival
+EU_az040	HS.WBG..HHZ	50.1704	9.3446	low correlation with aligned P stack
+EU_az040	HS.WBNH..HHZ	50.4571	9.5684	low correlation with aligned P stack
+PAC_az260	HV.AIND..HHZ	19.372067	-155.457228	array left out, grade D
+PAC_az260	HV.HLPD..HHZ	19.296253	-155.307482	array left out, grade D
+PAC_az260	HV.HOVE..HHZ	19.164518	-155.749057	array left out, grade D
+PAC_az260	HV.HSSD..HHZ	19.602683	-155.483002	array left out, grade D
+PAC_az260	HV.HUAD..HHZ	19.68466	-155.835697	array left out, grade D
+PAC_az260	HV.JCUZ..HHZ	19.384045	-155.101578	array left out, grade D
+PAC_az260	HV.KIND..HHZ	19.460442	-154.950189	array left out, grade D
+PAC_az260	HV.MLOD..HHZ	19.493172	-155.386023	array left out, grade D
+PAC_az260	HV.MOKD..HHZ	19.485115	-155.597133	array left out, grade D
+PAC_az260	HV.PUHI..HHZ	19.38551	-155.25131	array left out, grade D
+PAC_az260	HV.TOUO..HHZ	19.504323	-155.702741	array left out, grade D
+AK_az340	I0.PER..HHZ	53.6826	-116.0421	response removal failed
+SA_az090	II.ASCN.10.BHZ	-7.9327	-14.3601	ambiguous first P arrival
+SA_az140	II.HOPE.00.BHZ	-54.2836	-36.4879	polarity reversed
+EU_az040	II.LVZ.00.BHZ	67.8979	34.6514	SNR below 2.0
+SA_az140	II.NNA.00.BHZ	-11.9875	-76.8422	ambiguous first P arrival
+AK_az340	IM.SHEM..BHZ	52.7295	174.0994	ambiguous first P arrival
+EU_az040	IU.BBSR.00.HHZ	32.3713	-64.6963	low correlation with aligned P stack
+PAC_az260	IU.JOHN.00.BHZ	16.7329	-169.5292	array left out, grade D
+EU_az040	IU.KEV.00.BHZ	69.7565	27.0035	ambiguous first P arrival
+EU_az040	IU.KONO.00.BHZ	59.6491	9.5982	ambiguous first P arrival
+PAC_az260	IU.POHA.00.BHZ	19.7573	-155.5326	array left out, grade D
+SA_az090	IU.SJG.00.HHZ	18.1091	-66.1500	low correlation with aligned P stack
+AK_az340	IU.TIXI.00.BHZ	71.6341	128.8667	SNR below 2.0
+EU_az040	IV.MRGE..HHZ	45.7698	7.0610	low correlation with aligned P stack
+AK_az000	KP.UPNV..HHZ	72.782898	-56.1395	array left out, grade D
+EU_az040	KQ.MRLW..HHZ	54.1440	12.5720	SNR below 2.0
+EU_az040	LD.CUNY..HHZ	40.7349	-73.8176	flat trace
+EU_az040	LD.FMMC..HHZ	40.1376	-76.2585	ambiguous first P arrival
+EU_az040	LD.MMNY..HHZ	42.7317	-77.9065	polarity reversed
+EU_az040	LD.TUPA..HHZ	40.1662	-75.1864	SNR below 2.0
+EU_az040	LE.BUCH..HHZ	48.4486	9.3518	low correlation with aligned P stack
+EU_az040	LE.DEGG..HHZ	48.6076	9.7127	low correlation with aligned P stack
+EU_az040	LE.FACH..HHZ	50.3563	7.9938	low correlation with aligned P stack
+EU_az040	LE.FBB..HHZ	48.0009	7.8520	low correlation with aligned P stack
+EU_az040	LE.FREU..HHZ	48.2357	9.1367	low correlation with aligned P stack
+EU_az040	LE.GUT..HHZ	48.0702	9.1147	low correlation with aligned P stack
+EU_az040	LE.KIZ..HHZ	47.9551	7.9172	low correlation with aligned P stack
+EU_az040	LE.SIND..HHZ	49.3476	9.6044	low correlation with aligned P stack
+EU_az040	LE.URBA..HHZ	48.8376	9.5859	low correlation with aligned P stack
+EU_az040	LE.ZWI..HHZ	48.2561	9.4481	low correlation with aligned P stack
+EU_az040	LU.LILIE..HHZ	49.7542	6.3952	low correlation with aligned P stack
+EU_az040	MN.RTC..HHZ	33.9881	-6.8569	SNR below 2.0
+CAR_az085	MQ.LPM.00.HHZ	14.5873	-60.96016	array left out, grade D
+SA_az090	MQ.MVM.00.HHZ	14.5545	-60.8955	ambiguous first P arrival
+CAR_az085	MQ.PBO.00.HHZ	14.8103	-61.1708	array left out, grade D
+AK_az000	N4.E38A.00.HHZ	46.6058	-91.554	array left out, grade D
+CAR_az085	NA.SABW..HHZ	17.628	-63.23158	array left out, grade D
+CAR_az085	NA.SEUH..HHZ	17.47438	-62.95243	array left out, grade D
+AK_az340	NC.KHBB..HHZ	40.6599	-123.2197	ambiguous first P arrival
+AK_az340	NC.KRP..HHZ	41.1577	-124.0233	ambiguous first P arrival
+EU_az040	NL.DR011..HHZ	52.7987	6.1785	polarity reversed
+EU_az040	NL.DR012..HHZ	52.7987	6.1785	low correlation with aligned P stack
+EU_az040	NL.DR013..HHZ	52.7987	6.1785	polarity reversed
+EU_az040	NL.DR014..HHZ	52.7987	6.1785	polarity reversed
+EU_az040	NL.DR021..HHZ	52.7034	6.5081	polarity reversed
+EU_az040	NL.DR022..HHZ	52.7034	6.5081	polarity reversed
+EU_az040	NL.DR023..HHZ	52.7034	6.5081	polarity reversed
+EU_az040	NL.DR024..HHZ	52.7034	6.5081	SNR below 2.0
+EU_az040	NL.DR031..HHZ	52.8976	6.3084	polarity reversed
+EU_az040	NL.DR032..HHZ	52.8976	6.3084	low correlation with aligned P stack
+EU_az040	NL.DR033..HHZ	52.8976	6.3084	polarity reversed
+EU_az040	NL.DR034..HHZ	52.8976	6.3084	polarity reversed
+EU_az040	NL.ENM1.01.HHZ	53.4064	6.4817	polarity reversed
+EU_az040	NL.ENM2.01.HHZ	53.4064	6.4817	polarity reversed
+EU_az040	NL.ENM3.01.HHZ	53.4064	6.4817	polarity reversed
+EU_az040	NL.ENM4.01.HHZ	53.4064	6.4817	polarity reversed
+EU_az040	NL.ENV1.01.HHZ	52.8944	6.6337	polarity reversed
+EU_az040	NL.ENV2.01.HHZ	52.8944	6.6337	ambiguous first P arrival
+EU_az040	NL.ENV3.01.HHZ	52.8944	6.6337	polarity reversed
+EU_az040	NL.ENV4.01.HHZ	52.8944	6.6337	polarity reversed
+EU_az040	NL.FR011..HHZ	53.1424	5.8868	polarity reversed
+EU_az040	NL.FR012..HHZ	53.1424	5.8868	polarity reversed
+EU_az040	NL.FR013..HHZ	53.1424	5.8868	ambiguous first P arrival
+EU_az040	NL.FR014..HHZ	53.1424	5.8868	polarity reversed
+EU_az040	NL.FR021..HHZ	52.8559	5.9304	polarity reversed
+EU_az040	NL.FR022..HHZ	52.8559	5.9304	polarity reversed
+EU_az040	NL.FR023..HHZ	52.8559	5.9304	polarity reversed
+EU_az040	NL.FR024..HHZ	52.8559	5.9304	polarity reversed
+EU_az040	NL.FR031..HHZ	52.9815	5.7126	polarity reversed
+EU_az040	NL.FR032..HHZ	52.9815	5.7126	polarity reversed
+EU_az040	NL.FR033..HHZ	52.9815	5.7126	ambiguous first P arrival
+EU_az040	NL.FR034..HHZ	52.9815	5.7126	polarity reversed
+EU_az040	NL.FR041..HHZ	52.8761	6.1187	polarity reversed
+EU_az040	NL.FR042..HHZ	52.8761	6.1187	polarity reversed
+EU_az040	NL.FR043..HHZ	52.8761	6.1187	polarity reversed
+EU_az040	NL.FR044..HHZ	52.8761	6.1187	SNR below 2.0
+EU_az040	NL.FR051..HHZ	53.0705	5.8685	polarity reversed
+EU_az040	NL.FR052..HHZ	53.0705	5.8685	polarity reversed
+EU_az040	NL.FR053..HHZ	53.0705	5.8685	SNR below 2.0
+EU_az040	NL.FR054..HHZ	53.0705	5.8685	polarity reversed
+EU_az040	NL.FR061..HHZ	53.0007	6.0237	polarity reversed
+EU_az040	NL.FR062..HHZ	53.0007	6.0237	polarity reversed
+EU_az040	NL.FR063..HHZ	53.0007	6.0237	polarity reversed
+EU_az040	NL.FR064..HHZ	53.0007	6.0237	polarity reversed
+EU_az040	NL.G011..HHZ	53.4425	6.7312	polarity reversed
+EU_az040	NL.G012..HHZ	53.4425	6.7312	polarity reversed
+EU_az040	NL.G013..HHZ	53.4425	6.7312	polarity reversed
+EU_az040	NL.G014..HHZ	53.4425	6.7312	polarity reversed
+EU_az040	NL.G021..HHZ	53.4490	6.8058	polarity reversed
+EU_az040	NL.G022..HHZ	53.4490	6.8058	polarity reversed
+EU_az040	NL.G023..HHZ	53.4490	6.8058	polarity reversed
+EU_az040	NL.G024..HHZ	53.4490	6.8058	polarity reversed
+EU_az040	NL.G031..HHZ	53.4159	6.5976	polarity reversed
+EU_az040	NL.G032..HHZ	53.4159	6.5976	polarity reversed
+EU_az040	NL.G033..HHZ	53.4159	6.5976	polarity reversed
+EU_az040	NL.G034..HHZ	53.4159	6.5976	polarity reversed
+EU_az040	NL.G041..HHZ	53.4147	6.6747	polarity reversed
+EU_az040	NL.G042..HHZ	53.4147	6.6747	polarity reversed
+EU_az040	NL.G043..HHZ	53.4147	6.6747	polarity reversed
+EU_az040	NL.G044..HHZ	53.4147	6.6747	polarity reversed
+EU_az040	NL.G051..HHZ	53.4184	6.7713	polarity reversed
+EU_az040	NL.G052..HHZ	53.4184	6.7713	polarity reversed
+EU_az040	NL.G053..HHZ	53.4184	6.7713	polarity reversed
+EU_az040	NL.G054..HHZ	53.4184	6.7713	polarity reversed
+EU_az040	NL.G061..HHZ	53.4111	6.8709	SNR below 2.0
+EU_az040	NL.G062..HHZ	53.4111	6.8709	polarity reversed
+EU_az040	NL.G063..HHZ	53.4111	6.8709	polarity reversed
+EU_az040	NL.G064..HHZ	53.4111	6.8709	polarity reversed
+EU_az040	NL.G071..HHZ	53.3946	6.5458	polarity reversed
+EU_az040	NL.G072..HHZ	53.3946	6.5458	polarity reversed
+EU_az040	NL.G073..HHZ	53.3946	6.5458	polarity reversed
+EU_az040	NL.G074..HHZ	53.3946	6.5458	polarity reversed
+EU_az040	NL.G081..HHZ	53.3954	6.6439	polarity reversed
+EU_az040	NL.G082..HHZ	53.3954	6.6439	polarity reversed
+EU_az040	NL.G083..HHZ	53.3954	6.6439	polarity reversed
+EU_az040	NL.G084..HHZ	53.3954	6.6439	polarity reversed
+EU_az040	NL.G091..HHZ	53.3878	6.7245	polarity reversed
+EU_az040	NL.G092..HHZ	53.3878	6.7245	polarity reversed
+EU_az040	NL.G093..HHZ	53.3878	6.7245	polarity reversed
+EU_az040	NL.G094..HHZ	53.3878	6.7245	polarity reversed
+EU_az040	NL.G101..HHZ	53.3785	6.8044	polarity reversed
+EU_az040	NL.G102..HHZ	53.3785	6.8044	polarity reversed
+EU_az040	NL.G103..HHZ	53.3785	6.8044	polarity reversed
+EU_az040	NL.G104..HHZ	53.3785	6.8044	polarity reversed
+EU_az040	NL.G111..HHZ	53.3669	6.8891	polarity reversed
+EU_az040	NL.G112..HHZ	53.3669	6.8891	polarity reversed
+EU_az040	NL.G113..HHZ	53.3669	6.8891	polarity reversed
+EU_az040	NL.G114..HHZ	53.3669	6.8891	polarity reversed
+EU_az040	NL.G121..HHZ	53.3699	6.5714	polarity reversed
+EU_az040	NL.G122..HHZ	53.3699	6.5714	polarity reversed
+EU_az040	NL.G123..HHZ	53.3699	6.5714	polarity reversed
+EU_az040	NL.G124..HHZ	53.3699	6.5714	polarity reversed
+EU_az040	NL.G131..HHZ	53.3489	6.6686	polarity reversed
+EU_az040	NL.G132..HHZ	53.3489	6.6686	polarity reversed
+EU_az040	NL.G133..HHZ	53.3489	6.6686	polarity reversed
+EU_az040	NL.G134..HHZ	53.3489	6.6686	polarity reversed
+EU_az040	NL.G141..HHZ	53.3586	6.7708	polarity reversed
+EU_az040	NL.G142..HHZ	53.3586	6.7708	polarity reversed
+EU_az040	NL.G143..HHZ	53.3586	6.7708	polarity reversed
+EU_az040	NL.G144..HHZ	53.3586	6.7708	polarity reversed
+EU_az040	NL.G161..HHZ	53.3385	6.5314	polarity reversed
+EU_az040	NL.G162..HHZ	53.3385	6.5314	polarity reversed
+EU_az040	NL.G163..HHZ	53.3385	6.5314	polarity reversed
+EU_az040	NL.G164..HHZ	53.3385	6.5314	polarity reversed
+EU_az040	NL.G171..HHZ	53.3362	6.6363	polarity reversed
+EU_az040	NL.G172..HHZ	53.3362	6.6363	polarity reversed
+EU_az040	NL.G173..HHZ	53.3362	6.6363	polarity reversed
+EU_az040	NL.G174..HHZ	53.3362	6.6363	polarity reversed
+EU_az040	NL.G181..HHZ	53.3306	6.7217	polarity reversed
+EU_az040	NL.G182..HHZ	53.3306	6.7217	polarity reversed
+EU_az040	NL.G183..HHZ	53.3306	6.7217	polarity reversed
+EU_az040	NL.G184..HHZ	53.3306	6.7217	polarity reversed
+EU_az040	NL.G191..HHZ	53.3378	6.8170	polarity reversed
+EU_az040	NL.G192..HHZ	53.3378	6.8170	polarity reversed
+EU_az040	NL.G193..HHZ	53.3378	6.8170	polarity reversed
+EU_az040	NL.G194..HHZ	53.3378	6.8170	polarity reversed
+EU_az040	NL.G201..HHZ	53.3353	6.8952	polarity reversed
+EU_az040	NL.G202..HHZ	53.3353	6.8952	polarity reversed
+EU_az040	NL.G203..HHZ	53.3353	6.8952	polarity reversed
+EU_az040	NL.G204..HHZ	53.3353	6.8952	polarity reversed
+EU_az040	NL.G211..HHZ	53.3134	6.5937	polarity reversed
+EU_az040	NL.G212..HHZ	53.3134	6.5937	polarity reversed
+EU_az040	NL.G213..HHZ	53.3134	6.5937	polarity reversed
+EU_az040	NL.G214..HHZ	53.3134	6.5937	polarity reversed
+EU_az040	NL.G221..HHZ	53.3103	6.6776	polarity reversed
+EU_az040	NL.G222..HHZ	53.3103	6.6776	polarity reversed
+EU_az040	NL.G223..HHZ	53.3103	6.6776	polarity reversed
+EU_az040	NL.G224..HHZ	53.3103	6.6776	polarity reversed
+EU_az040	NL.G231..HHZ	53.3095	6.7675	polarity reversed
+EU_az040	NL.G232..HHZ	53.3095	6.7675	polarity reversed
+EU_az040	NL.G233..HHZ	53.3095	6.7675	polarity reversed
+EU_az040	NL.G234..HHZ	53.3095	6.7675	polarity reversed
+EU_az040	NL.G241..HHZ	53.2900	6.8562	low correlation with aligned P stack
+EU_az040	NL.G242..HHZ	53.2900	6.8562	polarity reversed
+EU_az040	NL.G243..HHZ	53.2900	6.8562	polarity reversed
+EU_az040	NL.G244..HHZ	53.2900	6.8562	polarity reversed
+EU_az040	NL.G251..HHZ	53.3081	6.9433	polarity reversed
+EU_az040	NL.G252..HHZ	53.3081	6.9433	polarity reversed
+EU_az040	NL.G253..HHZ	53.3081	6.9433	polarity reversed
+EU_az040	NL.G254..HHZ	53.3081	6.9433	polarity reversed
+EU_az040	NL.G261..HHZ	53.2821	6.5458	polarity reversed
+EU_az040	NL.G262..HHZ	53.2821	6.5458	polarity reversed
+EU_az040	NL.G263..HHZ	53.2821	6.5458	polarity reversed
+EU_az040	NL.G264..HHZ	53.2821	6.5458	polarity reversed
+EU_az040	NL.G271..HHZ	53.2832	6.6281	polarity reversed
+EU_az040	NL.G272..HHZ	53.2832	6.6281	polarity reversed
+EU_az040	NL.G273..HHZ	53.2832	6.6281	polarity reversed
+EU_az040	NL.G274..HHZ	53.2832	6.6281	polarity reversed
+EU_az040	NL.G281..HHZ	53.2722	6.7292	polarity reversed
+EU_az040	NL.G282..HHZ	53.2722	6.7292	polarity reversed
+EU_az040	NL.G283..HHZ	53.2722	6.7292	polarity reversed
+EU_az040	NL.G284..HHZ	53.2722	6.7292	polarity reversed
+EU_az040	NL.G291..HHZ	53.2814	6.7870	polarity reversed
+EU_az040	NL.G292..HHZ	53.2814	6.7870	polarity reversed
+EU_az040	NL.G293..HHZ	53.2814	6.7870	polarity reversed
+EU_az040	NL.G294..HHZ	53.2814	6.7870	polarity reversed
+EU_az040	NL.G301..HHZ	53.2792	6.8951	polarity reversed
+EU_az040	NL.G302..HHZ	53.2792	6.8951	polarity reversed
+EU_az040	NL.G303..HHZ	53.2792	6.8951	polarity reversed
+EU_az040	NL.G304..HHZ	53.2792	6.8951	polarity reversed
+EU_az040	NL.G314..HHZ	53.2962	7.0218	polarity reversed
+EU_az040	NL.G321..HHZ	53.2498	6.5792	polarity reversed
+EU_az040	NL.G322..HHZ	53.2498	6.5792	polarity reversed
+EU_az040	NL.G323..HHZ	53.2498	6.5792	polarity reversed
+EU_az040	NL.G324..HHZ	53.2498	6.5792	polarity reversed
+EU_az040	NL.G331..HHZ	53.2499	6.6708	polarity reversed
+EU_az040	NL.G332..HHZ	53.2499	6.6708	polarity reversed
+EU_az040	NL.G333..HHZ	53.2499	6.6708	polarity reversed
+EU_az040	NL.G334..HHZ	53.2499	6.6708	polarity reversed
+EU_az040	NL.G341..HHZ	53.2525	6.7651	polarity reversed
+EU_az040	NL.G342..HHZ	53.2525	6.7651	polarity reversed
+EU_az040	NL.G343..HHZ	53.2525	6.7651	polarity reversed
+EU_az040	NL.G344..HHZ	53.2525	6.7651	polarity reversed
+EU_az040	NL.G351..HHZ	53.2549	6.8621	polarity reversed
+EU_az040	NL.G352..HHZ	53.2549	6.8621	polarity reversed
+EU_az040	NL.G353..HHZ	53.2549	6.8621	polarity reversed
+EU_az040	NL.G354..HHZ	53.2549	6.8621	ambiguous first P arrival
+EU_az040	NL.G361..HHZ	53.2651	6.9245	polarity reversed
+EU_az040	NL.G362..HHZ	53.2651	6.9245	polarity reversed
+EU_az040	NL.G363..HHZ	53.2651	6.9245	polarity reversed
+EU_az040	NL.G364..HHZ	53.2651	6.9245	polarity reversed
+EU_az040	NL.G371..HHZ	53.2740	7.0350	polarity reversed
+EU_az040	NL.G372..HHZ	53.2740	7.0350	polarity reversed
+EU_az040	NL.G373..HHZ	53.2740	7.0350	polarity reversed
+EU_az040	NL.G374..HHZ	53.2740	7.0350	low correlation with aligned P stack
+EU_az040	NL.G381..HHZ	53.2005	6.5476	polarity reversed
+EU_az040	NL.G382..HHZ	53.2005	6.5476	polarity reversed
+EU_az040	NL.G383..HHZ	53.2005	6.5476	polarity reversed
+EU_az040	NL.G384..HHZ	53.2005	6.5476	polarity reversed
+EU_az040	NL.G391..HHZ	53.2253	6.7241	polarity reversed
+EU_az040	NL.G392..HHZ	53.2253	6.7241	polarity reversed
+EU_az040	NL.G393..HHZ	53.2253	6.7241	polarity reversed
+EU_az040	NL.G394..HHZ	53.2253	6.7241	polarity reversed
+EU_az040	NL.G401..HHZ	53.2250	6.8099	polarity reversed
+EU_az040	NL.G402..HHZ	53.2250	6.8099	polarity reversed
+EU_az040	NL.G403..HHZ	53.2250	6.8099	polarity reversed
+EU_az040	NL.G404..HHZ	53.2250	6.8099	polarity reversed
+EU_az040	NL.G411..HHZ	53.2234	6.8919	polarity reversed
+EU_az040	NL.G412..HHZ	53.2234	6.8919	polarity reversed
+EU_az040	NL.G413..HHZ	53.2234	6.8919	polarity reversed
+EU_az040	NL.G414..HHZ	53.2234	6.8919	polarity reversed
+EU_az040	NL.G421..HHZ	53.2217	6.9886	polarity reversed
+EU_az040	NL.G422..HHZ	53.2217	6.9886	polarity reversed
+EU_az040	NL.G423..HHZ	53.2217	6.9886	polarity reversed
+EU_az040	NL.G424..HHZ	53.2217	6.9886	polarity reversed
+EU_az040	NL.G431..HHZ	53.2319	7.0791	polarity reversed
+EU_az040	NL.G432..HHZ	53.2319	7.0791	polarity reversed
+EU_az040	NL.G433..HHZ	53.2319	7.0791	polarity reversed
+EU_az040	NL.G434..HHZ	53.2319	7.0791	polarity reversed
+EU_az040	NL.G441..HHZ	53.2042	6.6840	polarity reversed
+EU_az040	NL.G442..HHZ	53.2042	6.6840	polarity reversed
+EU_az040	NL.G443..HHZ	53.2042	6.6840	low correlation with aligned P stack
+EU_az040	NL.G444..HHZ	53.2042	6.6840	polarity reversed
+EU_az040	NL.G451..HHZ	53.1995	6.7645	polarity reversed
+EU_az040	NL.G452..HHZ	53.1995	6.7645	polarity reversed
+EU_az040	NL.G453..HHZ	53.1995	6.7645	polarity reversed
+EU_az040	NL.G454..HHZ	53.1995	6.7645	polarity reversed
+EU_az040	NL.G461..HHZ	53.1978	6.8498	low correlation with aligned P stack
+EU_az040	NL.G462..HHZ	53.1978	6.8498	polarity reversed
+EU_az040	NL.G463..HHZ	53.1978	6.8498	polarity reversed
+EU_az040	NL.G464..HHZ	53.1978	6.8498	polarity reversed
+EU_az040	NL.G471..HHZ	53.1964	6.9413	ambiguous first P arrival
+EU_az040	NL.G472..HHZ	53.1964	6.9413	polarity reversed
+EU_az040	NL.G473..HHZ	53.1964	6.9413	polarity reversed
+EU_az040	NL.G474..HHZ	53.1964	6.9413	polarity reversed
+EU_az040	NL.G481..HHZ	53.1973	7.0290	polarity reversed
+EU_az040	NL.G482..HHZ	53.1973	7.0290	polarity reversed
+EU_az040	NL.G483..HHZ	53.1973	7.0290	polarity reversed
+EU_az040	NL.G484..HHZ	53.1973	7.0290	polarity reversed
+EU_az040	NL.G491..HHZ	53.1765	6.7306	polarity reversed
+EU_az040	NL.G492..HHZ	53.1765	6.7306	polarity reversed
+EU_az040	NL.G493..HHZ	53.1765	6.7306	polarity reversed
+EU_az040	NL.G494..HHZ	53.1765	6.7306	polarity reversed
+EU_az040	NL.G501..HHZ	53.1745	6.8093	polarity reversed
+EU_az040	NL.G502..HHZ	53.1745	6.8093	polarity reversed
+EU_az040	NL.G503..HHZ	53.1745	6.8093	polarity reversed
+EU_az040	NL.G504..HHZ	53.1745	6.8093	polarity reversed
+EU_az040	NL.G511..HHZ	53.1732	6.8848	polarity reversed
+EU_az040	NL.G512..HHZ	53.1732	6.8848	polarity reversed
+EU_az040	NL.G513..HHZ	53.1732	6.8848	ambiguous first P arrival
+EU_az040	NL.G514..HHZ	53.1732	6.8848	polarity reversed
+EU_az040	NL.G521..HHZ	53.1699	6.9837	polarity reversed
+EU_az040	NL.G522..HHZ	53.1699	6.9837	polarity reversed
+EU_az040	NL.G523..HHZ	53.1699	6.9837	polarity reversed
+EU_az040	NL.G524..HHZ	53.1699	6.9837	ambiguous first P arrival
+EU_az040	NL.G531..HHZ	53.1674	7.0801	polarity reversed
+EU_az040	NL.G532..HHZ	53.1674	7.0801	polarity reversed
+EU_az040	NL.G533..HHZ	53.1674	7.0801	polarity reversed
+EU_az040	NL.G534..HHZ	53.1674	7.0801	polarity reversed
+EU_az040	NL.G541..HHZ	53.1243	6.7580	polarity reversed
+EU_az040	NL.G542..HHZ	53.1243	6.7580	polarity reversed
+EU_az040	NL.G543..HHZ	53.1243	6.7580	polarity reversed
+EU_az040	NL.G544..HHZ	53.1243	6.7580	polarity reversed
+EU_az040	NL.G551..HHZ	53.1433	6.8461	polarity reversed
+EU_az040	NL.G552..HHZ	53.1433	6.8461	polarity reversed
+EU_az040	NL.G553..HHZ	53.1433	6.8461	polarity reversed
+EU_az040	NL.G554..HHZ	53.1433	6.8461	polarity reversed
+EU_az040	NL.G561..HHZ	53.1484	6.9309	polarity reversed
+EU_az040	NL.G562..HHZ	53.1484	6.9309	polarity reversed
+EU_az040	NL.G563..HHZ	53.1484	6.9309	polarity reversed
+EU_az040	NL.G564..HHZ	53.1484	6.9309	polarity reversed
+EU_az040	NL.G571..HHZ	53.1351	7.0222	polarity reversed
+EU_az040	NL.G572..HHZ	53.1351	7.0222	polarity reversed
+EU_az040	NL.G573..HHZ	53.1351	7.0222	polarity reversed
+EU_az040	NL.G574..HHZ	53.1351	7.0222	polarity reversed
+EU_az040	NL.G581..HHZ	53.1103	6.9071	polarity reversed
+EU_az040	NL.G582..HHZ	53.1103	6.9071	polarity reversed
+EU_az040	NL.G583..HHZ	53.1103	6.9071	polarity reversed
+EU_az040	NL.G584..HHZ	53.1103	6.9071	polarity reversed
+EU_az040	NL.G591..HHZ	53.1160	6.9877	polarity reversed
+EU_az040	NL.G592..HHZ	53.1160	6.9877	polarity reversed
+EU_az040	NL.G593..HHZ	53.1160	6.9877	polarity reversed
+EU_az040	NL.G594..HHZ	53.1160	6.9877	polarity reversed
+EU_az040	NL.G601..HHZ	53.2979	7.0752	polarity reversed
+EU_az040	NL.G602..HHZ	53.2979	7.0752	polarity reversed
+EU_az040	NL.G603..HHZ	53.2979	7.0752	polarity reversed
+EU_az040	NL.G604..HHZ	53.2979	7.0752	low correlation with aligned P stack
+EU_az040	NL.G611..HHZ	53.3819	6.6813	polarity reversed
+EU_az040	NL.G612..HHZ	53.3819	6.6813	polarity reversed
+EU_az040	NL.G613..HHZ	53.3819	6.6813	polarity reversed
+EU_az040	NL.G614..HHZ	53.3819	6.6813	polarity reversed
+EU_az040	NL.G621..HHZ	53.3870	6.8419	polarity reversed
+EU_az040	NL.G622..HHZ	53.3870	6.8419	polarity reversed
+EU_az040	NL.G623..HHZ	53.3870	6.8419	polarity reversed
+EU_az040	NL.G624..HHZ	53.3870	6.8419	polarity reversed
+EU_az040	NL.G631..HHZ	53.3314	6.9109	polarity reversed
+EU_az040	NL.G632..HHZ	53.3314	6.9109	polarity reversed
+EU_az040	NL.G633..HHZ	53.3314	6.9109	polarity reversed
+EU_az040	NL.G634..HHZ	53.3314	6.9109	polarity reversed
+EU_az040	NL.G641..HHZ	53.2207	7.0380	polarity reversed
+EU_az040	NL.G642..HHZ	53.2207	7.0380	polarity reversed
+EU_az040	NL.G643..HHZ	53.2207	7.0380	polarity reversed
+EU_az040	NL.G644..HHZ	53.2207	7.0380	polarity reversed
+EU_az040	NL.G651..HHZ	53.1692	6.9543	ambiguous first P arrival
+EU_az040	NL.G652..HHZ	53.1692	6.9543	polarity reversed
+EU_az040	NL.G653..HHZ	53.1692	6.9543	polarity reversed
+EU_az040	NL.G654..HHZ	53.1692	6.9543	polarity reversed
+EU_az040	NL.G661..HHZ	53.1794	6.5852	polarity reversed
+EU_az040	NL.G662..HHZ	53.1794	6.5852	polarity reversed
+EU_az040	NL.G663..HHZ	53.1794	6.5852	polarity reversed
+EU_az040	NL.G664..HHZ	53.1794	6.5852	polarity reversed
+EU_az040	NL.G671..HHZ	53.3213	6.8228	polarity reversed
+EU_az040	NL.G672..HHZ	53.3213	6.8228	polarity reversed
+EU_az040	NL.G673..HHZ	53.3213	6.8228	ambiguous first P arrival
+EU_az040	NL.G674..HHZ	53.3213	6.8228	polarity reversed
+EU_az040	NL.G681..HHZ	53.2351	6.6347	polarity reversed
+EU_az040	NL.G682..HHZ	53.2351	6.6347	polarity reversed
+EU_az040	NL.G683..HHZ	53.2351	6.6347	polarity reversed
+EU_az040	NL.G684..HHZ	53.2351	6.6347	polarity reversed
+EU_az040	NL.G691..HHZ	53.2128	6.6438	polarity reversed
+EU_az040	NL.G692..HHZ	53.2128	6.6438	polarity reversed
+EU_az040	NL.G693..HHZ	53.2128	6.6438	polarity reversed
+EU_az040	NL.G694..HHZ	53.2128	6.6438	polarity reversed
+EU_az040	NL.G701..HHZ	53.2407	6.5379	polarity reversed
+EU_az040	NL.G702..HHZ	53.2407	6.5379	polarity reversed
+EU_az040	NL.G703..HHZ	53.2407	6.5379	polarity reversed
+EU_az040	NL.G704..HHZ	53.2407	6.5379	ambiguous first P arrival
+EU_az040	NL.GK011..HHZ	53.2906	6.2471	polarity reversed
+EU_az040	NL.GK012..HHZ	53.2906	6.2471	polarity reversed
+EU_az040	NL.GK013..HHZ	53.2906	6.2471	polarity reversed
+EU_az040	NL.GK014..HHZ	53.2906	6.2471	polarity reversed
+EU_az040	NL.GK022..HHZ	53.3010	6.2927	polarity reversed
+EU_az040	NL.GK024..HHZ	53.3010	6.2927	polarity reversed
+EU_az040	NL.GK031..HHZ	53.2827	6.3056	polarity reversed
+EU_az040	NL.GK032..HHZ	53.2827	6.3056	polarity reversed
+EU_az040	NL.GK033..HHZ	53.2827	6.3056	polarity reversed
+EU_az040	NL.GK034..HHZ	53.2827	6.3056	polarity reversed
+EU_az040	NL.GK041..HHZ	53.2462	6.3261	polarity reversed
+EU_az040	NL.GK042..HHZ	53.2462	6.3261	polarity reversed
+EU_az040	NL.GK043..HHZ	53.2462	6.3261	ambiguous first P arrival
+EU_az040	NL.GK044..HHZ	53.2462	6.3261	polarity reversed
+EU_az040	NL.HWF1.01.HHZ	53.0710	6.3512	polarity reversed
+EU_az040	NL.HWF3.01.HHZ	53.0710	6.3512	ambiguous first P arrival
+EU_az040	NL.HWF4.01.HHZ	53.0710	6.3512	polarity reversed
+EU_az040	NL.J01..HHZ	52.7650	5.0545	ambiguous first P arrival
+EU_az040	NL.J02.01.HHZ	52.7255	5.1948	ambiguous first P arrival
+EU_az040	NL.L1064..HHZ	52.8744	6.9844	polarity reversed
+EU_az040	NL.L1065..HHZ	52.8744	6.9844	polarity reversed
+EU_az040	NL.L1066..HHZ	52.8744	6.9844	polarity reversed
+EU_az040	NL.L1067..HHZ	52.8744	6.9844	polarity reversed
+EU_az040	NL.L1071..HHZ	52.9213	7.0963	polarity reversed
+EU_az040	NL.L1072..HHZ	52.9205	7.0936	polarity reversed
+EU_az040	NL.L1073..HHZ	52.9195	7.0960	polarity reversed
+EU_az040	NL.L1074..HHZ	52.9204	7.0953	polarity reversed
+EU_az040	NL.L1075..HHZ	52.9204	7.0953	polarity reversed
+EU_az040	NL.L1076..HHZ	52.9204	7.0953	polarity reversed
+EU_az040	NL.L1077..HHZ	52.9204	7.0953	polarity reversed
+EU_az040	NL.L2061..HHZ	52.8094	6.8247	ambiguous first P arrival
+EU_az040	NL.L2062..HHZ	52.8111	6.8237	polarity reversed
+EU_az040	NL.L2063..HHZ	52.8097	6.8218	ambiguous first P arrival
+EU_az040	NL.L2064..HHZ	52.8100	6.8234	polarity reversed
+EU_az040	NL.L2065..HHZ	52.8100	6.8234	ambiguous first P arrival
+EU_az040	NL.L2066..HHZ	52.8100	6.8234	ambiguous first P arrival
+EU_az040	NL.L2067..HHZ	52.8100	6.8234	polarity reversed
+EU_az040	NL.L2081..HHZ	52.6700	6.9200	ambiguous first P arrival
+EU_az040	NL.L2082..HHZ	52.6684	6.9187	low correlation with aligned P stack
+EU_az040	NL.L2083..HHZ	52.6699	6.9170	SNR below 2.0
+EU_az040	NL.L2084..HHZ	52.6695	6.9186	polarity reversed
+EU_az040	NL.L2085..HHZ	52.6695	6.9186	ambiguous first P arrival
+EU_az040	NL.L2086..HHZ	52.6695	6.9186	polarity reversed
+EU_az040	NL.L2087..HHZ	52.6695	6.9186	ambiguous first P arrival
+EU_az040	NL.L4111..HHZ	53.0310	6.6300	SNR below 2.0
+EU_az040	NL.L4112..HHZ	53.0315	6.6328	polarity reversed
+EU_az040	NL.L4113..HHZ	53.0328	6.6307	SNR below 2.0
+EU_az040	NL.L4114..HHZ	53.0318	6.6312	polarity reversed
+EU_az040	NL.L4115..HHZ	53.0318	6.6312	SNR below 2.0
+EU_az040	NL.L4116..HHZ	53.0318	6.6312	SNR below 2.0
+EU_az040	NL.L4117..HHZ	53.0318	6.6312	SNR below 2.0
+EU_az040	NL.N011..HHZ	53.1185	6.4733	polarity reversed
+EU_az040	NL.N012..HHZ	53.1185	6.4733	polarity reversed
+EU_az040	NL.N013..HHZ	53.1185	6.4733	polarity reversed
+EU_az040	NL.N014..HHZ	53.1185	6.4733	polarity reversed
+EU_az040	NL.N021..HHZ	53.0720	6.4530	polarity reversed
+EU_az040	NL.N022..HHZ	53.0720	6.4530	polarity reversed
+EU_az040	NL.N023..HHZ	53.0720	6.4530	polarity reversed
+EU_az040	NL.N024..HHZ	53.0720	6.4530	polarity reversed
+EU_az040	NL.N031..HHZ	53.1110	6.4045	polarity reversed
+EU_az040	NL.N032..HHZ	53.1110	6.4045	polarity reversed
+EU_az040	NL.N033..HHZ	53.1110	6.4045	polarity reversed
+EU_az040	NL.N034..HHZ	53.1110	6.4045	polarity reversed
+EU_az040	NL.NH011..HHZ	52.5657	4.9965	polarity reversed
+EU_az040	NL.NH012..HHZ	52.5657	4.9965	polarity reversed
+EU_az040	NL.NH013..HHZ	52.5657	4.9965	polarity reversed
+EU_az040	NL.NH014..HHZ	52.5657	4.9965	polarity reversed
+EU_az040	NL.NIW3.01.HHZ	53.3548	6.0430	ambiguous first P arrival
+EU_az040	NL.OTL1.01.HHZ	52.6289	4.8227	polarity reversed
+EU_az040	NL.OTL2.01.HHZ	52.6289	4.8227	polarity reversed
+EU_az040	NL.OTL3.01.HHZ	52.6289	4.8227	polarity reversed
+EU_az040	NL.OTL4.01.HHZ	52.6289	4.8227	polarity reversed
+EU_az040	NL.PPB1.01.HHZ	52.6526	4.6700	polarity reversed
+EU_az040	NL.PPB2.01.HHZ	52.6526	4.6700	polarity reversed
+EU_az040	NL.PPB3.01.HHZ	52.6526	4.6700	polarity reversed
+EU_az040	NL.PPB4.01.HHZ	52.6526	4.6700	ambiguous first P arrival
+EU_az040	NL.SL013..HHZ	52.8551	4.8683	ambiguous first P arrival
+EU_az040	NL.SL014..HHZ	52.8551	4.8683	polarity reversed
+EU_az040	NL.SPY1.01.HHZ	53.4098	6.7838	SNR below 2.0
+EU_az040	NL.SPY2.01.HHZ	53.4098	6.7838	ambiguous first P arrival
+EU_az040	NL.SPY3.01.HHZ	53.4098	6.7838	SNR below 2.0
+EU_az040	NL.SPY4.01.HHZ	53.4098	6.7838	polarity reversed
+EU_az040	NL.SUH2.01.HHZ	53.2113	6.2110	polarity reversed
+EU_az040	NL.SUH4.01.HHZ	53.2113	6.2110	polarity reversed
+EU_az040	NL.T021..HHZ	52.4634	6.9787	polarity reversed
+EU_az040	NL.T022..HHZ	52.4634	6.9787	polarity reversed
+EU_az040	NL.T023..HHZ	52.4634	6.9787	polarity reversed
+EU_az040	NL.T024..HHZ	52.4634	6.9787	polarity reversed
+EU_az040	NL.T031..HHZ	52.4297	6.7918	polarity reversed
+EU_az040	NL.T032..HHZ	52.4297	6.7918	polarity reversed
+EU_az040	NL.T033..HHZ	52.4297	6.7918	polarity reversed
+EU_az040	NL.T034..HHZ	52.4297	6.7918	polarity reversed
+EU_az040	NL.T041..HHZ	52.4375	6.8905	polarity reversed
+EU_az040	NL.T042..HHZ	52.4375	6.8905	polarity reversed
+EU_az040	NL.T043..HHZ	52.4375	6.8905	polarity reversed
+EU_az040	NL.T044..HHZ	52.4375	6.8905	polarity reversed
+EU_az040	NL.T051..HHZ	52.3806	6.9057	polarity reversed
+EU_az040	NL.T052..HHZ	52.3806	6.9057	polarity reversed
+EU_az040	NL.T053..HHZ	52.3806	6.9057	polarity reversed
+EU_az040	NL.T054..HHZ	52.3806	6.9057	polarity reversed
+EU_az040	NL.T061..HHZ	52.3432	6.9097	ambiguous first P arrival
+EU_az040	NL.T062..HHZ	52.3432	6.9097	polarity reversed
+EU_az040	NL.T063..HHZ	52.3432	6.9097	polarity reversed
+EU_az040	NL.T064..HHZ	52.3432	6.9097	polarity reversed
+EU_az040	NL.T081..HHZ	52.3893	6.9965	polarity reversed
+EU_az040	NL.T082..HHZ	52.3893	6.9965	polarity reversed
+EU_az040	NL.T083..HHZ	52.3893	6.9965	polarity reversed
+EU_az040	NL.T084..HHZ	52.3893	6.9965	polarity reversed
+EU_az040	NL.VBG1.01.HHZ	52.5440	6.6693	ambiguous first P arrival
+EU_az040	NL.VBG2.01.HHZ	52.5440	6.6693	ambiguous first P arrival
+EU_az040	NL.VBG3.01.HHZ	52.5440	6.6693	polarity reversed
+EU_az040	NL.VBG4.01.HHZ	52.5440	6.6693	ambiguous first P arrival
+EU_az040	NL.VLW1.01.HHZ	52.9682	7.0972	ambiguous first P arrival
+EU_az040	NL.VLW3.01.HHZ	52.9682	7.0972	polarity reversed
+EU_az040	NL.VNDM1..HHZ	53.1151	6.8390	polarity reversed
+EU_az040	NL.VNDM2..HHZ	53.1151	6.8390	polarity reversed
+EU_az040	NL.VNDM3..HHZ	53.1151	6.8390	polarity reversed
+EU_az040	NL.VNDM4..HHZ	53.1151	6.8390	polarity reversed
+EU_az040	NL.WDB2.01.HHZ	53.2083	6.7355	ambiguous first P arrival
+EU_az040	NL.WDB4.01.HHZ	53.2083	6.7355	polarity reversed
+EU_az040	NL.WMH1.01.HHZ	52.7096	4.7498	polarity reversed
+EU_az040	NL.WMH2.01.HHZ	52.7096	4.7498	polarity reversed
+EU_az040	NL.WMH3.01.HHZ	52.7096	4.7498	polarity reversed
+EU_az040	NL.WMH4.01.HHZ	52.7096	4.7498	polarity reversed
+EU_az040	NL.WYN3.00.HHZ	53.1995	5.4578	SNR below 2.0
+EU_az040	NL.ZH011..HHZ	51.9137	4.2881	polarity reversed
+EU_az040	NL.ZH012..HHZ	51.9137	4.2881	polarity reversed
+EU_az040	NL.ZH013..HHZ	51.9137	4.2881	polarity reversed
+EU_az040	NL.ZH014..HHZ	51.9137	4.2881	polarity reversed
+EU_az040	NL.ZH021..HHZ	52.0744	4.4884	polarity reversed
+EU_az040	NL.ZH022..HHZ	52.0744	4.4884	low correlation with aligned P stack
+EU_az040	NL.ZH023..HHZ	52.0744	4.4884	polarity reversed
+EU_az040	NL.ZH024..HHZ	52.0744	4.4884	polarity reversed
+EU_az040	NL.ZH031..HHZ	51.9783	4.4001	polarity reversed
+EU_az040	NL.ZH032..HHZ	51.9783	4.4001	polarity reversed
+EU_az040	NL.ZH033..HHZ	51.9783	4.4001	polarity reversed
+EU_az040	NL.ZH034..HHZ	51.9783	4.4001	polarity reversed
+EU_az040	NL.ZH041..HHZ	51.8417	4.3626	polarity reversed
+EU_az040	NL.ZH042..HHZ	51.8417	4.3626	low correlation with aligned P stack
+EU_az040	NL.ZH043..HHZ	51.8417	4.3626	polarity reversed
+EU_az040	NL.ZH044..HHZ	51.8417	4.3626	polarity reversed
+EU_az040	NL.ZH061..HHZ	51.9781	4.2204	polarity reversed
+EU_az040	NL.ZH062..HHZ	51.9781	4.2204	polarity reversed
+EU_az040	NL.ZH063..HHZ	51.9781	4.2204	polarity reversed
+EU_az040	NL.ZH064..HHZ	51.9781	4.2204	polarity reversed
+EU_az040	NL.ZLV1.01.HHZ	53.0921	6.7533	ambiguous first P arrival
+EU_az040	NL.ZLV2.01.HHZ	53.0921	6.7533	polarity reversed
+EU_az040	NL.ZLV3.01.HHZ	53.0921	6.7533	ambiguous first P arrival
+EU_az040	NL.ZLV4.01.HHZ	53.0921	6.7533	polarity reversed
+EU_az040	NO.ARB5.00.BHZ	69.5363	25.4985	ambiguous first P arrival
+EU_az040	NO.ARC6.00.BHZ	69.5341	25.4882	ambiguous first P arrival
+EU_az040	NO.ARC7.00.BHZ	69.5396	25.4936	ambiguous first P arrival
+EU_az040	NO.ARD6.00.BHZ	69.5227	25.4900	low correlation with aligned P stack
+EU_az040	NO.ARD7.00.BHZ	69.5294	25.4707	ambiguous first P arrival
+EU_az040	NO.ARD8.00.BHZ	69.5384	25.4686	ambiguous first P arrival
+EU_az040	NO.ARD9.00.BHZ	69.5454	25.4857	ambiguous first P arrival
+AK_az000	NO.BRBB.00.HHZ	78.095299	14.2149	array left out, grade D
+EU_az040	NO.JMIC.00.HHZ	70.9866	-8.5057	SNR below 2.0
+EU_az040	NO.NAO00.00.BHZ	60.8237	10.8324	ambiguous first P arrival
+EU_az040	NO.NAO05.00.BHZ	60.8507	10.8193	polarity reversed
+EU_az040	NO.NB201.00.BHZ	61.0495	11.2939	ambiguous first P arrival
+EU_az040	NO.NB205.00.BHZ	61.0710	11.1977	ambiguous first P arrival
+EU_az040	NO.NC203.00.BHZ	61.2438	10.8318	ambiguous first P arrival
+EU_az040	NO.NC305.00.BHZ	61.2979	11.4035	ambiguous first P arrival
+EU_az040	NO.NC400.00.BHZ	61.0791	11.7189	ambiguous first P arrival
+EU_az040	NO.NC401.00.BHZ	61.0804	11.7994	ambiguous first P arrival
+AK_az000	NS.BJO1.00.HHZ	74.50367	19.00383	array left out, grade D
+EU_az040	NS.FAUS.00.HHZ	67.3820	15.2877	ambiguous first P arrival
+EU_az040	NS.HAMF.00.HHZ	70.6425	23.6842	ambiguous first P arrival
+EU_az040	NS.JMI.00.HHZ	70.9268	-8.7267	SNR below 2.0
+EU_az040	NS.JNW.00.HHZ	71.0273	-8.4237	SNR below 2.0
+EU_az040	NS.KTK1.00.HHZ	69.0117	23.2372	ambiguous first P arrival
+EU_az040	NS.LEIR.00.HHZ	66.1118	13.1150	ambiguous first P arrival
+EU_az040	NS.LOSSI.00.HHZ	68.1910	17.7915	ambiguous first P arrival
+EU_az040	NS.NSS.00.HHZ	64.5303	11.9658	ambiguous first P arrival
+EU_az040	NS.RAUS.00.HHZ	66.4365	14.0420	ambiguous first P arrival
+EU_az040	NS.STEI.00.HHZ	67.9300	15.2420	ambiguous first P arrival
+EU_az040	NS.VADS.00.HHZ	70.1202	29.3650	SNR below 2.0
+AK_az340	NV.NC27..HHZ	47.7626	-127.7581	ambiguous first P arrival
+AK_az340	NV.NC89..HHZ	48.6705	-126.8488	ambiguous first P arrival
+SA_az140	ON.ABR01..HHZ	-17.9646	-38.6959	SNR below 2.0
+SA_az140	ON.ALF01..HHZ	-20.6169	-40.7252	SNR below 2.0
+AK_az340	OO.AXBA1..HHZ	45.8202	-129.7367	ambiguous first P arrival
+AK_az340	OO.HYSB1..HHZ	44.5098	-125.4053	ambiguous first P arrival
+EU_az040	PE.PAPL..HHZ	41.2990	-75.2139	ambiguous first P arrival
+EU_az040	PE.POV1.00.HHZ	41.1838	-78.5784	ambiguous first P arrival
+EU_az040	PE.POV3.00.HHZ	41.2165	-78.6026	ambiguous first P arrival
+EU_az040	PE.POV4.00.HHZ	41.1610	-78.6332	ambiguous first P arrival
+EU_az040	PM.PMOZ..HHZ	32.8230	-17.1972	response removal failed
+EU_az040	PM.ROSA..BHZ	38.7208	-28.2470	SNR below 2.0
+AK_az340	PQ.HAKB..HHZ	51.6474	-128.1423	ambiguous first P arrival
+AK_az340	PQ.NBC4..HHZ	55.6873	-120.6602	SNR below 2.0
+SA_az090	PR.CELP.00.HHZ	18.0749	-66.5792	low correlation with aligned P stack
+SA_az090	PR.ECPR.00.HHZ	18.3188	-66.3629	low correlation with aligned P stack
+SA_az090	PR.IGPR.00.HHZ	17.9655	-66.1069	low correlation with aligned P stack
+CAR_az085	PR.MTP.00.HHZ	18.097254	-65.55272	array left out, grade D
+SA_az090	PR.PRSN.00.HHZ	18.2175	-67.1447	low correlation with aligned P stack
+SA_az090	PR.UUPR.00.HHZ	18.2528	-66.7202	low correlation with aligned P stack
+PAC_az260	PT.HILB..HHZ	19.7033	-155.080597	array left out, grade D
+PAC_az260	PT.HLK..HHZ	20.758301	-156.247894	array left out, grade D
+PAC_az260	PT.HON..HHZ	21.316401	-157.997696	array left out, grade D
+PAC_az260	PT.HPAH..HHZ	20.0303	-155.697296	array left out, grade D
+PAC_az260	PT.KHLH..HHZ	20.8972	-156.426407	array left out, grade D
+PAC_az260	PT.KHLU..HHZ	19.591999	-155.893097	array left out, grade D
+PAC_az260	PT.KHU..HHZ	19.246099	-155.615005	array left out, grade D
+AK_az340	RV.EGLEA..HHZ	54.4571	-116.4405	ambiguous first P arrival
+AK_az340	RV.STPRA..HHZ	55.6606	-115.8323	ambiguous first P arrival
+EU_az040	SS.COI..HHZ	40.2080	-8.4124	SNR below 2.0
+AK_az340	TD.TD006..HHZ	53.0013	-115.6222	ambiguous first P arrival
+EU_az040	TH.BBWF..HHZ	50.7362	10.5037	low correlation with aligned P stack
+EU_az040	TH.CRUX..HHZ	50.6020	10.7921	low correlation with aligned P stack
+EU_az040	TH.HWTS..HHZ	50.5923	11.4722	low correlation with aligned P stack
+EU_az040	TH.LUHNE..HHZ	51.2538	10.4194	low correlation with aligned P stack
+EU_az040	TH.MEHR..HHZ	51.2833	10.6588	low correlation with aligned P stack
+EU_az040	TH.MENTE..HHZ	51.3156	10.5798	low correlation with aligned P stack
+EU_az040	TH.MUEN..HHZ	51.4222	10.6672	low correlation with aligned P stack
+EU_az040	TH.SONN..HHZ	51.5322	10.4260	low correlation with aligned P stack
+EU_az040	TH.VITZ..HHZ	50.8876	10.0916	low correlation with aligned P stack
+AK_az340	UO.ALSE..HHZ	44.3818	-123.5904	ambiguous first P arrival
+AK_az340	UO.KBO..HHZ	42.2124	-124.2260	ambiguous first P arrival
+AK_az340	UO.KEB..HHZ	42.8724	-124.3342	ambiguous first P arrival
+AK_az340	UO.LAIR..HHZ	43.1615	-123.9314	ambiguous first P arrival
+AK_az340	UO.LOKI..HHZ	45.0621	-123.1075	ambiguous first P arrival
+AK_az340	UO.PERY..HHZ	45.0409	-123.2602	ambiguous first P arrival
+EU_az040	UP.AAL..HHZ	60.1780	19.9936	ambiguous first P arrival
+EU_az040	UP.BREU..HHZ	63.8908	18.5777	SNR below 2.0
+EU_az040	UP.DEL..HHZ	56.4701	13.8705	ambiguous first P arrival
+EU_az040	UP.LANU..HHZ	68.0473	21.9962	ambiguous first P arrival
+EU_az040	UP.NOD..HHZ	63.4428	14.8573	ambiguous first P arrival
+EU_az040	UP.SJUU..HHZ	65.5080	21.6055	low correlation with aligned P stack
+EU_az040	UP.UPP..HHZ	59.8576	17.6229	ambiguous first P arrival
+EU_az040	UP.VIKU..HHZ	58.5017	16.6992	low correlation with aligned P stack
+AK_az340	US.DGMT.00.BHZ	48.4702	-104.1959	ambiguous first P arrival
+AK_az000	US.EYMN.00.BHZ	47.9462	-91.4953	array left out, grade D
+AK_az340	UW.ANGUS..HHZ	47.1008	-123.4928	ambiguous first P arrival
+AK_az340	UW.BRAN..HHZ	45.9734	-117.2277	ambiguous first P arrival
+AK_az340	UW.CHIMA..HHZ	48.0105	-122.7806	ambiguous first P arrival
+AK_az340	UW.HANS..HHZ	47.9074	-122.5694	ambiguous first P arrival
+AK_az340	UW.JEDS..HHZ	43.7516	-124.0490	ambiguous first P arrival
+AK_az340	UW.KREP..HHZ	45.8852	-121.4597	ambiguous first P arrival
+AK_az340	UW.LEBA..HHZ	46.5459	-123.5632	low correlation with aligned P stack
+AK_az340	UW.LOKMT..HHZ	47.1496	-120.7894	ambiguous first P arrival
+AK_az340	UW.MANO..HHZ	46.9511	-120.7247	ambiguous first P arrival
+AK_az340	UW.NATEM..HHZ	48.1059	-122.8185	ambiguous first P arrival
+AK_az340	UW.OSQM..HHZ	48.0432	-123.1314	ambiguous first P arrival
+AK_az340	UW.TBLMT..HHZ	47.1731	-120.5983	ambiguous first P arrival
+AK_az340	UW.TKEY..HHZ	47.1786	-122.7715	ambiguous first P arrival
+AK_az340	UW.TOLE..HHZ	46.4527	-122.8454	ambiguous first P arrival
+EU_az040	VI.FAG..HHZ	63.8748	-16.6536	SNR below 2.0
+CAR_az085	WI.CBE.00.HHZ	16.066958	-61.611075	array left out, grade D
+EU_az040	WU.BASO..HHZ	44.0133	-81.6649	low correlation with aligned P stack
+EU_az040	WU.BWLO..HHZ	44.1174	-81.1383	low correlation with aligned P stack
+EU_az040	WU.DRCO..HHZ	43.8764	-78.7022	low correlation with aligned P stack
+EU_az040	WU.MEDO..HHZ	43.1645	-78.4547	SNR below 2.0
+EU_az040	WU.TORO..HHZ	43.6135	-79.3434	low correlation with aligned P stack
+AK_az340	XL.MG07..HHZ	55.7836	-120.4020	SNR below 2.0
+SA_az140	XZ.MB08.00.HHZ	-26.5677	-70.0531	polarity reversed
+SA_az140	XZ.MB11.00.HHZ	-28.4803	-71.2146	polarity reversed
+SA_az140	XZ.MB16.00.HHZ	-30.2678	-71.6229	polarity reversed
+SA_az140	XZ.MB18.00.HHZ	-26.8434	-70.7901	polarity reversed
+AK_az340	YI.QCB01..HHZ	56.1705	-135.4813	SNR below 2.0
+AK_az340	YI.QCB02..HHZ	55.9774	-135.5904	SNR below 2.0
+AK_az340	YI.QCB03..HHZ	56.0303	-135.2757	SNR below 2.0
+AK_az340	YI.QCB04..HHZ	55.9805	-135.3990	SNR below 2.0
+AK_az340	YI.QCB05..HHZ	55.8177	-135.4441	SNR below 2.0
+AK_az340	YI.QCB06..HHZ	55.8240	-135.2653	SNR below 2.0
+AK_az340	YI.QCB08..HHZ	55.6992	-135.5257	SNR below 2.0
+AK_az340	YI.QCB09..HHZ	55.7202	-135.2900	SNR below 2.0
+AK_az340	YI.QCB10..HHZ	55.7199	-135.0405	SNR below 2.0
+AK_az340	YI.QCB11..HHZ	55.6112	-135.4718	SNR below 2.0
+AK_az340	YI.QCB12..HHZ	55.6024	-135.2483	SNR below 2.0
+AK_az340	YI.QCB13..HHZ	55.6204	-135.0493	SNR below 2.0
+AK_az340	YI.QCB14..HHZ	55.6404	-134.8999	SNR below 2.0
+AK_az340	YI.QCB15..HHZ	55.4912	-135.1503	SNR below 2.0
+AK_az340	YI.QCB16..HHZ	55.5297	-134.9707	SNR below 2.0
+AK_az340	YI.QCB17..HHZ	55.5800	-134.8099	SNR below 2.0
+AK_az340	YI.QCB18..HHZ	55.3887	-135.0596	SNR below 2.0
+AK_az340	YI.QCB20..HHZ	55.4959	-134.7877	SNR below 2.0
+AK_az340	YI.QCB22..HHZ	55.3525	-134.8808	SNR below 2.0
+AK_az340	YI.QCB23..HHZ	55.4302	-134.6898	SNR below 2.0
+AK_az340	YI.QCB24..HHZ	55.2275	-134.9156	SNR below 2.0
+AK_az340	YI.QCB25..HHZ	55.2406	-134.7518	SNR below 2.0
+AK_az340	YI.QCB26..HHZ	55.3530	-134.6585	SNR below 2.0
+AK_az340	YI.QCB27..HHZ	55.2651	-134.5809	SNR below 2.0
+EU_az040	Z3.A100A.00.HHZ	48.4530	8.9260	low correlation with aligned P stack
+EU_az040	Z3.A101B.00.HHZ	48.1182	8.5502	low correlation with aligned P stack
+EU_az040	Z3.A102A.00.HHZ	48.1402	9.1993	low correlation with aligned P stack
+EU_az040	Z3.A103D.00.HHZ	47.8008	9.5500	low correlation with aligned P stack
+EU_az040	Z3.A104C.00.HHZ	48.1266	9.6566	low correlation with aligned P stack
+EU_az040	Z3.A106B.00.HHZ	48.7534	9.7219	low correlation with aligned P stack
+EU_az040	Z3.A108A.00.HHZ	48.3478	9.8311	low correlation with aligned P stack
+EU_az040	Z3.A109A.00.HHZ	48.4438	9.4586	low correlation with aligned P stack
+EU_az040	Z3.A111A.00.HHZ	49.8478	10.2132	low correlation with aligned P stack
+EU_az040	Z3.A113B.00.HHZ	49.5462	8.7298	low correlation with aligned P stack
+EU_az040	Z3.A114A.00.HHZ	49.5903	9.1825	low correlation with aligned P stack
+EU_az040	Z3.A117A.00.HHZ	49.0445	9.5677	low correlation with aligned P stack
+EU_az040	Z3.A118B.00.HHZ	49.3447	9.9743	low correlation with aligned P stack
+EU_az040	Z3.A119A.00.HHZ	49.0023	10.0415	low correlation with aligned P stack
+EU_az040	Z3.A121B.00.HHZ	47.8354	7.7260	low correlation with aligned P stack
+EU_az040	Z3.A125A.00.HHZ	48.9744	8.6838	low correlation with aligned P stack
+EU_az040	Z3.A126A.00.HHZ	48.9894	8.4921	low correlation with aligned P stack
+EU_az040	Z3.A128A.00.HHZ	49.3986	8.5963	low correlation with aligned P stack
+EU_az040	Z3.A353A.00.HHZ	49.5178	10.5428	low correlation with aligned P stack
+EU_az040	Z3.A368A.00.HHZ	49.1259	10.5469	low correlation with aligned P stack

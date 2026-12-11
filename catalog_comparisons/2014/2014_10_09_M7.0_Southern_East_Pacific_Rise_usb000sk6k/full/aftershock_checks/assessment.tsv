@@ -1,7 +1,12 @@
 array_or_aftershock	assessment
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 6 (Previously selected earthquakes on disk)
-NA_az010	Withholding one earthquake leaves a nearly collinear calibration geometry
-SA_az090	Withheld locations do not establish an improvement
-SA_az040	Usable relative P times for 3 of 6 nearby earthquakes. At least four locations are needed to test a correction.
-AU_az245	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
-CAR_az046	Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+NA_az010	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+SA_az090	Withholding one earthquake leaves a nearly collinear calibration geometry
+AU_az250	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+SA_az040	Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+ANT_az175	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+PAC_az290	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+CAR_az043	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+SA_az052	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az238	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
+GLOBAL_LF	Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
