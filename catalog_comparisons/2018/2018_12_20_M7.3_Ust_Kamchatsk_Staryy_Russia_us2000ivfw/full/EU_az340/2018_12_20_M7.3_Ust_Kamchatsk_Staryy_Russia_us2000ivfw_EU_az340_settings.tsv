@@ -5,14 +5,19 @@ bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
-observed_first_P_from_aligned_prediction_s	0.02
+observed_first_P_from_aligned_prediction_s	0.3
 clock	catalog origin and full-array mean differential P time
 depth_km	16.56
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	-0.78 7.02
+first_P_CCC_window_s	-0.5 7.3
 travel_time_model	iasp91
 bounds_lon_lat	162.37287996859803 167.02572003140196 53.7688450490152 56.4309549509848
+calculated_bounds_lon_lat	160.26652669692325 169.13207330307674 52.56370070150193 57.63609929849807
+clutter_percent	1.9
+clutter_drawn_map_percent	7.0
+above_80_percent_level_percent	0.3
+above_80_percent_level_drawn_map_percent	1.0
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.818382931264452
 waveform_dt_s	0.02
@@ -22,7 +27,7 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	667
+accepted_stations	1426
 minimum_first_P_CCC	0.55
 reference_window_step_s	1.0
 source_end_s	100.0
@@ -31,4 +36,7 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
-calibration_assessment	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+calibration_assessment	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+deconvolution_smearing_radius_km	14.1
+deconvolution_spacing_km	6
+deconvolution_stations	150

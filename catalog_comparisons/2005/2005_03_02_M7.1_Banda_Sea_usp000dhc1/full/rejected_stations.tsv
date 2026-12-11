@@ -1,0 +1,56 @@
+array	station	latitude	longitude	reason
+PAC_az050	AK.ATKA..BHZ	52.2016	-174.1975	polarity reversed
+PAC_az050	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+PAC_az050	AV.KAKN..BHZ	58.2963	-155.0632	ambiguous first P arrival
+PAC_az050	AV.SPBG..BHZ	61.2591	-152.3722	polarity reversed
+PAC_az050	AV.SPCR..BHZ	61.2003	-152.2091	polarity reversed
+PAC_az050	G.KIP.00.BHZ	21.4200	-158.0112	ambiguous first P arrival
+PAC_az050	GE.MAUI..BHZ	20.7668	-156.2448	polarity reversed
+PAC_az050	II.KWAJ.00.BHZ	8.8019	167.6130	polarity reversed
+ANT_az155	IM.VNDAB..BHZ	-77.5173	161.8528	response removal failed
+PAC_az050	IU.KIP.00.BHZ	21.4200	-158.0112	polarity reversed
+EA_az351	IU.MA2.00.BHZ	59.5756	150.7700	ambiguous first P arrival
+PAC_az050	IU.MIDW.00.BHZ	28.2153	-177.3697	polarity reversed
+PAC_az050	IU.POHA.00.BHZ	19.7573	-155.5326	SNR below 2.0
+ANT_az155	IU.SNZO.00.BHZ	-41.3087	174.7043	ambiguous first P arrival
+PAC_az050	IU.WAKE.00.BHZ	19.2834	166.6520	SNR below 2.0
+AS_az335	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+PAC_az050	PS.MCSJ..BHZ	24.2900	153.9780	polarity reversed
+EA_az351	PS.OGS..BHZ	27.0570	142.2030	ambiguous first P arrival
+PAC_az050	PS.PATS..BHZ	6.8367	158.3152	polarity reversed
+EA_az351	PS.TSK..BHZ	36.2108	140.1097	ambiguous first P arrival
+AS_az335	TW.ANPB..BHZ	25.1828	121.5292	SNR below 2.0
+AS_az335	TW.NACB..BHZ	24.1738	121.5947	ambiguous first P arrival
+AS_az335	TW.SSLB..BHZ	23.7876	120.9540	ambiguous first P arrival
+AS_az335	TW.TWGB..BHZ	22.8177	121.0799	ambiguous first P arrival
+AS_az335	TW.YHNB..BHZ	24.6695	121.3757	ambiguous first P arrival
+AS_az335	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+AS_az335	XF.H1220.01.BHZ	30.8599	85.0688	SNR below 2.0
+ANT_az155	XV.C16A3.01.HHZ	-77.9000	166.6000	polarity reversed
+PAC_az050	YS.BIG2.00.BHZ	19.0790	-155.7730	polarity reversed
+PAC_az050	YS.LHSM.00.BHZ	20.8910	-156.6580	polarity reversed
+PAC_az050	YS.MRKH.00.BHZ	21.1090	-157.2700	flat trace
+PAC_az050	YS.PL02..BHZ	20.4999	-154.9375	ambiguous first P arrival
+PAC_az050	YS.PL05..BHZ	21.5070	-154.9944	polarity reversed
+PAC_az050	YS.PL06..BHZ	21.0019	-154.4828	polarity reversed
+PAC_az050	YS.PL07..BHZ	21.5197	-153.9827	polarity reversed
+PAC_az050	YS.PL10..BHZ	19.9791	-153.9024	polarity reversed
+PAC_az050	YS.PL11..BHZ	19.4952	-153.5032	polarity reversed
+PAC_az050	YS.PL13..BHZ	19.2625	-154.3940	polarity reversed
+PAC_az050	YS.PL14..BHZ	18.7976	-153.9923	polarity reversed
+PAC_az050	YS.PL15..BHZ	18.8009	-153.2959	polarity reversed
+PAC_az050	YS.PL17..BHZ	18.4814	-152.1324	polarity reversed
+PAC_az050	YS.PL18..BHZ	17.9062	-153.2906	ambiguous first P arrival
+PAC_az050	YS.PL20..BHZ	17.2975	-153.7008	polarity reversed
+PAC_az050	YS.PL21..BHZ	17.1801	-154.6913	polarity reversed
+PAC_az050	YS.PL22..BHZ	17.9884	-154.0305	polarity reversed
+PAC_az050	YS.PL23..BHZ	18.4017	-154.4959	polarity reversed
+PAC_az050	YS.PL24..BHZ	18.8031	-154.7974	polarity reversed
+PAC_az050	YS.PL27..BHZ	18.0003	-155.7150	polarity reversed
+PAC_az050	YS.PL29..BHZ	18.4042	-156.8082	polarity reversed
+PAC_az050	YS.PL30..BHZ	18.3010	-156.1670	ambiguous first P arrival
+PAC_az050	YS.PL31..BHZ	18.7750	-156.4651	ambiguous first P arrival
+PAC_az050	YS.PL32..BHZ	18.9848	-157.2273	polarity reversed
+PAC_az050	YS.PL33..BHZ	19.4777	-156.5101	ambiguous first P arrival
+PAC_az050	YS.PL34..BHZ	19.8327	-156.9320	polarity reversed
+PAC_az050	YS.PL35..BHZ	20.3461	-157.6276	polarity reversed

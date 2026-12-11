@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us2000ix3y	16	16	7	6	5	5
-us2000ix38	16	16	5	4	0	0
-usc000r9el	16	8	3	2	2	0
-usc000tc8q	16	9	3	3	3	2
-us2000iwi6	16	16	0	0	0	0
-us100073lv	16	9	0	0	0	0
-us10006fnk	16	9	1	1	1	0
-us10007c7q	16	9	0	0	0	0
+us2000ix3y	24	14	6	5	5	5
+usc000tc8q	24	8	3	3	3	2
+us100073lv	24	9	0	0	0	0
+usc000r9el	24	7	0	0	0	0
+us2000ix38	24	14	4	3	0	0
+us10006fnk	24	8	0	0	0	0
+us10007c7q	24	9	0	0	0	0
+us2000iwi6	24	14	0	0	0	0
