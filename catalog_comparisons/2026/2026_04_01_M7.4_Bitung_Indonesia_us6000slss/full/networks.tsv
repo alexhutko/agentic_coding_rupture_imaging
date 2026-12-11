@@ -1,20 +1,40 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1G	1	Erebus Backbone Network	10.7914/yn66-gz48	https://www.fdsn.org/networks/detail/1G_2022/
 A0	5	Armenian National Seismic Network	10.7914/SN/A0	https://www.fdsn.org/networks/detail/A0/
 A2	3	Armenian Seismological Network	10.7914/SN/A2	https://www.fdsn.org/networks/detail/A2/
 AB	13	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
-AK	115	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AK	118	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	4	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AV	91	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
-G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+AU	61	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	90	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+DU	1	Seismological Association of Australia	10.7914/SN/DU	https://www.fdsn.org/networks/detail/DU/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GO	14	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
-HV	8	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 IC	8	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
-II	17	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+II	19	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
 IO	1	International OGS Network	10.7914/SN/IO	https://www.fdsn.org/networks/detail/IO/
-IU	9	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	1	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
-PF	9	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+IU	18	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	7	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+KC	2	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
+KG	1	Korean Seismic Network - KIGAM		https://www.fdsn.org/networks/detail/KG/
+KO	34	Kandilli Observatory And Earthquake Research Institute (KOERI)	10.7914/SN/KO	https://www.fdsn.org/networks/detail/KO/
+KR	14	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
+KZ	1	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+M8	10	Australian Semi-Permanent Support Network	10.7914/6e8t-6g37	https://www.fdsn.org/networks/detail/M8/
+MM	2	Myanmar National Seismic Network	10.7914/SN/MM	https://www.fdsn.org/networks/detail/MM/
+MP	1	Iraqi Seismic Observatory	10.7914/SN/MP	https://www.fdsn.org/networks/detail/MP/
+ND	5	New CaleDonia Broadband Seismic Network	10.15778/RESIF.ND	https://www.fdsn.org/networks/detail/ND/
+NK	1	Nepal Kathmandu	10.7914/SN/NK	https://www.fdsn.org/networks/detail/NK/
+NZ	9	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+OZ	3	Seismology Research Centre		https://www.fdsn.org/networks/detail/OZ/
+PF	5	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
 QM	5	Comoros Archipelago Seismic and Volcano Network	10.18715/MAYOTTE.QM	https://www.fdsn.org/networks/detail/QM/
+QZ	7	Seismic network of the Seismological Experience and Methodology Expedition CS MES RK	10.7914/SN/QZ	https://www.fdsn.org/networks/detail/QZ/
+S1	30	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+TJ	5	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
+TM	4	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
 TU	1	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/

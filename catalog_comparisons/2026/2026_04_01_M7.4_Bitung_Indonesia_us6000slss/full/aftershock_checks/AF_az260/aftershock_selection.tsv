@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us7000e9bi	18	6	0	0	0	0
-us6000rut1	18	15	0	0	0	0
-us6000sp39	18	16	0	0	0	0
-us6000smgy	18	18	8	7	5	5
-us6000sr3p	18	17	0	0	0	0
-us6000rwbl	18	15	1	1	1	0
-us6000sm9y	18	14	5	5	5	5
-us6000e19r	18	8	1	1	1	0
+us7000e9bi	19	2	0	0	0	0
+us6000smgy	19	10	7	6	6	5
+us6000rwbl	19	8	1	1	1	0
+us6000sm9y	19	6	0	0	0	0
+us6000e19r	19	3	0	0	0	0
+us6000rut1	19	8	0	0	0	0
+us6000sp39	19	8	0	0	0	0
+us6000sr3p	19	9	0	0	0	0

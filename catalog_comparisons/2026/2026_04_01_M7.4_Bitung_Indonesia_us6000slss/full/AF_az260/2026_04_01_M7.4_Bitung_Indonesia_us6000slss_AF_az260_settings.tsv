@@ -5,14 +5,19 @@ bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
-observed_first_P_from_aligned_prediction_s	3.3200000000000003
+observed_first_P_from_aligned_prediction_s	2.2800000000000002
 clock	catalog origin and full-array mean differential P time
 depth_km	35.0
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	0 10.32
+first_P_CCC_window_s	0 9.28
 travel_time_model	iasp91
 bounds_lon_lat	124.77816925399402 127.69263074600597 -0.36386555445633606 2.550065554456336
+calculated_bounds_lon_lat	123.69873907176736 128.77206092823263 -1.4430992984980662 3.629299298498066
+clutter_percent	5.4
+clutter_drawn_map_percent	15.8
+above_80_percent_level_percent	0.3
+above_80_percent_level_drawn_map_percent	1.0
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	3.1622776601683795
 waveform_dt_s	0.02
@@ -22,7 +27,7 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	18
+accepted_stations	17
 minimum_first_P_CCC	0.55
 reference_window_step_s	1.0
 source_end_s	100.0
