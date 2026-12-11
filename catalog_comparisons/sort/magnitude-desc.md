@@ -347,13 +347,13 @@ Sorted by mag, descending.
 | 2022-11-22 | [18 km SW of Malango, Solomon Islands](../2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
-| 2022-09-14 | [209 km SSE of Isangel, Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
+| 2022-09-14 | [209 km SSE of Isangel, Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 10 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
 | 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 7 |
 | 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
 | 2021-03-20 | [30 km E of Ishinomaki, Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 5 |
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
-| 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
+| 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 11 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 8 |
 | 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
 | 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 6 |

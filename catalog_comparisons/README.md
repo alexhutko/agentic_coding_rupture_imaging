@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 374 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,680 arrays. 3 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 376 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,697 arrays. 3 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,680 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,697 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -323,7 +323,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 8 |
 | 2020-07-22 | [Perryville, Alaska](2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 11 |
 | 2020-10-19 | [Sand Point, Alaska](2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 10 |
-| 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
+| 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 11 |
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
 | 2021-02-10 | [southeast of the Loyalty Islands](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) | 7.7 | 4 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 9 |
@@ -348,7 +348,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2022-05-26 | [10 km W of Azángaro, Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
 | 2022-09-10 | [70 km E of Kainantu, Papua New Guinea](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md) | 7.6 | 10 |
-| 2022-09-14 | [209 km SSE of Isangel, Vanuatu](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
+| 2022-09-14 | [209 km SSE of Isangel, Vanuatu](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 10 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
 | 2022-11-09 | [south of the Fiji Islands](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
