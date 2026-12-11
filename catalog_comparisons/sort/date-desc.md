@@ -57,7 +57,7 @@ Sorted by date, descending.
 | 2023-05-10 | [82 km WNW of Hihifo, Tonga](../2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) | 7.6 | 11 |
 | 2023-04-24 | [Kermadec Islands, New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 11 |
 | 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 8 |
-| 2023-04-14 | [Java, Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 3 |
+| 2023-04-14 | [Java, Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 8 |
 | 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](../2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 1 |
 | 2023-03-16 | [Kermadec Islands region](../2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 3 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 9 |
@@ -80,7 +80,7 @@ Sorted by date, descending.
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 8 |
 | 2021-11-28 | [43 km NNW of Barranca, Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
 | 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 8 |
-| 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
+| 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 5 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 6 |
 | 2021-08-14 | [Nippes, Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 6 |
@@ -94,7 +94,7 @@ Sorted by date, descending.
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 8 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 9 |
 | 2021-02-10 | [southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) | 7.7 | 4 |
-| 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
+| 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 8 |
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 11 |
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 10 |
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 11 |
@@ -114,7 +114,7 @@ Sorted by date, descending.
 | 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](../2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 9 |
 | 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 6 |
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
-| 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 7 |
+| 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 10 |
 | 2018-12-20 | [187 km SE of Ust’-Kamchatsk Staryy, Russia](../2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/full/README.md) | 7.3 | 12 |
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) | 7.1 | 10 |
 | 2018-12-05 | [166 km ESE of Tadine, New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md) | 7.5 | 10 |
@@ -176,7 +176,7 @@ Sorted by date, descending.
 | 2014-11-15 | [155 km NW of Ternate, Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/full/README.md) | 7.1 | 12 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 10 |
 | 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
-| 2014-10-09 | [southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md) | 7.0 | 5 |
+| 2014-10-09 | [southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md) | 7.0 | 9 |
 | 2014-06-23 | [Rat Islands, Aleutian Islands, Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/full/README.md) | 7.9 | 13 |
 | 2014-04-19 | [70 km SW of Panguna, Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/full/README.md) | 7.5 | 7 |
 | 2014-04-18 | [9 km ENE of Coyuquilla Norte, Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) | 7.2 | 5 |
