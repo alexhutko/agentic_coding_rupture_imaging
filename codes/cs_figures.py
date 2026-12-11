@@ -13,7 +13,7 @@ import bp_params
 import bp_plots
 import bp_stack
 import matplotlib.pyplot as plt
-from source_time_colors import SOURCE_TIME
+from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 from station_colors import STATION_CMAP
 import numpy as np
 from compare_imaging import write_table
@@ -334,9 +334,8 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
                 c=t,
                 cmap=SOURCE_TIME,
                 norm=norm,
-                s=12,
-                edgecolors="white",
-                linewidths=0.3,
+                s=DOT_AREA * 12,
+                **DOT_EDGE,
                 zorder=6,
             )
     ax = fig.add_subplot(gs[1, :3])
@@ -433,7 +432,7 @@ def movie(p, out, name, array, fields, series, mask, tag):
         x, y = np.array([r[3] for r in keep]), np.array([r[4] for r in keep])
         lat,lon = bp_stack.point_at(p["ev"]["lat"],p["ev"]["lon"],np.hypot(x,y)/bp_stack.KM_PER_DEG,np.degrees(np.arctan2(x,y)))
         trails.append(ax.scatter(lon,lat,c=[r[1] for r in keep],norm=Normalize(0,max(last,1)),cmap=SOURCE_TIME,
-                                 s=14,edgecolors="white",linewidths=.35,zorder=7))
+                                 s=DOT_AREA * 14,zorder=7,**DOT_EDGE))
         (dot,) = ax.plot([], [], "o", ms=6, mec="black", mfc="none", mew=1)
         dots.append(dot)
         strength_labels.append(

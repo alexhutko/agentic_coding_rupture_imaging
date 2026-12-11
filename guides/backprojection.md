@@ -8,6 +8,8 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 - With some arrays, the brightest point can move as the P wave train changes, even when the source does not move.
 - A single point source already looks smeared. Figure 4 of each result shows how much.
 
+**Is the image good enough?** Each array gets a [grade from A to D](grades.md), from its stations, its size, how clean the map is, and whether MUSIC agrees. [How several arrays are combined](combined-arrays.md)
+
 [Ishii et al. (2005), Sumatra–Andaman](https://doi.org/10.1038/nature03675) · [Koper et al. (2012), Maule](https://doi.org/10.1029/2011JB008576)
 
 **Time needed.** The Vanuatu example has 46 stations. It takes about 15 s with the fast settings and 20 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [How the times were measured](../validation/timing/README.md) · [How to install and run](README.md)
@@ -130,7 +132,7 @@ Points where P would not be a direct arrival at some stations are left blank.
 
 **Figure 4. Point-source test.** The left side shows up to six moments from the data and the right side the same from the point source. Use it to judge how much of the apparent size and motion comes from the array.
 
-**Dots on the maps** mark single, isolated peaks above 5% of the maximum power, with a size that fits the point-source response. Use `-peakfraction` to change the 5%. [Station comparison with EarthScope](../validation/earthscope-stations/README.md) · The colors follow [Lay et al. (2016), Figure 3](https://doi.org/10.1002/2016GL069931).
+**Dots on the maps** mark single, isolated peaks above 5% of the maximum power, with a size that fits the point-source response. Use `-peakfraction` to change the 5%. Their colors give the time, from dark blue (early) to dark red (late). [Station comparison with EarthScope](../validation/earthscope-stations/README.md) · The colors follow [Lay et al. (2016), Figure 3](https://doi.org/10.1002/2016GL069931).
 
 ## Resolution of the source extent
 

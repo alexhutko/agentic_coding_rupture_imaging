@@ -12,6 +12,13 @@ These programs make images of where and when a large earthquake radiated P waves
 
 **If you are new to this, start with BP.** Then compare it with MUSIC and CS on the same seismograms. An image that all three agree on, from more than one array, is the most trustworthy.
 
+| Then | Guide |
+|---|---|
+| Can the image be trusted? | [Grades A to D](grades.md) |
+| How are several arrays combined? | [Combined arrays](combined-arrays.md) |
+| W phase or multi-CMT? | [One source, two, or several](multi-cmt.md#one-source-two-or-several) |
+| How soon after an earthquake? | [Timing of results](../validation/timing/after-origin.md) |
+
 ## Words used in these guides
 
 | Word | Meaning here |
@@ -26,6 +33,8 @@ These programs make images of where and when a large earthquake radiated P waves
 | Data center | An organization that delivers seismograms, such as EarthScope |
 
 ## How long does it take?
+
+For a new earthquake, the first images can be ready after about 30 minutes, and the W-phase magnitude after 35. [Each step, by magnitude](../validation/timing/after-origin.md) The table below gives computing times for small examples.
 
 | Run with figures and movies | Fast | Full | Data needed after origin |
 |---|---:|---:|---|

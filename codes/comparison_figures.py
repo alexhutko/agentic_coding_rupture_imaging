@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 import bp_params
 import bp_plots
 import matplotlib.pyplot as plt
-from source_time_colors import SOURCE_TIME
+from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 import numpy as np
 from matplotlib.colors import Normalize
 from matplotlib.ticker import MaxNLocator
@@ -95,9 +95,8 @@ def report(
             c=times[mask],
             cmap=SOURCE_TIME,
             norm=norm_time,
-            s=10 + 22 * pk[1][mask],
-            edgecolor="white",
-            linewidth=0.5,
+            s=DOT_AREA * (10 + 22 * pk[1][mask]),
+            **DOT_EDGE,
             zorder=10,
         )
         ax.set_title("Time-integrated radiation", fontsize=10)
@@ -280,8 +279,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
         ok = (times >= 0) & (amp >= .05) & clean & ~edge
         iy, ix = np.unravel_index(loc[ok], (len(grid["lat_vec"]), len(grid["lon_vec"])))
         trails.append(ax.scatter(grid["lon_vec"][ix], grid["lat_vec"][iy], c=times[ok],
-                                 cmap=SOURCE_TIME, norm=clock_norm, s=14, edgecolors="white",
-                                 linewidths=.35, zorder=9))
+                                 cmap=SOURCE_TIME, norm=clock_norm, s=DOT_AREA * 14, zorder=9, **DOT_EDGE))
     cb = fig.colorbar(
         images[0], cax=fig.add_axes([0.11, .125 if velocity else .183, 0.31, 0.014]), orientation="horizontal"
     )
@@ -421,9 +419,8 @@ def option_pair(
             c=times[ok],
             cmap=SOURCE_TIME,
             norm=clock,
-            s=13,
-            edgecolor="white",
-            lw=0.4,
+            s=DOT_AREA * 13,
+            **DOT_EDGE,
             zorder=10,
         )
     axes[1, 0].plot(0, 0, "k*", ms=8)
@@ -512,7 +509,7 @@ def by_station_count(arrays):
     return sorted(arrays, key=key)
 
 
-def event_figures(out, event, arrays, methods):
+def event_figures(out, event, arrays, methods, records=None):
     """Summarize the station aperture and rupture migration using the published tracks."""
     from matplotlib.lines import Line2D
     from review_array_tracks import event_velocity
@@ -524,7 +521,15 @@ def event_figures(out, event, arrays, methods):
     rosters=event_station_figure(out,event,arrays)
     event_velocity(out,event,arrays)
     from assess_array_quality import combination
-    combination(out,event,arrays)
+    grades = None
+    if len(methods) == 3:
+        from grades import grade_folder
+        grades = [grade_folder(folder, event, (records or {}).get(array)) for array, folder in arrays]
+        with (out / "array_grades.tsv").open("w") as stream:
+            writer = csv.DictWriter(stream, fieldnames=grades[0], delimiter="\t", lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(grades)
+    combination(out, event, arrays, grades=grades)
     for method in methods:
         fig, (ax, bx) = plt.subplots(
             1, 2, figsize=(8.8, 5.2), gridspec_kw={"width_ratios": (1, 1.12)}

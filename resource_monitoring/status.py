@@ -233,6 +233,7 @@ def push(tip):
 def publishable_reports(committed_landing, working_landing):
     """Keep the handoff publishing during edits to the scientific landing text."""
     def outside(text):
+        text = re.sub(r"(?s)<!-- latest -->.*?<!-- /latest -->", "<!-- latest -->", text)
         start, marker, tail = text.partition("<!-- live -->")
         _, end, after = tail.partition("<!-- /live -->")
         if not marker or not end:
@@ -270,7 +271,14 @@ def publish():
             (REPO / n).read_text(),
         ):
             raise ValueError("Unsafe report content")
-    if git("diff", "--name-only", "--", *paths):
+    if "README.md" in paths:
+        # A picture is new when an earthquake enters the list of the two newest.
+        shown = re.findall(r"\]\((latest/[\w-]+\.png)\)", (REPO / "README.md").read_text())
+        pictures = [n for n in shown if git("ls-files", "--others", "--modified", "--", n)]
+        if pictures:
+            git("add", "--", *pictures)
+            paths = [*paths, *pictures]
+    if git("diff", "HEAD", "--name-only", "--", *paths):
         git(
             "commit",
             "--only",
@@ -316,6 +324,21 @@ def landing_status(summary, limits):
             "**[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. "
             "CPU and RAM allocations account for other users and leave at least 20% of the host free. "
             "The monitor reads edits every minute. [Formatted limits](USAGE_CAP.md) · [PDF](pdfs/USAGE_CAP.pdf)")
+
+
+def latest_section(text):
+    """Replace the section on the two newest earthquakes, and draw a missing picture."""
+    before, marker, tail = text.partition("<!-- latest -->")
+    _, end, after = tail.partition("<!-- /latest -->")
+    if not marker or not end:
+        return text
+    python = REPO.parent / ".status/science-env/bin/python"
+    result = subprocess.run([str(python), str(REPO / "codes/latest_earthquakes.py")], cwd=REPO,
+                            capture_output=True, text=True, timeout=300)
+    section = result.stdout.strip()
+    if result.returncode or not section.startswith("## Latest earthquakes"):
+        return text
+    return before + marker + "\n\n" + section + "\n\n" + end + after
 
 
 def refresh():
@@ -608,7 +631,7 @@ def refresh():
     for n, v in [(LIVE[0], simple), (LIVE[1], detailed), (LIVE[2], handoff)]:
         write(REPO / n, wrap_lines(v, width=92) if n == "README_prompt" else v, 0o644)
     p = REPO / "README.md"
-    before, marker, tail = p.read_text().partition("<!-- live -->")
+    before, marker, tail = latest_section(p.read_text()).partition("<!-- live -->")
     _, end, after = tail.partition("<!-- /live -->")
     if not marker or not end:
         raise ValueError("Missing README status markers")

@@ -16,6 +16,8 @@ The W phase is a long-period wave that arrives soon after P. It gives a quick an
 
 The stations are always the same 100, called GSN+ here. They were chosen once for good long-period records and even spacing. [Why the source may move, and the largest earthquakes](#why-the-source-may-move)
 
+**One source is enough for the magnitude.** Two sources give no better magnitude, and they move when the stations change. To see the parts of a long rupture, use [multi-CMT](multi-cmt.md#one-source-two-or-several).
+
 ## Results
 
 **How soon do you need the magnitude?** Choose 20, 30 or 45 minutes after the origin time. An earlier estimate can use only the closer stations, because the W phase has not yet ended at the others. To imitate a real earthquake, the raw records are cut at that time before any processing.

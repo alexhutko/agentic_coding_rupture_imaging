@@ -8,7 +8,7 @@ both half solutions and the original result solely from their peak tables.
 from figure_titles import heading as figure_heading
 
 import csv
-from source_time_colors import SOURCE_TIME
+from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 import numpy as np
 import matplotlib
 
@@ -178,10 +178,21 @@ def denali_fault(event):
     return KM_PER_DEG * np.column_stack((km * np.sin(az), km * np.cos(az)))
 
 
-def combination(out, event, arrays, movie=True):
+def combination(out, event, arrays, movie=True, grades=None):
+    """Combine the positions of several arrays. grades: rows of grades.grade_folder. Only A and B take part."""
     if len(arrays) < 2:
         return False
     tracks = load_tracks(event, arrays)
+    if grades:
+        # The global array is graded by the same rules but shares its stations and has another band.
+        good = {r["array"]: r for r in grades if not r["array"].startswith("GLOBAL")}
+        short = {"third_root_BP": "BP", "second_root_BP": "BP"}
+        for track in tracks:
+            track["methods"] = {code: m for code, m in track["methods"].items()
+                                if good.get(track["name"], {}).get(short.get(code, code), "D") in "AB"}
+        tracks = [track for track in tracks if track["methods"]]
+        if len(tracks) < 2:
+            return False
     place = event_place(event["time"], event.get("place", event["id"]))
     prefix = event_filename({"place": place}, "").rstrip("_")
     is_denali = str(event["time"]).startswith("2002-11-03") and "Denali" in place
@@ -283,9 +294,8 @@ def combination(out, event, arrays, movie=True):
                 data[:, a],
                 data[:, b],
                 c=data[:, 0],
-                s=15,
-                edgecolors="white",
-                lw=0.25,
+                s=DOT_AREA * 15,
+                **DOT_EDGE,
                 cmap=SOURCE_TIME,
                 norm=clock,
                 zorder=3,
@@ -323,7 +333,7 @@ def combination(out, event, arrays, movie=True):
     )
     footer(
         fig,
-        "Each dot is the geometric median of at least two simultaneous array locations. Weights favor isolated peaks, a low pre-P background and a narrow point-source response. Shared stations receive less weight."
+        "Each circle is the weighted median of at least two arrays that see one clear source in the same second. Only arrays of grade A or B take part. Weights favor clear sources, a quiet start, a narrow point-source response, and stations that no other array uses."
         + fault_note,
     )
     save(fig, out, prefix + "_equal_and_quality_weighted_arrays")
@@ -387,9 +397,8 @@ def combined_movie(
             c=[],
             cmap=SOURCE_TIME,
             norm=clock,
-            s=18,
-            linewidth=0.3,
-            edgecolor="white",
+            s=DOT_AREA * 18,
+            **DOT_EDGE,
             zorder=3,
         )
         current = ax.plot([], [], "o", ms=7, mec="black", mfc="none")[0]

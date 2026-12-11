@@ -4,7 +4,7 @@ from figure_titles import heading as figure_heading
 
 import csv
 from pathlib import Path
-from source_time_colors import SOURCE_TIME
+from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
@@ -156,9 +156,8 @@ def root_experiment(
             c=t,
             cmap=SOURCE_TIME,
             norm=norm,
-            s=15,
-            edgecolors="white",
-            lw=0.35,
+            s=DOT_AREA * 15,
+            **DOT_EDGE,
             zorder=10,
         )
         maps[i].set_title(

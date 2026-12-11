@@ -65,7 +65,7 @@ def event_integrals(out, event, arrays, methods):
     three-dimensional power grids need not be stored a second time.
     """
     from plot_paired_imaging import footer, save
-    from source_time_colors import SOURCE_TIME
+    from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
     from bp_plots import array_name
 
     columns = [(m, "BP" if m.endswith("_BP") else m) for m in methods]
@@ -150,9 +150,8 @@ def event_integrals(out, event, arrays, methods):
                 c=[float(r["source_time_s"]) for r in positions],
                 norm=norm,
                 cmap=SOURCE_TIME,
-                s=10,
-                edgecolors="white",
-                linewidths=0.35,
+                s=DOT_AREA * 10,
+                **DOT_EDGE,
                 zorder=9,
             )
             ax.set(xlabel="", ylabel="")
@@ -207,6 +206,8 @@ def event_integrals(out, event, arrays, methods):
 
 
 def draw(array_dir, dest, title, red=True):
+    from source_time_colors import DOT_AREA, DOT_EDGE
+
     settings = {r["quantity"]: r["value"] for r in read_table(next(array_dir.glob("*_settings.tsv")))}
     evrow = next(r for r in read_table_csv() if r["event_name"] == settings["event"])
     ev = {"lat": float(evrow["lat"]), "lon": float(evrow["lon"])}
@@ -238,7 +239,7 @@ def draw(array_dir, dest, title, red=True):
         rows=[r for r in selected if r["method"]==method]
         ax.scatter([float(r["longitude"]) for r in rows],[float(r["latitude"]) for r in rows],
                    c=[float(r["source_time_s"]) for r in rows],norm=norm,cmap=colors,
-                   s=14,edgecolor="white",linewidth=.35,zorder=9)
+                   s=DOT_AREA*14,zorder=9,**DOT_EDGE)
         ax.set_title(label,size=10)
         ax.set(xlabel="",ylabel="")
         ax.xaxis.set_major_locator(MaxNLocator(3));ax.yaxis.set_major_locator(MaxNLocator(4))

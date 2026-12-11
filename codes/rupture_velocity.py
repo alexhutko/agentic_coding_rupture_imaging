@@ -1,6 +1,6 @@
 """Epicentral distance through time for isolated rupture peaks on a common source grid."""
 
-from source_time_colors import SOURCE_TIME
+from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 import numpy as np
 from scipy.stats import theilslopes
 
@@ -44,9 +44,8 @@ def draw(ax, time, distance, norm, xmax, ymax, *, label=True):
         c=time,
         cmap=SOURCE_TIME,
         norm=norm,
-        s=12,
-        edgecolor="white",
-        linewidth=0.25,
+        s=DOT_AREA * 12,
+        **DOT_EDGE,
         zorder=3,
     )
     fit = slope(time, distance)

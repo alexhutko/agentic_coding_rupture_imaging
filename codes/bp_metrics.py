@@ -28,6 +28,7 @@ from scipy import ndimage
 
 import bp_params
 import bp_stack
+import grades
 
 
 # ----------------------------------------------------------------------
@@ -518,7 +519,8 @@ def quality(m, sta_info, par):
     that do not change the grade.
 
     The grade describes the BP image (Nth-root stack, N = 3 in the catalog) on
-    the stations used by BP alone. MUSIC and CS have no grade of their own.
+    the stations used by BP alone. grades.py adds the comparison with MUSIC and
+    CS, and the grades of those two methods.
 
     Inputs:  m         output of rupture_metrics() (Nth-root cube)
              sta_info  dictionary: n_used, mean_cc_lo, az_spread, dist_spread,
@@ -528,21 +530,17 @@ def quality(m, sta_info, par):
              par       parameter dictionary (uses mag, mag_source)
     Output:  grade (one letter), reasons (list of text), warnings (list of text)
 
-    The grade starts at A and drops one letter for each reason.  Only the
+    The grade starts at A and loses letters for each reason.  Only the
     "more than 5 peaks above 70%" rule is from EarthScope; the other
     thresholds are empirical.
     """
-    reasons = []
-    if sta_info["n_used"] < 20:
-        reasons.append("fewer than 20 stations (%d)" % sta_info["n_used"])
+    lost, left_out, reasons = grades.array_shape(
+        sta_info["n_used"], sta_info["dist_spread"], sta_info["az_spread"]
+    )
+    lost -= len(reasons)  # every other reason below costs one letter
     if sta_info["mean_cc_lo"] < 0.7:
         reasons.append(
             "mean low-band correlation below 0.7 (%.2f)" % sta_info["mean_cc_lo"]
-        )
-    if sta_info["az_spread"] < 15.0 or sta_info["dist_spread"] < 15.0:
-        reasons.append(
-            "small array aperture (azimuth range %.0f deg, distance range %.0f deg)"
-            % (sta_info["az_spread"], sta_info["dist_spread"])
         )
     if m["noise"] == m["noise"] and m["noise"] > 0.1:
         reasons.append(
@@ -563,14 +561,14 @@ def quality(m, sta_info, par):
     if sta_info["pass2"] == "discarded":
         reasons.append("BP-band alignment refinement failed and was discarded")
     clutter = m.get("clutter", 0.0)
-    if clutter > bp_params.CLUTTER_LOSES_GRADE:
+    if clutter > grades.CLUTTER:
+        # A comparison with MUSIC and CS can still save the array: see grades.bp_grade.
+        left_out = True
         reasons.append(
             "cluttered map (%.0f%% of it is brighter than %.0f%% of the maximum)"
             % (100 * clutter, 100 * bp_params.CLUTTER_LEVEL)
         )
-    grade = "ABCD"[min(3, len(reasons))]
-    if clutter > bp_params.CLUTTER_NOT_PUBLISHED:
-        grade = "D"
+    grade = grades.letter(lost + len(reasons), left_out)
 
     warnings = []
     if par["mag_source"] != "given":

@@ -1,52 +1,74 @@
-# Estimate moment release with multiple centroid moment tensors
+# Where was the moment released? Multiple centroid moment tensors
 
-Use multi-CMT to ask whether parts of a large rupture can be told apart by their **seismic moment, timing or focal mechanism**. It fits ground displacement on three components at periods of 100–500 s. BP, MUSIC and CS show where short-period P waves came from. Multi-CMT shows where and when the moment was released. The two need not agree.
+A multi-CMT solution describes a large rupture as a few sources. Each has a place, a time, a size and a mechanism. It uses waves of 100 seconds and longer, so it shows where the **moment** was released. BP, MUSIC and CS show where the **short-period P waves** came from. The two need not agree.
 
-**Main limits:**
+## One source, two, or several?
 
-- It can separate only parts that are far apart in space or time compared with these long periods.
-- A better fit to the waveforms does not prove that the extra source is real. Check whether it stays in place when the stations change.
+Three kinds of solution were compared for 386 earthquakes of M7.0 and larger, with the same 100 stations ([GSN+](wphase.md#number-of-stations)).
 
-**Time needed**, on one processor core, starting with displacement and Green functions on disk:
+| To know | Use |
+|---|---|
+| The magnitude, the position or the mechanism of the whole earthquake | **[W phase](wphase.md), one source** |
+| The parts of a long rupture, from about M7.7 | **Multi-CMT** |
+| – | W phase with two sources: not recommended, because the two sources move too much when the stations change |
 
-| Earthquake and waves fitted | Fast | Full | Data needed after the origin time |
-|---|---:|---:|---|
-| 2015 Gorkha, W phase | 5 s | 20 s | 1 h 25 min |
-| 2012 Wharton Basin, W phase | 5 s | 13 s | 1 h 25 min |
-| 2004 Sumatra, first-hour W phase | 10 s | 33 s | **1 h** |
-| 2004 Sumatra, mantle waves | 14 s | 127 s | **9 h 27 min** |
+![One-source W phase, two-source W phase and multi-CMT, for 79 earthquakes of M7.7 and larger](multi-cmt/Wphase_or_multi_CMT.png)
 
-Add 2½–4 minutes to download the records. The first earthquake at a new depth also needs 1–3 minutes to calculate Green functions. [How the times were measured](../validation/timing/README.md)
+*79 earthquakes of M7.7 and larger. Grades use the same rules for all three.*
+
+| M7.7 and larger | W phase, one source | W phase, two sources | Multi-CMT |
+|---|---:|---:|---:|
+| Waves needed | 45 min | 45 min | 90 min |
+| Typical error of Mw, against the Global CMT | 0.03 | 0.05 | 0.05 |
+| Distance from the Global CMT position | 30 km | 33 km | 36 km |
+| Grade A or B | 70% | 15% | 78% |
+
+More sources do not make the magnitude better. They show how the rupture was divided. [All results: position, time, share and grade of every source](multi-cmt/results.tsv)
 
 ## How it works
 
-1. Download long-period records on three components from stations worldwide, starting 20 minutes before the origin time.
-2. Remove the instrument response to get displacement.
-3. Calculate Green functions for the PREM Earth model with Wang's program QSSP.
-4. Fit one moment tensor, then two, then more. For each source, search its place, time and duration. The tensors have no volume change.
-5. Keep another source only if it helps at stations that were not used in the fit.
+1. **Records:** the W phase and the first surface waves, in the first 90 minutes. The surface waves say more about the position.
+2. **Periods** depend on the magnitude, as for the [W phase](wphase.md#two-passes).
+3. **Sources:** one to five are tried. They share one mechanism. Each may turn a little away from it, as a fault bends, if that clearly helps.
+4. **Another source is kept only if it passes three tests:**
 
-**Which part of the record is fitted?** For the W phase, from P to P plus 15 seconds per degree of distance. The long Sumatra fit uses the first 9 hours.
+| Test | Limit |
+|---|---|
+| It predicts stations that were left out of the fit | at least 2 percentage points better |
+| Each half of the stations puts it in the same place | within 50 km below M8, 100 km for M8, 200 km for M9 |
+| It matters | at least 5% of the moment |
 
-**Which stations?** They are chosen for good azimuthal coverage and a signal at least twice the noise before P. The correlation limit, the 10 km spacing and the slowness corrections of the P-wave arrays are not used here. [The program](../codes/run_multi_cmt.py) · [Records and station tests](../validation/multi-cmt/README.md)
+Of 139 earthquakes of M7.5 and larger, 26 need more than one source.
 
-## How closely do the results follow the papers?
+## How many sources can be seen?
 
-![Centroids and moment-rate histories from the Wharton, Kaikōura and Sumatra benchmarks](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.png)
+**About five, for the longest rupture there is.** Shorter ruptures allow two or three.
 
-**Sources found here and the published ones.** Squares are published locations. Beachballs are the mechanisms found here, labeled with their time. The lower panels show moment rate, with a different scale for each earthquake. [Print version](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.pdf)
+![The 2004 Sumatra earthquake with five sources, and a synthetic test with ten](multi-cmt/Sumatra_five_sources.png)
 
-| Earthquake | Sources in the paper | Sources here | What agrees and what does not |
-|---|---:|---:|---|
-| [Wharton Basin](../validation/multi-cmt/events/Wharton/README.md) | 2 | 2 of 3 tested | Both put the later source to the west-southwest. It is 63 s and 303 km from the first one here, and 70 s and 209 km in the paper. The first source here has 51% of the moment, against about 68%. |
-| [Kaikōura](../validation/multi-cmt/events/Kaikoura/README.md) | 4 | 1 of 4 | The data show one main source, to the northeast. The authors also used mapped faults and a 3-D Earth model. These data alone cannot separate the four mechanisms. |
-| [Sumatra–Andaman](../validation/multi-cmt/events/Sumatra/README.md) | 5 | 3 of 5, from nine hours | Both move northward. The solution here ends near 272 s with 4.08 × 10²² N m. The paper continues to 490 s with 1.17 × 10²³ N m. |
+*2004 Sumatra–Andaman. The program finds five sources that climb the trench like those of [Tsai et al. (2005)](https://doi.org/10.1029/2005GL023813), without using theirs. In a synthetic test with ten sources, five come out. More sources would need waves of shorter period.*
 
-**Wenchuan.** Yue and Lay found seven parts, using body waves and a 300 km search along the fault. The test here tried up to seven sources at 100–450 s and still found support for only two. Seven sources fit one group of unused stations better, but only with large moments that cancel each other. [Yue & Lay (2020), Fig. 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [Tests](../validation/multi-cmt/source-tests/README.md#can-wenchuan-resolve-seven-sources)
+## Grades
 
-**Tohoku.** The search chose three sources out of up to five. The last two are only 2 s apart. They moved 251 and 579 km when the stations changed, so they cannot be called two separate parts of the rupture.
+The same letters as for the [rupture images](grades.md). Every solution starts at A.
+
+| Problem | Letters |
+|---|---|
+| Fit at left-out stations below 70%, below 50% | one, two |
+| Sources move by more than half the limit above, by more than the limit | one, two |
+| Fewer than 25 stations | one |
+| No stations in a gap of more than 90° | one |
+| Sources partly cancel: their moments add up to more than 1.3 times the total | one |
+
+## Cautions
+
+- **Below M7.7, extra sources are often not believable.** They may correct for the simple Earth model.
+- **Both halves of the stations can be wrong in the same way.** For the 2002 Denali earthquake, the third source lies 230 km south of the fault.
+- **Very shallow earthquakes:** long waves hardly feel two parts of the mechanism. It agrees less well with the Global CMT above 15 km depth.
 
 ## Run an earthquake
+
+**The program still uses the earlier method.** It has free mechanisms, its own choice of stations, and 100–500 s for all magnitudes. The method above was run as a test for the whole catalog, and will replace it.
 
 You need Python, FFmpeg and gfortran. [How to install](README.md#install-and-make-a-first-image) Start with Wharton Basin, where separate stations support two sources:
 
@@ -72,8 +94,6 @@ The first command downloads the records and calculates the Green functions. The 
 
 [Inversion program](../codes/cmt_inversion.py) · [Wharton records](../validation/multi-cmt/events/Wharton/README.md#data-and-reproduction)
 
-**One hour or nine?** For Sumatra, the first hour gave four sources with 7.12 × 10²² N m in total. The last one moved 1,131 km with separate stations. At seven stations that neither fit had used, the one-hour result predicted the W phase better and the nine-hour result predicted the later mantle waves better. Use the first hour for an early estimate of moment. Neither fit locates the northern end of the rupture well. [Comparison](../validation/multi-cmt/source-tests/README.md#how-much-record-does-sumatra-need)
-
 ## Read a solution
 
 Look in this order:
@@ -89,6 +109,25 @@ Beachballs are lower-hemisphere projections. On the maps, their area is proporti
 ![Long-period station distribution and observed and predicted Wharton displacement](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.png)
 
 **2012-04-11 M8.6 Wharton Basin.** The map shows which stations were used to fit the sources and which to test them. The seismograms compare observed and predicted displacement. The match at the test stations supports two sources. Their positions and their shares of the moment differ from the published solution. [Full-size figure](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.pdf) · [Movie](../validation/multi-cmt/events/Wharton/Wharton_moment_release.mp4)
+
+<details>
+<summary>Results of the earlier method, compared with published models</summary>
+
+![Centroids and moment-rate histories from the Wharton, Kaikōura and Sumatra benchmarks](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.png)
+
+**Sources found here and the published ones.** Squares are published locations. Beachballs are the mechanisms found here, labeled with their time. The lower panels show moment rate, with a different scale for each earthquake. [Print version](../validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.pdf)
+
+| Earthquake | Sources in the paper | Sources here | What agrees and what does not |
+|---|---:|---:|---|
+| [Wharton Basin](../validation/multi-cmt/events/Wharton/README.md) | 2 | 2 of 3 tested | Both put the later source to the west-southwest. It is 63 s and 303 km from the first one here, and 70 s and 209 km in the paper. The first source here has 51% of the moment, against about 68%. |
+| [Kaikōura](../validation/multi-cmt/events/Kaikoura/README.md) | 4 | 1 of 4 | The data show one main source, to the northeast. The authors also used mapped faults and a 3-D Earth model. These data alone cannot separate the four mechanisms. |
+| [Sumatra–Andaman](../validation/multi-cmt/events/Sumatra/README.md) | 5 | 3 of 5, from nine hours | Both move northward. The solution here ends near 272 s with 4.08 × 10²² N m. The paper continues to 490 s with 1.17 × 10²³ N m. |
+
+**Wenchuan.** Yue and Lay found seven parts, using body waves and a 300 km search along the fault. The test here tried up to seven sources at 100–450 s and still found support for only two. Seven sources fit one group of unused stations better, but only with large moments that cancel each other. [Yue & Lay (2020), Fig. 4 and Table S1](https://doi.org/10.1029/2019JB018601) · [Tests](../validation/multi-cmt/source-tests/README.md#can-wenchuan-resolve-seven-sources)
+
+**Tohoku.** The search chose three sources out of up to five. The last two are only 2 s apart. They moved 251 and 579 km when the stations changed, so they cannot be called two separate parts of the rupture.
+
+</details>
 
 ## Compare with P-wave radiation
 

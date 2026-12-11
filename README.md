@@ -1,8 +1,24 @@
 # Earthquake rupture imaging
 
-Images of how 401 large earthquakes ruptured, made from teleseismic P waves. Three methods use the same seismograms: backprojection (BP), MUSIC and compressive sensing (CS). They show the path, length and apparent speed of each rupture. For some earthquakes, long-period waves also show when and where seismic moment was released (multi-CMT).
+Images of how 401 large earthquakes ruptured, made from teleseismic P waves. Three methods use the same seismograms: backprojection (BP), MUSIC and compressive sensing (CS). They show the path, length and apparent speed of each rupture. Long-period waves give the magnitude (W phase), and for some earthquakes when and where moment was released (multi-CMT).
 
 AI wrote the programs and these pages, directed by the investigator. All seismograms are public.
+
+<!-- latest -->
+
+## Latest earthquakes
+
+**[M7.4 Attu Station, Alaska](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md)** · 2026-11-30 03:07 UTC · [All maps and movies](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) · [W phase: Mw 7.4](guides/wphase/events/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) · [USGS](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5)
+
+[![Attu Station, Alaska: maps from BP, MUSIC and CS](latest/us6000uee5.png)](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md)
+
+**[M7.0 Nagqu, China](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md)** · 2026-10-22 14:33 UTC · [All maps and movies](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md) · [W phase: Mw 7.0](guides/wphase/events/2026_10_22_M7.0_Nagqu_China_us6000u43g/README.md) · [USGS](https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g)
+
+[![Nagqu, China: maps from BP, MUSIC and CS](latest/us6000u43g.png)](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md)
+
+*The two newest earthquakes of M7.0 and larger in the catalog. Circles show where each method finds the source, second by second.* [When is each result ready?](#timing-of-results-after-the-origin-time)
+
+<!-- /latest -->
 
 ## Catalog results
 
@@ -10,19 +26,34 @@ AI wrote the programs and these pages, directed by the investigator. All seismog
 
 Each page starts with maps from the three methods, summed over the whole rupture, and then shows how the rupture moved with time. [BP alone, W-phase magnitudes and download statistics](catalog_results/README.md)
 
+<!-- timing -->
+
+## Timing of results after the origin time
+
+| Result | Download | Calculate and draw | Ready, M7.0–7.4 | Ready, M7.5–7.9 | Ready, M8.0 and larger |
+|---|---:|---:|---:|---:|---:|
+| **BP, MUSIC and CS** | 3–4 min | 5–15 min | **30 min** | **30 min** | **41 min** |
+| **First W phase** | about 1 min | under 1 min | **35 min** | **36 min** | **35 min** |
+| **W phase** | about 1 min | under 1 min | **50 min** | **51 min** | **50 min** |
+| **Multi-CMT** | about 1 min | 1–2 min | **96 min** | **98 min** | **97 min** |
+
+*Middle values for earthquakes of 2010 and later, from measured parts. Waiting for the waves takes most of the time. The program does not start by itself yet.* [Every step, by magnitude](validation/timing/after-origin.md)
+
+<!-- /timing -->
+
 <!-- live -->
 
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 01:10:00 UTC
+RUPTURE IMAGING   2026-12-11 01:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $132.20 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 3.82 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 75% | weekly 45% | read 2026-12-11 01:01 UTC
-Opus 5.5, time above 80% of 5-hour limit: high 1.07 h | recorded since 2026-12-10
+Claude, at API prices  $135.57 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 3.90 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 83% | weekly 46% | read 2026-12-11 01:19 UTC
+Opus 5.5, time above 80% of 5-hour limit: high 1.11 h | recorded since 2026-12-10
 Phase                  Full catalog published (December 6 images). New W-phase
                        magnitudes published December 10. New page layout, array rules
                        and station spacing are under review.
@@ -51,16 +82,17 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **600 GB**
 
 **New here?** Read [how to choose a method](guides/README.md). It explains the terms, and shows how to install the programs and make a first image.
 
-**Guides:** [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md) · [W-phase magnitude](guides/wphase.md) · [Choosing and aligning stations](guides/station-selection.md) · [Downloading seismograms](guides/data-acquisition.md)
+**Guides:** [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md) · [W-phase magnitude](guides/wphase.md) · [Choosing and aligning stations](guides/station-selection.md) · [Grades A to D](guides/grades.md) · [Combining arrays](guides/combined-arrays.md) · [Downloading seismograms](guides/data-acquisition.md)
 
 **What changed recently, and why:** [Working decisions](Working_Decisions.md)
 
 | To do this | Open |
 |---|---|
 | Image an earthquake with BP, MUSIC and CS | [First image](guides/README.md) · [Regional array tests](validation/regional-arrays/README.md) |
+| Judge whether an image can be trusted | [Grades for BP, MUSIC and CS](guides/grades.md) |
 | See what station weights and travel-time corrections do to an image | [The same seismograms with each choice](validation/station-treatments/README.md) |
 | Download seismograms, or sign in to EarthScope | [Download guide](guides/data-acquisition.md) · [How long to wait for a data center](validation/download-timeouts/README.md) |
-| Find when and where moment was released | [Multi-CMT guide](guides/multi-cmt.md) · [Eight earthquakes and three literature benchmarks](validation/multi-cmt/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |
+| Find the magnitude, or when and where moment was released | [W phase, one or two sources, or multi-CMT?](guides/multi-cmt.md#one-source-two-or-several) · [Eight earthquakes and three literature benchmarks](validation/multi-cmt/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |
 | Read the scientific summary | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the six reference earthquakes | [Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and Maule](paper/comparisons/README.md) |
 | Compare the three P-wave methods | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |

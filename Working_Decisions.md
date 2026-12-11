@@ -1,5 +1,19 @@
 # Working decisions
 
+## 2026-12-11 01:20 UTC · Grades for every image, and brighter colors
+
+**Grades (investigator decision).** Every BP image gets a grade from A to D, from the number of stations, the distance and azimuth range, clutter, and whether BP and MUSIC agree. Grade D is left out. This replaces the clutter limits of December 10 at 19:32. The rules were checked by eye on 94 images, and on every image that would be left out. MUSIC and CS have grades of their own. [Rules, examples and test](guides/grades.md)
+
+**Combined positions use only grades A and B.** For the 2002 Denali earthquake, the worst tenth of the BP positions moves from 40 to 27 km from the mapped rupture. [How arrays are combined](guides/combined-arrays.md)
+
+**Moment release.** One W-phase source is as good as or better than two, for the magnitude and the position. Multi-CMT shows the parts of a rupture from about M7.7. [Comparison for 386 earthquakes](guides/multi-cmt.md#one-source-two-or-several)
+
+**Figures.** Time after origin now runs from dark blue to dark red, with circles 1.5 times as wide (investigator decision).
+
+The program applies these rules to new images. The catalog images still date from December 6.
+
+**New on the front page:** the two latest earthquakes, and [how soon each result is ready](validation/timing/after-origin.md).
+
 ## 2026-12-10 23:06 UTC · "No data" at one data center is not "no data" everywhere
 
 All 401 earthquakes are being downloaded again from scratch to test the rules (investigator request). Among the first 24, 169 of 36,987 stations were missing that earlier downloads had found. Nearly all are European stations that EarthScope also lists. EarthScope answered "no data", and the program then skipped the home center. When 40 of them were asked for again at the home center, all 40 sent data.

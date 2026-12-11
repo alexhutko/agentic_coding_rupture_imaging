@@ -376,7 +376,8 @@ def render_event(row, preset, rebuild=False):
     if choices:
         ev = next(iter(choices.values()))[2].copy()
         ev["id"] = name
-        event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()))
+        event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()),
+                      {array: record for array, (_, record, _) in choices.items()})
         lines += [
             f"![Time-integrated rupture images and isolated peaks for {title}]({name}_time_integrated.png)",
             "",

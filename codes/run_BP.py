@@ -1357,16 +1357,6 @@ def main():
         results.append(res)
         if not res["dropped"]:
             fields = image_array(job, res, wave, sta_info)
-            clutter = res["m_root"]["clutter"]
-            if clutter > bp_params.CLUTTER_NOT_PUBLISHED:
-                res["dropped"] = True
-                res["message"] = (
-                    "BP (N=%g) map too cluttered (%.0f%% of it is brighter than %.0f%% of the maximum, limit %.0f%%): "
-                    "array left out" % (res["nroot"], 100 * clutter, 100 * bp_params.CLUTTER_LEVEL,
-                                        100 * bp_params.CLUTTER_NOT_PUBLISHED)
-                )
-                del fields, wave
-                continue
             if (
                 multiple_regional
                 and res["kind"] == "regional" and not res["overlaps"]

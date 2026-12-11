@@ -1,0 +1,16 @@
+event	M	arrays	stations	align_s	first_array_maps_s	maps_s	wphase_download_s	wphase_stations	cmt_download_s	cmt_stations	wphase_s	cmt_s
+2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	7.5	8	367	71	38	59	7	48	10	48	3	-
+2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg	7.7	4	457	226	95	107	79	56	78	56	3	-
+2011_03_11_M9.1_Tohoku_official20110311054624120_30	9.1	12	1528	333	260	1513	17	54	30	54	19	209.0
+2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb	8.2	8	555	266	98	210	8	51	33	52	12	-
+2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh	8.3	12	2949	497	92	594	11	52	7	52	12	76.0
+2014_04_01_M8.2_Iquique_Chile_usc000nzvd	8.2	6	1612	414	83	511	4	34	45	34	12	85.0
+2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd	7.0	11	607	48	27	77	6	46	19	46	4	47.0
+2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu	7.5	10	622	66	41	111	66	43	10	43	11	91.0
+2015_09_16_M8.3_Illapel_us20003k7a	8.3	8	1096	278	118	418	4	36	5	36	12	81.0
+2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80	7.8	11	1109	145	58	200	29	43	64	43	12	104.0
+2018_08_24_M7.1_Inapari_Peru_us1000ggj4	7.1	7	1700	218	27	180	14	38	28	38	4	41.0
+2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	7.0	12	851	203	27	122	5	45	4	45	4	58.0
+2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	7.5	9	2871	741	45	367	70	56	57	56	12	111.0
+2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf	7.0	10	379	87	27	62	119	32	87	32	4	38.0
+2026_04_20_M7.4_Miyako_Japan_us6000sri7	7.4	11	1888	551	36	302	18	46	15	47	4	72.0

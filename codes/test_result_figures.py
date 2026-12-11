@@ -59,7 +59,7 @@ class ResultFigureTests(unittest.TestCase):
         from plot_paired_imaging import footer
         from source_time_colors import SOURCE_TIME
 
-        self.assertEqual(to_hex(SOURCE_TIME(1.0)), "#cf2029")
+        self.assertEqual(to_hex(SOURCE_TIME(1.0)), "#7a0403")
         for size in [(9.0, 4.0), (6.4, 6.4)]:
             fig, ax = plt.subplots(figsize=size)
             fig.subplots_adjust(bottom=.13)

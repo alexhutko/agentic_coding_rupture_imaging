@@ -8,7 +8,7 @@
 # Optional: AI_HOURS, AI_HOURS.medium.standard (any effort/speed), CPU_HOURS.
 AI_USD=1000
 CPUS=50
-DISK_GB=500
+DISK_GB=600
 RAM_GB=500
 AI_HOURS=
 CPU_HOURS=
