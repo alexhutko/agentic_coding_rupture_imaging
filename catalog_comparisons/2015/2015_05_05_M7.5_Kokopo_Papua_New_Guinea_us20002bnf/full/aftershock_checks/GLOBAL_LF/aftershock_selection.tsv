@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us10002mhg	24	22	22	22	22	22
-us20002br8	24	23	15	15	14	14
-us20002bqa	24	22	2	2	2	0
-us20002c5d	24	21	3	3	0	0
-us20002dkr	24	23	1	1	1	0
-us20002dqg	24	21	0	0	0	0
-us10002abi	24	21	1	1	1	0
-us20002e8q	24	23	0	0	0	0
+us10002mhg	33	21	21	21	21	21
+us20002br8	33	23	15	15	14	14
+us20002bqa	33	22	2	2	2	0
+us20002c5d	33	21	3	3	0	0
+us20002dkr	33	22	1	1	1	0
+us20002dqg	33	21	0	0	0	0
+us10002abi	33	21	1	1	1	0
+us20002e8q	33	22	0	0	0	0

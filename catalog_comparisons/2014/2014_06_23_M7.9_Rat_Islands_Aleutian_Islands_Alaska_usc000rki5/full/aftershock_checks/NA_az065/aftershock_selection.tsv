@@ -1,7 +1,7 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usc000rksk	52	52	37	11	10	10
-usc000rqae	52	38	21	16	15	15
-usb000sb5e	52	35	14	9	0	0
-usc000rky1	52	52	19	7	0	0
-usc000rljy	52	48	20	11	0	0
-usc000rpum	52	37	14	7	0	0
+usc000rksk	100	2	0	0	0	0
+usc000rqae	100	1	0	0	0	0
+usb000sb5e	100	1	0	0	0	0
+usc000rky1	100	2	0	0	0	0
+usc000rljy	100	1	0	0	0	0
+usc000rpum	100	0	0	0	0	0

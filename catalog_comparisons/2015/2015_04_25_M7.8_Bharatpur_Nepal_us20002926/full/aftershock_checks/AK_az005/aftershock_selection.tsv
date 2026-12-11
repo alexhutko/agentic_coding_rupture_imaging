@@ -1,0 +1,9 @@
+aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
+us100029rn	100	11	10	10	10	10
+us20002ek0	100	11	0	0	0	0
+us2000294d	100	11	2	2	2	0
+us2000295i	100	12	3	2	2	0
+us20002etn	100	11	0	0	0	0
+us2000297g	100	12	4	2	2	0
+us2000299v	100	12	8	5	5	4
+us200029ea	100	12	7	6	6	6

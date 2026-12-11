@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+us10002mhg	34	23.434529844785594	Used in location test
+us20002br8	19	24.584609088139565	Used in location test
+us20002bqa	0		Fewer than eight accepted first P arrivals
+us20002c5d	11	31.784478912234164	Used in location test
+us20002dkr	0		Fewer than eight accepted first P arrivals
+us20002dqg	0		Fewer than eight accepted first P arrivals
+us10002abi	0		Fewer than eight accepted first P arrivals
+us20002e8q	0		Fewer than eight accepted first P arrivals

@@ -5,14 +5,19 @@ bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
-observed_first_P_from_aligned_prediction_s	0.22
+observed_first_P_from_aligned_prediction_s	0.48
 clock	catalog origin and full-array mean differential P time
 depth_km	8.22
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	-0.58 7.22
+first_P_CCC_window_s	-0.32 7.48
 travel_time_model	iasp91
 bounds_lon_lat	81.87321148393838 87.58958851606161 25.712287930569296 30.748712069430702
+calculated_bounds_lon_lat	81.8527958516808 87.61000414831919 25.694300701501934 30.766699298498065
+clutter_percent	1.2
+clutter_drawn_map_percent	1.2
+above_80_percent_level_percent	0.2
+above_80_percent_level_drawn_map_percent	0.2
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	5.0
 waveform_dt_s	0.02
@@ -22,13 +27,13 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	361
+accepted_stations	1095
 minimum_first_P_CCC	0.55
 reference_window_step_s	1.0
 source_end_s	150.0
 requested_source_end_s	150.0
 neighbor_radius_km	250.0
 skipped_trials	none
-sebp_input	Gorkha_Europe_transfer_SEBP.tsv
-primary_travel_times	Aftershock-calibrated
-calibration_assessment	Published European BP picks, 4 withheld locations, median error 21.7 to 11.8 km
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	Aftershock coefficients cover 347 of 1095 stations
