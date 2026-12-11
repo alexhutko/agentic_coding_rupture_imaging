@@ -1,8 +1,8 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000d3x4	72	61	48	45	45	43
-usp000d3ns	72	50	23	15	11	8
-usp000d3vf	72	50	6	6	6	5
-usp000d40p	72	60	1	1	1	0
-usp000d3x3	72	48	7	0	0	0
-usp000d3m0	72	45	0	0	0	0
-usp000d3tz	72	65	22	10	0	0
+usp000d3x4	94	80	63	60	60	58
+usp000d3ns	94	59	28	17	14	13
+usp000d3vf	94	67	6	6	6	5
+usp000d40p	94	78	1	1	1	0
+usp000d3x3	94	65	8	1	1	0
+usp000d3m0	94	54	0	0	0	0
+usp000d3tz	94	83	24	9	0	0

@@ -6,5 +6,9 @@ Antarctica_az165	Usable relative P times for 1 of 8 nearby earthquakes. At least
 AU_az165	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 AU_az115	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 EU_az320	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AF_az255	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 JK_az006	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-GLOBAL_LF	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+WA_az308	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+EA_az333	Differential P times do not resolve the weaker horizontal direction within 20 km
+AU_az160	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+GLOBAL_LF	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.

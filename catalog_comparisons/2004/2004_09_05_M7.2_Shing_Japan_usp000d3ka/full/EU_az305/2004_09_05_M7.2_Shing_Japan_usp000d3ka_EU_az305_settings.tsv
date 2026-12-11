@@ -5,14 +5,19 @@ bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
-observed_first_P_from_aligned_prediction_s	0.32
+observed_first_P_from_aligned_prediction_s	0.6
 clock	catalog origin and full-array mean differential P time
 depth_km	14.0
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	-0.48 7.32
+first_P_CCC_window_s	-0.2 7.6
 travel_time_model	iasp91
 bounds_lon_lat	135.17988804492666 138.05611195507333 31.864855652486735 34.27514434751327
+calculated_bounds_lon_lat	133.59152558708442 139.64447441291557 30.533800701501935 35.60619929849807
+clutter_percent	1.4
+clutter_drawn_map_percent	6.2
+above_80_percent_level_percent	0.2
+above_80_percent_level_drawn_map_percent	0.8
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.5118864315095797
 waveform_dt_s	0.02
@@ -22,7 +27,7 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	197
+accepted_stations	212
 minimum_first_P_CCC	0.55
 reference_window_step_s	1.0
 source_end_s	100.0
@@ -32,3 +37,6 @@ skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
 calibration_assessment	Withheld locations do not establish an improvement
+deconvolution_smearing_radius_km	10.2
+deconvolution_spacing_km	4
+deconvolution_stations	150

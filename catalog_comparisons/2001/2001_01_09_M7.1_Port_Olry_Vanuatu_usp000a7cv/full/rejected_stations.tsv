@@ -1,0 +1,47 @@
+array	station	latitude	longitude	reason
+AU_az255	7G.WR03..BHZ	-24.4078	115.3740	polarity reversed
+AU_az255	7G.WR11..BHZ	-34.0058	116.0545	SNR below 2.0
+NA_az035	AZ.YAQ..HHZ	33.1666	-116.3539	polarity reversed
+NA_az035	BK.ARC..BHZ	40.8777	-124.0774	SNR below 2.0
+NA_az035	BK.FARB..BHZ	37.6978	-123.0011	SNR below 2.0
+NA_az035	BK.JRSC..BHZ	37.4037	-122.2387	SNR below 2.0
+NA_az035	CI.BRE..BHZ	33.8078	-117.9812	SNR below 2.0
+NA_az035	CI.DLA..BHZ	33.8482	-118.0962	SNR below 2.0
+NA_az035	CI.LAF..BHZ	33.8689	-118.3314	SNR below 2.0
+NA_az035	CI.LCG..BHZ	34.0003	-118.3779	SNR below 2.0
+NA_az035	CI.LGB..BHZ	33.9753	-118.1492	SNR below 2.0
+NA_az035	CI.LLS..BHZ	33.6845	-117.9430	SNR below 2.0
+NA_az035	CI.LTP..BHZ	33.8811	-118.1757	polarity reversed
+NA_az035	CI.MSJ..BHZ	33.8080	-116.9679	polarity reversed
+NA_az035	CI.RVR..BHZ	33.9935	-117.3755	polarity reversed
+NA_az035	CI.SBC..BHZ	34.4408	-119.7149	SNR below 2.0
+NA_az035	CI.SMS..BHZ	34.0144	-118.4562	SNR below 2.0
+NA_az035	CI.STC..BHZ	34.3030	-119.1868	SNR below 2.0
+NA_az035	CI.STS..BHZ	33.7903	-118.1988	SNR below 2.0
+NA_az035	CI.USC..BHZ	34.0192	-118.2863	SNR below 2.0
+NA_az035	CI.WTT..BHZ	33.9487	-118.2555	SNR below 2.0
+NA_az035	CN.WHY..BHZ	60.6597	-134.8825	SNR below 2.0
+AU_az255	G.AIS.00.BHZ	-37.7963	77.5692	ambiguous first P arrival
+ANT_az185	G.DRV.00.BHZ	-66.664908	140.002069	array left out, grade D
+AU_az255	GE.UGM..HHZ	-7.9125	110.5231	polarity reversed
+ANT_az185	GT.VNDA..BHZ	-77.517242	161.852814	array left out, grade D
+NA_az035	H2.H2O.00.HHZ	27.8819	-141.9917	SNR below 2.0
+AU_az255	II.COCO.00.BHZ	-12.1901	96.8349	ambiguous first P arrival
+AU_az255	II.KAPI.00.BHZ	-5.0142	119.7517	polarity reversed
+AU_az255	II.PALK.00.BHZ	7.2728	80.7022	ambiguous first P arrival
+ANT_az185	II.TAU.00.BHZ	-42.9082	147.321	array left out, grade D
+ANT_az185	IU.SBA.00.HHZ	-77.8492	166.7572	array left out, grade D
+ANT_az185	IU.SPA.00.BHZ	-90.0	0.0	array left out, grade D
+ANT_az185	PS.SYO..BHZ	-69.0067	39.585	array left out, grade D
+NEC_az320	TW.LYUB..BHZ	22.0373	121.5581	polarity reversed
+NEC_az320	TW.TWGB..BHZ	22.8177	121.0799	low correlation with aligned P stack
+NEC_az320	TW.WFSB..BHZ	25.0715	121.7816	low correlation with aligned P stack
+NEC_az320	TW.YULB..BHZ	23.3925	121.2971	low correlation with aligned P stack
+NEC_az320	XC.Y45.01.BHZ	43.7644	108.6762	SNR below 2.0
+NA_az035	XE.EFS.01.BHZ	63.5581	-149.7814	low correlation with aligned P stack
+ANT_az185	XP.DIHI.02.BHZ	-79.849022	159.480042	array left out, grade D
+ANT_az185	XP.E004.02.BHZ	-77.413254	162.066132	array left out, grade D
+ANT_az185	XP.E008.02.BHZ	-77.280167	160.561478	array left out, grade D
+ANT_az185	XP.E030.02.BHZ	-76.25106	153.379181	array left out, grade D
+ANT_az185	YI.ISDE.01.BHZ	-80.0	-134.992996	array left out, grade D
+NA_az035	ZF.KAHU..BHZ	20.1216	-155.7872	low correlation with aligned P stack

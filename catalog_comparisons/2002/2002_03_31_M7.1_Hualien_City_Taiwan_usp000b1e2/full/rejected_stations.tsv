@@ -1,0 +1,36 @@
+array	station	latitude	longitude	reason
+AK_az020	AV.AKT..HHZ	54.1349	-165.7720	SNR below 2.0
+EU_az330	DK.ANGG..BHZ	65.6160	-37.6370	ambiguous first P arrival
+AK_az020	DK.SFJ.00.BHZ	66.9967	-50.6156	polarity reversed
+EU_az330	DK.SOEG..BHZ	68.2033	-31.3767	ambiguous first P arrival
+EU_az330	FR.SAOF.00.HHZ	43.9872	7.5545	SNR below 2.0
+EU_az330	FR.SMPL.00.HHZ	42.0945	9.2847	low-band CC below 0.60
+EU_az330	FR.STET.00.HHZ	44.2595	6.9287	ambiguous first P arrival
+AF_az280	GE.KRIS..BHZ	35.1780	25.5030	SNR below 2.0
+AF_az280	GE.MALT..HHZ	38.3134	38.4273	ambiguous first P arrival
+EU_az330	GE.MLR..HHZ	45.4912	25.9456	polarity reversed
+EU_az330	GE.SANT..BHZ	36.3710	25.4590	SNR below 2.0
+AK_az020	GE.SFJ.00.BHZ	66.9967	-50.6156	polarity reversed
+AK_az020	IM.ATTU..BHZ	52.8821	173.1643	ambiguous first P arrival
+AK_az020	IU.MA2.00.BHZ	59.5756	150.7700	ambiguous first P arrival
+AK_az020	IU.PET.00.BHZ	53.0233	158.6499	ambiguous first P arrival
+AK_az020	IU.SFJ.00.BHZ	66.9967	-50.6156	polarity reversed
+EU_az330	KZ.CHKZ..BHZ	53.6762	70.6152	polarity reversed
+EU_az330	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+EU_az330	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+EU_az330	KZ.PDG..BHZ	43.3275	79.4850	low-band CC below 0.60
+EU_az330	MN.CLTB..BHZ	37.5780	13.2160	polarity reversed
+EU_az330	NO.SPB4.00.BHZ	78.1789	16.3482	polarity reversed
+EU_az330	NS.JMI.00.BHZ	70.9268	-8.7267	SNR below 2.0
+AK_az020	US.OCWA..BHZ	47.7489	-124.1781	SNR below 2.0
+AK_az020	UW.LON..BHZ	46.7506	-121.8096	polarity reversed
+AK_az020	UW.OPC..BHZ	48.1001	-123.4129	polarity reversed
+AK_az020	UW.SP2..HHZ	47.5563	-122.2492	low-band CC below 0.60
+AK_az020	UW.SQM..BHZ	48.0737	-123.0481	low-band CC below 0.60
+AK_az020	UW.TTW..BHZ	47.6945	-121.6901	polarity reversed
+EU_az330	XK.STOR.02.BHZ	58.2363	-5.3751	ambiguous first P arrival
+AF_az280	YL.HILE..BHZ	27.0482	87.3242	SNR below 2.0
+EU_az330	YV.MOL..BHZ	62.5698	7.5467	polarity reversed
+EU_az330	YV.SOE..BHZ	68.2032	-31.3769	ambiguous first P arrival
+EU_az330	ZV.B02..BHZ	49.6992	13.9960	low-band CC below 0.60
+EU_az330	ZV.BG03..HHZ	50.6604	10.9144	SNR below 2.0

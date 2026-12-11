@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+usp000gwbr	52	26.390109312205244	Used in location test
+usp000gts3	46	8.044717216157451	Used in location test
+usp000gv1s	26	35.501538135345385	Used in location test
+usp000gtrp	52	39.28943266586512	Used in location test
+usp000gtr9	27	35.15524235136858	Used in location test
+usp000gtx9	0		Fewer than eight accepted first P arrivals
+usp000gts5	0		Fewer than eight accepted first P arrivals
+usp000gu98	0		Fewer than eight accepted first P arrivals
