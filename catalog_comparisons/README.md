@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 207 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,283 arrays. 6 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 212 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,302 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,283 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,302 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -213,7 +213,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2012-09-30 | [11 km WNW of San Agustín, Colombia](2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/full/README.md) | 7.3 | 4 |
 | 2012-10-28 | [206 km SW of Prince Rupert, Canada](2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/full/README.md) | 7.8 | 9 |
 | 2012-11-07 | [33 km S of Champerico, Guatemala](2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/full/README.md) | 7.4 | 5 |
-| 2012-12-07 | [234 km SE of ?funato, Japan](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md) | 7.3 | 5 |
+| 2012-12-07 | [234 km SE of ?funato, Japan](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md) | 7.3 | 9 |
 | 2012-12-10 | [Banda Sea](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) | 7.1 | 6 |
 | 2013-01-05 | [110 km SW of Edna Bay, Alaska](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) | 7.5 | 6 |
 | 2013-02-06 | [Santa Cruz Islands](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 7 |
@@ -310,8 +310,8 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 7 |
 | 2019-05-14 | [48 km NE of Kokopo, Papua New Guinea](2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md) | 7.6 | 7 |
 | 2019-05-26 | [Northern Peru](2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
-| 2019-06-15 | [Kermadec Islands, New Zealand](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md) | 7.3 | 6 |
-| 2019-06-24 | [Banda Sea](2019/2019_06_24_M7.3_Banda_Sea_us600044zz/full/README.md) | 7.3 | 8 |
+| 2019-06-15 | [Kermadec Islands, New Zealand](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md) | 7.3 | 10 |
+| 2019-06-24 | [Banda Sea](2019/2019_06_24_M7.3_Banda_Sea_us600044zz/full/README.md) | 7.3 | 12 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 4 |
 | 2019-07-14 | [155 km SSE of Sofifi, Indonesia](2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 6 |
 | 2019-11-14 | [141 km NW of Ternate, Indonesia](2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 8 |
@@ -327,7 +327,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
 | 2021-02-10 | [southeast of the Loyalty Islands](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) | 7.7 | 4 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |
-| 2021-03-04 | [182 km NE of Gisborne, New Zealand](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 9 |
+| 2021-03-04 | [182 km NE of Gisborne, New Zealand](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 10 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 13 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 8 |
 | 2021-03-20 | [30 km E of Ishinomaki, Japan](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 5 |
@@ -389,7 +389,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2025-03-30 | [61 km SSE of Pangai, Tonga](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 2 |
 | 2025-05-02 | [Drake Passage](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 8 |
 | 2025-07-16 | [Sand Point, Alaska](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 4 |
-| 2025-07-20 | [Eastern Kamchatka, Russia](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 3 |
+| 2025-07-20 | [Eastern Kamchatka, Russia](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 9 |
 | 2025-07-28 | [Macquarie Island region](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 4 |
 | 2025-07-29 | [Kamchatka Peninsula, Russia](2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md) | 8.8 | 9 |
 | 2025-08-22 | [Southern Drake Passage](2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) | 7.5 | 8 |
