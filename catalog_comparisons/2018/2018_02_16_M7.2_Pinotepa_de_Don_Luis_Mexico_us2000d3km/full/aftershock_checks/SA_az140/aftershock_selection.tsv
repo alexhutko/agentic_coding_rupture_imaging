@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us2000d4lg	72	72	57	55	44	44
-usb000iwty	72	23	0	0	0	0
-usc000n65q	72	24	12	12	12	12
-usb000r2gj	72	33	2	2	2	0
-us200067az	72	49	17	9	0	0
-us2000d3ql	72	72	5	2	2	0
-usb000fssk	72	22	0	0	0	0
-usb000j28u	72	22	0	0	0	0
+us2000d4lg	100	54	49	48	42	42
+usc000n65q	100	19	11	11	11	11
+us200067az	100	36	16	9	0	0
+usb000r2gj	100	24	2	2	2	0
+usb000j28u	100	16	0	0	0	0
+usb000iwty	100	17	0	0	0	0
+us2000d3ql	100	54	5	2	2	0
+usb000fssk	100	17	0	0	0	0

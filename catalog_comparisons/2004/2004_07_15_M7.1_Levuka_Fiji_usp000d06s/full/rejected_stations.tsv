@@ -1,0 +1,114 @@
+array	station	latitude	longitude	reason
+AU_az252	7I.GA05..BHZ	-31.6692	137.0136	array left out, grade D
+AU_az252	7I.TL03..BHZ	-20.1466	139.4055	array left out, grade D
+AU_az252	7I.TL05..BHZ	-22.7182	144.4989	array left out, grade D
+AU_az252	7I.TL06..BHZ	-22.2564	137.9579	array left out, grade D
+AU_az252	7I.TL08..BHZ	-25.1977	142.638	array left out, grade D
+AU_az252	7I.TL11..BHZ	-27.6465	145.626	array left out, grade D
+AU_az252	7I.TL12..BHZ	-27.6342	135.5968	array left out, grade D
+AU_az252	7I.TL17..BHZ	-31.6571	139.5719	array left out, grade D
+AU_az252	7I.TL19..BHZ	-33.3408	141.4514	array left out, grade D
+AU_az252	AU.STKA..BHZ	-31.8769	141.5952	array left out, grade D
+NA_az035	AZ.SCV1.T1.HHZ	33.6118	-116.4597	SNR below 2.0
+NA_az035	AZ.SCV2.T3.HHZ	33.6118	-116.4597	SNR below 2.0
+NA_az035	BK.JCC..HHZ	40.8175	-124.0295	polarity reversed
+NA_az035	BK.PACP..BHZ	37.0080	-121.2870	SNR below 2.0
+NA_az035	CI.CRP..BHZ	34.1362	-118.1270	polarity reversed
+NA_az035	CI.MLAC..BHZ	37.6302	-118.8361	polarity reversed
+NA_az035	CI.NBS..BHZ	34.7803	-116.5580	SNR below 2.0
+NA_az035	CI.RXH..BHZ	33.1831	-115.6226	SNR below 2.0
+AU_az252	G.CAN..BHZ	-35.318715	148.996325	array left out, grade D
+AU_az290	GE.PMG.00.BHZ	-9.4092	147.1539	ambiguous first P arrival
+NA_az035	IM.NV31..BHZ	38.4328	-118.1554	polarity reversed
+NA_az035	IU.POHA.00.BHZ	19.7573	-155.5326	SNR below 2.0
+NEC_az340	IU.WAKE.00.BHZ	19.2834	166.6520	SNR below 2.0
+NA_az035	NR.NE81..BHZ	28.9183	-109.6363	SNR below 2.0
+NEC_az340	PS.OGS..BHZ	27.0570	142.2030	SNR below 2.0
+NEC_az340	PS.PATS..BHZ	6.8367	158.3152	ambiguous first P arrival
+AU_az290	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+NA_az035	UW.MEGW..BHZ	46.2661	-123.8771	SNR below 2.0
+AU_az290	XG.SHZ.01.HHZ	40.1367	113.2424	polarity reversed
+NA_az035	XH.SOOK1..HHZ	48.3833	-123.8050	polarity reversed
+NA_az035	XH.SOOK3..HHZ	48.3845	-123.8030	polarity reversed
+NA_az035	XH.SOOK4..HHZ	48.3829	-123.8010	polarity reversed
+NA_az035	XH.SOOK5..HHZ	48.3822	-123.8050	polarity reversed
+NA_az035	XH.SOOK6..HHZ	48.3845	-123.8090	polarity reversed
+NA_az035	XN.C01.01.BHZ	58.3883	-122.7162	low-band CC below 0.60
+NA_az035	XN.C10.01.BHZ	55.4621	-119.8853	flat trace
+NA_az035	XN.C11.01.BHZ	55.1834	-119.0991	flat trace
+AU_az290	XO.ANAH.02.BHZ	16.3644	145.6337	low correlation with aligned P stack
+NA_az035	XQ.OT01.01.BHZ	45.0403	-123.6367	bad values
+NA_az035	XQ.OT03.01.BHZ	44.4072	-122.4669	bad values
+NA_az035	XQ.OT04.01.BHZ	44.1791	-122.0653	bad values
+NA_az035	XQ.OT05.01.BHZ	43.8565	-121.4771	bad values
+NA_az035	XQ.OT06.01.BHZ	43.4462	-120.8149	bad values
+NA_az035	XQ.OT07.01.BHZ	43.1840	-120.1913	bad values
+NA_az035	XQ.OT08.01.BHZ	42.9584	-119.8041	bad values
+NA_az035	XQ.OT09.01.BHZ	42.6844	-119.1918	bad values
+NA_az035	XQ.OT10.01.BHZ	42.4027	-118.7601	bad values
+NA_az035	XQ.OT11.01.BHZ	42.1901	-118.3449	bad values
+NA_az035	XQ.OT12.01.BHZ	41.7351	-117.6942	bad values
+AU_az290	YA.MC12.01.BHZ	27.6629	102.2084	SNR below 2.0
+AU_az290	Z6.AE1..HHZ	-7.7362	109.6564	polarity reversed
+AU_az290	Z6.AE2..HHZ	-7.6763	109.4866	polarity reversed
+AU_az290	Z6.AF1..HHZ	-7.8213	109.8334	SNR below 2.0
+AU_az290	Z6.AF4..HHZ	-7.7974	109.7450	SNR below 2.0
+AU_az290	Z6.AG1..HHZ	-7.8364	110.0464	polarity reversed
+AU_az290	Z6.AG2..HHZ	-7.6340	109.9957	polarity reversed
+AU_az290	Z6.AG4..HHZ	-7.8425	110.1390	polarity reversed
+AU_az290	Z6.AH2..HHZ	-7.9238	110.2226	polarity reversed
+AU_az290	Z6.AH4..HHZ	-7.8115	110.2939	polarity reversed
+AU_az290	Z6.AI2..HHZ	-8.0053	110.3560	polarity reversed
+AU_az290	Z6.AI3..HHZ	-7.8649	110.5643	polarity reversed
+AU_az290	Z6.AI4..HHZ	-7.9125	110.5222	SNR below 2.0
+AU_az290	Z6.AJ1..HHZ	-8.0925	110.5718	polarity reversed
+AU_az290	Z6.AJ2..HHZ	-7.9659	110.6495	polarity reversed
+AU_az290	Z6.AK1..HHZ	-7.9730	110.8344	polarity reversed
+AU_az290	Z6.AK2..HHZ	-8.1475	110.7756	polarity reversed
+AU_az290	Z6.AK4..HHZ	-8.1790	110.8823	polarity reversed
+AU_az290	Z6.BE2..HHZ	-7.4621	109.6021	polarity reversed
+AU_az290	Z6.BE3..HHZ	-7.3371	109.7087	polarity reversed
+AU_az290	Z6.BG2..HHZ	-7.4868	110.0444	polarity reversed
+AU_az290	Z6.BH1..HHZ	-7.6315	110.1807	polarity reversed
+AU_az290	Z6.BI3..HHZ	-7.6075	110.4453	polarity reversed
+AU_az290	Z6.BI4..HHZ	-7.6058	110.5296	polarity reversed
+AU_az290	Z6.BJ2..HHZ	-7.8430	110.7601	polarity reversed
+AU_az290	Z6.BK1..HHZ	-7.8614	110.8459	polarity reversed
+AU_az290	Z6.BKB..HHZ	-7.8521	111.1129	polarity reversed
+AU_az290	Z6.CE3..HHZ	-7.1001	109.5816	polarity reversed
+AU_az290	Z6.CF3..HHZ	-7.1996	109.8073	polarity reversed
+AU_az290	Z6.CH1..HHZ	-7.2740	110.2406	polarity reversed
+AU_az290	Z6.CHB..HHZ	-7.3348	110.4000	SNR below 2.0
+AU_az290	Z6.CI3..HHZ	-7.2246	110.5610	polarity reversed
+AU_az290	Z6.CK4..HHZ	-7.4817	110.9580	ambiguous first P arrival
+AU_az290	Z6.DEB..HHZ	-7.0336	109.7357	polarity reversed
+AU_az290	Z6.DH1..HHZ	-7.1122	110.4296	polarity reversed
+AU_az290	Z6.DH2..HHZ	-7.1476	110.3202	polarity reversed
+AU_az290	Z6.DI2..HHZ	-7.0379	110.6746	polarity reversed
+AU_az290	Z6.DIB..HHZ	-7.0895	110.5544	polarity reversed
+AU_az290	Z6.DJ2..HHZ	-7.1099	110.7648	polarity reversed
+AU_az290	Z6.NJ1..HHZ	-6.5116	110.7507	polarity reversed
+AU_az290	Z6.NJ2..HHZ	-6.4184	110.9397	polarity reversed
+AU_az290	Z6.NJ3..HHZ	-6.5878	110.9629	SNR below 2.0
+AU_az290	Z6.NJ4..HHZ	-6.6075	110.7843	polarity reversed
+AU_az290	Z6.NJ7..HHZ	-6.7761	110.9593	polarity reversed
+AU_az290	Z6.NJ8..HHZ	-6.7256	110.8114	polarity reversed
+AU_az290	Z6.NK3..HHZ	-7.0712	111.0024	polarity reversed
+AU_az290	Z6.NK4..HHZ	-6.8781	111.0865	polarity reversed
+AU_az290	Z6.NK5..HHZ	-7.0524	111.1243	polarity reversed
+AU_az290	Z6.NL3..HHZ	-6.6657	111.5030	polarity reversed
+AU_az290	Z6.NL5..HHZ	-6.9520	111.4796	polarity reversed
+AU_az290	Z6.OH01..BHZ	-8.4935	109.4506	flat trace
+AU_az290	Z6.OH03..BHZ	-9.8368	110.0433	polarity reversed
+AU_az290	Z6.OH04..BHZ	-9.8535	110.7715	flat trace
+AU_az290	Z6.OH05..BHZ	-9.7629	111.1027	ambiguous first P arrival
+AU_az290	Z6.OH10..BHZ	-8.9728	110.3593	polarity reversed
+AU_az290	Z6.OH11..BHZ	-9.0587	110.7899	polarity reversed
+AU_az290	Z6.OH13..BHZ	-8.7687	111.0262	polarity reversed
+AU_az290	Z6.OH14..BHZ	-8.6346	110.3765	polarity reversed
+AU_az290	Z6.OS02..BHZ	-9.1901	109.5366	ambiguous first P arrival
+AU_az290	Z6.OS06..BHZ	-9.4519	111.2433	SNR below 2.0
+AU_az290	Z6.OS07..BHZ	-9.5096	110.7220	polarity reversed
+AU_az290	Z6.OS08..BHZ	-9.4403	110.1685	polarity reversed
+AU_az290	Z6.OS09..BHZ	-9.1522	110.0287	ambiguous first P arrival
+NEC_az340	ZX.242..BHZ	42.6154	118.3277	polarity reversed
