@@ -36,7 +36,7 @@ Sorted by date, descending.
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 5 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 4 |
-| 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 2 |
+| 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |

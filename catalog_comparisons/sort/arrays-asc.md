@@ -54,7 +54,6 @@ Sorted by arrays, ascending.
 | 2022-11-22 | [18 km SW of Malango, Solomon Islands](../2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
 | 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](../2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 2 |
 | 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 2 |
-| 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 2 |
 | 2025-03-30 | [61 km SSE of Pangai, Tonga](../2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 2 |
 | 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 2 |
 | 2000-02-25 | [Vanuatu region](../2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) | 7.1 | 3 |
@@ -330,6 +329,7 @@ Sorted by arrays, ascending.
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 8 |
 | 2023-05-19 | [southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.md) | 7.7 | 8 |
 | 2023-12-02 | [19 km E of Gamut, Philippines](../2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md) | 7.6 | 8 |
+| 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
 | 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 8 |
 | 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) | 7.5 | 8 |
 | 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 8 |

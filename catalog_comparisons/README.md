@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 215 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,307 arrays. 6 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 216 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,313 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,307 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,313 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -382,7 +382,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2024-08-08 | [Hyuganada Sea, Japan](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
-| 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 2 |
+| 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
 | 2025-01-07 | [Southern Tibetan Plateau](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 4 |
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 5 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
