@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 216 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,313 arrays. 6 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 223 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,310 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,313 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,310 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -85,12 +85,12 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2004-11-28 | [51 km SW of Nemuro, Japan](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) | 7.0 | 7 |
 | 2004-12-23 | [Tasman Sea](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) | 8.1 | 3 |
 | 2004-12-26 | [Great Sumatra-Andaman Islands](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md) | 9.1 | 5 |
-| 2004-12-26 | [284 km WNW of Sabang, Indonesia](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) | 7.2 | 4 |
+| 2004-12-26 | [284 km WNW of Sabang, Indonesia](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) | 7.2 | 3 |
 | 2005-02-05 | [138 km SW of Palimbang, Philippines](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 6 |
 | 2005-03-02 | [Banda Sea](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/full/README.md) | 7.1 | 4 |
 | 2005-03-28 | [Nias–Simeulue, Indonesia](2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/README.md) | 8.6 | 6 |
 | 2005-06-13 | [102 km ENE of Iquique, Chile](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) | 7.8 | 3 |
-| 2005-06-15 | [153 km W of Big Lagoon, California](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/full/README.md) | 7.2 | 7 |
+| 2005-06-15 | [153 km W of Big Lagoon, California](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/full/README.md) | 7.2 | 6 |
 | 2005-07-24 | [Nicobar Islands, India region](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/full/README.md) | 7.2 | 7 |
 | 2005-08-16 | [66 km ESE of Ishinomaki, Japan](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/full/README.md) | 7.2 | 7 |
 | 2005-09-09 | [135 km E of Kokopo, Papua New Guinea](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/full/README.md) | 7.6 | 5 |
@@ -112,10 +112,10 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2007-01-21 | [126 km WNW of Ternate, Indonesia](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) | 7.5 | 5 |
 | 2007-03-25 | [119 km S of Isangel, Vanuatu](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 2 |
 | 2007-04-01 | [Solomon Islands](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) | 8.1 | 9 |
-| 2007-08-01 | [56 km E of Luganville, Vanuatu](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 5 |
+| 2007-08-01 | [56 km E of Luganville, Vanuatu](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 4 |
 | 2007-08-08 | [35 km NNE of Rengasdengklok, Indonesia](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/full/README.md) | 7.5 | 8 |
 | 2007-08-15 | [Pisco, Peru](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md) | 8.0 | 4 |
-| 2007-09-02 | [97 km S of Lata, Solomon Islands](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 6 |
+| 2007-09-02 | [97 km S of Lata, Solomon Islands](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 5 |
 | 2007-09-12 | [Bengkulu](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) | 8.4 | 6 |
 | 2007-09-12 | [87 km SW of Sungai Penuh, Indonesia](2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/full/README.md) | 7.9 | 7 |
 | 2007-09-13 | [153 km SSW of Padang, Indonesia](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 8 |
@@ -407,7 +407,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2026-06-07 | [25 km SW of Kablalan, Philippines](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/README.md) | 7.8 | 9 |
 | 2026-06-24 | [20 km E of San Felipe, Venezuela](2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md) | 7.2 | 3 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 0 |
-| 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 3 |
+| 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 4 |
 | 2026-08-10 | [4 km SSW of San José del Palmar, Colombia](2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/full/README.md) | 7.4 | 3 |
 | 2026-08-14 | [66 km NNW of Ende, Indonesia](2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/full/README.md) | 7.8 | 10 |
 | 2026-10-09 | [10 km WSW of Pitaloza Arriba, Panama](2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md) | 7.7 | 7 |
