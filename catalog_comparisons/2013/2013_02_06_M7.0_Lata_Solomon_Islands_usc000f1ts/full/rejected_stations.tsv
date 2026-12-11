@@ -1,0 +1,52 @@
+array	station	latitude	longitude	reason
+Antarctica_az185	AU.MAW..BHZ	-67.6040	62.8710	ambiguous first P arrival
+Antarctica_az185	DY.STAR..BHZ	-75.8990	162.5926	polarity reversed
+Antarctica_az185	ER.HOO..BHZ	-77.5316	166.9326	polarity reversed
+Antarctica_az185	G.CCD.00.BHZ	-75.1065	123.3050	ambiguous first P arrival
+Antarctica_az185	G.DRV.00.BHZ	-66.6649	140.0021	ambiguous first P arrival
+Antarctica_az185	IU.CASY.10.HHZ	-66.2792	110.5354	polarity reversed
+Antarctica_az185	IU.QSPA.85.HHZ	-89.9289	144.4382	ambiguous first P arrival
+Antarctica_az185	IU.SBA.00.BHZ	-77.8492	166.7572	ambiguous first P arrival
+Antarctica_az185	XC.PIG1..HHZ	-75.0167	-100.7486	low correlation with aligned P stack
+Antarctica_az185	XC.PIG2..HHZ	-75.0107	-100.7866	polarity reversed
+Antarctica_az185	XC.PIG3..HHZ	-75.0092	-100.7309	polarity reversed
+Antarctica_az185	XC.PIG4..HHZ	-75.0203	-100.7237	polarity reversed
+Antarctica_az185	XC.PIG5..HHZ	-75.0201	-100.8027	polarity reversed
+Antarctica_az185	YT.AGO1..BHZ	-83.8615	129.6152	ambiguous first P arrival
+Antarctica_az185	YT.ALYS..BHZ	-84.3548	-23.7347	polarity reversed
+Antarctica_az185	YT.BEAR..BHZ	-74.5476	-111.8511	polarity reversed
+Antarctica_az185	YT.BENN..BHZ	-84.5731	-117.3923	ambiguous first P arrival
+Antarctica_az185	YT.BYRD..BHZ	-80.0170	-119.4738	polarity reversed
+Antarctica_az185	YT.CLRK..BHZ	-77.3231	-141.8485	ambiguous first P arrival
+Antarctica_az185	YT.DEVL..BHZ	-81.4755	161.9730	polarity reversed
+Antarctica_az185	YT.DNTW..BHZ	-76.4512	-107.7769	polarity reversed
+Antarctica_az185	YT.FALL..BHZ	-85.3066	-143.6284	polarity reversed
+Antarctica_az185	YT.HOWD..BHZ	-77.5286	-86.7694	ambiguous first P arrival
+Antarctica_az185	YT.HOWE..BHZ	-87.4158	-149.4267	ambiguous first P arrival
+Antarctica_az185	YT.KOLR..BHZ	-76.1544	-120.7270	ambiguous first P arrival
+Antarctica_az185	YT.LONW..BHZ	-81.3466	152.7350	ambiguous first P arrival
+Antarctica_az185	YT.MECK..BHZ	-75.2808	-72.1850	ambiguous first P arrival
+Antarctica_az185	YT.MILR..BHZ	-83.3063	156.2517	polarity reversed
+Antarctica_az185	YT.MPAT..BHZ	-78.0297	-155.0221	polarity reversed
+Antarctica_az185	YT.N140..BHZ	-82.0104	96.7558	polarity reversed
+Antarctica_az185	YT.P061..BHZ	-84.4997	77.2243	ambiguous first P arrival
+Antarctica_az185	YT.PECA..BHZ	-85.6124	-68.5525	polarity reversed
+Antarctica_az185	YT.SILY..BHZ	-77.1332	-125.9660	polarity reversed
+Antarctica_az185	YT.SIPL..BHZ	-81.6405	-148.9553	ambiguous first P arrival
+Antarctica_az185	YT.SURP..BHZ	-84.7199	-171.2017	ambiguous first P arrival
+Antarctica_az185	YT.SWEI..BHZ	-86.9858	129.3615	ambiguous first P arrival
+Antarctica_az185	YT.THUR..BHZ	-72.5301	-97.5606	SNR below 2.0
+Antarctica_az185	YT.UNGL..BHZ	-79.7746	-82.5240	ambiguous first P arrival
+Antarctica_az185	YT.WHIT..BHZ	-82.6823	-104.3867	ambiguous first P arrival
+Antarctica_az185	ZJ.BEBP..HHZ	-73.0325	156.8690	polarity reversed
+Antarctica_az185	ZJ.CASY..HHZ	-73.2959	159.6319	ambiguous first P arrival
+Antarctica_az185	ZJ.DONT..HHZ	-73.8768	165.1200	polarity reversed
+Antarctica_az185	ZJ.DUBY..HHZ	-74.9853	158.0773	ambiguous first P arrival
+Antarctica_az185	ZJ.GRAW..HHZ	-74.0042	154.9886	polarity reversed
+Antarctica_az185	ZJ.LEON..HHZ	-73.7134	163.3278	polarity reversed
+Antarctica_az185	ZJ.MICH..HHZ	-73.8171	164.0998	polarity reversed
+Antarctica_az185	ZJ.RAPH..HHZ	-73.5973	162.2885	polarity reversed
+Antarctica_az185	ZJ.RKST..HHZ	-74.2011	159.0018	polarity reversed
+Antarctica_az185	ZJ.SAMH..HHZ	-75.2030	153.9967	ambiguous first P arrival
+Antarctica_az185	ZJ.SHRD..HHZ	-73.3989	160.4988	ambiguous first P arrival
+Antarctica_az185	ZJ.SPLN..HHZ	-73.4662	161.4712	polarity reversed

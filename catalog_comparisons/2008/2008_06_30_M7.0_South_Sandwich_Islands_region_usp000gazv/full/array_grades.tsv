@@ -1,0 +1,8 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	SA_aperture2_az295	A	A	A	115	29.0	28.5	2.4	13	13	10	none
+yes	SA_az295	B	B	B	93	55.4	26.2	2.4	5	3	4	second alignment failed
+yes	AF_az060	B	B	C	54	42.3	46.1	8.1	5	2	2	weak signal
+yes	SA_az345	B	A	A	30	36.3	49.2	3.2	12	9	10	weak signal
+yes	CAR_az310	B	B	C	22	12.2	23.8	7.3	12	6	5	distance range 12°
+yes	Antarctica_az170	A	A	A	20	22.7	36.0	3.1	6	9	7	none
+yes	GLOBAL_LF	C	C	D	13	52.3	226.9	0.8	6	0	6	13 stations; weak signal

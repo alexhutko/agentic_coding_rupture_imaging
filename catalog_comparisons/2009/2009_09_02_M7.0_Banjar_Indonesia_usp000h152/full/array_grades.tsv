@@ -1,0 +1,10 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	EU_az310	A	B	B	166	59.5	49.4	1.0	8	4	6	none
+yes	AU_az120	A	A	D	51	59.9	47.1	1.0	10	4	4	none
+yes	GLOBAL_LF	B	A	B	50	56.9	301.6	0.5	20	5	6	weak signal
+yes	AF_az260	A	B	B	43	52.7	47.3	1.2	8	5	7	none
+yes	ANT_az190	A	B	B	38	30.6	34.2	2.9	8	4	5	none
+yes	NEC_az015	A	A	B	37	55.7	39.7	1.1	9	4	3	none
+yes	EA_az010	A	A	B	32	39.9	35.7	1.7	11	3	3	none
+yes	WA_az312	A	B	B	32	33.6	27.9	2.4	7	4	4	none
+yes	AU_az128	A	A	D	29	19.5	47.1	2.2	12	2	2	none

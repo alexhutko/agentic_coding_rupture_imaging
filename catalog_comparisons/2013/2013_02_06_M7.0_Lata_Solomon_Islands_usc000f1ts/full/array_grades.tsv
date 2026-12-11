@@ -1,0 +1,2 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	Antarctica_az185	D	D	D	10	22.5	18.0	72.5	0	0	1	10 stations; clutter 72%; BP and MUSIC never agree; weak signal

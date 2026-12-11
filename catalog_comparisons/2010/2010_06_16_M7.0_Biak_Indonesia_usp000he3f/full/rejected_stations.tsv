@@ -1,0 +1,191 @@
+array	station	latitude	longitude	reason
+ANT_az185	1A.PIDGE.00.BHZ	-66.982	143.893	array left out, grade D
+ANT_az185	1A.PINGU.00.BHZ	-67.5955	146.077	array left out, grade D
+AS_az330	1G.NOP06..BHZ	39.4708	109.8178	ambiguous first P arrival
+AS_az330	1G.NOP10..BHZ	40.7242	110.0894	ambiguous first P arrival
+AS_az330	1G.WOP02..BHZ	37.6627	107.1406	polarity reversed
+AS_az330	1G.WOP06..BHZ	37.6453	106.3051	ambiguous first P arrival
+AS_az330	1G.WOP07..BHZ	37.6453	105.8874	ambiguous first P arrival
+AS_az330	1G.WOP08..BHZ	37.6192	105.6477	ambiguous first P arrival
+AS_az330	1G.WOP16..BHZ	37.5176	103.3265	flat trace
+AS_az330	1G.WOP17..BHZ	37.5176	102.9850	ambiguous first P arrival
+AS_az330	1G.WOP18..BHZ	37.5031	102.4692	ambiguous first P arrival
+AS_az330	1G.WOP22..BHZ	37.3618	100.5983	ambiguous first P arrival
+AS_az330	1G.WOP23..BHZ	37.3256	100.0644	ambiguous first P arrival
+AS_az330	1G.WOP24..BHZ	37.2753	99.5159	ambiguous first P arrival
+JK_az353	5G.D03..HHZ	41.5287	125.4825	array left out, grade D
+JK_az353	5G.D17..HHZ	43.0484	129.6701	array left out, grade D
+AS_az330	7B.AGA9..HHZ	39.3810	72.2801	ambiguous first P arrival
+AS_az330	7B.ALI8..HHZ	37.7945	73.3970	SNR below 2.0
+AS_az330	7B.BAR8..HHZ	37.9421	71.4533	ambiguous first P arrival
+AS_az330	7B.BRC9..HHZ	38.3094	72.4746	ambiguous first P arrival
+AS_az330	7B.BUL9..HHZ	37.8769	72.8894	ambiguous first P arrival
+AS_az330	7B.DKO8..HHZ	39.5539	72.2179	ambiguous first P arrival
+AS_az330	7B.FRK9..HHZ	37.3942	69.3294	ambiguous first P arrival
+AS_az330	7B.ISH8..HHZ	36.6835	71.7945	ambiguous first P arrival
+AS_az330	7B.KAR9..HHZ	39.4932	71.7563	ambiguous first P arrival
+AS_az330	7B.KIK9..HHZ	38.4685	70.8222	polarity reversed
+AS_az330	7B.KIR9..HHZ	40.0256	72.9193	ambiguous first P arrival
+AS_az330	7B.LAN9..HHZ	37.0370	72.6341	ambiguous first P arrival
+AS_az330	7B.MAD8..HHZ	38.1557	73.6102	ambiguous first P arrival
+AS_az330	7B.MIY8..HHZ	37.7180	72.3781	ambiguous first P arrival
+AS_az330	7B.NUR8..HHZ	39.6394	73.8579	SNR below 2.0
+AS_az330	7B.P03..HHZ	40.1713	73.4850	ambiguous first P arrival
+AS_az330	7B.P15..HHZ	38.5633	73.6247	ambiguous first P arrival
+AS_az330	7B.PAS8..HHZ	38.8734	71.4541	ambiguous first P arrival
+AS_az330	7B.RAN8..HHZ	38.4812	74.3795	flat trace
+AS_az330	7B.SBD9..HHZ	37.8528	70.0590	ambiguous first P arrival
+AS_az330	7B.SHA8..HHZ	37.5376	74.8199	ambiguous first P arrival
+AS_az330	7B.SHN9..HHZ	37.0414	71.5162	ambiguous first P arrival
+AS_az330	7B.TAB8..HHZ	37.2344	72.1561	ambiguous first P arrival
+AS_az330	7B.TOK9..HHZ	37.8275	74.6488	SNR below 2.0
+AS_az330	7B.ZOR9..HHZ	37.4801	73.7339	ambiguous first P arrival
+AK_az010	AK.BMR..BHZ	60.9677	-144.6051	ambiguous first P arrival
+AK_az010	AK.DDM..BHZ	63.7865	-145.8657	SNR below 2.0
+AK_az010	AK.DIV..BHZ	61.1292	-145.7749	ambiguous first P arrival
+AK_az010	AK.DOT..BHZ	63.6487	-144.0674	polarity reversed
+AK_az010	AK.EYAK..BHZ	60.5487	-145.7500	ambiguous first P arrival
+AK_az010	AK.GAMB..BHZ	63.7758	-171.7036	polarity reversed
+AK_az010	AK.NIKH..BHZ	52.9721	-168.8550	polarity reversed
+AK_az010	AK.UNV..BHZ	53.8452	-166.5045	polarity reversed
+AK_az010	AT.MID..BHZ	59.4278	-146.3388	polarity reversed
+AK_az010	AT.SDPT..BHZ	55.3493	-160.4766	polarity reversed
+AK_az010	AT.SMY..BHZ	52.7308	174.1031	polarity reversed
+ANT_az185	AU.TOO..BHZ	-37.5714	145.490601	array left out, grade D
+AK_az010	AV.AKRB..BHZ	54.1292	-166.0708	polarity reversed
+AK_az010	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+AK_az010	AV.AMKA..BHZ	51.3784	179.3018	polarity reversed
+AK_az010	AV.OKFG..BHZ	53.4107	-167.9115	polarity reversed
+AS_az330	CB.CAD.00.BHZ	31.0000	97.5000	ambiguous first P arrival
+AS_az330	CB.CD2.00.BHZ	30.9100	103.7578	ambiguous first P arrival
+AS_az330	CB.GOM.00.BHZ	36.1984	94.8145	polarity reversed
+AS_az330	CB.GTA.00.BHZ	39.4000	99.8167	ambiguous first P arrival
+AS_az330	CB.GYA.00.BHZ	26.4600	106.6640	ambiguous first P arrival
+AS_az330	CB.GZH.00.BHZ	23.6525	113.6525	ambiguous first P arrival
+AS_az330	CB.KSH.00.BHZ	39.5170	75.9230	ambiguous first P arrival
+AS_az330	CB.LZH.00.BHZ	36.0870	103.8444	ambiguous first P arrival
+AS_az330	CB.NAQ.00.BHZ	32.2500	92.2500	polarity reversed
+AS_az330	CB.NJ2.00.BHZ	32.0517	118.8544	ambiguous first P arrival
+AS_az330	CB.SNY.00.BHZ	41.8278	123.5780	ambiguous first P arrival
+AS_az330	CB.TIA.00.BHZ	36.2100	117.1240	polarity reversed
+AS_az330	CB.TNC.00.BHZ	25.0290	98.5200	ambiguous first P arrival
+AS_az330	CB.XLT.00.BHZ	43.9000	116.0790	ambiguous first P arrival
+AS_az330	CK.ASHT..HHZ	37.9421	58.3847	ambiguous first P arrival
+AS_az330	CK.DZET..HHZ	38.8055	68.8270	ambiguous first P arrival
+AS_az330	CK.OTUK..HHZ	48.2445	72.3378	ambiguous first P arrival
+ANT_az185	G.CCD.00.BHZ	-75.1065	123.305	array left out, grade D
+ANT_az185	GT.VNDA.00.BHZ	-77.517275	161.852758	array left out, grade D
+AS_az330	HK.HKPS..HHZ	22.2776	114.1415	ambiguous first P arrival
+AS_az330	IC.ENH.00.BHZ	30.2762	109.4947	polarity reversed
+AS_az330	IC.HIA.00.BHZ	49.2701	119.7414	polarity reversed
+AS_az330	IC.KMI.00.BHZ	25.1483	102.7475	ambiguous first P arrival
+AS_az330	IC.LSA.00.BHZ	29.7032	91.1276	ambiguous first P arrival
+AS_az330	IC.QIZ.00.HHZ	19.0291	109.8445	ambiguous first P arrival
+AS_az330	IC.SSE.00.BHZ	31.0946	121.1886	ambiguous first P arrival
+AS_az330	IC.XAN.10.HHZ	34.0311	108.9232	ambiguous first P arrival
+AS_az330	II.ARU.00.BHZ	56.4293	58.5615	polarity reversed
+AK_az010	II.ERM.00.BHZ	42.0150	143.1572	polarity reversed
+AK_az010	IU.ADK.00.BHZ	51.8823	-176.6842	polarity reversed
+ANT_az185	IU.CASY.10.HHZ	-66.2792	110.5354	array left out, grade D
+AS_az330	IU.KBL..BHZ	34.5408	69.0432	ambiguous first P arrival
+JK_az353	IU.MAJO.00.BHZ	36.54567	138.20406	array left out, grade D
+ANT_az185	IU.SBA.00.BHZ	-77.8492	166.7572	array left out, grade D
+AK_az010	IU.TIXI.00.BHZ	71.6341	128.8667	polarity reversed
+AS_az330	IU.ULN.00.BHZ	47.8651	107.0532	ambiguous first P arrival
+AK_az010	IU.YSS.00.BHZ	46.9587	142.7604	ambiguous first P arrival
+JK_az353	JP.ASAJ..BHZ	44.118801	142.593002	array left out, grade D
+AK_az010	JP.JHJ2..BHZ	33.1153	139.8138	ambiguous first P arrival
+AS_az330	JP.JNU..BHZ	33.1250	130.8767	polarity reversed
+AS_az330	KN.AML..BHZ	42.1311	73.6941	ambiguous first P arrival
+AS_az330	KN.KBK..BHZ	42.6564	74.9478	ambiguous first P arrival
+AS_az330	KN.TKM2..BHZ	42.9208	75.5966	ambiguous first P arrival
+AS_az330	KN.ULHL..BHZ	42.2456	76.2417	ambiguous first P arrival
+AS_az330	KR.ARK..BHZ	41.8000	71.9667	ambiguous first P arrival
+AS_az330	KR.ARLS..BHZ	41.8544	74.3289	SNR below 2.0
+AS_az330	KR.NRN..BHZ	41.4222	75.9700	ambiguous first P arrival
+AS_az330	KR.SFK..HHZ	40.0170	73.5077	ambiguous first P arrival
+AS_az330	KZ.ABKAR..BHZ	49.2556	59.9431	response removal failed
+AS_az330	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+AS_az330	KZ.KNDC..BHZ	43.2172	76.9658	ambiguous first P arrival
+AS_az330	KZ.KUR01..BHZ	50.7216	78.5634	ambiguous first P arrival
+AS_az330	KZ.KUR02..BHZ	50.7017	78.5566	ambiguous first P arrival
+AS_az330	KZ.KUR03..BHZ	50.6820	78.5500	ambiguous first P arrival
+AS_az330	KZ.KUR04..BHZ	50.6622	78.5434	ambiguous first P arrival
+AS_az330	KZ.KUR08..BHZ	50.5632	78.5108	ambiguous first P arrival
+AS_az330	KZ.KUR11..BHZ	50.6019	78.6862	polarity reversed
+AS_az330	KZ.KUR19..BHZ	50.6394	78.4057	ambiguous first P arrival
+AS_az330	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+AS_az330	KZ.OTUK..HHZ	48.2445	72.3378	ambiguous first P arrival
+AK_az010	PS.MCSJ..BHZ	24.2900	153.9780	ambiguous first P arrival
+AS_az330	RM.SLV..HHZ	21.3252	103.9067	SNR below 2.0
+AS_az330	TW.KMNB..BHZ	24.4638	118.3882	ambiguous first P arrival
+AS_az330	TW.YHNB..BHZ	24.6695	121.3757	ambiguous first P arrival
+AK_az010	XL.BBB..HHZ	61.1216	-147.0481	ambiguous first P arrival
+AK_az010	XZ.GOAT..BHZ	60.5805	-144.7292	ambiguous first P arrival
+AK_az010	XZ.GRIN..BHZ	60.2805	-143.3210	polarity reversed
+AS_az330	Y2.GARY..HHZ	31.7268	80.3374	ambiguous first P arrival
+AS_az330	Y2.GUGE..HHZ	31.4769	79.6641	ambiguous first P arrival
+AS_az330	Y2.MONS..HHZ	31.1902	80.7492	ambiguous first P arrival
+AS_az330	Y2.NOMA..HHZ	32.4424	83.1619	ambiguous first P arrival
+AS_az330	Y2.NPUK..HHZ	32.3904	81.1574	ambiguous first P arrival
+AS_az330	Y2.PURG..HHZ	30.1988	81.2753	ambiguous first P arrival
+AS_az330	Y2.RUTK..HHZ	33.3690	79.6933	ambiguous first P arrival
+AS_az330	Y2.SQAH..HHZ	32.5200	80.1069	ambiguous first P arrival
+AS_az330	Y2.WT01..HHZ	32.0427	81.9256	ambiguous first P arrival
+AS_az330	Y2.WT02..HHZ	30.7597	81.3650	ambiguous first P arrival
+AS_az330	Y2.WT03..HHZ	31.4961	82.3352	ambiguous first P arrival
+AS_az330	Y2.WT06..HHZ	32.2264	82.2613	ambiguous first P arrival
+AS_az330	Y2.WT07..HHZ	31.5135	80.4431	ambiguous first P arrival
+AS_az330	Y2.WT08..HHZ	31.3562	80.5445	ambiguous first P arrival
+AS_az330	Y2.WT09..HHZ	32.3677	83.5805	ambiguous first P arrival
+AS_az330	Y2.WT12..HHZ	32.4611	80.8218	ambiguous first P arrival
+AS_az330	Y2.WT13..HHZ	31.9238	80.1326	ambiguous first P arrival
+AS_az330	Y2.WT14..HHZ	32.3027	79.9907	SNR below 2.0
+AS_az330	Y2.WT15..HHZ	32.3642	80.4413	ambiguous first P arrival
+AS_az330	Y2.WT16..HHZ	32.7155	79.8489	ambiguous first P arrival
+AS_az330	Y2.WT17..HHZ	32.5913	81.3015	ambiguous first P arrival
+AS_az330	Y2.WT18..HHZ	30.8552	81.4261	ambiguous first P arrival
+AS_az330	Y2.WT19..HHZ	30.9894	81.0709	ambiguous first P arrival
+AS_az330	Y2.WT20..HHZ	31.2751	81.8719	ambiguous first P arrival
+AK_az010	YC.BEKG..HHZ	55.9815	160.7005	ambiguous first P arrival
+AK_az010	YC.BENS..HHZ	55.9875	160.6067	SNR below 2.0
+AS_az330	YP.NE21..BHZ	42.0066	116.1108	ambiguous first P arrival
+AS_az330	YP.NE33..BHZ	42.9264	117.8858	polarity reversed
+AS_az330	YP.NE36..BHZ	42.5254	120.5840	polarity reversed
+AS_az330	YP.NE53..BHZ	44.0928	117.9169	polarity reversed
+AS_az330	YP.NE67..BHZ	44.8796	121.7390	ambiguous first P arrival
+AS_az330	YP.NE6A..BHZ	44.8055	124.5404	polarity reversed
+AS_az330	YP.NE7D..BHZ	45.3421	128.7429	ambiguous first P arrival
+AS_az330	YP.NE7E..BHZ	45.1070	129.7365	ambiguous first P arrival
+AS_az330	YP.NE82..BHZ	46.1709	117.9153	polarity reversed
+AS_az330	YP.NE8D..BHZ	46.1191	127.8795	polarity reversed
+AK_az010	YP.NE8H..BHZ	46.5150	132.8314	SNR below 2.0
+AS_az330	YP.NE96..BHZ	46.8790	125.0522	ambiguous first P arrival
+AS_az330	YP.NE9A..BHZ	47.2274	128.8120	SNR below 2.0
+AK_az010	YP.NE9C..BHZ	47.0496	131.0362	SNR below 2.0
+AS_az330	YP.NEA7..BHZ	47.5710	125.8338	SNR below 2.0
+AS_az330	YP.NEA8..BHZ	47.7014	127.1932	SNR below 2.0
+AS_az330	YP.NEAA..BHZ	47.6009	129.8055	SNR below 2.0
+ANT_az185	YT.CLRK..BHZ	-77.3231	-141.8485	array left out, grade D
+ANT_az185	YT.FISH..BHZ	-78.9276	162.5652	array left out, grade D
+ANT_az185	YT.MPAT..BHZ	-78.0297	-155.0221	array left out, grade D
+ANT_az185	YT.SILY..BHZ	-77.1332	-125.966	array left out, grade D
+ANT_az185	YT.ST09..BHZ	-76.5309	-128.4734	array left out, grade D
+ANT_az185	YT.ST10..BHZ	-75.8143	-129.7489	array left out, grade D
+ANT_az185	YT.ST13..BHZ	-77.5609	-130.5139	array left out, grade D
+ANT_az185	YT.ST14..BHZ	-77.8378	-134.0802	array left out, grade D
+ANT_az185	YT.SURP..BHZ	-84.7199	-171.2017	array left out, grade D
+AK_az010	Z6.01..BHZ	27.7660	149.0928	polarity reversed
+AK_az010	Z6.04..BHZ	28.0491	149.7080	ambiguous first P arrival
+AK_az010	Z6.06..BHZ	28.2738	150.5542	SNR below 2.0
+AK_az010	Z6.07..BHZ	28.7238	150.9954	polarity reversed
+AK_az010	Z6.08L..BHZ	27.8136	151.4917	polarity reversed
+AK_az010	Z6.10..BHZ	28.9297	154.4909	SNR below 2.0
+AK_az010	Z6.11..BHZ	29.7521	154.2372	polarity reversed
+AK_az010	Z6.13..BHZ	29.3513	155.2440	SNR below 2.0
+AK_az010	Z6.15..BHZ	28.4922	155.2392	SNR below 2.0
+ANT_az185	ZM.AGO1..BHZ	-83.859596	129.612106	array left out, grade D
+ANT_az185	ZM.GM05..BHZ	-81.184097	51.158798	array left out, grade D
+ANT_az185	ZM.P061..BHZ	-84.499603	77.223801	array left out, grade D
+AS_az330	ZV.HCHN..BHZ	37.8169	102.0069	ambiguous first P arrival
+AS_az330	ZV.WGTN..BHZ	36.1098	101.9778	ambiguous first P arrival

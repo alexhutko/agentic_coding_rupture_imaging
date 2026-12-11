@@ -1,23 +1,27 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-2B	22	PUDEL Network, Argentina, 2007-2009	10.14470/7O092361	https://www.fdsn.org/networks/detail/2B_2007/
+2B	20	PUDEL Network, Argentina, 2007-2009	10.14470/7O092361	https://www.fdsn.org/networks/detail/2B_2007/
 8F	6	West--Fissure- and Atacama-Fault Seismic Network, Northern Chile	10.14470/3S7550699980	https://www.fdsn.org/networks/detail/8F_2005/
 9A	21	COBO	10.14470/4N7552467332	https://www.fdsn.org/networks/detail/9A_2007/
-CX	13	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+AF	3	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+CU	6	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+CX	12	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
 ES	3	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
-II	6	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IU	7	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+GT	3	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	7	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	12	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 NA	2	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
 NU	6	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
 PR	4	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
-TO	11	Tectonic Observatory - MASE, VEOX , PeruSE, CCSE	10.7909/C3RN35SP	https://www.fdsn.org/networks/detail/TO/
-X6	31	SLIP - Seismic Lithospheric Imaging of the Puna Plateau	10.7914/SN/X6_2007	https://www.fdsn.org/networks/detail/X6_2007/
+TO	10	Tectonic Observatory - MASE, VEOX , PeruSE, CCSE	10.7909/C3RN35SP	https://www.fdsn.org/networks/detail/TO/
+X6	33	SLIP - Seismic Lithospheric Imaging of the Puna Plateau	10.7914/SN/X6_2007	https://www.fdsn.org/networks/detail/X6_2007/
 XD	1	Development of A Power and Communication for Remote Autonomous GPS and Seismic Stations in Antarctica	10.7914/SN/XD_2007	https://www.fdsn.org/networks/detail/XD_2007/
-ZD	7	Seismcity of Quebrada-Discovery-gofur- Transforms ( QDG)		https://www.fdsn.org/networks/detail/ZD_2007/
-ZE	12	AFAR07	10.7914/SN/ZE_2007	https://www.fdsn.org/networks/detail/ZE_2007/
-ZF	20	Afar Consortium Network		https://www.fdsn.org/networks/detail/ZF_2007/
-ZL	34	Lithospheric Structure and Deformation of the Flat Slab Region of Argentina	10.7914/SN/ZL_2007	https://www.fdsn.org/networks/detail/ZL_2007/
+YT	5	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+ZD	8	Seismcity of Quebrada-Discovery-gofur- Transforms ( QDG)		https://www.fdsn.org/networks/detail/ZD_2007/
+ZE	11	AFAR07	10.7914/SN/ZE_2007	https://www.fdsn.org/networks/detail/ZE_2007/
+ZF	18	Afar Consortium Network		https://www.fdsn.org/networks/detail/ZF_2007/
+ZL	39	Lithospheric Structure and Deformation of the Flat Slab Region of Argentina	10.7914/SN/ZL_2007	https://www.fdsn.org/networks/detail/ZL_2007/
 ZM	9	A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica	10.7914/SN/ZM_2007	https://www.fdsn.org/networks/detail/ZM_2007/
-ZP	16	Africa Array- Uganda/Tanzania	10.7914/SN/ZP_2007	https://www.fdsn.org/networks/detail/ZP_2007/
+ZP	17	Africa Array- Uganda/Tanzania	10.7914/SN/ZP_2007	https://www.fdsn.org/networks/detail/ZP_2007/
