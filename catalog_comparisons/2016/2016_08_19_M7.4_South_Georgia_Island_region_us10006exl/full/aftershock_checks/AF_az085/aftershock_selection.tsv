@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us10006fik	13	11	10	10	9	9
-us10006fbk	13	13	0	0	0	0
-us10006fbm	13	13	0	0	0	0
-us10006fej	13	11	0	0	0	0
-us10006q3i	13	13	0	0	0	0
-us10006r8s	13	12	0	0	0	0
-us10006eze	13	13	0	0	0	0
-us10006fr2	13	13	0	0	0	0
+us10006fik	38	1	0	0	0	0
+us10006fbk	38	1	0	0	0	0
+us10006fbm	38	1	0	0	0	0
+us10006fej	38	1	0	0	0	0
+us10006q3i	38	1	0	0	0	0
+us10006r8s	38	0	0	0	0	0
+us10006eze	38	1	0	0	0	0
+us10006fr2	38	1	0	0	0	0

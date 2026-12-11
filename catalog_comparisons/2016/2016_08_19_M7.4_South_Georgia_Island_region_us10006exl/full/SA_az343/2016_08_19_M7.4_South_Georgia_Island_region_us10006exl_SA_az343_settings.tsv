@@ -1,0 +1,39 @@
+quantity	value
+event	2016_08_19_M7.4_South_Georgia_Island_region_us10006exl
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	-1.24
+clock	catalog origin and full-array mean differential P time
+depth_km	10.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	-2.04 5.76
+travel_time_model	iasp91
+bounds_lon_lat	-34.43496057997863 -29.31823942002137 -56.74216555445634 -53.828234445543664
+calculated_bounds_lon_lat	-36.33004249107391 -27.423157508926092 -57.82139929849807 -52.749000701501934
+clutter_percent	5.3
+clutter_drawn_map_percent	16.1
+above_80_percent_level_percent	0.8
+above_80_percent_level_drawn_map_percent	2.4
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	3.1622776601683795
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	25
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.

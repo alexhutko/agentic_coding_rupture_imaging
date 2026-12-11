@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usc000pfgr	72	65	59	45	38	38
-usb000rh54	72	62	46	46	38	37
-usc000p8vl	72	67	2	2	2	0
-usb000psj4	72	64	13	8	0	0
-usc000p2dx	72	69	47	21	0	0
-usc000p4mz	72	67	18	9	0	0
-usc000p7la	72	69	35	22	0	0
-usc000p2dh	72	68	2	2	2	0
+usc000pfgr	100	23	20	16	12	12
+usb000rh54	100	22	16	16	13	13
+usc000p8vl	100	22	0	0	0	0
+usb000psj4	100	23	6	3	0	0
+usc000p2dx	100	23	16	10	0	0
+usc000p4mz	100	22	6	6	0	0
+usc000p7la	100	24	15	6	0	0
+usc000p2dh	100	22	0	0	0	0
