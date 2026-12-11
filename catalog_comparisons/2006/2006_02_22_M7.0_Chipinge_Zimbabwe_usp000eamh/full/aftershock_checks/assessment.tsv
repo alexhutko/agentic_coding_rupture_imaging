@@ -1,8 +1,9 @@
 array_or_aftershock	assessment
-AS_az030	Calibration earthquakes, 6 withheld locations, median error 21.1 to 12.5 km
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 8 (Previously selected earthquakes on disk)
-EU_az340	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+EU_az340	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AS_az030	Calibration earthquakes, 6 withheld locations, median error 22.5 to 12.6 km
 SA_az230	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 AU_az100	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-AF_az290	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+ANT_az155	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 WA_az359	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+SA_aperture2_az230	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
