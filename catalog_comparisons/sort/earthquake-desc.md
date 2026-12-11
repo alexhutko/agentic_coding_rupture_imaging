@@ -183,7 +183,7 @@ Sorted by earthquake, descending.
 | 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 5 |
 | 2026-08-14 | [66 km NNW of Ende, Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/full/README.md) | 7.8 | 10 |
 | 2005-08-16 | [66 km ESE of Ishinomaki, Japan](../2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/full/README.md) | 7.2 | 7 |
-| 2011-08-20 | [64 km S of Port-Vila, Vanuatu](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 0 |
+| 2011-08-20 | [64 km S of Port-Vila, Vanuatu](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 6 |
 | 2011-08-24 | [64 km ESE of Contamana, Peru](../2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) | 7.0 | 2 |
 | 2004-11-11 | [63 km NW of Maubara, Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/full/README.md) | 7.5 | 4 |
 | 2010-07-23 | [61 km W of Bantogon, Philippines](../2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) | 7.6 | 7 |
@@ -225,7 +225,7 @@ Sorted by earthquake, descending.
 | 2018-08-21 | [40 km ENE of Carúpano, Venezuela](../2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/full/README.md) | 7.3 | 8 |
 | 2026-08-10 | [4 km SSW of San José del Palmar, Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/full/README.md) | 7.4 | 8 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 3 |
-| 2018-02-16 | [4 km S of Pinotepa de Don Luis, Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) | 7.2 | 4 |
+| 2018-02-16 | [4 km S of Pinotepa de Don Luis, Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) | 7.2 | 6 |
 | 2005-09-26 | [39 km NW of Yurimaguas, Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md) | 7.5 | 4 |
 | 2018-01-14 | [37 km W of Atiquipa, Peru](../2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) | 7.1 | 7 |
 | 2000-12-06 | [37 km E of Balkanabat, Turkmenistan](../2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) | 7.0 | 4 |
@@ -290,7 +290,7 @@ Sorted by earthquake, descending.
 | 2001-01-01 | [21 km SE of Lukatan, Philippines](../2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/full/README.md) | 7.5 | 6 |
 | 2005-10-08 | [21 km NNE of Muzaffar?b?d, Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md) | 7.6 | 7 |
 | 2022-09-14 | [209 km SSE of Isangel, Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
-| 2004-07-15 | [208 km ENE of Levuka, Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) | 7.1 | 5 |
+| 2004-07-15 | [208 km ENE of Levuka, Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) | 7.1 | 6 |
 | 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 9 |
 | 2012-10-28 | [206 km SW of Prince Rupert, Canada](../2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/full/README.md) | 7.8 | 9 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
@@ -347,7 +347,7 @@ Sorted by earthquake, descending.
 | 2009-01-03 | [140 km WNW of Manokwari, Indonesia](../2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/full/README.md) | 7.7 | 6 |
 | 2025-09-18 | [140 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/full/README.md) | 7.8 | 10 |
 | 2016-12-17 | [140 km E of Kokopo, Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) | 7.9 | 10 |
-| 2005-02-05 | [138 km SW of Palimbang, Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 6 |
+| 2005-02-05 | [138 km SW of Palimbang, Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 4 |
 | 2000-11-17 | [138 km SSW of Kokopo, Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/full/README.md) | 7.8 | 3 |
 | 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 4 |
 | 2018-08-24 | [136 km W of Iñapari, Peru](../2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) | 7.1 | 5 |
@@ -381,7 +381,7 @@ Sorted by earthquake, descending.
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
 | 2013-09-24 | [113 km NW of Bela, Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 9 |
-| 2013-02-06 | [112 km WSW of Lata, Solomon Islands](../2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 2 |
+| 2013-02-06 | [112 km WSW of Lata, Solomon Islands](../2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 4 |
 | 2014-04-13 | [112 km S of Kirakira, Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/full/README.md) | 7.4 | 9 |
 | 2013-01-05 | [110 km SW of Edna Bay, Alaska](../2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) | 7.5 | 6 |
 | 2012-09-30 | [11 km WNW of San Agustín, Colombia](../2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/full/README.md) | 7.3 | 4 |
