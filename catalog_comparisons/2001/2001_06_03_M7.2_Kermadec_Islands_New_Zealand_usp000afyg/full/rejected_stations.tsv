@@ -1,0 +1,33 @@
+array	station	latitude	longitude	reason
+NA_az030	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+NA_az030	AZ.YAQ..HHZ	33.1666	-116.3539	SNR below 2.0
+NA_az030	CI.DGR..BHZ	33.6500	-117.0095	ambiguous first P arrival
+NA_az030	CI.FIG..BHZ	34.7283	-119.9880	SNR below 2.0
+NA_az030	CI.MGE..BHZ	33.8184	-116.3687	ambiguous first P arrival
+NA_az030	CI.MTP..BHZ	35.4843	-115.5532	flat trace
+NA_az030	CI.SBC..BHZ	34.4408	-119.7149	ambiguous first P arrival
+NA_az030	CI.STS..BHZ	33.7903	-118.1988	ambiguous first P arrival
+NA_az030	CI.SWS..BHZ	32.9451	-115.7999	ambiguous first P arrival
+NA_az030	CI.THX..BHZ	33.6350	-116.1640	ambiguous first P arrival
+NA_az030	CI.WES..BHZ	32.7590	-115.7316	ambiguous first P arrival
+NA_az030	CI.WSS..BHZ	34.1717	-118.6497	SNR below 2.0
+AU_az255	G.AIS.00.BHZ	-37.7963	77.5692	ambiguous first P arrival
+SA_az130	G.PEL..BHZ	-33.143607	-70.67494	array left out, grade D
+NA_az030	H2.H2O.00.HHZ	27.8819	-141.9917	polarity reversed
+JP_az310	II.ERM.00.BHZ	42.0150	143.1572	polarity reversed
+NA_az030	IU.JOHN.00.BHZ	16.7329	-169.5292	polarity reversed
+NA_az030	IU.XMAS.00.BHZ	2.0448	-157.4457	polarity reversed
+JP_az310	PS.MCSJ..BHZ	24.2900	153.9780	polarity reversed
+NA_az030	US.MNV..BHZ	38.4328	-118.1531	polarity reversed
+SA_az130	YC.AREN.01.BHZ	-33.615471	-69.51091	array left out, grade D
+SA_az130	YC.BARD.01.BHZ	-35.763947	-69.562218	array left out, grade D
+SA_az130	YC.CONS.01.BHZ	-35.458958	-72.298073	array left out, grade D
+SA_az130	YC.HURT.01.BHZ	-30.296606	-70.712181	array left out, grade D
+SA_az130	YC.LITI.01.BHZ	-31.063698	-71.245377	array left out, grade D
+SA_az130	YC.MAUL.01.BHZ	-36.012455	-70.55806	array left out, grade D
+SA_az130	YC.NIEB.01.BHZ	-36.033081	-68.975166	array left out, grade D
+SA_az130	YC.PENA.01.BHZ	-36.202641	-68.397545	array left out, grade D
+SA_az130	YC.USPA.01.BHZ	-32.223633	-69.387573	array left out, grade D
+SA_az130	ZP.AS09..BHZ	-38.9791	-72.0442	array left out, grade D
+SA_az130	ZP.AS11..BHZ	-38.8765	-71.8204	array left out, grade D
+SA_az130	ZP.AS17..BHZ	-38.8961	-71.1	array left out, grade D
