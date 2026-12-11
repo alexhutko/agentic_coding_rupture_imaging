@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us70003ump	25	23	0	0	0	0
-us20008spm	25	19	0	0	0	0
-us10006sb3	25	20	7	4	0	0
-us1000e2nf	25	23	1	1	1	0
-usc000t93d	25	19	0	0	0	0
+us70003ump	31	27	1	1	1	0
+us20008spm	31	21	0	0	0	0
+us10006sb3	31	22	7	4	0	0
+us1000e2nf	31	25	1	1	1	0
+usc000t93d	31	21	0	0	0	0

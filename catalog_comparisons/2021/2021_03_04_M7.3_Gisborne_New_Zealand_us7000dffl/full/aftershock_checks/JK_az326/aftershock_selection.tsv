@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us10006jd4	10	9	0	0	0	0
-us7000dgxh	10	9	0	0	0	0
-us7000dgpi	10	9	0	0	0	0
-us7000dyeq	10	9	0	0	0	0
-us10006jvi	10	9	0	0	0	0
-us10006k9i	10	9	0	0	0	0
-us7000dgyw	10	9	0	0	0	0
-us7000dgxa	10	9	0	0	0	0
+us10006jd4	15	10	0	0	0	0
+us7000dyeq	15	11	0	0	0	0
+us10006jvi	15	10	0	0	0	0
+us7000dgyw	15	10	0	0	0	0
+us7000dgpi	15	10	0	0	0	0
+us10006k9i	15	10	0	0	0	0
+us7000dgxa	15	10	0	0	0	0
+us7000dgxh	15	10	0	0	0	0
