@@ -1,0 +1,106 @@
+array	station	latitude	longitude	reason
+NA_az335	2D.OBS06..BHZ	32.7770	-119.8578	SNR below 2.0
+NA_az335	2D.OBS07..BHZ	32.7422	-120.7265	SNR below 2.0
+NA_az335	2D.OBS09..BHZ	33.4086	-121.5072	SNR below 2.0
+NA_az335	2D.OBS12..BHZ	32.6448	-123.0883	SNR below 2.0
+NA_az335	2D.OBS16..BHZ	34.0114	-124.6384	SNR below 2.0
+NA_az335	2D.OBS17..BHZ	33.9870	-123.8400	SNR below 2.0
+NA_az335	2D.OBS18..BHZ	33.2999	-123.8684	SNR below 2.0
+NA_az335	2D.OBS19..BHZ	33.3021	-123.0373	SNR below 2.0
+NA_az335	2D.OBS20..BHZ	34.0110	-123.0326	ambiguous first P arrival
+NA_az335	2D.OBS21..BHZ	34.0328	-122.2863	ambiguous first P arrival
+NA_az335	2D.OBS22..BHZ	34.0978	-121.6617	polarity reversed
+NA_az335	2D.OBS25..BHZ	33.5233	-120.4597	SNR below 2.0
+NA_az335	2D.OBS32..BHZ	33.2085	-118.4802	ambiguous first P arrival
+NA_az335	3E.JYKY..HHZ	36.6609	-89.0867	flat trace
+NA_az335	4E.MARS..HHZ	36.7129	-122.1872	ambiguous first P arrival
+NA_az335	5A.NV010..HHZ	40.2701	-117.6435	low correlation with aligned P stack
+NA_az335	5A.NV020..HHZ	40.2715	-117.6491	low correlation with aligned P stack
+NA_az335	5A.NV030..HHZ	40.2730	-117.6545	low correlation with aligned P stack
+NA_az335	5A.NV040..HHZ	40.2740	-117.6602	low correlation with aligned P stack
+NA_az335	5A.NV050..HHZ	40.2754	-117.6658	low correlation with aligned P stack
+NA_az335	5A.NV080..HHZ	40.2809	-117.6829	low correlation with aligned P stack
+ANT_az170	5J.1226..BHZ	-65.2453	-61.6462	SNR below 2.0
+ANT_az170	5J.1227..BHZ	-64.8045	-62.8183	ambiguous first P arrival
+NA_az335	6D.TBCF..HHZ	12.6031	-86.8383	polarity reversed
+NA_az335	6D.TBHS..BHZ	12.6177	-86.8561	polarity reversed
+NA_az335	6D.TBHY..BHZ	12.5988	-86.8281	polarity reversed
+NA_az335	6D.TBMR..BHZ	12.5918	-86.8519	polarity reversed
+NA_az335	6D.TBTN..BHZ	12.6064	-86.8348	polarity reversed
+NA_az335	7F.X102..HHZ	35.3798	-92.3115	polarity reversed
+NA_az335	7F.X201..HHZ	35.2926	-92.3623	polarity reversed
+EU_az025	8A.PW13..HHZ	39.7665	-8.9167	SNR below 2.0
+EU_az025	9C.HR10..HHZ	36.9352	-3.0129	SNR below 2.0
+AF_az095	AF.POGA..BHZ	-27.3460	31.7070	polarity reversed
+ANT_az170	AI.ESPZ..BHZ	-63.3981	-56.9964	SNR below 2.0
+ANT_az170	AI.JUBA..BHZ	-62.2373	-58.6627	SNR below 2.0
+ANT_az170	AI.ORCD..BHZ	-60.7381	-44.7361	SNR below 2.0
+ANT_az170	AI.SMAI..BHZ	-68.1302	-67.1059	SNR below 2.0
+ANT_az170	AW.VNA1..BHZ	-70.6720	-8.2900	low-band CC below 0.60
+ANT_az170	AW.VNA2..BHZ	-70.9250	-7.3930	polarity reversed
+ANT_az170	AW.VNA3..BHZ	-71.2420	-9.6640	polarity reversed
+NA_az335	AZ.CRY..HHZ	33.5654	-116.7373	SNR below 2.0
+EU_az025	ES.EARI..HHZ	43.3012	-5.2099	low correlation with aligned P stack
+EU_az025	ES.EFAM..HHZ	29.1275	-13.5295	SNR below 2.0
+NA_az335	ET.CPCT.00.HHZ	35.4500	-84.5220	SNR below 2.0
+ANT_az170	G.CCD.00.BHZ	-75.1065	123.3050	polarity reversed
+ANT_az170	G.DRV.00.BHZ	-66.6649	140.0021	polarity reversed
+NA_az335	G.SCZ..BHZ	36.5980	-121.4030	SNR below 2.0
+ANT_az170	GE.SNAA..BHZ	-71.6707	-2.8379	polarity reversed
+EU_az025	IB.E038..HHZ	38.7329	-5.2359	SNR below 2.0
+EU_az025	IB.E090..HHZ	41.0723	-4.7911	SNR below 2.0
+EU_az025	IB.M201..HHZ	33.2734	-6.1667	polarity reversed
+EU_az025	IB.M215..HHZ	32.0465	-7.4491	polarity reversed
+EU_az025	IB.TAF..HHZ	34.8100	-2.4116	polarity reversed
+ANT_az170	II.HOPE.00.BHZ	-54.2836	-36.4879	polarity reversed
+NA_az335	IM.NV31..BHZ	38.4328	-118.1554	polarity reversed
+EU_az025	IP.PMST..BHZ	38.7368	-9.1833	polarity reversed
+NA_az335	LD.BRNY..HHZ	41.4140	-74.0119	SNR below 2.0
+NA_az335	LD.CUNY..HHZ	40.7349	-73.8176	flat trace
+NA_az335	LD.HCNY..HHZ	42.6968	-74.3984	polarity reversed
+NA_az335	LD.WCNY..HHZ	43.9810	-75.6549	polarity reversed
+EU_az025	MC.AIRS..BHZ	16.7408	-62.2139	SNR below 2.0
+EU_az025	MC.GERD..BHZ	16.7948	-62.1943	polarity reversed
+EU_az025	MC.OLV2..BHZ	16.7504	-62.2279	polarity reversed
+EU_az025	MC.TRNT..BHZ	16.7642	-62.1633	polarity reversed
+NA_az335	NC.KCPB..HHZ	39.6863	-123.5824	SNR below 2.0
+NA_az335	NU.MGAN..HHZ	12.1489	-86.2483	SNR below 2.0
+ANT_az170	PS.SYO..BHZ	-69.0067	39.5850	polarity reversed
+NA_az335	TA.936A..BHZ	27.4208	-97.3091	SNR below 2.0
+EU_az025	TR.DLPL..BHZ	15.3325	-61.2468	polarity reversed
+EU_az025	TR.SVB..BHZ	13.2720	-61.2520	polarity reversed
+EU_az025	TR.TOSP..BHZ	11.2984	-60.5352	polarity reversed
+NA_az335	US.TZTN.00.BHZ	36.5439	-83.5490	SNR below 2.0
+NA_az335	UU.MPU..HHZ	40.0155	-111.6333	SNR below 2.0
+NA_az335	UU.SPU..HHZ	41.3087	-112.4492	SNR below 2.0
+NA_az335	UW.HOOD..BHZ	45.3223	-121.6509	polarity reversed
+NA_az335	X4.GC13..BHZ	29.6690	-97.6274	flat trace
+NA_az335	X4.GC17..BHZ	30.0323	-98.1602	flat trace
+EU_az025	XB.PM11..BHZ	34.9308	-4.3119	ambiguous first P arrival
+EU_az025	XB.PM21..BHZ	33.7205	-5.3197	SNR below 2.0
+EU_az025	XB.PM22..BHZ	33.2947	-5.1071	SNR below 2.0
+EU_az025	XB.PM23..BHZ	33.1280	-5.0300	SNR below 2.0
+EU_az025	XB.PM24..BHZ	32.9953	-4.8979	SNR below 2.0
+EU_az025	XB.PM25..BHZ	32.8757	-4.8880	SNR below 2.0
+EU_az025	XB.PM26..BHZ	32.5245	-4.5659	SNR below 2.0
+EU_az025	XB.PM27..BHZ	32.3499	-4.6537	SNR below 2.0
+EU_az025	XB.PM28..BHZ	32.2317	-4.6171	SNR below 2.0
+EU_az025	XB.PM29..BHZ	32.0844	-4.3913	SNR below 2.0
+EU_az025	XB.PM30..BHZ	31.8634	-4.2718	SNR below 2.0
+EU_az025	XB.PM31A..BHZ	32.7186	-4.7390	SNR below 2.0
+EU_az025	XB.PM32..BHZ	31.5680	-4.1914	SNR below 2.0
+EU_az025	XB.PM33..BHZ	31.4318	-4.2427	SNR below 2.0
+EU_az025	XB.PM34..BHZ	31.2912	-4.1068	SNR below 2.0
+EU_az025	XB.PM35..BHZ	31.0463	-3.9958	SNR below 2.0
+EU_az025	XB.PS06..BHZ	36.7314	-5.5144	polarity reversed
+NA_az335	Y5.CLA..BHZ	50.0100	-113.5200	SNR below 2.0
+NA_az335	Y5.CZA..BHZ	52.4900	-110.8600	response removal failed
+NA_az335	Y8.S18..HHZ	36.3138	-89.5386	ambiguous first P arrival
+NA_az335	Y8.S19..HHZ	36.3138	-89.5393	polarity reversed
+ANT_az170	YT.WHIT..BHZ	-82.6823	-104.3867	polarity reversed
+ANT_az170	ZM.AGO3..BHZ	-82.7540	28.5834	polarity reversed
+ANT_az170	ZM.GM02..BHZ	-79.4251	97.5815	polarity reversed
+ANT_az170	ZM.GM05..BHZ	-81.1841	51.1588	polarity reversed
+ANT_az170	ZM.N140..BHZ	-82.0086	96.7692	polarity reversed
+ANT_az170	ZM.N215..BHZ	-78.9045	59.9943	polarity reversed
+ANT_az170	ZM.P061..BHZ	-84.4996	77.2238	polarity reversed

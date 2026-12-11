@@ -1,21 +1,48 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1A	4	Arlita	10.15778/RESIF.1A2009	https://www.fdsn.org/networks/detail/1A_2009/
+3E	1	Exploring Seismic Velocity of Sediments in the Mississippi Embayment	10.7914/SN/3E_2010	https://www.fdsn.org/networks/detail/3E_2010/
+5F	1	CASE-IPY		https://www.fdsn.org/networks/detail/5F_2010/
 AE	1	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
-CN	37	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-CO	1	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
-CU	7	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+AF	4	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AZ	2	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	9	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CI	35	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CN	36	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CO	2	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
+CU	8	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
 DR	1	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
+EP	1	UTEP Seismic Network		https://www.fdsn.org/networks/detail/EP/
 ES	7	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 ET	1	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
 G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
-II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
-IU	3	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	4	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	3	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	3	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	14	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 IW	8	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
-LD	17	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
-NE	9	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
-NM	17	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+LB	1	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+LD	18	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+NC	2	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NE	8	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
+NM	19	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
 NZ	6	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
-PE	5	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
-YB	4	Haiti Earthquake Aftershock Experiment	10.15778/RESIF.YB2010	https://www.fdsn.org/networks/detail/YB_2010/
+PE	4	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+PN	2	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
+PO	23	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+SC	1	New Mexico Tech Seismic Network	10.7914/0abk-1345	https://www.fdsn.org/networks/detail/SC/
+TA	285	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+US	32	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	4	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	1	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+WY	4	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+X2	2	Seismic  Analysis of the HiKurangi Experimentm Wellington Geophysical Transect	10.7914/SN/X2_2009	https://www.fdsn.org/networks/detail/X2_2009/
+X9	2	Dallas Earthquake Swarm	10.7914/SN/X9_2008	https://www.fdsn.org/networks/detail/X9_2008/
+XR	49	Seismic Investigation of Edge Driven Convection Associated with the Rio Grande Rift.	10.7914/SN/XR_2008	https://www.fdsn.org/networks/detail/XR_2008/
+XV	24	Bighorn Arch Seismic Experiment	10.7914/SN/XV_2009	https://www.fdsn.org/networks/detail/XV_2009/
+Y7	1	Geothermal Exploration Arkansas Valley, Mt. Princeton Geothermal System	10.7914/SN/Y7_2009	https://www.fdsn.org/networks/detail/Y7_2009/
+YB	3	Haiti Earthquake Aftershock Experiment	10.15778/RESIF.YB2010	https://www.fdsn.org/networks/detail/YB_2010/
+YT	12	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+YU	2	Northern California Delta	10.7914/SN/YU_2006	https://www.fdsn.org/networks/detail/YU_2006/
+YZ	5	Nicoya Seismogenic Zone	10.7914/SN/YZ_2009	https://www.fdsn.org/networks/detail/YZ_2009/
+Z8	5	Deep Geothermal HADES seismic array	10.7914/SN/Z8_2009	https://www.fdsn.org/networks/detail/Z8_2009/

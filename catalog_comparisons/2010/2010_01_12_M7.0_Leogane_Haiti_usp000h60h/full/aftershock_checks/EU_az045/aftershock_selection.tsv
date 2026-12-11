@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000h6d2	72	66	57	56	55	55
-usp000h61f	72	68	20	12	0	0
-usp000h614	72	68	5	5	0	0
-usp000h620	72	66	13	4	0	0
-usp000h61e	72	67	2	2	2	0
-usp000h62s	72	67	17	10	0	0
-usp000h612	72	68	3	1	1	0
-usp000h61g	72	67	2	2	2	0
+usp000h6d2	100	30	27	27	27	27
+usp000h61f	100	31	5	2	2	0
+usp000h614	100	31	1	1	1	0
+usp000h620	100	30	4	2	2	0
+usp000h61e	100	31	1	1	1	0
+usp000h62s	100	31	3	3	0	0
+usp000h612	100	31	0	0	0	0
+usp000h61g	100	31	0	0	0	0
