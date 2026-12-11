@@ -1,74 +1,177 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1G	2	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
 1N	2	French Landslide Observatory – OMIV (Temporary data)	10.15778/RESIF.1N2015	https://www.fdsn.org/networks/detail/1N_2015/
+2M	7	MISTERIOS	10.7914/SN/2M_2015	https://www.fdsn.org/networks/detail/2M_2015/
 3J	15	Broadband Array in Longmenshan Seismic Gap	10.7914/SN/3J_2016	https://www.fdsn.org/networks/detail/3J_2016/
 3K	5	TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology	10.7914/SN/3K_2016	https://www.fdsn.org/networks/detail/3K_2016/
-4V	5	Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)	10.14470/9I744537	https://www.fdsn.org/networks/detail/4V_2011/
+4V	6	Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)	10.14470/9I744537	https://www.fdsn.org/networks/detail/4V_2011/
 5H	10	Central Virginia and South Carolina seismic monitoring experiment	10.7914/SN/5H_2017	https://www.fdsn.org/networks/detail/5H_2017/
 5L	1	Seismic array data for monitoring and tracking tremor sources during subglacial floods and volcanic eruptions at Vatnajökull (Vatna Glacier), Iceland	10.14470/0Y7568667884	https://www.fdsn.org/networks/detail/5L_2013/
 5P	1	Structural health monitoring of rock arches and towers	10.7914/SN/5P_2013	https://www.fdsn.org/networks/detail/5P_2013/
 5T	2	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
 7C	28	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton	10.7914/SN/7C_2015	https://www.fdsn.org/networks/detail/7C_2015/
-8X	6	Central Adriatic Seismic Experiment	10.12686/alparray/8x_2016	https://www.fdsn.org/networks/detail/8X_2016/
+8X	5	Central Adriatic Seismic Experiment	10.12686/alparray/8x_2016	https://www.fdsn.org/networks/detail/8X_2016/
 AE	7	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
 AG	9	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 AK	2	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	2	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	8	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
-AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+AU	13	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AZ	6	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BA	1	UniBAS		https://www.fdsn.org/networks/detail/BA/
 BC	11	Red Sísmica del Noroeste de México	10.7914/SN/BC	https://www.fdsn.org/networks/detail/BC/
-BE	1	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+BE	2	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+BK	32	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
 BQ	1	Bensberg Earthquake Network	10.7914/SN/BQ	https://www.fdsn.org/networks/detail/BQ/
 BS	2	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
 BW	8	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
+C0	1	Colorado Geological Survey Seismic Network	10.7914/SN/C0	https://www.fdsn.org/networks/detail/C0/
 C4	1	CERN Seismic Network	10.12686/sed/networks/c4	https://www.fdsn.org/networks/detail/C4/
-C8	12	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
-CA	1	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
-CB	16	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+C8	15	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+CA	12	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+CB	19	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CC	8	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
-CH	43	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
-CL	3	Corinth Riff Laboratory	10.15778/RESIF.CL	https://www.fdsn.org/networks/detail/CL/
-CN	62	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CH	42	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CI	183	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CK	1	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
+CL	4	Corinth Riff Laboratory	10.15778/RESIF.CL	https://www.fdsn.org/networks/detail/CL/
+CN	63	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
 CO	8	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
-CQ	8	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
+CQ	9	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
+CR	7	Croatian Seismograph Network	10.7914/SN/CR	https://www.fdsn.org/networks/detail/CR/
 CU	4	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
 CW	6	Servicio Sismologico Nacional de Cuba	10.7914/SN/CW	https://www.fdsn.org/networks/detail/CW/
-DK	9	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
-EI	3	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+CZ	17	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+DK	14	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+EB	1	Ebre Observatory Regional Seismic Network	10.7914/SN/EB	https://www.fdsn.org/networks/detail/EB/
+EE	8	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+EI	2	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
 EP	1	UTEP Seismic Network		https://www.fdsn.org/networks/detail/EP/
-ES	33	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+ES	32	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 ET	3	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
-FR	70	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+FN	3	Northern Finland Seismological Network	10.14470/SA879454	https://www.fdsn.org/networks/detail/FN/
+FR	71	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
 G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GB	10	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
-GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GB	12	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+GE	26	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GI	5	Red Sismologica Nacional	10.7914/SN/GI	https://www.fdsn.org/networks/detail/GI/
 GM	1	U.S. Geological Survey Networks	10.7914/SN/GM	https://www.fdsn.org/networks/detail/GM/
-GO	1	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
-GR	39	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
-GS	23	US Geological Survey Networks	10.7914/SN/GS	https://www.fdsn.org/networks/detail/GS/
-HA	8	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
-HC	5	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
+GO	2	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
+GR	38	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+GS	22	US Geological Survey Networks	10.7914/SN/GS	https://www.fdsn.org/networks/detail/GS/
+GU	20	Regional Seismic Network of North Western Italy	10.7914/SN/GU	https://www.fdsn.org/networks/detail/GU/
+HA	9	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
+HC	6	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
 HE	17	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
-HL	25	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+HL	22	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
 HP	7	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
 HT	14	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
-HU	1	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
-HV	11	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
-IS	5	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+HU	9	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
+IC	8	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+IE	1	INL Seismic Monitoring Program	10.7914/SN/IE	https://www.fdsn.org/networks/detail/IE/
+II	19	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	4	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IO	1	International OGS Network	10.7914/SN/IO	https://www.fdsn.org/networks/detail/IO/
+IS	6	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+IU	26	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IV	126	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
+IW	12	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+IX	1	Irpinia Seismic Network		https://www.fdsn.org/networks/detail/IX/
+JP	7	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+K5	3	Bhutan Seismic Network	10.7914/SN/K5	https://www.fdsn.org/networks/detail/K5/
+KG	1	Korean Seismic Network - KIGAM		https://www.fdsn.org/networks/detail/KG/
+KO	87	Kandilli Observatory And Earthquake Research Institute (KOERI)	10.7914/SN/KO	https://www.fdsn.org/networks/detail/KO/
+KP	1	Korea Polar Observation Network	10.7914/SN/KP	https://www.fdsn.org/networks/detail/KP/
+KR	11	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
+KZ	5	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+LC	1	LSC (Laboratorio Subterraneo Canfranc)	10.7914/SN/LC	https://www.fdsn.org/networks/detail/LC/
+LD	26	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
 LU	7	Luxembourg National Seismic Network	10.7914/haet-1d18	https://www.fdsn.org/networks/detail/LU/
+LX	1	University of Lisbon Seismic Network	10.7914/SN/LX	https://www.fdsn.org/networks/detail/LX/
+MB	2	Montana Regional Seismic Network	10.7914/SN/MB	https://www.fdsn.org/networks/detail/MB/
 MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+MG	1	Permanent Seismic Network of Queretaro State, Mexico	10.7914/SN/MG	https://www.fdsn.org/networks/detail/MG/
+MM	4	Myanmar National Seismic Network	10.7914/SN/MM	https://www.fdsn.org/networks/detail/MM/
+MN	9	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
 MT	1	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes	10.15778/RESIF.MT	https://www.fdsn.org/networks/detail/MT/
-ND	1	New CaleDonia Broadband Seismic Network	10.15778/RESIF.ND	https://www.fdsn.org/networks/detail/ND/
-NO	10	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+MX	6	Mexican National Seismic Network	10.21766/SSNMX/SN/MX	https://www.fdsn.org/networks/detail/MX/
+MY	4	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+N4	143	Central and Eastern US Network	10.7914/SN/N4	https://www.fdsn.org/networks/detail/N4/
+NC	17	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NE	9	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
+NI	3	North-East Italy Broadband Network	10.7914/SN/NI	https://www.fdsn.org/networks/detail/NI/
+NL	10	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+NM	27	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+NN	31	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NO	12	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NR	1	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 NS	12	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
-NU	1	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
-PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+NU	5	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+NW	1	Northwestern University Distributed Seismometers	10.7914/bbsy-k258	https://www.fdsn.org/networks/detail/NW/
+NY	5	Yukon-Northwest Seismic Network	10.7914/SN/NY	https://www.fdsn.org/networks/detail/NY/
+OE	13	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
+OK	19	Oklahoma Seismic Network	10.7914/SN/OK	https://www.fdsn.org/networks/detail/OK/
+OO	3	Ocean Observatories Initiative	10.7914/SN/OO	https://www.fdsn.org/networks/detail/OO/
+OR	1	OR - Reykjavik Energy	10.7914/SN/OR	https://www.fdsn.org/networks/detail/OR/
+OX	17	North-East Italy Seismic Network	10.7914/SN/OX	https://www.fdsn.org/networks/detail/OX/
+PB	1	Plate Boundary Observatory Borehole Seismic Network		https://www.fdsn.org/networks/detail/PB/
+PE	27	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+PL	4	Polish Seismological Network	10.7914/90rh-0q80	https://www.fdsn.org/networks/detail/PL/
+PM	2	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+PN	1	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
+PO	2	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+PQ	9	Public Safety Geoscience Program Canadian Research Network	10.7914/SN/PQ	https://www.fdsn.org/networks/detail/PQ/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
 RD	5	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
-RO	22	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+RO	23	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RU	4	Seismic network of the European part of the Russian Federation	10.7914/040r-yt67	https://www.fdsn.org/networks/detail/RU/
+RV	14	Regional Alberta Observatory for Earthquake Studies Network	10.7914/SN/RV	https://www.fdsn.org/networks/detail/RV/
+S1	6	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+SC	1	New Mexico Tech Seismic Network	10.7914/0abk-1345	https://www.fdsn.org/networks/detail/SC/
+SI	4	Province Südtirol		https://www.fdsn.org/networks/detail/SI/
 SK	2	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
-SX	8	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+SN	1	Southern Great Basin Network	10.7914/SN/SN	https://www.fdsn.org/networks/detail/SN/
+SS	3	SINGLE STATION	10.7914/SN/SS	https://www.fdsn.org/networks/detail/SS/
+ST	1	Trentino Seismic Network	10.7914/SN/ST	https://www.fdsn.org/networks/detail/ST/
+SV	4	Servicio Nacional de Estudios Territoriales (SNET), El Salvador		https://www.fdsn.org/networks/detail/SV/
+SX	7	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+TA	44	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+TD	18	TransAlta Monitoring Network		https://www.fdsn.org/networks/detail/TD/
 TH	20	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
+TJ	5	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
+TM	5	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TQ	1	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
+TU	4	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/
+TV	1	INGV experiments network		https://www.fdsn.org/networks/detail/TV/
+TW	5	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+TX	31	Texas Seismological Network	10.7914/SN/TX	https://www.fdsn.org/networks/detail/TX/
+UK	1	UK Schools Seismic Network		https://www.fdsn.org/networks/detail/UK/
+UO	18	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	58	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	30	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	31	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+WM	1	Western Mediterranean Seismic Network	10.14470/JZ581150	https://www.fdsn.org/networks/detail/WM/
+WU	1	The Southern Ontario Seismic Network		https://www.fdsn.org/networks/detail/WU/
+WY	7	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+X4	6	Monitoring Active Faults for Tectonic Mapping Efforts in Washington State	10.7914/SN/X4_2016	https://www.fdsn.org/networks/detail/X4_2016/
+X7	11	Wallowa Uplift & Origin of the columbia River Basalts	10.7914/SN/X7_2016	https://www.fdsn.org/networks/detail/X7_2016/
+X8	1	Deep Structure of Three Continental Sutures in Eastern North America	10.7914/SN/X8_2012	https://www.fdsn.org/networks/detail/X8_2012/
+XA	32	The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus	10.7914/SN/XA_2017	https://www.fdsn.org/networks/detail/XA_2017/
+XK	3	Ivrea - AlpArray Complementary Experiment	10.5281/zenodo.1038209	https://www.fdsn.org/networks/detail/XK_2017/
+XL	5	McGill Dawson-Septimus Induced Seismicity Study	10.7914/fj0y-da31	https://www.fdsn.org/networks/detail/XL_2017/
 XN	1	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
-Z3	143	AlpArray	10.12686/alparray/z3_2015	https://www.fdsn.org/networks/detail/Z3_2015/
+XP	4	Seismic Experiment for Imaging Structure beneath Connecticut	10.7914/SN/XP_2015	https://www.fdsn.org/networks/detail/XP_2015/
+XU	3	USGS NEHRP Proposal 2016-0180 - Greeley	10.7914/SN/XU_2016	https://www.fdsn.org/networks/detail/XU_2016/
+Y9	8	Rapid response for fairview aftershock in Oklahoma	10.7914/SN/Y9_2016	https://www.fdsn.org/networks/detail/Y9_2016/
+YF	1	Observation of a glacier calving event using a network of GPS and Seismic sensors	10.7914/SN/YF_2012	https://www.fdsn.org/networks/detail/YF_2012/
+YN	2	San Jacinto Fault Zone Experiment	10.7914/SN/YN_2010	https://www.fdsn.org/networks/detail/YN_2010/
+YO	3	Yukon Observatory		https://www.fdsn.org/networks/detail/YO_2016/
+YR	16	Armatrice Sequence International	10.7914/SN/YR_2016	https://www.fdsn.org/networks/detail/YR_2016/
+YS	1	Transitions in the Banda Arc-Australia continental collision	10.7914/SN/YS_2014	https://www.fdsn.org/networks/detail/YS_2014/
+YX	7	Raton Basin UNM Broadband Network	10.7914/SN/YX_2016	https://www.fdsn.org/networks/detail/YX_2016/
+Z3	215	AlpArray	10.12686/alparray/z3_2015	https://www.fdsn.org/networks/detail/Z3_2015/
 ZH	1	POSA	10.15778/RESIF.ZH2016	https://www.fdsn.org/networks/detail/ZH_2016/
+ZP	8	Seismic Investigation of South Central Oklahoma	10.7914/SN/ZP_2016	https://www.fdsn.org/networks/detail/ZP_2016/
+ZW	2	North Texas Earthquake Study: Azle and Irving/Dallas	10.7914/SN/ZW_2013	https://www.fdsn.org/networks/detail/ZW_2013/

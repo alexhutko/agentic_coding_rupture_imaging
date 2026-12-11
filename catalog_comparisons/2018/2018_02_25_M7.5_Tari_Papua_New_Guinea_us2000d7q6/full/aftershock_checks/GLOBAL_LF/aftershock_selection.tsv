@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us2000d90d	30	0	0	0	0	0
-us2000d83z	30	19	16	15	15	15
-us2000dd0h	30	24	0	0	0	0
-us2000d7ws	30	26	0	0	0	0
-us2000d8au	30	27	3	3	0	0
-us2000dwq7	30	25	1	1	1	0
-us2000d80x	30	27	22	22	22	22
-us2000d8bx	30	29	12	11	11	11
+us2000d90d	38	0	0	0	0	0
+us2000d80x	38	27	22	22	22	22
+us2000d83z	38	19	16	15	15	15
+us2000d8bx	38	29	12	11	11	11
+us2000d7ws	38	26	0	0	0	0
+us2000d8au	38	27	3	3	0	0
+us2000dd0h	38	24	0	0	0	0
+us2000dwq7	38	25	1	1	1	0

@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us1000azi3	72	53	14	14	14	13
-us2000h5hs	72	64	0	0	0	0
-us1000i3lz	72	51	0	0	0	0
-usc000tker	72	19	6	5	0	0
-us1000i2kq	72	59	2	2	2	0
-us2000brh4	72	56	6	6	6	5
-us2000c4ki	72	45	1	1	1	0
-us1000i32q	72	70	0	0	0	0
+us1000azi3	100	29	6	6	5	5
+usc000tker	100	11	3	2	2	0
+us2000brh4	100	25	1	1	1	0
+us2000c4ki	100	21	1	1	1	0
+us2000h5hs	100	27	0	0	0	0
+us1000i32q	100	30	0	0	0	0
+us1000i2kq	100	23	0	0	0	0
+us1000i3lz	100	19	0	0	0	0

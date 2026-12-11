@@ -1,0 +1,39 @@
+quantity	value
+event	2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	-0.96
+clock	catalog origin and full-array mean differential P time
+depth_km	19.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	-1.76 6.04
+travel_time_model	iasp91
+bounds_lon_lat	-85.17953201334934 -81.86046798665065 15.899623842072131 19.065376157927872
+calculated_bounds_lon_lat	-86.17902288502565 -80.86097711497435 14.946300701501936 20.018699298498067
+clutter_percent	2.6
+clutter_drawn_map_percent	6.7
+above_80_percent_level_percent	0.3
+above_80_percent_level_drawn_map_percent	0.7
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	3.5481338923357537
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	933
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	150.0
+requested_source_end_s	150.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	1 eligible nearby earthquakes in the available archived records
