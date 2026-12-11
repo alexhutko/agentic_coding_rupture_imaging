@@ -3,20 +3,20 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-11 03:30:00 UTC
+RUPTURE IMAGING   2026-12-11 03:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $167.34 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 0.57 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 60% | weekly 3% | read 2026-12-11 03:28 UTC
+Claude, at API prices  $169.06 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 0.61 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 63% | weekly 4% | read 2026-12-11 03:37 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              740.6486 core-h | now 22.6 busy | peak 51.9 | cap 50
+Local CPU              743.7044 core-h | now 28.0 busy | peak 51.9 | cap 50
 CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           267.25 GB | cap 600 GB
+Project disk           268.36 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   4 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -55,9 +55,11 @@ Full catalog and validation published.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         After the decisions below: the catalog images again, with the
-                       new stations, the new page layout and the new array rules. The
-                       daily waveform test and ten-minute status updates continue.
+Next milestone         Papers: when .status/papers/catalog_run.py ends (401
+                       earthquakes), run .status/papers/finish.sh, check the numbers,
+                       and publish to claude_review/Papers. Then, after the decisions
+                       below: the catalog images again, once, with the new stations,
+                       the new page layout and the new array rules.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
@@ -74,17 +76,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 03:28 UTC
-Active time            4.70 h, of which 1.35 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 03:37 UTC
+Active time            4.74 h, of which 1.36 h thinking (running commands not
             included)
-Cost at API prices     $167.34 for the tokens used, at published prices
-Commands run           1,325
-5-hour limit           60% used now | highest 100% | 1.4 h above 80% since 2026-12-10
-Weekly limit           3% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $169.06 for the tokens used, at published prices
+Commands run           1,338
+5-hour limit           63% used now | highest 100% | 1.4 h above 80% since 2026-12-10
+Weekly limit           4% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              0.57            0.18              $25.31      139
+opus-5-5 / xhigh              0.61            0.19              $27.03      151
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -132,5 +134,7 @@ What Claude did
             stations. 23 of them now have one.
 2026-12-11  Added a rule that leaves out arrays whose image of one point is larger
             than the map, and corrected the multi-CMT results.
+2026-12-11  Wrote three new paper drafts for review, and found and corrected three
+            errors in the published tests of the grades while checking every number.
 
 ```
