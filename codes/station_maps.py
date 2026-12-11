@@ -218,7 +218,7 @@ def event_station_map(fig, ax, event, arrays, rosters, rejected=()):
             **colors,
         )
         if len(arrays) == 1:
-            fig.colorbar(im, ax=ax, shrink=0.64, label="Accepted first-P CCC")
+            fig.colorbar(im, ax=ax, shrink=0.5, pad=0.03, aspect=30, orientation="horizontal", label="Accepted first-P CCC")
         else:
             handles.append(
                 Line2D(
