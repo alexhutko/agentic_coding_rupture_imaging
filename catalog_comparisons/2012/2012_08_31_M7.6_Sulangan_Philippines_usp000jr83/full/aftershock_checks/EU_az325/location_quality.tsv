@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+usp000jrbm	16	33.56992157474031	Used in location test
+usp000jrh4	7		Fewer than eight accepted first P arrivals
+usp000js8q	9		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000jrr1	0		Fewer than eight accepted first P arrivals
+usp000js61	0		Fewer than eight accepted first P arrivals
+usp000jrb6	0		Fewer than eight accepted first P arrivals
+usp000jrj2	15	48.31989501348729	Used in location test
+usp000jrvz	0		Fewer than eight accepted first P arrivals

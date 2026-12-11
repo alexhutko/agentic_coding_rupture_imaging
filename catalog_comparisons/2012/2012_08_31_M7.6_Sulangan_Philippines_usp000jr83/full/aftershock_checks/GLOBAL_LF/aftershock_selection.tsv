@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000jrbm	21	15	12	10	7	7
-usp000jrh4	21	16	5	3	3	0
-usp000js8q	21	15	1	1	1	0
-usp000jrr1	21	15	2	2	2	0
-usp000js61	21	16	0	0	0	0
-usp000jrb6	21	15	1	1	1	0
-usp000jrj2	21	17	7	5	5	5
-usp000jrvz	21	14	0	0	0	0
+usp000jrbm	47	16	13	11	8	8
+usp000jrh4	47	17	4	3	3	3
+usp000js8q	47	16	2	2	2	0
+usp000jrr1	47	15	3	2	2	0
+usp000js61	47	17	0	0	0	0
+usp000jrb6	47	16	1	1	1	0
+usp000jrj2	47	18	8	6	6	6
+usp000jrvz	47	15	0	0	0	0
