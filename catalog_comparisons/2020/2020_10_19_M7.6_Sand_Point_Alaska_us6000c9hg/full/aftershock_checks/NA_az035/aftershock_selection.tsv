@@ -1,0 +1,9 @@
+aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
+us6000b56k	53	19	19	19	19	19
+us10008vvl	53	14	0	0	0	0
+us7000aswr	53	18	0	0	0	0
+us7000crgf	53	18	1	1	1	0
+ak020a7dzfzp	53	18	9	7	7	7
+us6000ca05	53	18	1	1	1	0
+ak018d04tq82	53	17	1	1	1	0
+us6000b2le	53	24	1	1	1	0
