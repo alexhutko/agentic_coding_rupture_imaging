@@ -1,7 +1,13 @@
 array_or_aftershock	assessment
-SA_az305	1 eligible nearby earthquakes
-SA_az350	1 eligible nearby earthquakes
-AU_az175	1 eligible nearby earthquakes
-AF_az055	1 eligible nearby earthquakes
-CAR_az314	1 eligible nearby earthquakes
-GLOBAL_LF	1 eligible nearby earthquakes
+Nearby earthquake search	prior 1 (Previously selected earthquakes on disk), after 0 (Previously selected earthquakes on disk)
+SA_az305	1 eligible nearby earthquakes in the available archived records
+AF_az080	1 eligible nearby earthquakes in the available archived records
+Antarctica_az190	1 eligible nearby earthquakes in the available archived records
+AU_az190	1 eligible nearby earthquakes in the available archived records
+SA_az355	1 eligible nearby earthquakes in the available archived records
+AU_az135	1 eligible nearby earthquakes in the available archived records
+CAR_az318	1 eligible nearby earthquakes in the available archived records
+SA_az306	1 eligible nearby earthquakes in the available archived records
+SA_az336	1 eligible nearby earthquakes in the available archived records
+AU_az167	1 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	1 eligible nearby earthquakes in the available archived records

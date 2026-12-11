@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usc000tker	17	13	7	5	5	5
-usb000khxm	17	12	0	0	0	0
-us1000azmn	17	15	0	0	0	0
-us1000ghm0	17	15	1	1	1	0
-us1000heg2	17	16	0	0	0	0
-us1000hcnq	17	16	0	0	0	0
-us1000gjea	17	15	0	0	0	0
-us1000heg3	17	16	0	0	0	0
+usc000tker	29	13	7	5	5	5
+us1000ghm0	29	15	1	1	1	0
+us1000azmn	29	15	0	0	0	0
+us1000hcnq	29	16	0	0	0	0
+us1000heg3	29	16	0	0	0	0
+us1000gjea	29	15	0	0	0	0
+us1000heg2	29	16	0	0	0	0
+usb000khxm	29	12	0	0	0	0

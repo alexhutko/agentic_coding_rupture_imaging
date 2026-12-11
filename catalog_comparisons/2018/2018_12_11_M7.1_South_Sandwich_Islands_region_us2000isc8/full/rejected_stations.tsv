@@ -1,0 +1,66 @@
+array	station	latitude	longitude	reason
+AU_az190	2P.RD01.10.HHZ	-40.5548	175.9710	ambiguous first P arrival
+AU_az190	2P.RD03.10.HHZ	-40.2656	176.3828	ambiguous first P arrival
+AU_az190	2P.RD04.10.HHZ	-40.2667	176.6345	ambiguous first P arrival
+AU_az190	2P.RD05.10.HHZ	-40.4690	176.2232	ambiguous first P arrival
+AU_az190	2P.RD07.10.HHZ	-39.9017	176.5371	ambiguous first P arrival
+AU_az190	2P.RD08.10.HHZ	-39.7461	176.6206	ambiguous first P arrival
+AU_az190	2P.RD12.10.HHZ	-39.4252	176.4228	ambiguous first P arrival
+AU_az190	2P.RD13.10.HHZ	-39.6433	176.3769	polarity reversed
+AU_az190	2P.RD16.10.HHZ	-40.1053	176.6804	ambiguous first P arrival
+SA_az305	8G.SN12..HHZ	-0.8112	-91.1350	ambiguous first P arrival
+AF_az080	AF.SOE..HHZ	-32.7120	25.5620	polarity reversed
+SA_az305	C1.BO02..HHZ	-34.7924	-70.7814	ambiguous first P arrival
+SA_az305	C1.LC02..HHZ	-38.7919	-73.3947	ambiguous first P arrival
+SA_az305	C1.LL03..HHZ	-41.1384	-72.4034	low correlation with aligned P stack
+SA_az305	CY.FSCY.01.HHZ	19.3129	-81.1835	SNR below 2.0
+SA_az305	EC.SN09..HHZ	-0.8504	-91.0453	polarity reversed
+SA_az355	ES.CBRE..HHZ	28.6274	-17.7915	polarity reversed
+SA_az355	ES.CDOS..HHZ	28.2941	-16.7393	ambiguous first P arrival
+SA_az355	ES.CENR..HHZ	28.6258	-17.8461	ambiguous first P arrival
+SA_az355	ES.CFLP..HHZ	28.4972	-17.8431	polarity reversed
+SA_az355	ES.CFTV..HHZ	28.4177	-14.0855	polarity reversed
+SA_az355	ES.CJED..HHZ	28.5792	-17.8703	low correlation with aligned P stack
+SA_az355	ES.CLLA..HHZ	28.6167	-17.9099	ambiguous first P arrival
+SA_az355	ES.CMCL..HHZ	27.7130	-18.0199	ambiguous first P arrival
+SA_az355	ES.CMIR..HHZ	28.6975	-17.8621	polarity reversed
+SA_az355	ES.CNAO..HHZ	27.6470	-17.9883	ambiguous first P arrival
+SA_az355	ES.CREA.1K.HHZ	28.3529	-16.5807	polarity reversed
+SA_az355	ES.CTAC.1K.HHZ	27.6749	-18.0205	ambiguous first P arrival
+SA_az355	ES.CTIG..HHZ	27.7882	-17.9221	polarity reversed
+SA_az355	ES.CVIL..HHZ	28.1593	-16.6425	ambiguous first P arrival
+SA_az355	ES.EFAM..HHZ	29.1275	-13.5295	ambiguous first P arrival
+SA_az355	ES.EGOM..HHZ	28.1594	-17.2096	ambiguous first P arrival
+SA_az355	ES.GGC..HHZ	28.1216	-15.6374	polarity reversed
+SA_az355	ES.TBT..HHZ	28.6809	-17.9165	low correlation with aligned P stack
+Antarctica_az190	G.CCD.00.BHZ	-75.1065	123.3050	ambiguous first P arrival
+Antarctica_az190	G.DRV.00.BHZ	-66.6649	140.0021	ambiguous first P arrival
+AU_az135	G.PAF.00.BHZ	-49.3510	70.2107	polarity reversed
+SA_az305	GE.SALTA..HHZ	-24.2241	-66.3400	ambiguous first P arrival
+SA_az305	GI.IZAB..HHZ	15.7300	-88.5843	SNR below 2.0
+SA_az305	IU.PAYG.00.BHZ	-0.6742	-90.2861	SNR below 2.0
+SA_az305	JM.CVJB.00.HHZ	18.2260	-77.5350	SNR below 2.0
+AU_az190	NZ.BFZ.10.HHZ	-40.6796	176.2462	ambiguous first P arrival
+AU_az190	NZ.BKZ.10.HHZ	-39.1657	176.4925	ambiguous first P arrival
+AU_az190	NZ.HIZ.10.HHZ	-38.5129	174.8557	ambiguous first P arrival
+AU_az190	NZ.KHZ.10.HHZ	-42.4160	173.5390	ambiguous first P arrival
+AU_az190	NZ.ODZ.10.HHZ	-45.0440	170.6446	ambiguous first P arrival
+AU_az190	NZ.OUZ.10.HHZ	-35.2197	173.5961	ambiguous first P arrival
+AU_az190	NZ.RPZ.10.HHZ	-43.7146	171.0539	ambiguous first P arrival
+AU_az190	NZ.URZ.10.HHZ	-38.2592	177.1109	ambiguous first P arrival
+SA_az305	PR.AGPR..BHZ	18.4675	-67.1112	low correlation with aligned P stack
+SA_az305	PR.AUA1..BHZ	12.5056	-70.0106	SNR below 2.0
+AU_az135	S1.AUBUS..HHZ	-33.6601	115.3828	polarity reversed
+AU_az190	S1.AUJCS..HHZ	-33.2047	138.6098	polarity reversed
+AU_az167	S1.AUKHS..HHZ	-33.4642	151.3827	array left out, grade D
+AU_az190	S1.AUSIS..HHZ	-35.2839	149.1147	SNR below 2.0
+SA_az305	SV.PACA..HHZ	13.4690	-88.3233	polarity reversed
+SA_az305	XC.POCN..HHZ	-16.6213	-56.7343	ambiguous first P arrival
+AF_az080	XF.PR63.00.HHZ	-2.9935	35.5069	ambiguous first P arrival
+AU_az190	YA.MTA1..HHZ	-37.8769	176.6397	ambiguous first P arrival
+AU_az190	YA.PGA1..HHZ	-37.8790	176.5080	ambiguous first P arrival
+AU_az190	YA.PNA1..HHZ	-37.9570	176.4500	ambiguous first P arrival
+AU_az190	YA.RTF1..HHZ	-38.0117	176.5525	ambiguous first P arrival
+AU_az190	YA.TPE1..HHZ	-37.8580	176.4326	ambiguous first P arrival
+AU_az190	YA.WHK1..HHZ	-37.9141	176.7256	ambiguous first P arrival
+AF_az080	ZT.MPHEP..BHZ	-22.9065	30.1749	SNR below 2.0
