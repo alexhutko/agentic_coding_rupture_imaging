@@ -25,7 +25,7 @@ Sorted by earthquake, ascending.
 | 2003-06-20 | [105 km E of Cruzeiro do Sul, Brazil](../2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/full/README.md) | 7.1 | 3 |
 | 2025-09-13 | [105 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md) | 7.4 | 11 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 9 |
-| 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 8 |
+| 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 9 |
 | 2012-09-05 | [11 km ENE of Hojancha, Costa Rica](../2012/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/full/README.md) | 7.6 | 3 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
 | 2012-09-30 | [11 km WNW of San Agustín, Colombia](../2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/full/README.md) | 7.3 | 4 |
@@ -146,7 +146,7 @@ Sorted by earthquake, ascending.
 | 2013-04-19 | [252 km ENE of Kuril’sk, Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.md) | 7.2 | 9 |
 | 2004-11-22 | [255 km W of Riverton, New Zealand](../2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/full/README.md) | 7.1 | 3 |
 | 2011-01-01 | [26 km NNE of El Hoyo, Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md) | 7.0 | 6 |
-| 2013-04-06 | [260 km WSW of Abepura, Indonesia](../2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/full/README.md) | 7.0 | 7 |
+| 2013-04-06 | [260 km WSW of Abepura, Indonesia](../2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/full/README.md) | 7.0 | 8 |
 | 2018-01-23 | [261 km SE of Chiniak, Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.md) | 7.9 | 12 |
 | 2002-11-17 | [262 km E of Dolinsk, Russia](../2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md) | 7.3 | 5 |
 | 2009-08-10 | [266 km N of Bamboo Flat, India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md) | 7.5 | 8 |
@@ -240,7 +240,7 @@ Sorted by earthquake, ascending.
 | 2001-10-12 | [69 km SSE of Inarajan Village, Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 3 |
 | 2016-12-08 | [69 km WSW of Kirakira, Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) | 7.8 | 11 |
 | 2022-09-10 | [70 km E of Kainantu, Papua New Guinea](../2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md) | 7.6 | 10 |
-| 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
+| 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 9 |
 | 2014-04-19 | [70 km SW of Panguna, Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/full/README.md) | 7.5 | 7 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 5 |
 | 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
