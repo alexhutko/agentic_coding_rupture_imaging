@@ -118,7 +118,7 @@ The M9.1 Sumatra–Andaman map is larger toward the north. It reaches 480 km wes
 
 **The maps show power**, the mean of the squared stack. Amplitude is the square root of power, so a peak at 25% of the maximum power is at 50% of the maximum amplitude.
 
-**The point-source test** gives every station the same simple synthetic P pulse at its predicted time. It then uses the same weights, stacking and averaging as the real data. The image is the **array response function (ARF)**, also called the point-source response. **The red oval on the BP maps is its contour at 50% of its peak power.** A lower contour is wider and shows more sidelobes: at 25% of the peak power, the oval is typically 1.4 times as wide.
+**The point-source test** gives every station the same simple synthetic P pulse at its predicted time. It then uses the same weights, stacking and averaging as the real data. The image is the **array response function (ARF)**, also called the point-source response. **The red oval on the BP maps is its contour at 25% of its peak power,** which is 50% of its peak amplitude. At this level it also shows sidelobes: more than one oval, or a long stripe, means that the array puts false copies of a source there. An oval at 50% is typically 1.4 times narrower and misses most sidelobes. The figures of [BP alone](../catalog_results/README.md), made on December 6, 2026, still show 50%.
 
 Points where P would not be a direct arrival at some stations are left blank.
 

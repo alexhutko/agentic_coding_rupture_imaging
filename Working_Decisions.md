@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-11 08:00 UTC · Red oval at 25% of the peak
+
+**The red oval on all BP maps is the contour at 25% of the peak of the array response function (ARF), the image of a synthetic point source (investigator decision).** It was 50%. At 25% it also shows the sidelobes. The maps of all arrays on the 395 earthquake pages now have it. They were drawn again from the published images, with the brighter time colors and larger circles. No position changed. The figures of BP alone keep the old oval until the catalog images are made again. [Definition](guides/backprojection.md#image-sampling-and-beam-power) · [Example: Maule](catalog_comparisons/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md)
+
+**One grade rule still uses 50%:** an array gets a D when the ARF, at 50% of its peak, is larger than the map. With 25%, 16 more arrays would be left out. [Grades](guides/grades.md#bp)
+
 ## 2026-12-11 07:10 UTC · Multi-CMT: new method and grades in the program
 
 **The new multi-CMT method replaces the first one, for all earthquakes of M7.5 and larger (investigator decision).** It uses the 100 GSN+ stations, the W phase and the first surface waves, and one shared mechanism. It tries one to five sources and tests their number with left-out stations. **Grade D is left out.** Of 144 earthquakes, 130 have a published solution, 9 have grade D, and 5 have too few clear records. [All solutions](guides/multi-cmt/events/README.md) · [Method and grades](guides/multi-cmt.md)
@@ -14,7 +20,7 @@ The figures with all four methods for six earthquakes use the new solutions. [Fo
 
 **Only arrays with grade A are combined (investigator decision).** Before, grades A and B took part. The rule holds for the combined positions of BP, MUSIC and CS, each by its own grade, and for the combined BP map. In the images of December 6, 53% of the earthquakes have at least two such arrays for BP. With more stations it is 88%, for the 225 earthquakes calculated so far. The published images still include all arrays until they are made again. [Effect on Denali and on the catalog](guides/combined-arrays.md#example-the-2002-denali-earthquake)
 
-**The red oval on BP maps** is now described in the same way on every page: the contour at 50% of the peak of the array response function (ARF), the image of a synthetic point source. No image was changed. Whether to draw 25% instead is open. [Definition](guides/backprojection.md#image-sampling-and-beam-power)
+**The red oval on BP maps** is now described in the same way on every page: the contour at 50% of the peak of the array response function (ARF), the image of a synthetic point source. The level was changed to 25% later, see above. [Definition](guides/backprojection.md#image-sampling-and-beam-power)
 
 **Table of all arrays:** 188 arrays with grade D now also list the reason "the image of one point is larger than the map". No grade changed. [Grades](guides/grades.md#what-it-means-for-the-catalog)
 

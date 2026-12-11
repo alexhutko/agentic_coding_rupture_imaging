@@ -7,7 +7,7 @@ from matplotlib.ticker import MaxNLocator
 
 import bp_plots
 import bp_stack
-from plot_integrated_comparison import integrated_map, source_grid
+from plot_integrated_comparison import draw_oval, integrated_map, source_grid
 from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 
 PANELS = (("third_root_BP", "BP", "BP (N=3)"), ("MUSIC", "MUSIC", "MUSIC"), ("CS", "CS", "CS"))
@@ -22,10 +22,10 @@ def settings(path):
     return {r["quantity"]: r["value"] for r in table(path)}
 
 
-def draw_maps(axes, folder, event, point_source=False, titles=True, dot=14):
+def draw_maps(axes, folder, event, point_source=True, titles=True, dot=14):
     """Draw the maps on three axes. Returns the circles, for a color bar.
 
-    point_source: a red oval on the BP map, the contour at 50% of the peak of the array response function (ARF).
+    point_source: a red oval on the BP map, the contour at 25% of the peak of the array response function (ARF).
     The ARF is the BP image of a synthetic point source at the star, with the same stations and weights.
     """
     info = settings(next(folder.glob("*_settings.tsv")))
@@ -49,12 +49,7 @@ def draw_maps(axes, folder, event, point_source=False, titles=True, dot=14):
                           c=[float(r["source_time_s"]) for r in rows], vmin=0, vmax=end, cmap=SOURCE_TIME,
                           s=DOT_AREA * dot, zorder=12, **DOT_EDGE)
         if point_source and short == "BP":
-            outline = [r for r in table(next(folder.glob("*_point_response.tsv"))) if r["trial"] == "common"]
-            east, north = (np.array([float(r[k]) for r in outline + outline[:1]]) for k in ("east_km", "north_km"))
-            lat = where["lat"] + north / 111.195
-            lon = where["lon"] + east / (111.195 * np.cos(np.radians(where["lat"])))
-            ax.plot(lon, lat, color="white", lw=3, zorder=13)
-            ax.plot(lon, lat, color="#e8001c", lw=1.8, zorder=14)
+            draw_oval(ax, folder, grid)
         if titles:
             ax.set_title(name, fontsize=15)
         ax.set(xlabel="", ylabel="")

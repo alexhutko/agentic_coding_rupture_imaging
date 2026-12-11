@@ -57,6 +57,25 @@ def integrated_map(array_dir, method):
     )
 
 
+def point_source_map(array_dir):
+    """The ARF of an array, from 0 to 1, read back from the first map of its BP figure 4. North is up."""
+    from grades import brightness
+    from scipy.ndimage import median_filter
+
+    pdf = next(array_dir.glob("*_BP_fig4_resolution.pdf"))
+    maps = [x for x in PdfReader(pdf).pages[0].images if min(x.image.size) > 20]
+    first = min(maps, key=lambda x: int("".join(c for c in Path(x.name).stem if c.isdigit()) or 0))
+    # A few colors of the scale are nearly the same. The filter removes single wrong pixels.
+    return median_filter(brightness(np.asarray(first.image.convert("RGB"))), 5)
+
+
+def draw_oval(ax, array_dir, grid):
+    values = point_source_map(array_dir)
+    lon, lat = grid["lon_vec"], grid["lat_vec"]
+    bp_plots.arf_oval(ax, np.linspace(lon[0], lon[-1], values.shape[1]),
+                      np.linspace(lat[-1], lat[0], values.shape[0]), values)
+
+
 def event_integrals(out, event, arrays, methods):
     """Map each array's time integral and measured peak locations on the event page.
 
@@ -141,6 +160,8 @@ def event_integrals(out, event, arrays, methods):
                 zorder=1,
             )
             bp_plots.draw_base(ax, grid, event, scale=col == len(columns) - 1)
+            if short == "BP":
+                draw_oval(ax, folder, grid)
             if np.isfinite(az):
                 bp_plots.array_arrow(ax, az, "")
             positions = [r for r in dots if r["method"] == method]
@@ -200,7 +221,7 @@ def event_integrals(out, event, arrays, methods):
     )
     footer(
         fig,
-        "Each map is scaled to its own maximum time integral. Dots mark isolated interior peaks after origin above 5% of the event maximum for that method and array.",
+        "Each map is scaled to its own maximum time integral. Circles mark isolated interior peaks after origin above 5% of the event maximum for that method and array. Red oval: 25% of the peak of the array response function (ARF), the BP image of a synthetic point source at the star.",
     )
     save(fig, Path(out), event["id"] + "_time_integrated")
 
@@ -234,6 +255,8 @@ def draw(array_dir, dest, title, red=True):
         ax.imshow(integrated_map(array_dir,short), origin="upper", extent=bp_plots.map_extent(grid),
                   interpolation="nearest", zorder=1)
         bp_plots.draw_base(ax,grid,ev,scale=short=="CS")
+        if short == "BP":
+            draw_oval(ax, array_dir, grid)
         if array_dir.name != "GLOBAL_LF":
             bp_plots.array_arrow(ax,az,"")
         rows=[r for r in selected if r["method"]==method]
@@ -250,7 +273,7 @@ def draw(array_dir, dest, title, red=True):
                         orientation="horizontal")
         cb.set_label(label,size=9);cb.ax.tick_params(labelsize=8)
     fig.text(.5,.042,"Dots mark isolated interior maxima above 5% of each method’s event maximum.\n"
-             "Arrows point toward the array.",ha="center",fontsize=9,linespacing=1.4)
+             "Arrows point toward the array. Red oval: array response (ARF) at 25% of its peak.",ha="center",fontsize=9,linespacing=1.4)
     fig.savefig(dest,dpi=200,facecolor="white");plt.close(fig)
 
 

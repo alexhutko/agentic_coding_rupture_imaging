@@ -656,6 +656,18 @@ def distance_rings(ax, event, meridian, xlim, ylim):
                     ha="center", va="center", bbox=dict(fc="white", ec="none", pad=.3, alpha=.85))
 
 
+def arf_oval(ax, lon, lat, response):
+    """Red oval: the ARF, the image of a synthetic point source at the star, at 25% of its peak power.
+
+    More than one oval, or a stripe, means that the array also puts false copies of a source there.
+    """
+    if np.ptp(response) == 0 or not response.min() < bp_params.ARF_CONTOUR * response.max():
+        return  # the oval is larger than the map
+    for color, width, order in (("white", 2.4, 8), (bp_params.COLOR_ARF_OVAL, 1.4, 8.1)):
+        ax.contour(lon, lat, response / response.max(), levels=[bp_params.ARF_CONTOUR], colors=[color],
+                   linewidths=width, zorder=order)
+
+
 def station_projection(ax, ev):
     """Azimuthal equidistant projection centered on the epicenter."""
     lon, lat = read_lines("coast_110m.txt")
@@ -914,9 +926,9 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         d["lon_vec"] + xc - d["lon_vec"][j],
         d["lat_vec"] + yc - d["lat_vec"][i],
         ref / ref.max(),
-        levels=[0.5],
-        colors=["#b33838"],
-        linewidths=0.9,
+        levels=[bp_params.ARF_CONTOUR],
+        colors=[bp_params.COLOR_ARF_OVAL],
+        linewidths=1.1,
         zorder=3,
     )
     ax.set_title("(a) Time-integrated beam power", loc="left", fontsize=9)
@@ -990,7 +1002,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         + ev["place"]
         + ". Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above "
         + format(par["peak_fraction"], ".0%")
-        + " of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. "
+        + " of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 25% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. "
         "Gray lines mark constant radial speeds. "
         + (f"The dashed line fits epicentral distance at {fit['n']} isolated maxima from "
            f"{fit['start']:g} to {fit['end']:g} s, weighted by beam power. Its slope is "

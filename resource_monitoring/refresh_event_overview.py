@@ -43,10 +43,10 @@ def lead_with_rupture_images(text, name):
     return "\n\n".join(paragraphs) + "\n"
 
 
-def overview(row):
+def published(row):
+    """Folder, description and arrays of a published earthquake."""
     name = row["event_name"]
     out = REPO / "catalog_comparisons" / name[:4] / name / "full"
-    page = out / "README.md"
     place = event_place(
         row["utc"],
         name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " "),
@@ -59,13 +59,26 @@ def overview(row):
         lat=float(row["lat"]),
         lon=float(row["lon"]),
     )
-    arrays = by_station_count([(f.parent.name, f.parent) for f in out.glob("*/*_stations.tsv")])
+    return out, event, by_station_count([(f.parent.name, f.parent) for f in out.glob("*/*_stations.tsv")])
+
+
+def maps(row, destination=None):
+    """Redraw only the maps of all arrays, from the published images and tables."""
+    from plot_integrated_comparison import event_integrals
+
+    out, event, arrays = published(row)
     if arrays:
-        from plot_integrated_comparison import event_integrals
-        settings = next(arrays[0][1].glob("*_settings.tsv"))
-        with settings.open() as stream:
-            info = {r["quantity"]:r["value"] for r in csv.DictReader(stream, delimiter="\t")}
-        event_integrals(out, event, arrays, tuple(info["methods"].split(", ")))
+        with next(arrays[0][1].glob("*_settings.tsv")).open() as stream:
+            info = {r["quantity"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}
+        event_integrals(destination or out, event, arrays, tuple(info["methods"].split(", ")))
+    return len(arrays)
+
+
+def overview(row):
+    out, event, arrays = published(row)
+    name, place, page = row["event_name"], event["place"], out / "README.md"
+    if arrays:
+        maps(row)
         event_station_figure(out, event, arrays)
         event_velocity(out, event, arrays)
         from assess_array_quality import combination
@@ -89,12 +102,23 @@ def overview(row):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("event", help="Frozen catalog ID or directory name")
+    parser.add_argument("event", nargs="?", help="Frozen catalog ID or directory name")
+    parser.add_argument("--maps-only", action="store_true", help="redraw only the maps of all arrays")
+    parser.add_argument("--all", action="store_true", help="every published earthquake (with --maps-only)")
+    parser.add_argument("--cpus", type=int, default=1)
     args = parser.parse_args()
+    if bool(args.event) == args.all or (args.all and not args.maps_only):
+        parser.error("Choose one earthquake, or --all --maps-only")
+    if args.all:
+        from multiprocessing import Pool
+
+        with (REPO / "catalog/events.csv").open() as source, Pool(args.cpus, maxtasksperchild=8) as pool:
+            print(sum(n > 0 for n in pool.imap_unordered(maps, list(csv.DictReader(source)))), "earthquakes redrawn")
+        sys.exit()
     with (REPO / "catalog/events.csv").open() as source:
         event = next(
             row
             for row in csv.DictReader(source)
             if args.event in (row["event_name"], row["id"])
         )
-    print(event["id"], overview(event), flush=True)
+    print(event["id"], (maps if args.maps_only else overview)(event), flush=True)

@@ -86,6 +86,9 @@ def report(
         fig.subplots_adjust(left=0.07, right=0.97, bottom=0.31, top=0.79, wspace=0.32)
         figure_heading(fig, title + "\n" + label, fontsize=12, y=0.97)
         im = panel(ax, grid, ev, sums[i], valid, az, True)
+        oval = label.startswith("Third-root BP")
+        if oval:
+            bp_plots.arf_oval(ax, lon, lat, kernels[i].reshape(len(lat), len(lon)))
         pk = positions[i]
         glat, glon = geometry[:2]
         mask = selected[i]
@@ -122,7 +125,8 @@ def report(
             cb.set_label(text, fontsize=8)
         footer(
             fig,
-            f"{title}. {band[0]:g}–{band[1]:g} Hz. Each map is scaled by its own largest time integral. Colored circles mark isolated interior maxima above 5% of the event peak. MUSIC height is measured above its noise-subspace background.",
+            f"{title}. {band[0]:g}–{band[1]:g} Hz. Each map is scaled by its own largest time integral. Colored circles mark isolated interior maxima above 5% of the event peak. MUSIC height is measured above its noise-subspace background."
+            + (" Red oval: 25% of the peak of the array response function (ARF), the BP image of a synthetic point source at the star." if oval else ""),
         )
         save(fig, out, prefix + "_" + filenames[i] + "_fig2_summary")
         if snapshots:
@@ -138,21 +142,14 @@ def report(
             figure_heading(fig, title + "\n" + label, fontsize=12, y=0.97)
             maps = [kernels[i], *[relative(fields[i][j]) for j in chosen]]
             titles = [
-                "BP point-source response",
+                "Array response function (ARF)",
                 *[f"{times[j]:g} s  ·  {relative(peaks[i])[j]:.0%} of peak" for j in chosen],
             ]
             for k, (a, v, t) in enumerate(zip(axs.flat, maps, titles, strict=True)):
                 im = panel(a, grid, ev, v, valid, az, k == len(maps) - 1)
                 a.set_title(t, fontsize=9)
-                if k == 0 and kernels[i][valid].min() < 0.5:
-                    a.contour(
-                        lon,
-                        lat,
-                        kernels[i].reshape(len(lat), len(lon)),
-                        levels=[0.5],
-                        colors="black",
-                        linewidths=0.8,
-                    )
+                if k == 0:
+                    bp_plots.arf_oval(a, lon, lat, kernels[i].reshape(len(lat), len(lon)))
             cb = fig.colorbar(
                 im, cax=fig.add_axes([0.30, 0.195, 0.40, 0.018]), orientation="horizontal"
             )
@@ -160,7 +157,7 @@ def report(
             cb.ax.tick_params(labelsize=7)
             footer(
                 fig,
-                f"{title}. The first map shows the array response function (ARF): the third-root BP image of a synthetic point source, summed over time, with the same stations and weights. Its black contour is at 50% of its peak power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
+                f"{title}. The first map shows the array response function (ARF): the third-root BP image of a synthetic point source, summed over time, with the same stations and weights. Its red contour is at 25% of its peak power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
             )
             save(fig, out, prefix + "_" + filenames[i] + "_fig4_resolution")
     if movie:

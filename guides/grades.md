@@ -4,7 +4,7 @@ Every image gets a grade, for each array and each method. **Grade D is left out.
 
 ![One example for each BP grade, with the BP, MUSIC and CS maps](grades/examples.png)
 
-*Power summed over the whole rupture. Circles: one for each second with one clear source, colored by time. Red oval on the BP maps: the contour at 50% of the peak of the array response function (ARF). The ARF is the BP image of a synthetic point source at the star, made with the same stations and weights. The arrow points to the array.*
+*Power summed over the whole rupture. Circles: one for each second with one clear source, colored by time. Red oval on the BP maps: the contour at 25% of the peak of the array response function (ARF). The ARF is the BP image of a synthetic point source at the star, made with the same stations and weights. The arrow points to the array.*
 
 ## BP
 
@@ -17,7 +17,7 @@ Every image starts at A and loses letters.
 | **Azimuth range** | 8 to 15° | below 8° | – |
 | **Clutter** above 20% | if BP, MUSIC and CS agree | | if they do not |
 | **BP and MUSIC agree** | for less than 5 s | | never |
-| **One point fills the map** | | | the ARF (red oval, 50% contour) is larger than the map |
+| **One point fills the map** | | | the ARF, at 50% of its peak, is larger than the map |
 | P waves match poorly, weak signal, many bright spots, source at the edge of the map, second alignment failed | each | | |
 
 Three lost letters make a D.
@@ -31,7 +31,7 @@ Three lost letters make a D.
 ### Why these limits?
 
 - **Distance matters more than azimuth.** When all stations are at nearly the same distance, the array cannot tell a change of position from a change of time, and the image smears into a stripe. A narrow azimuth range blurs the image, but the source usually stays in the right place. So azimuth alone never removes an array.
-- **One point fills the map:** if the ARF, the image of a single synthetic point source, runs off the map at 50% of its peak (red oval above), the array cannot show where the source is. In the images with more stations (225 earthquakes so far), 27 of 117 such arrays agreed with the largest array (23%), against 65% for grade C.
+- **One point fills the map:** if the ARF, the image of a single synthetic point source, runs off the map at 50% of its peak, the array cannot show where the source is. In the images with more stations (225 earthquakes so far), 27 of 117 such arrays agreed with the largest array (23%), against 65% for grade C.
 - **Clutter is measured on a map at least 560 km wide,** also where the figure shows a smaller one. Otherwise the same blur would count more for small earthquakes.
 - **Agreement is the best sign of a good image.** It needs no other array.
 

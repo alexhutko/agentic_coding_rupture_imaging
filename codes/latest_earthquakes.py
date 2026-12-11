@@ -104,7 +104,7 @@ def section(repo=REPO):
         if image.is_file():
             parts.append(f"[![{place(e)}: maps from BP, MUSIC and CS](latest/{image.name})]({link})")
     parts.append("*The two newest earthquakes of M7.0 and larger in the catalog. Circles show where each method finds "
-                 "the source, second by second.* [When is each result ready?](#timing-of-results-after-the-origin-time)")
+                 "the source, second by second. Red oval: 25% of the peak of the array response function, the image of a synthetic point source.* [When is each result ready?](#timing-of-results-after-the-origin-time)")
     return "\n\n".join(parts)
 
 

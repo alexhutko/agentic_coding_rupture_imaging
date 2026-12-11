@@ -27,7 +27,7 @@ These programs make images of where and when a large earthquake radiated P waves
 | Correlation (CCC) | Normalized cross-correlation coefficient, from −1 to 1. Here usually between one station's first P and the stack of the other stations. |
 | MCCC | Multichannel cross-correlation, the method of VanDecar and Crosson (1990) for relative arrival times |
 | Third-root stack (N = 3) | A stack of the cube roots of the traces, with signs kept, then cubed. It favors arrivals seen at most stations. |
-| Array response function (ARF), or point-source response | The BP image of a synthetic point source, made with the same stations and weights. It shows how much of an image's width comes from the array itself. On BP maps, the red oval is its contour at 50% of its peak. |
+| Array response function (ARF), or point-source response | The BP image of a synthetic point source, made with the same stations and weights. It shows how much of an image's width comes from the array itself. On BP maps, the red oval is its contour at 25% of its peak. |
 | Slowness correction (SEBP) | A correction to P travel times that varies across the source region, measured from nearby earthquakes of known location |
 | Fast and full | Two ready-made groups of settings. Fast uses a 4 km source grid. Full uses 2 km and, where it passes a test, a slowness correction. |
 | Data center | An organization that delivers seismograms, such as EarthScope |
