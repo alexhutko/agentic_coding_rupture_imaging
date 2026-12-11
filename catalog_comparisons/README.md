@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 385 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,735 arrays. 3 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 392 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,780 arrays. 3 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,735 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,780 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -346,21 +346,21 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2022-03-16 | [57 km ENE of Namie, Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 10 |
 | 2022-03-31 | [southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 7 |
 | 2022-05-26 | [10 km W of Azángaro, Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
-| 2022-07-27 | [11 km NE of Bantay, Philippines](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
+| 2022-07-27 | [11 km NE of Bantay, Philippines](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 6 |
 | 2022-09-10 | [70 km E of Kainantu, Papua New Guinea](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md) | 7.6 | 10 |
 | 2022-09-14 | [209 km SSE of Isangel, Vanuatu](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 10 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
 | 2022-11-09 | [south of the Fiji Islands](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
-| 2022-11-12 | [Fiji region](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
-| 2022-11-22 | [18 km SW of Malango, Solomon Islands](2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
+| 2022-11-12 | [Fiji region](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 10 |
+| 2022-11-22 | [18 km SW of Malango, Solomon Islands](2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 10 |
 | 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 8 |
 | 2023-01-09 | [Pulau Pulau Tanimbar, Indonesia](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.md) | 7.6 | 8 |
-| 2023-01-18 | [156 km NW of Tobelo, Indonesia](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md) | 7.0 | 1 |
+| 2023-01-18 | [156 km NW of Tobelo, Indonesia](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md) | 7.0 | 9 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 9 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 8 |
-| 2023-03-16 | [Kermadec Islands region](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 3 |
-| 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 1 |
+| 2023-03-16 | [Kermadec Islands region](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 9 |
+| 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 8 |
 | 2023-04-14 | [Java, Indonesia](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 8 |
 | 2023-04-24 | [Kermadec Islands, New Zealand](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 11 |
 | 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 8 |
@@ -383,7 +383,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
 | 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
-| 2025-01-07 | [Southern Tibetan Plateau](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 4 |
+| 2025-01-07 | [Southern Tibetan Plateau](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 9 |
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 5 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
 | 2025-03-30 | [61 km SSE of Pangai, Tonga](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 2 |
