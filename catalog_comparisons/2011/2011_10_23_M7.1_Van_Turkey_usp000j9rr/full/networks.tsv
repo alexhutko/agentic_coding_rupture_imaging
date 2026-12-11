@@ -1,46 +1,72 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1E	1	ELLITE		https://www.fdsn.org/networks/detail/1E_2010/
 1G	9	Seismic Imaging of the Ordos Plateau	10.7914/SN/1G_2010	https://www.fdsn.org/networks/detail/1G_2010/
-3D	9	Morocco-Muenster	10.7914/SN/3D_2010	https://www.fdsn.org/networks/detail/3D_2010/
+3D	14	Morocco-Muenster	10.7914/SN/3D_2010	https://www.fdsn.org/networks/detail/3D_2010/
 3J	5	Deep OCean Test ARray DOCTAR (OBS part)		https://www.fdsn.org/networks/detail/3J_2011/
 4V	11	Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)	10.14470/9I744537	https://www.fdsn.org/networks/detail/4V_2011/
 5T	17	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
-6A	33	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
+6A	29	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
 8A	8	West Iberia Lithosphere and Astenosphere Structure	10.14470/3N7565750319	https://www.fdsn.org/networks/detail/8A_2010/
 9D	1	Ice-ocean interaction at Nuuk tidewater glaciers	10.7914/SN/9D_2010	https://www.fdsn.org/networks/detail/9D_2010/
-AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
-AK	58	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
-AT	12	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AV	9	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AF	8	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AK	59	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	11	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	8	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 CA	14	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
-CB	16	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
-CN	55	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-DK	13	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
-ES	46	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-ET	3	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GB	17	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
-GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+CB	18	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CN	56	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+DK	15	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+EI	1	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+ES	45	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+ET	2	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
+FN	1	Northern Finland Seismological Network	10.14470/SA879454	https://www.fdsn.org/networks/detail/FN/
+FR	4	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+G	8	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GB	15	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+GE	11	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GS	2	US Geological Survey Networks	10.7914/SN/GS	https://www.fdsn.org/networks/detail/GS/
+GT	3	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 HE	2	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
 HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
 IB	51	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
-IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
-II	15	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IC	9	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	17	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
-IU	11	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	3	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+IU	23	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	2	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 LD	24	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
 LX	2	University of Lisbon Seismic Network	10.7914/SN/LX	https://www.fdsn.org/networks/detail/LX/
+MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+MY	7	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
 NM	1	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
-NO	3	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NO	4	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
 NR	1	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 NS	11	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
-PE	5	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+PE	6	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+PF	1	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
 PL	1	Polish Seismological Network	10.7914/90rh-0q80	https://www.fdsn.org/networks/detail/PL/
 PM	4	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
 PN	1	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
-PO	8	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
-X7	15	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/
+PO	15	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+PS	3	Pacific21		https://www.fdsn.org/networks/detail/PS/
+RD	2	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
+SS	1	SINGLE STATION	10.7914/SN/SS	https://www.fdsn.org/networks/detail/SS/
+TA	127	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+TM	6	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TW	6	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+UK	1	UK Schools Seismic Network		https://www.fdsn.org/networks/detail/UK/
+US	19	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+X7	48	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/
+XB	60	Program to Investigate Convective Alboran Sea System Overturn	10.7914/SN/XB_2009	https://www.fdsn.org/networks/detail/XB_2009/
+XI	60	Superior Province Rifting Earthscope Experiment	10.7914/SN/XI_2011	https://www.fdsn.org/networks/detail/XI_2011/
+XV	14	INVESTIGATION OF SOURCES OF INTRAPLATE VOLCANISM USING PASSCAL BROADBAND INSTRUMENTS IN MADAGASCAR, THE COMORES, AND MOZAMBIQUE	10.7914/SN/XV_2011	https://www.fdsn.org/networks/detail/XV_2011/
+XZ	22	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
+Y5	6	Canadian Rockies and Alberta Network		https://www.fdsn.org/networks/detail/Y5_2006/
 Y7	10	Deep OCean Test ARray experiment		https://www.fdsn.org/networks/detail/Y7_2011/
-YV	4	RUM-RHUM	10.15778/RESIF.YV2011	https://www.fdsn.org/networks/detail/YV_2011/
+YB	11	Faroe Islands Passive Seismic Experiment		https://www.fdsn.org/networks/detail/YB_2011/
+YC	4	RAMP Virginia	10.7914/SN/YC_2011	https://www.fdsn.org/networks/detail/YC_2011/
+YV	5	RUM-RHUM	10.15778/RESIF.YV2011	https://www.fdsn.org/networks/detail/YV_2011/
+Z6	1	PIRE: Life on a tectonically active delta in Bangladesh	10.7914/SN/Z6_2011	https://www.fdsn.org/networks/detail/Z6_2011/
+Z7	21	Northern Volcanic Zone	10.7914/SN/Z7_2010	https://www.fdsn.org/networks/detail/Z7_2010/
+ZI	5	CoMITAC Morocco-Bristol Network	10.7914/SN/ZI_2011	https://www.fdsn.org/networks/detail/ZI_2011/
