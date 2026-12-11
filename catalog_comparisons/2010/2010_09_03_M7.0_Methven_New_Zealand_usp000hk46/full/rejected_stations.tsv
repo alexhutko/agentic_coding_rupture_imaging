@@ -1,0 +1,64 @@
+array	station	latitude	longitude	reason
+Antarctica_az155	5J.1226..BHZ	-65.2453	-61.6462	SNR below 2.0
+Antarctica_az155	5J.1227..BHZ	-64.8045	-62.8183	SNR below 2.0
+AU_az310	6F.BL01..BHZ	-19.9263	137.7815	SNR below 2.0
+AU_az310	6F.BL07..BHZ	-19.9213	134.3301	ambiguous first P arrival
+AU_az310	6F.BL09..BHZ	-21.1144	134.0251	SNR below 2.0
+AU_az310	6F.BL13..BHZ	-23.4014	133.4828	ambiguous first P arrival
+AU_az300	6F.BL23..BHZ	-30.1935	134.6285	SNR below 2.0
+AU_az300	6F.BL24..BHZ	-31.2769	135.2829	low correlation with aligned P stack
+Antarctica_az155	AI.ESPZ..BHZ	-63.3981	-56.9964	polarity reversed
+Antarctica_az155	AI.JUBA..BHZ	-62.2373	-58.6627	SNR below 2.0
+Antarctica_az155	AI.ORCD..BHZ	-60.7381	-44.7361	polarity reversed
+Antarctica_az155	AI.SMAI..BHZ	-68.1302	-67.1059	low correlation with aligned P stack
+AU_az310	AU.AS31..BHZ	-23.6660	133.9040	ambiguous first P arrival
+AU_az310	AU.CTA..BHZ	-20.0876	146.2500	low correlation with aligned P stack
+AU_az310	AU.RABL..BHZ	-4.1912	152.1637	ambiguous first P arrival
+AU_az310	AU.WB0..BHZ	-19.7671	134.3927	ambiguous first P arrival
+AU_az310	AU.WB1..BHZ	-19.9594	134.3464	low correlation with aligned P stack
+AU_az310	AU.WB3..BHZ	-19.9230	134.3555	ambiguous first P arrival
+AU_az310	AU.WB4..BHZ	-19.9036	134.3589	ambiguous first P arrival
+AU_az310	AU.WB5..BHZ	-19.8782	134.3662	ambiguous first P arrival
+AU_az310	AU.WB6..BHZ	-19.8550	134.3672	low correlation with aligned P stack
+AU_az310	AU.WB8..BHZ	-19.8139	134.3808	low correlation with aligned P stack
+AU_az310	AU.WB9..BHZ	-19.7914	134.3840	ambiguous first P arrival
+AU_az310	AU.WC1..BHZ	-19.9243	134.3391	ambiguous first P arrival
+AU_az310	AU.WC2..BHZ	-19.9254	134.3655	ambiguous first P arrival
+AU_az310	AU.WC4..BHZ	-19.9619	134.3397	low correlation with aligned P stack
+AU_az310	AU.WR0..BHZ	-19.9597	134.5404	ambiguous first P arrival
+AU_az310	AU.WR1..BHZ	-19.9426	134.3395	low correlation with aligned P stack
+AU_az310	AU.WR2..BHZ	-19.9469	134.3624	low correlation with aligned P stack
+AU_az310	AU.WR8..BHZ	-19.9558	134.5005	ambiguous first P arrival
+AU_az310	AU.WR9..BHZ	-19.9577	134.5149	ambiguous first P arrival
+SEA_az297	AU.XMI..BHZ	-10.4501	105.6884	ambiguous first P arrival
+SEA_az297	AU.XMIS..BHZ	-10.4807	105.6520	ambiguous first P arrival
+Antarctica_az155	AW.VNA1..BHZ	-70.6720	-8.2900	low correlation with aligned P stack
+SA_az133	C.CCH2..BHZ	-36.6030	-72.0778	polarity reversed
+SA_az133	C.PEL1..BHZ	-33.1436	-70.6747	polarity reversed
+SA_az133	C.ROC1..BHZ	-32.9756	-71.0156	ambiguous first P arrival
+ANT_az200	G.CRZF.00.BHZ	-46.4300	51.8610	SNR below 2.0
+AU_az310	GE.GENI..BHZ	-2.5927	140.1678	ambiguous first P arrival
+SEA_az297	GE.UGM..BHZ	-7.9125	110.5231	low correlation with aligned P stack
+AU_az310	HK.HKPS..HHZ	22.2776	114.1415	SNR below 2.0
+SA_az133	II.EFI.00.BHZ	-51.6753	-58.0637	polarity reversed
+AU_az310	JP.CBIJ..BHZ	27.0957	142.1845	low correlation with aligned P stack
+EA_az324	JP.JHJ2..BHZ	33.115299	139.813797	array left out, grade D
+AU_az310	JP.JOW..BHZ	26.8360	128.2725	SNR below 2.0
+EA_az324	JP.YOJ..BHZ	24.467199	123.011299	array left out, grade D
+AU_az310	PS.OGS..BHZ	27.0570	142.2030	low correlation with aligned P stack
+AU_az310	RM.SZP..HHZ	17.5520	120.4550	SNR below 2.0
+AU_az310	TM.PANO..BHZ	17.1476	104.6122	SNR below 2.0
+AU_az310	TM.PHRA..BHZ	18.4989	100.2293	SNR below 2.0
+AU_az310	TM.TMDB..BHZ	13.6684	100.6068	SNR below 2.0
+EA_az324	TW.SSLB..BHZ	23.7876	120.954002	array left out, grade D
+AU_az310	TW.TPUB..BHZ	23.3005	120.6296	SNR below 2.0
+AU_az310	TW.TWGB..BHZ	22.8177	121.0799	low correlation with aligned P stack
+AU_az310	TW.YHNB..BHZ	24.6695	121.3757	SNR below 2.0
+SA_az133	XY.U26B..HHZ	-36.5177	-72.2176	SNR below 2.0
+SA_az133	XY.U27B..HHZ	-36.2838	-72.5273	SNR below 2.0
+Antarctica_az155	YT.KOLR..BHZ	-76.1544	-120.7270	ambiguous first P arrival
+Antarctica_az155	YT.WHIT..BHZ	-82.6823	-104.3867	flat trace
+Antarctica_az155	YT.WILS..BHZ	-80.0396	-80.5587	flat trace
+AU_az310	ZN.B..BHZ	-9.7494	150.3505	ambiguous first P arrival
+AU_az310	ZN.D..BHZ	-9.9434	150.7070	low correlation with aligned P stack
+AU_az310	ZN.I..BHZ	-9.4667	149.9295	SNR below 2.0

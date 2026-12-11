@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000hnyy	22	8	7	7	7	7
-usp000hn0t	22	8	8	8	8	8
-usp000hmcj	22	8	7	5	5	5
-usp000hmc7	22	8	1	1	1	0
-usp000hmch	22	8	6	5	5	5
+usp000hnyy	23	8	7	7	7	7
+usp000hn0t	23	8	8	7	7	7
+usp000hmcj	23	8	7	5	5	5
+usp000hmc7	23	8	1	1	1	0
+usp000hmch	23	8	6	5	5	5

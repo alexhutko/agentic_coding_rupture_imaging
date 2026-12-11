@@ -1,4 +1,27 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+3A	11	Maule Aftershock Deployment (UK)		https://www.fdsn.org/networks/detail/3A_2010/
+6F	12	BILBY	10.7914/SN/6F_2008	https://www.fdsn.org/networks/detail/6F_2008/
 AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AU	12	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AW	1	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
+C	2	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+CB	2	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	6	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	18	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	3	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+MY	7	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+PS	4	Pacific21		https://www.fdsn.org/networks/detail/PS/
+RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+TM	8	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TW	4	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 XS	10	Maule Earthquake (Chile) Aftershock Experiment	10.15778/RESIF.XS2010	https://www.fdsn.org/networks/detail/XS_2010/
+XY	49	RAMP response for 2010 Chile earthquake	10.7914/SN/XY_2010	https://www.fdsn.org/networks/detail/XY_2010/
+YM	1	An Integrated Analysis of Low-Frequency Seismicity at Villarrica Volcano, Chile	10.7914/SN/YM_2010	https://www.fdsn.org/networks/detail/YM_2010/
+YT	25	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
 ZE	6	Maule Aftershock Survey-GFZ		https://www.fdsn.org/networks/detail/ZE_2010/
+ZM	6	A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica	10.7914/SN/ZM_2007	https://www.fdsn.org/networks/detail/ZM_2007/
+ZN	14	Papua Peninsula-Woodlark Rift Imaging Experiment	10.7914/SN/ZN_2010	https://www.fdsn.org/networks/detail/ZN_2010/
