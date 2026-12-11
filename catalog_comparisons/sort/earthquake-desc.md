@@ -85,7 +85,7 @@ Sorted by earthquake, descending.
 | 2002-03-05 | [Mindanao, Philippines](../2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md) | 7.5 | 5 |
 | 2010-02-27 | [Maule, Chile](../2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md) | 8.8 | 4 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
-| 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 4 |
+| 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 9 |
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 6 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 9 |
 | 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 11 |
@@ -190,7 +190,7 @@ Sorted by earthquake, descending.
 | 2025-03-30 | [61 km SSE of Pangai, Tonga](../2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 2 |
 | 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 4 |
 | 2021-08-11 | [60 km ENE of Pondaguitan, Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) | 7.1 | 4 |
-| 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
+| 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 8 |
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](../2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
 | 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 11 |
 | 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 10 |
@@ -277,7 +277,7 @@ Sorted by earthquake, descending.
 | 2018-08-29 | [238 km ESE of Tadine, New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/full/README.md) | 7.1 | 8 |
 | 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 6 |
 | 2012-12-07 | [234 km SE of ?funato, Japan](../2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md) | 7.3 | 9 |
-| 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](../2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 2 |
+| 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](../2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 8 |
 | 2012-03-25 | [23 km NE of Constitución, Chile](../2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md) | 7.1 | 3 |
 | 2006-07-17 | [226 km SSW of Singaparna, Indonesia](../2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/full/README.md) | 7.7 | 6 |
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
@@ -398,7 +398,7 @@ Sorted by earthquake, descending.
 | 2026-04-20 | [102 km ENE of Miyako, Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) | 7.4 | 9 |
 | 2005-06-13 | [102 km ENE of Iquique, Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) | 7.8 | 3 |
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
-| 2013-08-30 | [101 km SW of Atka, Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 4 |
+| 2013-08-30 | [101 km SW of Atka, Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 9 |
 | 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 7 |
 | 2004-07-25 | [100 km SSE of Jambi City, Indonesia](../2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/full/README.md) | 7.3 | 5 |
 | 2026-10-09 | [10 km WSW of Pitaloza Arriba, Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md) | 7.7 | 7 |

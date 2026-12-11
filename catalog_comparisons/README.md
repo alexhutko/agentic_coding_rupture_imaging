@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 381 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,714 arrays. 3 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 385 of 401 earthquakes. The other pages still show the images of December 6. 398 produced images on 2,735 arrays. 3 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,714 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,735 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -227,7 +227,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2013-05-24 | [Sea of Okhotsk](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) | 8.3 | 11 |
 | 2013-07-07 | [190 km ENE of Kokopo, Papua New Guinea](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/full/README.md) | 7.3 | 9 |
 | 2013-07-15 | [South Sandwich Islands region](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) | 7.3 | 6 |
-| 2013-08-30 | [101 km SW of Atka, Alaska](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 4 |
+| 2013-08-30 | [101 km SW of Atka, Alaska](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 9 |
 | 2013-09-24 | [113 km NW of Bela, Pakistan](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 9 |
 | 2013-09-25 | [16 km WSW of Atiquipa, Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 6 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 9 |
@@ -268,7 +268,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 10 |
 | 2016-01-30 | [80 km S of Mil’kovo, Russia](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md) | 7.2 | 13 |
 | 2016-03-02 | [southwest of Sumatra, Indonesia](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.md) | 7.8 | 8 |
-| 2016-04-15 | [6 km ESE of Kumamoto, Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
+| 2016-04-15 | [6 km ESE of Kumamoto, Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 8 |
 | 2016-04-16 | [27 km SSE of Muisne, Ecuador](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md) | 7.8 | 8 |
 | 2016-04-28 | [3 km NW of Norsup, Vanuatu](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 8 |
 | 2016-05-28 | [South Sandwich Islands region](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) | 7.2 | 7 |
@@ -354,7 +354,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
 | 2022-11-12 | [Fiji region](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2022-11-22 | [18 km SW of Malango, Solomon Islands](2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
-| 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 2 |
+| 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 8 |
 | 2023-01-09 | [Pulau Pulau Tanimbar, Indonesia](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.md) | 7.6 | 8 |
 | 2023-01-18 | [156 km NW of Tobelo, Indonesia](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md) | 7.0 | 1 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 9 |
@@ -390,7 +390,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2025-05-02 | [Drake Passage](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 8 |
 | 2025-07-16 | [Sand Point, Alaska](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 12 |
 | 2025-07-20 | [Eastern Kamchatka, Russia](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 9 |
-| 2025-07-28 | [Macquarie Island region](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 4 |
+| 2025-07-28 | [Macquarie Island region](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 9 |
 | 2025-07-29 | [Kamchatka Peninsula, Russia](2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md) | 8.8 | 9 |
 | 2025-08-22 | [Southern Drake Passage](2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) | 7.5 | 8 |
 | 2025-09-13 | [105 km E of Petropavlovsk-Kamchatsky, Russia](2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md) | 7.4 | 11 |
