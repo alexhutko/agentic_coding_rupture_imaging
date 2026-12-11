@@ -3,21 +3,21 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-11 18:50:01 UTC
+RUPTURE IMAGING   2026-12-11 19:00:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $248.79 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 2.87 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 67% | weekly 27% | read 2026-12-11 18:48 UTC
-Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
+Claude, at API prices  $252.11 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 2.92 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 87% | weekly 29% | read 2026-12-11 18:59 UTC
+Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.36 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1065.1530 core-h | now 46.7 busy | peak 63.2 | cap 50
+Local CPU              1072.7007 core-h | now 42.8 busy | peak 63.2 | cap 50
 CPU allocation         55 reserved (55 nice + 0 non-nice) | 50.0 available incl.
                        reserved
-Local memory peak      158.08 GB | cap 500 GB
-Project disk           386.18 GB | cap 600 GB
+Local memory peak      158.27 GB | cap 500 GB
+Project disk           389.51 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   41 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -30,7 +30,7 @@ Catalog                401 events = 9 original references + 2 additional compari
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 212/401 outcomes | 207 verified on
+BP, MUSIC and CS        Full-resolution catalog 216/401 outcomes | 216 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -65,7 +65,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,302 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,313 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
@@ -76,17 +76,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 18:48 UTC
-Active time            7.00 h, of which 1.87 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 18:59 UTC
+Active time            7.04 h, of which 1.88 h thinking (running commands not
             included)
-Cost at API prices     $248.79 for the tokens used, at published prices
-Commands run           1,874
-5-hour limit           67% used now | highest 100% | 1.7 h above 80% since 2026-12-10
-Weekly limit           27% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $252.11 for the tokens used, at published prices
+Commands run           1,895
+5-hour limit           87% used now | highest 100% | 1.8 h above 80% since 2026-12-10
+Weekly limit           29% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              2.87            0.70             $106.77      637
+opus-5-5 / xhigh              2.92            0.71             $110.09      658
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
