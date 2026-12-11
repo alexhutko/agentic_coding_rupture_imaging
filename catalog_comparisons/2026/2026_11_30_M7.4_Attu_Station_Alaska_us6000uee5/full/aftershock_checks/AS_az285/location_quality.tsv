@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+us7000rptl	28	32.20470621598246	Used in location test
+us6000svnr	28	21.128674605180265	Used in location test
+us7000k782	14		Differential P times do not resolve the weaker horizontal direction within 20 km
+us6000uehy	0		Fewer than eight accepted first P arrivals
+us7000rrjh	0		Fewer than eight accepted first P arrivals
+us7000s322	0		Fewer than eight accepted first P arrivals
+us6000uef8	0		Fewer than eight accepted first P arrivals
+us6000uei0	0		Fewer than eight accepted first P arrivals

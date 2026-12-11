@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us7000rptl	25	16	11	8	8	8
-us7000k782	25	13	5	2	2	0
-us6000svnr	25	16	8	4	2	2
-us6000uei0	25	14	0	0	0	0
-us6000uef8	25	15	1	1	1	0
-us7000s322	25	14	0	0	0	0
-us6000uehy	25	15	0	0	0	0
-us7000rrjh	25	12	2	2	2	0
+us7000rptl	41	16	12	10	10	10
+us6000svnr	41	18	10	7	4	4
+us7000k782	41	13	4	3	0	0
+us6000uehy	41	15	0	0	0	0
+us7000rrjh	41	12	1	1	1	0
+us7000s322	41	14	0	0	0	0
+us6000uef8	41	15	1	1	1	0
+us6000uei0	41	14	0	0	0	0
