@@ -1,3 +1,9 @@
 array_or_aftershock	assessment
-EU_az030	1 eligible nearby earthquakes
-CAR_az016	1 eligible nearby earthquakes
+Nearby earthquake search	prior 1 (Previously selected earthquakes on disk), after 0 (Previously selected earthquakes on disk)
+NA_az340	1 eligible nearby earthquakes in the available archived records
+EU_az030	1 eligible nearby earthquakes in the available archived records
+ANT_az170	1 eligible nearby earthquakes in the available archived records
+PAC_az280	1 eligible nearby earthquakes in the available archived records
+AF_az100	1 eligible nearby earthquakes in the available archived records
+CAR_az004	1 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	1 eligible nearby earthquakes in the available archived records
