@@ -73,6 +73,7 @@ Sorted by arrays, ascending.
 | 2004-01-03 | [202 km ESE of Tadine, New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 3 |
 | 2004-02-07 | [Near the south coast of Papua, Indonesia](../2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/full/README.md) | 7.3 | 3 |
 | 2004-11-22 | [255 km W of Riverton, New Zealand](../2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/full/README.md) | 7.1 | 3 |
+| 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 3 |
 | 2004-12-23 | [Tasman Sea](../2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) | 8.1 | 3 |
 | 2004-12-26 | [284 km WNW of Sabang, Indonesia](../2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) | 7.2 | 3 |
 | 2005-06-13 | [102 km ENE of Iquique, Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) | 7.8 | 3 |
@@ -104,8 +105,8 @@ Sorted by arrays, ascending.
 | 2000-05-04 | [89 km E of Luwuk, Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) | 7.6 | 4 |
 | 2000-12-06 | [37 km E of Balkanabat, Turkmenistan](../2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) | 7.0 | 4 |
 | 2001-01-13 | [28 km SSW of Puerto El Triunfo, El Salvador](../2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) | 7.7 | 4 |
+| 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 4 |
 | 2002-03-31 | [67 km ENE of Hualien City, Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) | 7.1 | 4 |
-| 2002-04-26 | [20 km SSW of Merizo Village, Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) | 7.1 | 4 |
 | 2002-06-28 | [50 km SW of Dongning, China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/full/README.md) | 7.3 | 4 |
 | 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/full/README.md) | 7.7 | 4 |
 | 2002-10-10 | [102 km SSE of Manokwari, Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/full/README.md) | 7.6 | 4 |
@@ -113,7 +114,6 @@ Sorted by arrays, ascending.
 | 2004-02-05 | [28 km S of Nabire, Indonesia](../2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/full/README.md) | 7.0 | 4 |
 | 2004-10-09 | [43 km SSW of Masachapa, Nicaragua](../2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md) | 7.0 | 4 |
 | 2004-11-11 | [63 km NW of Maubara, Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/full/README.md) | 7.5 | 4 |
-| 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 4 |
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/full/README.md) | 7.1 | 4 |
 | 2005-09-26 | [39 km NW of Yurimaguas, Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md) | 7.5 | 4 |
 | 2007-08-01 | [56 km E of Luganville, Vanuatu](../2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 4 |
@@ -195,9 +195,9 @@ Sorted by arrays, ascending.
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 5 |
 | 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 5 |
 | 2001-01-01 | [21 km SE of Lukatan, Philippines](../2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/full/README.md) | 7.5 | 6 |
-| 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 6 |
 | 2001-06-03 | [Kermadec Islands, New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) | 7.2 | 6 |
 | 2002-03-03 | [51 km SW of Jurm, Afghanistan](../2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md) | 7.4 | 6 |
+| 2002-04-26 | [20 km SSW of Merizo Village, Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) | 7.1 | 6 |
 | 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md) | 7.9 | 6 |
 | 2003-09-25 | [Tokachi-Oki](../2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) | 8.16 | 6 |
 | 2005-02-05 | [138 km SW of Palimbang, Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 6 |
@@ -223,13 +223,11 @@ Sorted by arrays, ascending.
 | 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 6 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 6 |
-| 2015-12-07 | [104 km W of Murghob, Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) | 7.2 | 6 |
 | 2017-09-08 | [Tehuantepec, Mexico](../2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 6 |
 | 2017-11-19 | [85 km ENE of Tadine, New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 6 |
 | 2018-08-29 | [238 km ESE of Tadine, New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/full/README.md) | 7.1 | 6 |
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) | 7.1 | 6 |
 | 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
-| 2019-07-14 | [155 km SSE of Sofifi, Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 6 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 6 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
@@ -345,6 +343,7 @@ Sorted by arrays, ascending.
 | 2017-01-22 | [35 km WNW of Panguna, Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md) | 7.9 | 9 |
 | 2017-07-17 | [Komandorskiye Ostrova, Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.md) | 7.7 | 9 |
 | 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
+| 2019-07-14 | [155 km SSE of Sofifi, Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 9 |
 | 2021-05-21 | [Southern Qinghai, China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 9 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 9 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
@@ -386,6 +385,7 @@ Sorted by arrays, ascending.
 | 2013-04-16 | [79 km ESE of Kh?sh, Iran](../2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.md) | 7.7 | 11 |
 | 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) | 8.3 | 11 |
 | 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) | 7.3 | 11 |
+| 2015-12-07 | [104 km W of Murghob, Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) | 7.2 | 11 |
 | 2016-12-08 | [69 km WSW of Kirakira, Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) | 7.8 | 11 |
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 11 |
 | 2023-05-10 | [82 km WNW of Hihifo, Tonga](../2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) | 7.6 | 11 |

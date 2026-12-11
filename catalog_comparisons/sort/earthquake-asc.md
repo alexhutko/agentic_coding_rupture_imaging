@@ -21,7 +21,7 @@ Sorted by earthquake, ascending.
 | 2001-02-13 | [102 km SSE of Bengkulu, Indonesia](../2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md) | 7.4 | 5 |
 | 2002-10-10 | [102 km SSE of Manokwari, Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/full/README.md) | 7.6 | 4 |
 | 2000-06-04 | [103 km S of Bengkulu, Indonesia](../2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/full/README.md) | 7.9 | 3 |
-| 2015-12-07 | [104 km W of Murghob, Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) | 7.2 | 6 |
+| 2015-12-07 | [104 km W of Murghob, Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) | 7.2 | 11 |
 | 2003-06-20 | [105 km E of Cruzeiro do Sul, Brazil](../2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/full/README.md) | 7.1 | 3 |
 | 2025-09-13 | [105 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md) | 7.4 | 11 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 6 |
@@ -63,7 +63,7 @@ Sorted by earthquake, ascending.
 | 2008-11-16 | [135 km NW of Gorontalo, Indonesia](../2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) | 7.4 | 8 |
 | 2000-11-16 | [135 km SE of Kokopo, Papua New Guinea](../2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.md) | 7.8 | 3 |
 | 2018-08-24 | [136 km W of Iñapari, Peru](../2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) | 7.1 | 5 |
-| 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 6 |
+| 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 4 |
 | 2000-11-17 | [138 km SSW of Kokopo, Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/full/README.md) | 7.8 | 3 |
 | 2005-02-05 | [138 km SW of Palimbang, Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 6 |
 | 2016-12-17 | [140 km E of Kokopo, Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) | 7.9 | 10 |
@@ -80,7 +80,7 @@ Sorted by earthquake, ascending.
 | 2005-06-15 | [153 km W of Big Lagoon, California](../2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/full/README.md) | 7.2 | 6 |
 | 2001-10-19 | [155 km E of Kendari, Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md) | 7.5 | 3 |
 | 2014-11-15 | [155 km NW of Ternate, Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/full/README.md) | 7.1 | 8 |
-| 2019-07-14 | [155 km SSE of Sofifi, Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 6 |
+| 2019-07-14 | [155 km SSE of Sofifi, Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 9 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 6 |
 | 2012-08-14 | [156 km ENE of Poronaysk, Russia](../2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/full/README.md) | 7.7 | 11 |
 | 2023-01-18 | [156 km NW of Tobelo, Indonesia](../2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md) | 7.0 | 1 |
@@ -113,7 +113,7 @@ Sorted by earthquake, ascending.
 | 2006-01-27 | [196 km S of Ambon, Indonesia](../2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/full/README.md) | 7.6 | 5 |
 | 2009-02-11 | [196 km SSE of Sarangani, Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) | 7.2 | 9 |
 | 2026-06-24 | [20 km E of San Felipe, Venezuela](../2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md) | 7.2 | 3 |
-| 2002-04-26 | [20 km SSW of Merizo Village, Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) | 7.1 | 4 |
+| 2002-04-26 | [20 km SSW of Merizo Village, Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) | 7.1 | 6 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 0 |
 | 2003-12-27 | [201 km ESE of Tadine, New Caledonia](../2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/full/README.md) | 7.3 | 3 |
 | 2012-04-11 | [2012 Wharton Basin Aftershock](../2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/full/README.md) | 8.2 | 7 |
@@ -162,7 +162,7 @@ Sorted by earthquake, ascending.
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
 | 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
-| 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 4 |
+| 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 3 |
 | 2000-10-04 | [29 km WNW of Luganville, Vanuatu](../2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/full/README.md) | 7.0 | 3 |
 | 2013-05-23 | [292 km SW of Vaini, Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md) | 7.4 | 8 |
 | 2005-11-14 | [293 km ESE of Kamaishi, Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md) | 7.0 | 8 |
