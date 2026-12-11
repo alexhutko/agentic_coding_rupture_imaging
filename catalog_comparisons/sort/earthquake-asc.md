@@ -15,7 +15,7 @@ Sorted by earthquake, ascending.
 | 2004-07-25 | [100 km SSE of Jambi City, Indonesia](../2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/full/README.md) | 7.3 | 5 |
 | 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 7 |
 | 2013-08-30 | [101 km SW of Atka, Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 9 |
-| 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
+| 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 9 |
 | 2005-06-13 | [102 km ENE of Iquique, Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) | 7.8 | 3 |
 | 2026-04-20 | [102 km ENE of Miyako, Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) | 7.4 | 9 |
 | 2001-02-13 | [102 km SSE of Bengkulu, Indonesia](../2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md) | 7.4 | 5 |

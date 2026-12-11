@@ -94,7 +94,6 @@ Sorted by arrays, ascending.
 | 2022-05-26 | [10 km W of Azángaro, Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2024-07-19 | [41 km ESE of San Pedro de Atacama, Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) | 7.4 | 4 |
-| 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 4 |
 | 2000-06-18 | [South Indian Ocean](../2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/full/README.md) | 7.9 | 5 |
 | 2001-01-09 | [16 km NE of Port-Olry, Vanuatu](../2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) | 7.1 | 5 |
@@ -317,6 +316,7 @@ Sorted by arrays, ascending.
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 9 |
 | 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 9 |
+| 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 9 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 9 |
 | 2025-07-20 | [Eastern Kamchatka, Russia](../2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 9 |
 | 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 9 |
