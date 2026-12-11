@@ -1,12 +1,58 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1D	5	UKANET: UK Antarctic Network	10.7914/SN/1D_2016	https://www.fdsn.org/networks/detail/1D_2016/
+5C	19	September 16, 2015 Illapel Earthquake: Seismicity and Segmentation of the Nazca-South America Subudction Zone in Chile	10.7914/SN/5C_2015	https://www.fdsn.org/networks/detail/5C_2015/
 5M	3	FOSA	10.14470/0Z7560909466	https://www.fdsn.org/networks/detail/5M_2015/
+8A	10	AfricaArray - Namibia	10.7914/SN/8A_2015	https://www.fdsn.org/networks/detail/8A_2015/
+8G	18	2016 Pedernales Earthquake Aftershock Deployment Ecuador	10.7914/SN/8G_2016	https://www.fdsn.org/networks/detail/8G_2016/
+AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AU	2	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AY	1	Haitian Seismic Network		https://www.fdsn.org/networks/detail/AY/
 BL	23	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 BR	21	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+C	4	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+C1	17	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
+CM	6	Red Sismológica Nacional de Colombia	10.7914/SN/CM	https://www.fdsn.org/networks/detail/CM/
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CU	9	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+CW	1	Servicio Sismologico Nacional de Cuba	10.7914/SN/CW	https://www.fdsn.org/networks/detail/CW/
 CX	17	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+CY	1	Cayman Islands		https://www.fdsn.org/networks/detail/CY/
+DR	1	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
 ES	11	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-NA	3	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
-NU	5	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+G	8	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GL	1	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
+GT	5	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	12	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IQ	4	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=IQ
+IU	19	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JM	1	Jamaica Seismograph Network		https://www.fdsn.org/networks/detail/JM/
+MQ	4	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
+NA	4	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
+NR	17	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+NU	6	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+NZ	6	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+ON	11	Rede Sismográfica do Sul e do Sudeste	10.7914/SN/ON	https://www.fdsn.org/networks/detail/ON/
+OV	32	Observatorio Vulcanológico y Sismológico de Costa Rica	10.7914/SN/OV	https://www.fdsn.org/networks/detail/OV/
+PA	1	ChiriNet	10.7914/SN/PA	https://www.fdsn.org/networks/detail/PA/
+PF	6	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
 PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
-WI	14	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+PR	10	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
+S1	8	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+SV	6	Servicio Nacional de Estudios Territoriales (SNET), El Salvador		https://www.fdsn.org/networks/detail/SV/
+TC	5	Red Sismológica Nacional de Costa Rica	10.15517/TC	https://www.fdsn.org/networks/detail/TC/
+VE	3	Red Sismológica Satelital Nacional	10.7914/SN/VE	https://www.fdsn.org/networks/detail/VE/
+WA	1	West Central Argentina Network		https://www.fdsn.org/networks/detail/WA/
+WC	1	Curacao Seismic Network		https://www.fdsn.org/networks/detail/WC/
+WI	12	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
 XC	12	Pantanal, Chaco and Paraná (PCPB) structural studies network	10.7914/8scf-yd39	https://www.fdsn.org/networks/detail/XC_2016/
+XH	10	Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf	10.7914/SN/XH_2014	https://www.fdsn.org/networks/detail/XH_2014/
+XS	17	Passive Imaging of the Lithosphere-Asthenosphere Boundary	10.7914/SN/XS_2016	https://www.fdsn.org/networks/detail/XS_2016/
+Y6	19	Rift valley volcanism past present and future	10.7914/SN/Y6_2016	https://www.fdsn.org/networks/detail/Y6_2016/
+YT	26	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+YU	52	Caribbean-Merida Andes Experiment	10.7914/SN/YU_2016	https://www.fdsn.org/networks/detail/YU_2016/
+ZC	9	Greater Antilles Seismic Program	10.7914/SN/ZC_2013	https://www.fdsn.org/networks/detail/ZC_2013/
+ZF	2	Riviere des Pluies	10.15778/RESIF.ZF2015	https://www.fdsn.org/networks/detail/ZF_2015/
+ZR	5	Laguna del Maule seismic imaging	10.7914/SN/ZR_2015	https://www.fdsn.org/networks/detail/ZR_2015/
+ZT	3	REU: Imaging the Bushveld Complex, South Africa	10.7914/SN/ZT_2015	https://www.fdsn.org/networks/detail/ZT_2015/
+ZZ	6	USGS Puerto Rico Trence	10.7914/SN/ZZ_2015	https://www.fdsn.org/networks/detail/ZZ_2015/

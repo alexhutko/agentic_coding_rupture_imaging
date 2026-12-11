@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000f58r	14	14	2	2	2	0
-us6000ef2t	14	14	0	0	0	0
-us6000efy8	14	14	1	1	1	0
-us7000e584	14	14	3	0	0	0
-us6000et6f	14	10	0	0	0	0
-us7000e587	14	14	0	0	0	0
-us7000e58k	14	14	0	0	0	0
-us6000efxi	14	14	0	0	0	0
+us6000f58r	100	10	0	0	0	0
+us7000e58k	100	10	0	0	0	0
+us6000ef2t	100	10	0	0	0	0
+us6000efxi	100	10	0	0	0	0
+us6000et6f	100	8	0	0	0	0
+us7000e584	100	10	0	0	0	0
+us7000e587	100	10	0	0	0	0
+us6000efy8	100	10	0	0	0	0
