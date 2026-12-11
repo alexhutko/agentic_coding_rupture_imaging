@@ -1,0 +1,39 @@
+quantity	value
+event	2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	3.4
+clock	catalog origin and full-array mean differential P time
+depth_km	18.6
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	0 10.4
+travel_time_model	iasp91
+bounds_lon_lat	141.78016337057346 147.39983662942655 35.84557082471445 40.27042917528555
+calculated_bounds_lon_lat	141.36896776626713 147.81103223373287 35.52180070150193 40.59419929849807
+clutter_percent	6.0
+clutter_drawn_map_percent	7.8
+above_80_percent_level_percent	0.7
+above_80_percent_level_drawn_map_percent	0.9
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	4.46683592150963
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	17
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	240.0
+requested_source_end_s	240.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.

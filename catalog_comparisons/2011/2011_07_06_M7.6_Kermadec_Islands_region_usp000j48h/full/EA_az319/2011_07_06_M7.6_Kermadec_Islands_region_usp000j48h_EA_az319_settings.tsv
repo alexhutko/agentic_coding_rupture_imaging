@@ -1,0 +1,39 @@
+quantity	value
+event	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	0.32
+clock	catalog origin and full-array mean differential P time
+depth_km	17.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	-0.48 7.32
+travel_time_model	iasp91
+bounds_lon_lat	-178.51082179056567 -174.16917820943434 -31.42765905207303 -27.650340947926974
+calculated_bounds_lon_lat	-179.25510354733106 -173.42489645266895 -32.07519929849807 -27.002800701501936
+clutter_percent	6.6
+clutter_drawn_map_percent	11.9
+above_80_percent_level_percent	0.5
+above_80_percent_level_drawn_map_percent	0.9
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	3.981071705534969
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	51
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	150.0
+requested_source_end_s	150.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	0 eligible nearby earthquakes in the available archived records
