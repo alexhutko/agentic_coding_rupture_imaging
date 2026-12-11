@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-11 02:10 UTC · New stations repair the earthquakes without a good array
+
+Under the [new grades](guides/grades.md), 25 earthquakes would lose every regional array. All 25 were imaged again with the stations downloaded on December 9 and 10. **23 of them now have at least one array of grade A or B.** The 2009 Honduras earthquake, for example, went from 56 to 648 stations in its best array.
+
+**Small earthquakes have maps that are too small.** A map is about 240 km wide at M7.0 and 720 km at M8, so the same blur counts as more clutter. On maps twice as wide, 13 of 15 arrays went from grade D to A or B.
+
+**For the investigator:** use wider maps below M7.5, and then make all catalog images again?
+
 ## 2026-12-11 01:20 UTC · Grades for every image, and brighter colors
 
 **Grades (investigator decision).** Every BP image gets a grade from A to D, from the number of stations, the distance and azimuth range, clutter, and whether BP and MUSIC agree. Grade D is left out. This replaces the clutter limits of December 10 at 19:32. The rules were checked by eye on 94 images, and on every image that would be left out. MUSIC and CS have grades of their own. [Rules, examples and test](guides/grades.md)
