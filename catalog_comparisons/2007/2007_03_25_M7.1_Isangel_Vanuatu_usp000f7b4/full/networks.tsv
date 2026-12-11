@@ -1,16 +1,37 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+5G	1	Dongbei Broadband Network	10.7914/SN/5G_2004	https://www.fdsn.org/networks/detail/5G_2004/
+7J	14	CAPRA - Linkage	10.7914/SN/7J_2005	https://www.fdsn.org/networks/detail/7J_2005/
+AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
 AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	13	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	3	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
-CI	1	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
-G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+BK	24	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CI	121	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	5	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IU	12	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
-TA	61	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+IU	16	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	2	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+MY	2	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+NC	14	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NN	4	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TA	60	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+TW	2	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 UO	2	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
 UW	2	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XD	2	Development of A Power and Communication for Remote Autonomous GPS and Seismic Stations in Antarctica	10.7914/SN/XD_2007	https://www.fdsn.org/networks/detail/XD_2007/
 XE	44	Sierra Nevada EarthScope Project	10.7914/SN/XE_2005	https://www.fdsn.org/networks/detail/XE_2005/
+XG	1	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XH	2	Hawaiian South Flank Slow EQ Project	10.7914/SN/XH_2007	https://www.fdsn.org/networks/detail/XH_2007/
-YS	13	Plume Lithosphere Undersea Melt Experiment		https://www.fdsn.org/networks/detail/YS_2004/
+XI	2	Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh	10.7914/SN/XI_2007	https://www.fdsn.org/networks/detail/XI_2007/
+YM	15	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
+YS	11	Plume Lithosphere Undersea Melt Experiment		https://www.fdsn.org/networks/detail/YS_2004/
 YU	2	Northern California Delta	10.7914/SN/YU_2006	https://www.fdsn.org/networks/detail/YU_2006/
+Z1	3	Northeast Tibet Plateu Seismic Experiment: Pilot	10.7914/SN/Z1_2006	https://www.fdsn.org/networks/detail/Z1_2006/
+Z8	13	NCISP5	10.7914/SN/Z8_2006	https://www.fdsn.org/networks/detail/Z8_2006/
