@@ -183,8 +183,9 @@ class ArrayTests(unittest.TestCase):
 
         with patch.object(bp_data, "fetch_chunk", fetch):
             list(bp_data.download_batches({"https://service.earthscope.org": entries}, ".", None))
-        self.assertEqual(sizes[:3], [200, 200, 200])
-        self.assertTrue(all(n <= 100 for n in sizes[3:]))
+        # The workers may log in any order, so count the large requests.
+        self.assertEqual(sizes.count(200), 3)
+        self.assertTrue(all(n <= 100 for n in sizes if n != 200))
         self.assertEqual(sum(sizes), 1000)
 
     def test_large_request_timeout_is_resent_smaller_not_failed(self):

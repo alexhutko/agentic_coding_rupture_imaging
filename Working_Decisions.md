@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-11 03:15 UTC · One more reason for grade D, and corrected multi-CMT results
+
+**New rule, for the investigator to confirm.** An array gets grade D when the image of a single point source is larger than the map. Such an array cannot show where the source is: none of 147 agreed with the largest array. The rule became necessary because clutter is now measured on a wider map, which alone would be too lenient. It changes none of the 1,640 grades of the December images. [Rules](guides/grades.md)
+
+**Multi-CMT, corrected.** All earthquakes were calculated again with the wider search for the start time. Of 139 earthquakes of M7.5 and larger, 30 need more than one source (26 before). Grades A or B rose from 78 to 81% for M7.7 and larger. One W-phase source is still best for the magnitude and the position. [Comparison](guides/multi-cmt.md#one-source-two-or-several)
+
 ## 2026-12-11 02:35 UTC · Map size, a stricter test of the grades, and a fix for multi-CMT
 
 **Map size (investigator decision).** Figures below M7.5 keep their small maps. The calculation now covers at least 560 km, and clutter is measured there, so blur counts the same for small and large earthquakes.

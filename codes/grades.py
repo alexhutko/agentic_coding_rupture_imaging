@@ -61,9 +61,16 @@ def agreement(peaks):
     return result
 
 
-def bp_grade(stations, distance_range, azimuth_range, clutter, seconds, other=()):
-    """Grade of the BP image, with reasons. seconds: output of agreement(). other: reasons of one letter each."""
+def bp_grade(stations, distance_range, azimuth_range, clutter, seconds, other=(), one_point_fits=True):
+    """Grade of the BP image, with reasons. seconds: output of agreement(). other: reasons of one letter each.
+
+    one_point_fits: the image of a single point source, at half of its peak, lies inside the drawn map.
+    """
     lost, left_out, reasons = array_shape(stations, distance_range, azimuth_range)
+    if not one_point_fits:
+        # None of 147 such arrays agreed with the largest array of the same earthquake.
+        left_out = True
+        reasons.append("the image of one point is larger than the map")
     if clutter > CLUTTER:
         text = f"clutter {100 * clutter:.0f}%"
         together = min(seconds[p] for p in (("BP", "MUSIC"), ("MUSIC", "CS"), ("BP", "CS"))) >= 6
@@ -128,6 +135,18 @@ def other_bp_reasons(peaks, record):
     return reasons
 
 
+def one_point_fits(folder, event, recorded):
+    """True if the half-peak outline of the point-source image lies inside the drawn map."""
+    with next(folder.glob("*_point_response.tsv")).open() as stream:
+        rows = [r for r in csv.DictReader(stream, delimiter="\t") if r["trial"] == "common"]
+    if not rows or any(r["touches_boundary"] == "1" for r in rows):
+        return False
+    west, east, south, north = map(float, recorded["bounds_lon_lat"].split())
+    lat = [event["lat"] + float(r["north_km"]) / 111.195 for r in rows]
+    lon = [event["lon"] + float(r["east_km"]) / (111.195 * np.cos(np.radians(event["lat"]))) for r in rows]
+    return west < min(lon) and max(lon) < east and south < min(lat) and max(lat) < north
+
+
 def grade_folder(folder, event, record=None):
     """Grades of the three methods for one finished array folder.
 
@@ -147,12 +166,16 @@ def grade_folder(folder, event, record=None):
     # The range of azimuth is the circle without its largest gap.
     azimuth_range = 360 - np.diff(np.r_[azimuth, azimuth[0] + 360]).max() if len(azimuth) > 1 else 0.0
     with next(folder.glob("*_settings.tsv")).open() as stream:
-        recorded = {r["quantity"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}.get("clutter_percent")
+        recorded = {r["quantity"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}
     # Images made before December 11, 2026 do not record it. Their clutter is read from the picture.
-    clutter = float(recorded) / 100 if recorded else float((brightness(integrated_map(folder, "BP")) > 0.2).mean())
+    if recorded.get("clutter_percent"):
+        clutter = float(recorded["clutter_percent"]) / 100
+    else:
+        clutter = float((brightness(integrated_map(folder, "BP")) > 0.2).mean())
     seconds = agreement(peaks)
     shape = (len(stations), float(np.ptp(distance)), float(azimuth_range))
-    bp, reasons = bp_grade(*shape, clutter, seconds, other_bp_reasons(peaks, record or {}))
+    bp, reasons = bp_grade(*shape, clutter, seconds, other_bp_reasons(peaks, record or {}),
+                           one_point_fits(folder, event, recorded))
     return {"array": folder.name, "BP": bp, "MUSIC": music_grade(*shape, seconds), "CS": cs_grade(*shape, seconds),
             "stations": shape[0], "distance_range_deg": round(shape[1], 1), "azimuth_range_deg": round(shape[2], 1),
             "clutter_percent": round(100 * clutter, 1), "BP_MUSIC_agree_s": seconds["BP", "MUSIC"],

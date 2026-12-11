@@ -24,3 +24,4 @@ date	work
 2026-12-11	Put the grades for BP, MUSIC and CS into the program, with brighter time colors, and wrote pages on grades, combined arrays and timing.
 2026-12-11	Rewrote 21 older test pages in plain language: one question, one answer, one figure and one table each.
 2026-12-11	Imaged the 25 earthquakes without a good array again with the new stations. 23 of them now have one.
+2026-12-11	Added a rule that leaves out arrays whose image of one point is larger than the map, and corrected the multi-CMT results.

@@ -37,6 +37,7 @@ def test_cluttered_map_needs_three_methods_that_agree():
     assert grades.bp_grade(50, 40, 40, 0.40, seconds())[0] == "B"
     assert grades.bp_grade(50, 40, 40, 0.40, seconds(bp_cs=5))[0] == "D"
     assert grades.bp_grade(50, 14, 40, 0.40, seconds())[0] == "D"
+    assert grades.bp_grade(50, 40, 40, 0.10, seconds(), one_point_fits=False)[0] == "D"
 
 
 def test_agreement_between_methods():

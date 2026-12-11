@@ -17,6 +17,7 @@ Every image starts at A and loses letters.
 | **Azimuth range** | 8 to 15° | below 8° | – |
 | **Clutter** above 20% | if BP, MUSIC and CS agree | | if they do not |
 | **BP and MUSIC agree** | for less than 5 s | | never |
+| **One point fills the map** | | | the image of a single point source is larger than the map |
 | P waves match poorly, weak signal, many bright spots, source at the edge of the map, second alignment failed | each | | |
 
 Three lost letters make a D.
@@ -30,7 +31,8 @@ Three lost letters make a D.
 ### Why these limits?
 
 - **Distance matters more than azimuth.** When all stations are at nearly the same distance, the array cannot tell a change of position from a change of time, and the image smears into a stripe. A narrow azimuth range blurs the image, but the source usually stays in the right place. So azimuth alone never removes an array.
-- **Clutter needs care for small earthquakes.** Their maps are smaller, so the same blur fills a larger share. This is why a cluttered map stays when all three methods agree.
+- **One point fills the map:** if the image of a single point (red line above) runs off the map, the array cannot show where the source is. None of 147 such arrays agreed with the largest array.
+- **Clutter is measured on a map at least 560 km wide,** also where the figure shows a smaller one. Otherwise the same blur would count more for small earthquakes.
 - **Agreement is the best sign of a good image.** It needs no other array.
 
 ## MUSIC and CS

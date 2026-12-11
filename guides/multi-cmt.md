@@ -20,10 +20,8 @@ Three kinds of solution were compared for 386 earthquakes of M7.0 and larger, wi
 |---|---:|---:|---:|
 | Waves needed | 45 min | 45 min | 90 min |
 | Typical error of Mw, against the Global CMT | 0.03 | 0.05 | 0.05 |
-| Distance from the Global CMT position | 30 km | 33 km | 36 km |
-| Grade A or B | 70% | 15% | 78% |
-
-**These numbers are being calculated again.** For 4 of 327 earthquakes, the multi-CMT search settled half a cycle too late (December 11, 2026).
+| Distance from the Global CMT position | 30 km | 33 km | 35 km |
+| Grade A or B | 70% | 15% | 81% |
 
 More sources do not make the magnitude better. They show how the rupture was divided. [All results: position, time, share and grade of every source](multi-cmt/results.tsv)
 
@@ -40,7 +38,7 @@ More sources do not make the magnitude better. They show how the rupture was div
 | Each half of the stations puts it in the same place | within 50 km below M8, 100 km for M8, 200 km for M9 |
 | It matters | at least 5% of the moment |
 
-Of 139 earthquakes of M7.5 and larger, 26 need more than one source.
+Of 139 earthquakes of M7.5 and larger, 30 need more than one source.
 
 ## How many sources can be seen?
 
