@@ -1,3 +1,24 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-GE	13	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-TQ	1	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
+2O	9	Beetaloo Seismic Monitoring Project	10.7914/SN/2O_2019	https://www.fdsn.org/networks/detail/2O_2019/
+2P	4	South West Australia Network	10.7914/SN/2P_2020	https://www.fdsn.org/networks/detail/2P_2020/
+AU	57	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+C	4	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+C1	14	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
+CB	2	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+DU	1	Seismological Association of Australia	10.7914/SN/DU	https://www.fdsn.org/networks/detail/DU/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	17	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	4	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	11	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	10	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+MY	2	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+PS	6	Pacific21		https://www.fdsn.org/networks/detail/PS/
+RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+S1	15	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+TM	9	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TQ	3	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
+TW	3	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+XM	4	TANGO-BB	10.7914/SN/XM_2022	https://www.fdsn.org/networks/detail/XM_2022/
+YT	15	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/

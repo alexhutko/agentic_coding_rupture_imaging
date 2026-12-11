@@ -1,0 +1,99 @@
+array	station	latitude	longitude	reason
+AU_az270	2P.SWNND..HHZ	-33.4191	117.0395	ambiguous first P arrival
+AU_az270	2P.SWNNG..HHZ	-33.4182	117.0079	ambiguous first P arrival
+AU_az270	2P.SWNNJ..HHZ	-33.3656	116.9908	ambiguous first P arrival
+AU_az270	2P.SWNNK..HHZ	-33.3810	116.9715	ambiguous first P arrival
+AU_az259	AU.ARPS.00.BHZ	-36.7699	141.8383	ambiguous first P arrival
+AU_az270	AU.AS31..BHZ	-23.6660	133.9040	ambiguous first P arrival
+AU_az270	AU.AXCOZ.00.HHZ	-22.9608	145.2511	flat trace
+AU_az270	AU.CN1H.00.BHZ	-16.9110	145.7106	ambiguous first P arrival
+AU_az270	AU.CN2S.00.BHZ	-17.0215	145.7238	polarity reversed
+AU_az270	AU.KIM02..HHZ	-18.9161	125.5272	SNR below 2.0
+AU_az270	AU.KIM04..HHZ	-17.9282	124.8104	SNR below 2.0
+AU_az270	AU.KIM10..HHZ	-17.0503	125.7043	SNR below 2.0
+AU_az270	AU.KLGHH..HHZ	-30.7500	121.7527	SNR below 2.0
+AU_az270	AU.KLGHS..HHZ	-30.7463	121.4733	ambiguous first P arrival
+AU_az270	AU.PSA00.00.BHZ	-21.5725	119.8458	SNR below 2.0
+JP_az320	AU.RABL.00.BHZ	-4.1912	152.1637	ambiguous first P arrival
+AU_az270	AU.STKA..BHZ	-31.8757	141.5964	ambiguous first P arrival
+AU_az270	AU.XMI..BHZ	-10.4501	105.6884	polarity reversed
+AU_az270	AU.YAPP.00.BHZ	-31.8663	138.3119	ambiguous first P arrival
+SA_az150	C.GO05..BHZ	-35.0099	-71.9303	array left out, grade D
+SA_az150	C.GO06..BHZ	-39.5839	-71.472	array left out, grade D
+SA_az150	C.GO09..BHZ	-51.270699	-72.338097	array left out, grade D
+SA_az150	C.GO10..BHZ	-53.154598	-71.049797	array left out, grade D
+SA_az150	C1.AY02..HHZ	-46.48392	-73.19474	array left out, grade D
+SA_az150	C1.AY03..HHZ	-47.253042	-72.590769	array left out, grade D
+SA_az150	C1.AY04..HHZ	-46.582606	-71.6909	array left out, grade D
+SA_az150	C1.AY05..HHZ	-45.150958	-73.511667	array left out, grade D
+SA_az150	C1.BI02..HHZ	-36.6634	-71.2731	array left out, grade D
+SA_az150	C1.BI06..HHZ	-36.131306	-72.788472	array left out, grade D
+SA_az150	C1.LL01..HHZ	-42.3787	-72.4125	array left out, grade D
+SA_az150	C1.LL05..HHZ	-41.405341	-73.47445	array left out, grade D
+SA_az150	C1.LR03..HHZ	-39.632184	-72.345701	array left out, grade D
+SA_az150	C1.LR05..HHZ	-40.229975	-72.0044	array left out, grade D
+SA_az150	C1.MG01..HHZ	-54.9322	-67.63	array left out, grade D
+SA_az150	C1.MG02..HHZ	-52.7808	-69.2242	array left out, grade D
+SA_az150	C1.MG03..HHZ	-53.84798	-70.46275	array left out, grade D
+SA_az150	C1.MG04..HHZ	-52.8572	-71.57	array left out, grade D
+JP_az320	CB.HEH.00.BHZ	50.2530	127.4100	ambiguous first P arrival
+JP_az320	CB.LYN.00.BHZ	34.5500	112.4700	ambiguous first P arrival
+SA_az150	G.COYC.00.BHZ	-45.57299	-72.08139	array left out, grade D
+AU_az270	GE.BKB..BHZ	-1.1073	116.9048	ambiguous first P arrival
+AU_az270	GE.LHMI..BHZ	5.2288	96.9472	ambiguous first P arrival
+AU_az270	GE.PMG.00.BHZ	-9.4092	147.1539	ambiguous first P arrival
+AU_az270	GE.TNTI..BHZ	0.7718	127.3667	ambiguous first P arrival
+AU_az270	GE.UGM..BHZ	-7.9125	110.5231	ambiguous first P arrival
+JP_az320	IC.KMI.10.HHZ	25.1483	102.7475	SNR below 2.0
+SA_az150	II.EFI.00.BHZ	-51.6753	-58.0637	array left out, grade D
+JP_az320	II.KWJN.00.BHZ	9.2873	167.5369	polarity reversed
+AU_az270	IU.NWAO.00.HHZ	-32.9277	117.2390	ambiguous first P arrival
+AU_az270	IU.PMG.10.HHZ	-9.4047	147.1597	ambiguous first P arrival
+JP_az320	IU.YSS.00.BHZ	46.9587	142.7604	ambiguous first P arrival
+JP_az320	JP.JCJ..BHZ	27.0957	142.1845	SNR below 2.0
+JP_az320	JP.JEM..BHZ	42.0185	143.1535	flat trace
+JP_az320	JP.JEW..BHZ	42.8427	141.4462	SNR below 2.0
+JP_az320	JP.JHS..BHZ	35.0018	133.1137	SNR below 2.0
+JP_az320	JP.JMM..BHZ	37.8690	140.7897	SNR below 2.0
+JP_az320	JP.JMZ..BHZ	25.8198	131.2237	ambiguous first P arrival
+JP_az320	JP.JNU..BHZ	33.1250	130.8767	SNR below 2.0
+JP_az320	JP.JSD..BHZ	38.0400	138.2572	SNR below 2.0
+JP_az320	JP.JWT..BHZ	35.2857	135.3987	SNR below 2.0
+JP_az320	JP.JYT..BHZ	36.2308	140.1907	SNR below 2.0
+JP_az320	MI.FLX..BHZ	15.2339	145.7917	SNR below 2.0
+AU_az270	MS.UBIN..HHZ	1.4179	103.9538	SNR below 2.0
+AU_az270	MY.KSM..BHZ	1.4733	110.3083	SNR below 2.0
+JP_az320	PS.JAY..BHZ	-2.5147	140.7030	ambiguous first P arrival
+JP_az320	PS.PATS..BHZ	6.8367	158.3152	polarity reversed
+AU_az259	S1.AUBRN..HHZ	-41.0405	145.8684	ambiguous first P arrival
+AU_az259	S1.AUKSC..HHZ	-37.9684	145.1584	ambiguous first P arrival
+AU_az259	S1.AUMAG..HHZ	-36.1016	144.7482	ambiguous first P arrival
+AU_az259	S1.AUPKL..HHZ	-41.0809	145.9011	ambiguous first P arrival
+AU_az259	S1.AURSC..HHZ	-38.3680	144.8866	SNR below 2.0
+SEA_az286	TM.CMMT.00.HHZ	18.8140	98.9444	ambiguous first P arrival
+AU_az270	TM.CRAI.00.HHZ	20.2289	100.3734	ambiguous first P arrival
+JP_az320	TQ.TQ02..HHZ	24.1689	121.5729	SNR below 2.0
+JP_az320	TQ.TQ03..HHZ	24.1777	121.5074	polarity reversed
+JP_az320	TQ.TQ14..HHZ	24.2067	121.4564	SNR below 2.0
+JP_az320	TW.TWGB..BHZ	22.8177	121.0799	ambiguous first P arrival
+JP_az320	TW.YHNB..BHZ	24.6695	121.3757	ambiguous first P arrival
+JP_az320	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+SA_az150	XM.CSB01..HHZ	-35.29597	-72.36741	array left out, grade D
+SA_az150	XM.CSB03..HHZ	-35.58675	-71.91894	array left out, grade D
+SA_az150	XM.CSB10..HHZ	-35.38967	-71.6122	array left out, grade D
+SA_az150	XM.CSB14..HHZ	-35.82745	-72.00011	array left out, grade D
+Antarctica_az150	YT.BEAR..HHZ	-74.5476	-111.8511	array left out, grade D
+Antarctica_az150	YT.BYRD..BHZ	-80.017	-119.4738	array left out, grade D
+Antarctica_az150	YT.DUFK..HHZ	-82.8619	-53.2006	array left out, grade D
+Antarctica_az150	YT.HOWD..HHZ	-77.5286	-86.7694	array left out, grade D
+Antarctica_az150	YT.LPLY..HHZ	-73.1142	-90.2834	array left out, grade D
+Antarctica_az150	YT.MCRG..HHZ	-73.6681	-94.6493	array left out, grade D
+Antarctica_az150	YT.MTAK..HHZ	-76.3157	-112.7986	array left out, grade D
+Antarctica_az150	YT.RMBO..HHZ	-83.8714	-66.3959	array left out, grade D
+Antarctica_az150	YT.SILY..BHZ	-77.1332	-125.966	array left out, grade D
+Antarctica_az150	YT.STEW..BHZ	-84.1863	-86.2349	array left out, grade D
+Antarctica_az150	YT.THUR..BHZ	-72.5301	-97.5606	array left out, grade D
+Antarctica_az150	YT.UNGL..HHZ	-79.7746	-82.524	array left out, grade D
+Antarctica_az150	YT.UPTW..HHZ	-77.5781	-109.0374	array left out, grade D
+Antarctica_az150	YT.WAIS..HHZ	-79.4181	-111.7779	array left out, grade D
+Antarctica_az150	YT.WHIT..HHZ	-82.6823	-104.3867	array left out, grade D

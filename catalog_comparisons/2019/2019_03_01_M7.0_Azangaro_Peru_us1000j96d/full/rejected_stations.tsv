@@ -1,0 +1,1175 @@
+array	station	latitude	longitude	reason
+NA_az340	1E.MONT1..HHZ	55.9102	-120.5865	ambiguous first P arrival
+NA_az340	1E.MONT2..HHZ	56.0197	-120.0470	ambiguous first P arrival
+NA_az340	1E.MONT3..HHZ	56.0058	-120.4539	ambiguous first P arrival
+NA_az340	1E.MONT4..HHZ	57.3184	-122.7057	ambiguous first P arrival
+NA_az340	1E.MONT5..HHZ	57.0269	-122.3360	ambiguous first P arrival
+NA_az340	1E.MONT6..HHZ	56.1103	-121.0170	polarity reversed
+NA_az340	1E.MONT7..HHZ	56.3079	-122.0316	ambiguous first P arrival
+SA_az181	1P.BONA..HHZ	-50.2894	-72.0275	array left out, grade D
+SA_az181	1P.BRMY..HHZ	-52.1425	-73.1532	array left out, grade D
+SA_az181	1P.CURI..HHZ	-51.6131	-74.556	array left out, grade D
+SA_az181	1P.EIDA..HHZ	-49.5393	-70.8801	array left out, grade D
+SA_az181	1P.ELCH..HHZ	-49.3389	-72.8834	array left out, grade D
+SA_az181	1P.ES3R..HHZ	-50.7735	-72.426	array left out, grade D
+SA_az181	1P.ESCR..HHZ	-49.9588	-73.1319	array left out, grade D
+SA_az181	1P.GRAF..HHZ	-49.7702	-74.9223	array left out, grade D
+SA_az181	1P.GUMN..HHZ	-50.3199	-75.3644	array left out, grade D
+SA_az181	1P.HANO..HHZ	-50.9341	-74.393	array left out, grade D
+SA_az181	1P.LEST..HHZ	-49.7877	-72.0906	array left out, grade D
+SA_az181	1P.LPRF..HHZ	-50.2791	-70.8098	array left out, grade D
+SA_az181	1P.LSMN..HHZ	-49.0385	-72.2228	array left out, grade D
+SA_az181	1P.LVAN..HHZ	-51.0252	-71.1152	array left out, grade D
+SA_az181	1P.MAMA..HHZ	-52.0337	-72.3827	array left out, grade D
+SA_az181	1P.OHRS..HHZ	-48.7078	-73.9807	array left out, grade D
+SA_az181	1P.PEMO..HHZ	-47.8508	-72.0323	array left out, grade D
+SA_az181	1P.PMOR..HHZ	-50.4904	-73.0428	array left out, grade D
+SA_az181	1P.PTTY..HHZ	-50.4237	-74.273	array left out, grade D
+SA_az181	1P.RPTE..HHZ	-52.1152	-71.3773	array left out, grade D
+SA_az181	1P.TAPA..HHZ	-51.0488	-71.7863	array left out, grade D
+SA_az181	1P.TDPA..HHZ	-51.1322	-73.1184	array left out, grade D
+SA_az181	1P.TRLG..HHZ	-49.4756	-71.5728	array left out, grade D
+SA_az181	1P.WIND..HHZ	-48.027	-71.4552	array left out, grade D
+EU_az030	1V.G001..HHZ	53.3698	-6.2589	polarity reversed
+EU_az030	1V.G003..HHZ	53.3612	-6.2707	polarity reversed
+EU_az030	2C.BIT06..HHZ	64.0488	-21.2669	low-band CC below 0.60
+EU_az030	2C.FAL44.00.HHZ	64.1014	-21.2701	low-band CC below 0.60
+EU_az030	2C.GAN02..HHZ	64.0948	-21.3570	low-band CC below 0.60
+EU_az030	2C.GRH43.00.HHZ	64.0137	-21.4182	low-band CC below 0.60
+EU_az030	2C.KAP01..HHZ	63.9430	-21.4136	ambiguous first P arrival
+EU_az030	2C.LHA40.00.HHZ	64.0241	-21.0489	low-band CC below 0.60
+EU_az030	2C.MEI05..HHZ	63.9856	-21.4216	low-band CC below 0.60
+EU_az030	2C.OLF42.00.HHZ	64.1164	-21.1406	ambiguous first P arrival
+EU_az030	2C.REY09..HHZ	64.0247	-21.3750	low-band CC below 0.60
+EU_az030	2C.SKA10..HHZ	64.0474	-21.3142	low-band CC below 0.60
+EU_az030	2C.THJ07..HHZ	64.0644	-21.3861	low-band CC below 0.60
+EU_az030	2C.THU04..HHZ	63.9870	-21.2477	polarity reversed
+EU_az030	2C.VAL41.00.HHZ	64.0792	-21.4685	low-band CC below 0.60
+NA_az340	2F.TB007..HHZ	43.4684	-108.0647	ambiguous first P arrival
+NA_az340	2F.TB009..HHZ	43.4626	-107.5816	ambiguous first P arrival
+NA_az340	2F.TB010..HHZ	43.5906	-107.1082	ambiguous first P arrival
+NA_az340	2F.TB011..HHZ	43.7841	-106.7262	ambiguous first P arrival
+NA_az340	2F.TB012..HHZ	43.8090	-106.3106	ambiguous first P arrival
+NA_az340	2F.TB013..HHZ	43.9543	-105.7656	ambiguous first P arrival
+NA_az340	2F.TB015..HHZ	44.0188	-105.3095	ambiguous first P arrival
+NA_az340	2F.TB016..HHZ	44.0614	-104.9750	ambiguous first P arrival
+NA_az340	2F.TB017..HHZ	44.1080	-104.8755	ambiguous first P arrival
+NA_az340	2F.TB018..HHZ	44.1354	-104.7575	ambiguous first P arrival
+NA_az340	2F.TB019..HHZ	44.1489	-104.6827	ambiguous first P arrival
+NA_az340	2F.TB020..HHZ	44.1380	-104.5986	ambiguous first P arrival
+NA_az340	2F.TB022..HHZ	44.1504	-104.3981	ambiguous first P arrival
+NA_az340	2F.TB023..HHZ	44.1645	-104.2919	ambiguous first P arrival
+NA_az340	2F.TB024..HHZ	44.1501	-104.0908	ambiguous first P arrival
+NA_az340	2F.TB025..HHZ	44.2066	-104.0264	ambiguous first P arrival
+NA_az340	2F.TB026..HHZ	44.2125	-103.9773	ambiguous first P arrival
+NA_az340	2F.TB027..HHZ	44.3001	-103.8690	ambiguous first P arrival
+NA_az340	2F.TB028..HHZ	44.2764	-103.7605	ambiguous first P arrival
+NA_az340	2F.TB029..HHZ	44.2979	-103.6861	ambiguous first P arrival
+NA_az340	2F.TB030..HHZ	44.3249	-103.5995	ambiguous first P arrival
+NA_az340	2F.TB032..HHZ	44.3386	-103.4508	ambiguous first P arrival
+NA_az340	2F.TB036..HHZ	44.4089	-103.0495	ambiguous first P arrival
+NA_az340	2F.TB037..HHZ	44.4183	-102.9543	ambiguous first P arrival
+EU_az030	3P.KRA1.00.HHZ	65.7071	-16.7640	low-band CC below 0.60
+EU_az030	3P.TH01.00.HHZ	65.8991	-17.0113	low-band CC below 0.60
+EU_az030	3P.TH04.00.HHZ	65.9366	-16.9635	ambiguous first P arrival
+EU_az030	3P.TH05.00.HHZ	65.8829	-17.3057	ambiguous first P arrival
+EU_az030	3P.TH07.00.HHZ	65.8685	-16.7827	polarity reversed
+EU_az030	3P.TH08.00.HHZ	65.7914	-17.0776	ambiguous first P arrival
+EU_az030	3P.TH09.00.HHZ	65.9092	-17.0719	ambiguous first P arrival
+EU_az030	3P.THE1.00.HHZ	65.8787	-16.9430	ambiguous first P arrival
+EU_az030	3P.THR1.00.HHZ	66.0027	-17.1925	low-band CC below 0.60
+EU_az030	3P.THW1.00.HHZ	65.8853	-16.9750	low-band CC below 0.60
+NA_az340	4A.BB1A.00.HHZ	35.6053	-111.6258	ambiguous first P arrival
+NA_az340	4A.BB6A.00.HHZ	35.5840	-111.5919	ambiguous first P arrival
+NA_az340	4A.BB8A.00.HHZ	35.5464	-111.6145	ambiguous first P arrival
+AF_az100	4J.XB02..HHZ	3.4299	8.7182	ambiguous first P arrival
+AF_az100	4J.XB04..HHZ	3.5403	8.6353	ambiguous first P arrival
+AF_az100	4J.XB05..HHZ	3.6844	8.7324	polarity reversed
+NA_az340	4T.NM01.00.HHZ	32.3551	-103.3985	ambiguous first P arrival
+EU_az030	4V.UD04..HHZ	54.9097	-8.3409	ambiguous first P arrival
+EU_az030	4V.UD05..HHZ	54.9390	-8.2479	ambiguous first P arrival
+EU_az030	4V.UD10..HHZ	54.8174	-8.1803	ambiguous first P arrival
+EU_az030	4V.UGA10..HHZ	51.7091	-8.8929	polarity reversed
+EU_az030	4V.UGAL7..HHZ	51.6080	-8.8917	ambiguous first P arrival
+Antarctica_az170	5M.DCP..HHZ	-62.9775	-60.6782	polarity reversed
+NA_az340	5P.CRTA..HHZ	38.7022	-109.7331	ambiguous first P arrival
+NA_az340	5P.CRTB..HHZ	38.7023	-109.7335	ambiguous first P arrival
+EU_az030	5T.IA004..HHZ	53.1188	-8.7468	ambiguous first P arrival
+EU_az030	5T.IA006..HHZ	52.5093	-8.5304	ambiguous first P arrival
+EU_az030	5T.IA009..HHZ	53.8649	-8.9680	ambiguous first P arrival
+NA_az340	7D.CATS..HHZ	41.9705	-83.3467	polarity reversed
+NA_az340	7D.DONG..HHZ	41.7945	-83.5134	polarity reversed
+NA_az340	7D.WOLF..HHZ	41.7950	-83.4804	polarity reversed
+NA_az340	7K.AN1..HHZ	40.3154	-66.9861	polarity reversed
+NA_az340	7K.AN2..HHZ	40.3160	-66.9689	polarity reversed
+NA_az340	7K.AN3..HHZ	40.3219	-66.9729	polarity reversed
+NA_az340	7K.AN5..HHZ	40.3310	-66.9815	polarity reversed
+NA_az340	7K.AN6..HHZ	40.3351	-66.9859	polarity reversed
+NA_az340	AE.113A..HHZ	32.7683	-113.7667	ambiguous first P arrival
+NA_az340	AE.319A..HHZ	31.3757	-109.2809	ambiguous first P arrival
+NA_az340	AE.BABIT..HHZ	35.7455	-112.4222	ambiguous first P arrival
+NA_az340	AE.DUN6..HHZ	32.5538	-109.0901	ambiguous first P arrival
+NA_az340	AE.HANNA..HHZ	33.6364	-109.3203	ambiguous first P arrival
+NA_az340	AE.PRCT..HHZ	35.0558	-112.7103	ambiguous first P arrival
+NA_az340	AE.TONTO..HHZ	33.6491	-111.0077	ambiguous first P arrival
+NA_az340	AE.U15A..HHZ	36.4280	-112.2915	ambiguous first P arrival
+NA_az340	AE.W13A..HHZ	35.0974	-113.8943	ambiguous first P arrival
+NA_az340	AE.X16A..HHZ	34.4178	-111.4411	ambiguous first P arrival
+NA_az340	AE.X18A..HHZ	34.5293	-109.9501	ambiguous first P arrival
+NA_az340	AE.Y14A..HHZ	33.9383	-113.0048	ambiguous first P arrival
+AF_az100	AF.SOE..HHZ	-32.7120	25.5620	polarity reversed
+NA_az340	AG.HHAR.00.HHZ	36.2820	-93.9400	ambiguous first P arrival
+Antarctica_az170	AI.ORCD.02.HHZ	-60.7381	-44.7361	SNR below 2.0
+NA_az340	AT.CRAG..BHZ	55.4689	-133.1230	ambiguous first P arrival
+NA_az340	AT.SIT..BHZ	57.0569	-135.3244	ambiguous first P arrival
+Antarctica_az170	AW.VNA1..BHZ	-70.6720	-8.2900	ambiguous first P arrival
+NA_az340	AZ.CRY..HHZ	33.5654	-116.7373	ambiguous first P arrival
+NA_az340	AZ.PFO..HHZ	33.6117	-116.4594	ambiguous first P arrival
+NA_az340	AZ.SIO5..HHZ	32.8407	-117.2497	polarity reversed
+NA_az340	AZ.SND..HHZ	33.5519	-116.6129	polarity reversed
+NA_az340	AZ.WMC..HHZ	33.5736	-116.6747	low-band CC below 0.60
+NA_az340	BC.GUVIX..HHZ	32.3029	-115.0760	low correlation with aligned P stack
+NA_az340	BC.TKX..HHZ	32.5687	-116.6075	polarity reversed
+NA_az340	BK.BDM.00.HHZ	37.9540	-121.8655	polarity reversed
+NA_az340	BK.BKS.00.HHZ	37.8762	-122.2356	ambiguous first P arrival
+NA_az340	BK.BL67.00.HHZ	37.8749	-122.2432	ambiguous first P arrival
+NA_az340	BK.BRIC.00.HHZ	40.1122	-123.8965	ambiguous first P arrival
+NA_az340	BK.BRK.00.HHZ	37.8735	-122.2610	ambiguous first P arrival
+NA_az340	BK.CMB.00.HHZ	38.0346	-120.3865	ambiguous first P arrival
+NA_az340	BK.DANT.00.HHZ	40.2946	-121.8021	ambiguous first P arrival
+NA_az340	BK.DCMP.00.HHZ	39.4690	-123.3375	ambiguous first P arrival
+NA_az340	BK.GASB.00.HHZ	39.6547	-122.7160	ambiguous first P arrival
+NA_az340	BK.HATC.00.HHZ	40.8161	-121.4612	ambiguous first P arrival
+NA_az340	BK.JCC.00.HHZ	40.8175	-124.0295	ambiguous first P arrival
+NA_az340	BK.JEPS.00.HHZ	38.2579	-121.8252	ambiguous first P arrival
+NA_az340	BK.JRSC.00.HHZ	37.4037	-122.2387	polarity reversed
+NA_az340	BK.KARE.00.HHZ	36.5974	-119.5038	ambiguous first P arrival
+NA_az340	BK.KCC.00.HHZ	37.3236	-119.3187	SNR below 2.0
+NA_az340	BK.LEGD.00.HHZ	37.2143	-120.1492	ambiguous first P arrival
+NA_az340	BK.LIND.00.HHZ	36.3531	-119.0567	low correlation with aligned P stack
+NA_az340	BK.MCCM.00.HHZ	38.1448	-122.8802	ambiguous first P arrival
+NA_az340	BK.MHC.00.HHZ	37.3416	-121.6426	ambiguous first P arrival
+NA_az340	BK.MNRC.00.HHZ	38.8787	-122.4428	ambiguous first P arrival
+NA_az340	BK.MOGU.00.HHZ	41.8307	-122.4205	ambiguous first P arrival
+NA_az340	BK.MTOS.00.HHZ	37.5049	-121.3278	ambiguous first P arrival
+NA_az340	BK.OAKV.00.HHZ	38.4306	-122.4108	ambiguous first P arrival
+NA_az340	BK.ORV.00.HHZ	39.5545	-121.5004	ambiguous first P arrival
+NA_az340	BK.PETY.00.HHZ	40.1766	-122.7884	ambiguous first P arrival
+NA_az340	BK.PKD.00.HHZ	35.9452	-120.5416	ambiguous first P arrival
+NA_az340	BK.RAMR.00.HHZ	35.6360	-120.8698	polarity reversed
+NA_az340	BK.RUSS.00.HHZ	38.5446	-121.8674	ambiguous first P arrival
+NA_az340	BK.SCOT.00.HHZ	41.3920	-122.8538	ambiguous first P arrival
+NA_az340	BK.SFRE.00.HHZ	39.2565	-121.3228	ambiguous first P arrival
+NA_az340	BK.SHEP.00.HHZ	41.7826	-121.8393	ambiguous first P arrival
+NA_az340	BK.SIGP.00.HHZ	41.8727	-124.0678	ambiguous first P arrival
+NA_az340	BK.SUTB.00.HHZ	39.2291	-121.7861	ambiguous first P arrival
+NA_az340	BK.THIS.00.HHZ	35.7240	-120.2284	SNR below 2.0
+NA_az340	BK.TRAM.00.HHZ	35.6769	-120.2709	SNR below 2.0
+NA_az340	BK.TRIN.00.HHZ	40.9741	-122.7050	ambiguous first P arrival
+NA_az340	BK.TSCN.00.HHZ	35.5440	-120.3481	low correlation with aligned P stack
+NA_az340	BK.VAK.00.HHZ	37.8775	-122.2489	ambiguous first P arrival
+NA_az340	BK.WEAV.00.HHZ	40.7458	-122.9840	ambiguous first P arrival
+NA_az340	BK.WENL.00.HHZ	37.6221	-121.7570	SNR below 2.0
+NA_az340	BK.WINE.00.HHZ	36.6702	-119.9077	low correlation with aligned P stack
+NA_az340	BK.WSRE.00.HHZ	36.3354	-120.1172	ambiguous first P arrival
+NA_az340	BK.YBH.00.HHZ	41.7320	-122.7104	ambiguous first P arrival
+AF_az100	BX.KHWEE..BHZ	-21.9464	25.4469	polarity reversed
+SA_az181	C.GO10..BHZ	-53.154598	-71.049797	array left out, grade D
+NA_az340	C0.BRIGG.00.HHZ	40.5813	-104.3192	ambiguous first P arrival
+NA_az340	C0.HAYD.00.HHZ	40.5281	-107.2655	ambiguous first P arrival
+NA_az340	C0.LAMA.00.HHZ	38.2730	-102.6453	ambiguous first P arrival
+SA_az181	C1.AY03..HHZ	-47.253042	-72.590769	array left out, grade D
+SA_az181	C1.MG01..HHZ	-54.9322	-67.63	array left out, grade D
+SA_az181	C1.MG02..HHZ	-52.7808	-69.2242	array left out, grade D
+SA_az181	C1.MG03..HHZ	-53.84798	-70.46275	array left out, grade D
+SA_az181	C1.MG04..HHZ	-52.8572	-71.57	array left out, grade D
+SA_az181	C1.MG05..HHZ	-51.6784	-72.5032	array left out, grade D
+NA_az340	C8.BACQ..HHZ	49.2910	-68.1630	ambiguous first P arrival
+NA_az340	C8.BSCQ..HHZ	48.1230	-69.7160	polarity reversed
+NA_az340	C8.BUTB..HHZ	53.0630	-128.4630	ambiguous first P arrival
+NA_az340	C8.FORQ..HHZ	48.7540	-69.1140	polarity reversed
+EU_az030	C8.GAAQ..HHZ	49.2820	-63.2370	polarity reversed
+NA_az340	C8.GRIB..HHZ	53.3390	-129.1380	ambiguous first P arrival
+NA_az340	C8.GRNB..HHZ	53.8470	-129.9580	ambiguous first P arrival
+NA_az340	C8.KITB..HHZ	54.0780	-128.6370	ambiguous first P arrival
+NA_az340	C8.LESQ..HHZ	48.3200	-69.4130	polarity reversed
+NA_az340	C8.MBLB..HHZ	54.0360	-128.6260	ambiguous first P arrival
+EU_az030	C8.PCAQ..HHZ	49.7310	-62.9420	polarity reversed
+NA_az340	C8.SV3S..HHZ	49.1000	-103.0830	ambiguous first P arrival
+NA_az340	C8.SV5S..HHZ	49.1020	-103.0630	SNR below 2.0
+NA_az340	C8.SVNB..HHZ	46.1630	-64.8750	ambiguous first P arrival
+EU_az030	CA.ARBS..HHZ	42.4345	1.5338	low correlation with aligned P stack
+EU_az030	CA.CBUD..HHZ	40.7044	0.8263	SNR below 2.0
+EU_az030	CA.CFAR..HHZ	40.5604	0.6614	SNR below 2.0
+EU_az030	CA.CGAR..HHZ	41.2933	1.9137	polarity reversed
+EU_az030	CA.CORG..HHZ	42.2291	1.3165	polarity reversed
+EU_az030	CA.CPAL..HHZ	42.3105	3.1624	polarity reversed
+EU_az030	CA.VNIG..HHZ	41.1821	1.7525	ambiguous first P arrival
+NA_az340	CC.ASBU..BHZ	43.8206	-121.3684	ambiguous first P arrival
+NA_az340	CC.CIHL..BHZ	43.7510	-121.1486	ambiguous first P arrival
+NA_az340	CC.CLBH..BHZ	42.9077	-122.1435	ambiguous first P arrival
+NA_az340	CC.CPCO..BHZ	43.7220	-121.2332	ambiguous first P arrival
+NA_az340	CC.HUSB..BHZ	44.1195	-121.8494	ambiguous first P arrival
+NA_az340	CC.JRO..BHZ	46.2753	-122.2183	ambiguous first P arrival
+NA_az340	CC.NORM..BHZ	43.7390	-121.2527	ambiguous first P arrival
+NA_az340	CC.OBSR..BHZ	46.8997	-121.8153	ambiguous first P arrival
+NA_az340	CC.PANH..BHZ	46.8590	-121.6426	ambiguous first P arrival
+NA_az340	CC.PR01..BHZ	46.9101	-122.0376	ambiguous first P arrival
+NA_az340	CC.PR02..BHZ	46.9183	-122.0486	ambiguous first P arrival
+NA_az340	CC.PR03..BHZ	46.9034	-122.0327	ambiguous first P arrival
+NA_az340	CC.PR04..BHZ	46.9298	-121.9886	ambiguous first P arrival
+NA_az340	CC.PR05..BHZ	46.8417	-121.9489	ambiguous first P arrival
+NA_az340	CC.PRLK..BHZ	44.2097	-121.9626	ambiguous first P arrival
+NA_az340	CC.SHRK..BHZ	45.4643	-121.5288	ambiguous first P arrival
+NA_az340	CC.STD..BHZ	46.2375	-122.2242	ambiguous first P arrival
+NA_az340	CC.SUG..BHZ	46.2155	-122.1763	ambiguous first P arrival
+NA_az340	CC.SWF2..BHZ	46.1783	-122.2168	ambiguous first P arrival
+NA_az340	CC.SWNB..BHZ	43.6727	-121.3554	ambiguous first P arrival
+NA_az340	CC.TMBU..BHZ	43.6019	-121.1445	ambiguous first P arrival
+NA_az340	CC.VALT..BHZ	46.2142	-122.1892	ambiguous first P arrival
+NA_az340	CI.ADO..HHZ	34.5505	-117.4339	ambiguous first P arrival
+NA_az340	CI.AVM..HHZ	35.0656	-116.6155	ambiguous first P arrival
+NA_az340	CI.BFS..HHZ	34.2388	-117.6585	ambiguous first P arrival
+NA_az340	CI.BHP..HHZ	33.9905	-118.3617	ambiguous first P arrival
+NA_az340	CI.BLA2..HHZ	34.0693	-116.3899	ambiguous first P arrival
+NA_az340	CI.BLY..HHZ	33.7503	-114.5238	ambiguous first P arrival
+NA_az340	CI.BOM..HHZ	33.3646	-115.7296	ambiguous first P arrival
+NA_az340	CI.BRE..HHZ	33.8078	-117.9812	ambiguous first P arrival
+NA_az340	CI.CAR..HHZ	35.3082	-119.8458	ambiguous first P arrival
+NA_az340	CI.CCA..HHZ	35.1525	-118.0165	ambiguous first P arrival
+NA_az340	CI.CCC..HHZ	35.5249	-117.3645	ambiguous first P arrival
+NA_az340	CI.CGO..HHZ	36.5504	-117.8029	ambiguous first P arrival
+NA_az340	CI.CHN..HHZ	33.9988	-117.6804	ambiguous first P arrival
+NA_az340	CI.CJM..HHZ	34.2712	-117.4245	ambiguous first P arrival
+NA_az340	CI.CKP..HHZ	33.5551	-114.8904	ambiguous first P arrival
+NA_az340	CI.CLC..HHZ	35.8157	-117.5975	ambiguous first P arrival
+NA_az340	CI.CLT..HHZ	34.0928	-117.3169	ambiguous first P arrival
+NA_az340	CI.CSH..HHZ	33.6442	-116.5956	ambiguous first P arrival
+NA_az340	CI.CWC..HHZ	36.4399	-118.0802	ambiguous first P arrival
+NA_az340	CI.CYP..HHZ	32.9061	-116.6272	polarity reversed
+NA_az340	CI.DAN..HHZ	34.6375	-115.3812	ambiguous first P arrival
+NA_az340	CI.DAW..HHZ	36.2715	-117.5921	ambiguous first P arrival
+NA_az340	CI.DEC..HHZ	34.2535	-118.3338	ambiguous first P arrival
+NA_az340	CI.DEV..HHZ	33.9360	-116.5779	low correlation with aligned P stack
+NA_az340	CI.DJJ..HHZ	34.1062	-118.4550	low correlation with aligned P stack
+NA_az340	CI.DRE..HHZ	32.8053	-115.4468	ambiguous first P arrival
+NA_az340	CI.DSC..HHZ	35.1425	-116.1039	ambiguous first P arrival
+NA_az340	CI.DSN5.A0.HHZ	34.1714	-118.1852	SNR below 2.0
+NA_az340	CI.DSN6.A0.HHZ	34.1714	-118.1852	SNR below 2.0
+NA_az340	CI.DTP..HHZ	35.2674	-117.8458	ambiguous first P arrival
+NA_az340	CI.EDW2..HHZ	34.8811	-117.9939	ambiguous first P arrival
+NA_az340	CI.FMP..HHZ	33.7126	-118.2938	polarity reversed
+NA_az340	CI.FUR..HHZ	36.4672	-116.8632	ambiguous first P arrival
+NA_az340	CI.GLA..HHZ	33.0515	-114.8271	ambiguous first P arrival
+NA_az340	CI.GMA..HHZ	34.2915	-116.3826	polarity reversed
+NA_az340	CI.GMR..HHZ	34.7846	-115.6599	ambiguous first P arrival
+NA_az340	CI.GR2..HHZ	34.1182	-118.3002	ambiguous first P arrival
+NA_az340	CI.GSC..HHZ	35.3018	-116.8057	ambiguous first P arrival
+NA_az340	CI.HAR..HHZ	35.0114	-117.2991	ambiguous first P arrival
+NA_az340	CI.HAY..HHZ	33.7073	-115.6389	ambiguous first P arrival
+NA_az340	CI.HDH..HHZ	34.7753	-118.6400	low correlation with aligned P stack
+NA_az340	CI.HLL..HHZ	34.1764	-118.3597	SNR below 2.0
+NA_az340	CI.HMT2..HHZ	33.7081	-117.0015	ambiguous first P arrival
+NA_az340	CI.HYS..HHZ	34.8653	-117.5697	ambiguous first P arrival
+NA_az340	CI.IDO..HHZ	33.7968	-116.2215	low correlation with aligned P stack
+NA_az340	CI.IKP..HHZ	32.6501	-116.1095	ambiguous first P arrival
+NA_az340	CI.IPT..HHZ	34.1970	-117.2850	low correlation with aligned P stack
+NA_az340	CI.IRM..HHZ	34.1574	-115.1451	ambiguous first P arrival
+NA_az340	CI.ISA..HHZ	35.6628	-118.4740	ambiguous first P arrival
+NA_az340	CI.JEM..HHZ	33.0810	-116.5975	ambiguous first P arrival
+NA_az340	CI.JNH2..HHZ	34.4489	-117.9554	ambiguous first P arrival
+NA_az340	CI.JTH..HHZ	34.1264	-116.0379	ambiguous first P arrival
+NA_az340	CI.JVA..HHZ	34.3662	-116.6127	ambiguous first P arrival
+NA_az340	CI.LCG..HHZ	34.0003	-118.3779	ambiguous first P arrival
+NA_az340	CI.LCP..HHZ	34.7355	-120.2800	ambiguous first P arrival
+NA_az340	CI.LDF..HHZ	35.1307	-115.1842	ambiguous first P arrival
+NA_az340	CI.LDR..HHZ	34.9906	-118.3416	ambiguous first P arrival
+NA_az340	CI.LGB..HHZ	33.9753	-118.1492	polarity reversed
+NA_az340	CI.LLS..HHZ	33.6845	-117.9430	ambiguous first P arrival
+NA_az340	CI.LMR2..HHZ	34.9344	-117.6963	ambiguous first P arrival
+NA_az340	CI.LMS..HHZ	33.8174	-117.4450	low correlation with aligned P stack
+NA_az340	CI.LRL..HHZ	35.4795	-117.6821	ambiguous first P arrival
+NA_az340	CI.LTP..HHZ	33.8811	-118.1757	polarity reversed
+NA_az340	CI.LYP..HHZ	32.7033	-116.7548	ambiguous first P arrival
+NA_az340	CI.MCT..HHZ	34.2264	-116.0407	ambiguous first P arrival
+NA_az340	CI.MGE..HHZ	33.8184	-116.3687	low correlation with aligned P stack
+NA_az340	CI.MLAC..HHZ	37.6302	-118.8361	ambiguous first P arrival
+NA_az340	CI.MLS..HHZ	34.0046	-117.5616	ambiguous first P arrival
+NA_az340	CI.MOP..HHZ	34.2810	-118.9047	ambiguous first P arrival
+NA_az340	CI.MPI..HHZ	34.8126	-119.1453	polarity reversed
+NA_az340	CI.MSC..HHZ	34.0385	-116.6479	low correlation with aligned P stack
+NA_az340	CI.MSJ..HHZ	33.8080	-116.9679	polarity reversed
+NA_az340	CI.MTG..HHZ	33.1992	-116.6473	polarity reversed
+NA_az340	CI.MTP..HHZ	35.4843	-115.5532	ambiguous first P arrival
+NA_az340	CI.MWC..HHZ	34.2236	-118.0583	ambiguous first P arrival
+NA_az340	CI.NBS..HHZ	34.7803	-116.5580	ambiguous first P arrival
+NA_az340	CI.NCH..HHZ	34.9427	-119.6740	ambiguous first P arrival
+NA_az340	CI.NEE2..HHZ	34.7676	-114.6188	ambiguous first P arrival
+NA_az340	CI.OLI..HHZ	33.9454	-117.9237	low correlation with aligned P stack
+NA_az340	CI.PASC.00.HHZ	34.1714	-118.1852	SNR below 2.0
+NA_az340	CI.PDM..HHZ	34.3034	-114.1415	low correlation with aligned P stack
+NA_az340	CI.PDR..HHZ	33.9627	-118.4370	ambiguous first P arrival
+NA_az340	CI.PDU..HHZ	34.1207	-117.6381	ambiguous first P arrival
+NA_az340	CI.PHL..HHZ	35.4077	-120.5456	SNR below 2.0
+NA_az340	CI.POB2..HHZ	33.6871	-116.9238	ambiguous first P arrival
+NA_az340	CI.RAG..HHZ	34.6829	-116.1514	ambiguous first P arrival
+NA_az340	CI.RFR..HHZ	35.1136	-120.0972	ambiguous first P arrival
+NA_az340	CI.RHC2..HHZ	34.0010	-118.0133	ambiguous first P arrival
+NA_az340	CI.RHR..HHZ	33.2902	-117.1765	low correlation with aligned P stack
+NA_az340	CI.RIO..HHZ	34.1047	-117.9796	low correlation with aligned P stack
+NA_az340	CI.RPV..HHZ	33.7435	-118.4041	ambiguous first P arrival
+NA_az340	CI.RRX..HHZ	34.8750	-116.9968	ambiguous first P arrival
+NA_az340	CI.RSI..HHZ	34.8519	-120.2087	ambiguous first P arrival
+NA_az340	CI.RSS..HHZ	33.9733	-117.3267	low correlation with aligned P stack
+NA_az340	CI.RUS..HHZ	34.0508	-118.0808	ambiguous first P arrival
+NA_az340	CI.RVR..HHZ	33.9935	-117.3755	ambiguous first P arrival
+NA_az340	CI.SBB2..HHZ	34.6884	-117.8242	ambiguous first P arrival
+NA_az340	CI.SBPX..HHZ	34.2324	-117.2348	ambiguous first P arrival
+NA_az340	CI.SCI2..HHZ	32.9799	-118.5470	SNR below 2.0
+NA_az340	CI.SCZ2..HHZ	33.9954	-119.6351	ambiguous first P arrival
+NA_az340	CI.SES..HHZ	34.4369	-119.1375	ambiguous first P arrival
+NA_az340	CI.SHO..HHZ	35.8996	-116.2751	ambiguous first P arrival
+NA_az340	CI.SLA..HHZ	35.8909	-117.2833	ambiguous first P arrival
+NA_az340	CI.SMF2..HHZ	34.0220	-118.4463	ambiguous first P arrival
+NA_az340	CI.SMM..HHZ	35.3142	-119.9958	ambiguous first P arrival
+NA_az340	CI.SMR..HHZ	35.3770	-120.6125	ambiguous first P arrival
+NA_az340	CI.SMW..HHZ	35.0111	-120.4100	ambiguous first P arrival
+NA_az340	CI.SNCC..HHZ	33.2479	-119.5244	low correlation with aligned P stack
+NA_az340	CI.SOC..HHZ	33.3876	-117.5801	ambiguous first P arrival
+NA_az340	CI.SRA..HHZ	34.6060	-115.9499	ambiguous first P arrival
+NA_az340	CI.SRT..HHZ	35.6923	-117.7505	ambiguous first P arrival
+NA_az340	CI.SVD..HHZ	34.1065	-117.0982	ambiguous first P arrival
+NA_az340	CI.TA2..HHZ	34.3820	-117.6782	polarity reversed
+NA_az340	CI.TEH..HHZ	35.2913	-118.4208	ambiguous first P arrival
+NA_az340	CI.TFT..HHZ	35.1459	-119.4195	ambiguous first P arrival
+NA_az340	CI.THM..HHZ	33.6507	-116.0773	ambiguous first P arrival
+NA_az340	CI.TOR..HHZ	33.5753	-116.2258	ambiguous first P arrival
+NA_az340	CI.TOW2..HHZ	35.8086	-117.7649	ambiguous first P arrival
+NA_az340	CI.TPO..HHZ	34.8788	-118.2286	ambiguous first P arrival
+NA_az340	CI.TUQ..HHZ	35.4358	-115.9239	ambiguous first P arrival
+NA_az340	CI.VDJ..HHZ	34.1899	-114.5714	ambiguous first P arrival
+NA_az340	CI.VES..HHZ	35.8409	-119.0847	ambiguous first P arrival
+NA_az340	CI.VOG..HHZ	36.3210	-119.3823	ambiguous first P arrival
+NA_az340	CI.VTV..HHZ	34.5607	-117.3296	ambiguous first P arrival
+NA_az340	CI.WBM..HHZ	35.6084	-117.8905	ambiguous first P arrival
+NA_az340	CI.WBS..HHZ	35.5366	-118.1403	ambiguous first P arrival
+NA_az340	CI.WCS2..HHZ	36.0252	-117.7653	ambiguous first P arrival
+NA_az340	CI.WHF..HHZ	35.6951	-118.3518	ambiguous first P arrival
+NA_az340	CI.WLT..HHZ	34.0095	-117.9508	ambiguous first P arrival
+NA_az340	CI.WOR..HHZ	35.6956	-118.2425	ambiguous first P arrival
+NA_az340	CI.WRC2..HHZ	35.9479	-117.6504	ambiguous first P arrival
+NA_az340	CI.YUH2..HHZ	32.6475	-115.9223	ambiguous first P arrival
+NA_az340	CN.A64..HHZ	47.8274	-69.8914	polarity reversed
+NA_az340	CN.BAIB..HHZ	52.5757	-131.7534	polarity reversed
+NA_az340	CN.BBB..BHZ	52.1847	-128.1133	ambiguous first P arrival
+NA_az340	CN.BCLQ..HHZ	46.9264	-71.1727	polarity reversed
+NA_az340	CN.BFSB..HHZ	48.8336	-125.1360	ambiguous first P arrival
+NA_az340	CN.BLKN..HHZ	64.3185	-96.0024	ambiguous first P arrival
+NA_az340	CN.BMTB..HHZ	56.0451	-122.1332	ambiguous first P arrival
+NA_az340	CN.BNAB..HHZ	53.4932	-130.6368	ambiguous first P arrival
+NA_az340	CN.CACQ..HHZ	47.9481	-69.4996	polarity reversed
+NA_az340	CN.CBB..HHZ	50.0315	-125.3652	ambiguous first P arrival
+NA_az340	CN.CLRN..BHZ	70.4743	-68.5871	ambiguous first P arrival
+NA_az340	CN.CLRS..HHZ	48.8203	-124.1309	ambiguous first P arrival
+NA_az340	CN.DI2B..HHZ	53.2022	-132.4767	ambiguous first P arrival
+NA_az340	CN.DIB..HHZ	53.2025	-132.4767	ambiguous first P arrival
+NA_az340	CN.DLBC..BHZ	58.4368	-130.0304	ambiguous first P arrival
+NA_az340	CN.EPLO..HHZ	49.6737	-93.7258	ambiguous first P arrival
+NA_az340	CN.FNSB..HHZ	58.8061	-122.7328	ambiguous first P arrival
+NA_az340	CN.FSJB..HHZ	54.4588	-124.2944	ambiguous first P arrival
+NA_az340	CN.GAC..HHZ	45.7032	-75.4776	polarity reversed
+NA_az340	CN.GDR..HHZ	49.7805	-126.0557	ambiguous first P arrival
+NA_az340	CN.GOBB..HHZ	48.9493	-123.5105	ambiguous first P arrival
+NA_az340	CN.HG1B..HHZ	52.9345	-132.1307	ambiguous first P arrival
+NA_az340	CN.HOLB..HHZ	50.6402	-128.1331	ambiguous first P arrival
+NA_az340	CN.HOPB..HHZ	49.3872	-121.4206	ambiguous first P arrival
+NA_az340	CN.ILON..HHZ	69.3712	-81.8243	ambiguous first P arrival
+NA_az340	CN.JEDB..HHZ	52.2931	-131.1976	ambiguous first P arrival
+NA_az340	CN.KUKN..HHZ	67.8227	-115.0897	ambiguous first P arrival
+NA_az340	CN.LLLB..HHZ	50.6090	-121.8815	ambiguous first P arrival
+NA_az340	CN.MAYB..HHZ	50.4025	-127.1737	ambiguous first P arrival
+NA_az340	CN.MGRB..HHZ	48.9997	-124.6971	ambiguous first P arrival
+NA_az340	CN.MOBC..HHZ	53.1437	-131.9663	ambiguous first P arrival
+NA_az340	CN.NCSB..HHZ	50.4031	-126.0559	ambiguous first P arrival
+NA_az340	CN.NDB..HHZ	53.9538	-132.9399	ambiguous first P arrival
+NA_az340	CN.NLLB..HHZ	49.2271	-123.9882	ambiguous first P arrival
+NA_az340	CN.OZB..BHZ	48.9612	-125.4978	ambiguous first P arrival
+NA_az340	CN.PABB..HHZ	49.2188	-124.8114	ambiguous first P arrival
+NA_az340	CN.PACB..HHZ	50.4355	-127.4925	ambiguous first P arrival
+NA_az340	CN.PCLB..HHZ	53.7155	-132.5211	ambiguous first P arrival
+NA_az340	CN.PGC..HHZ	48.6498	-123.4521	ambiguous first P arrival
+NA_az340	CN.PHC..HHZ	50.7067	-127.4330	ambiguous first P arrival
+NA_az340	CN.POIN..HHZ	72.7012	-77.9620	ambiguous first P arrival
+NA_az340	CN.PTRF..HHZ	48.5442	-124.4131	ambiguous first P arrival
+NA_az340	CN.RUBB..HHZ	54.3262	-130.2523	SNR below 2.0
+NA_az340	CN.SHB..BHZ	49.5985	-123.8771	SNR below 2.0
+NA_az340	CN.SNB..HHZ	48.7751	-123.1723	ambiguous first P arrival
+NA_az340	CN.SNFQ..HHZ	48.8880	-67.3511	polarity reversed
+NA_az340	CN.SYMB..HHZ	48.5593	-123.7989	ambiguous first P arrival
+NA_az340	CN.UBRB..HHZ	52.8918	-124.0832	ambiguous first P arrival
+NA_az340	CN.VGZ..HHZ	48.4131	-123.3251	ambiguous first P arrival
+NA_az340	CN.WBO..HHZ	45.0012	-75.2753	polarity reversed
+NA_az340	CN.WOSB..HHZ	50.1608	-126.5704	ambiguous first P arrival
+NA_az340	CN.WPB..HHZ	49.6478	-123.2094	ambiguous first P arrival
+NA_az340	CN.WSLR..HHZ	50.1266	-122.9212	ambiguous first P arrival
+NA_az340	CN.YKAW1..BHZ	62.4822	-114.4842	ambiguous first P arrival
+NA_az340	CN.YKAW3..BHZ	62.5616	-114.6099	ambiguous first P arrival
+NA_az340	CO.CSB.00.HHZ	32.9870	-80.0715	ambiguous first P arrival
+NA_az340	CO.SUMMV.00.HHZ	33.0658	-80.2738	ambiguous first P arrival
+EU_az030	CP.SET3.00.HHZ	37.8920	-25.7816	polarity reversed
+NA_az340	CU.TGUH.00.BHZ	14.0570	-87.2730	ambiguous first P arrival
+NA_az340	CW.NMDO.00.HHZ	20.5598	-74.9827	ambiguous first P arrival
+NA_az340	CW.QMBU.00.HHZ	20.1989	-74.8119	polarity reversed
+NA_az340	CY.FSCY.01.HHZ	19.3129	-81.1835	SNR below 2.0
+EU_az030	DK.ANGG..HHZ	65.6163	-37.6371	ambiguous first P arrival
+EU_az030	DK.ISOG..HHZ	65.5480	-38.9757	low-band CC below 0.60
+NA_az340	DK.KULLO..HHZ	74.5805	-57.2201	polarity reversed
+EU_az030	DK.NRS..HHZ	61.1595	-45.4188	ambiguous first P arrival
+EU_az030	DK.NUUG.00.HHZ	71.5384	-53.1996	polarity reversed
+EU_az030	DK.NUUK.00.HHZ	64.1838	-51.6679	polarity reversed
+EU_az030	DK.SFJD.00.BHZ	66.9960	-50.6215	polarity reversed
+EU_az030	DK.SOEG.00.HHZ	68.2035	-31.3755	polarity reversed
+EU_az030	DK.SUMG..BHZ	72.5743	-38.4621	ambiguous first P arrival
+EU_az030	EI.IDGL..HHZ	55.0730	-7.5100	polarity reversed
+EU_az030	EI.IGLA..HHZ	53.4195	-9.3750	ambiguous first P arrival
+NA_az340	EO.FSJ1..HHZ	56.3467	-120.6663	ambiguous first P arrival
+NA_az340	EO.FSJ2..HHZ	56.4082	-121.0773	ambiguous first P arrival
+NA_az340	EP.KIDD..HHZ	31.7718	-106.5064	ambiguous first P arrival
+EU_az030	ES.CBLA..HHZ	29.0339	-13.7033	ambiguous first P arrival
+EU_az030	ES.CMIR..HHZ	28.6975	-17.8621	polarity reversed
+EU_az030	ES.CTFS..HHZ	28.0848	-16.6331	polarity reversed
+EU_az030	ES.EMIJ..HHZ	36.5645	-4.7727	SNR below 2.0
+EU_az030	ES.EORO..HHZ	42.8915	-1.3110	SNR below 2.0
+EU_az030	ES.ERTA..HHZ	40.9567	0.3335	SNR below 2.0
+EU_az030	ES.ETOB..HHZ	38.6447	-1.5478	ambiguous first P arrival
+EU_az030	ES.ETOS..HHZ	39.7678	2.8144	ambiguous first P arrival
+EU_az030	ES.TBT..HHZ	28.6809	-17.9165	polarity reversed
+NA_az340	ET.SWET.00.HHZ	35.2160	-85.9320	polarity reversed
+EU_az030	FR.ARBF.00.HHZ	43.4917	5.3325	ambiguous first P arrival
+EU_az030	FR.CAMF.00.HHZ	48.2691	-4.6148	ambiguous first P arrival
+EU_az030	FR.LRVF.00.HHZ	44.9478	-0.3100	ambiguous first P arrival
+EU_az030	FR.PLEF.00.HHZ	48.4941	-2.3334	ambiguous first P arrival
+EU_az030	FR.SAUF.00.HHZ	43.9377	5.1064	ambiguous first P arrival
+EU_az030	FR.VERF.00.HHZ	45.7499	2.4836	ambiguous first P arrival
+EU_az030	FR.VIEF.00.HHZ	42.8825	0.0229	low correlation with aligned P stack
+EU_az030	G.CLF.00.BHZ	48.0258	2.2600	polarity reversed
+SA_az181	G.COYC.00.BHZ	-45.57299	-72.08139	array left out, grade D
+EU_az030	G.IVI.00.BHZ	61.2058	-48.1712	polarity reversed
+EU_az030	GB.CWF..HHZ	52.7385	-1.3077	polarity reversed
+EU_az030	GB.DYA..HHZ	50.4353	-3.9310	polarity reversed
+EU_az030	GB.EDI..HHZ	55.9233	-3.1875	ambiguous first P arrival
+EU_az030	GB.ESK..HHZ	55.3165	-3.2052	ambiguous first P arrival
+EU_az030	GB.GAL1..HHZ	54.8663	-4.7113	ambiguous first P arrival
+EU_az030	GB.HLM1..HHZ	52.5183	-2.8807	ambiguous first P arrival
+EU_az030	GB.HMNX..HHZ	50.8673	0.3363	ambiguous first P arrival
+EU_az030	GB.JSA..HHZ	49.1878	-2.1717	polarity reversed
+EU_az030	GB.KESW..HHZ	54.5887	-3.1048	ambiguous first P arrival
+EU_az030	GB.KPL..HHZ	57.3392	-5.6527	polarity reversed
+EU_az030	GB.LEWI..HHZ	58.1445	-6.8690	polarity reversed
+EU_az030	GB.LINV..HHZ	58.1470	-5.1970	ambiguous first P arrival
+EU_az030	GB.WLF1..HHZ	53.2893	-4.3967	polarity reversed
+AF_az100	GE.ACRG..HHZ	5.6415	-0.2072	polarity reversed
+EU_az030	GE.SFJD.00.BHZ	66.9961	-50.6208	polarity reversed
+EU_az030	GE.SUMG..BHZ	72.5743	-38.4621	ambiguous first P arrival
+NA_az340	GI.CHIE..HHZ	14.5599	-89.3414	ambiguous first P arrival
+NA_az340	GI.HUEH..HHZ	15.3182	-91.5025	ambiguous first P arrival
+NA_az340	GI.IZAB..HHZ	15.7300	-88.5843	low correlation with aligned P stack
+NA_az340	GI.PETF..HHZ	16.9163	-89.8667	ambiguous first P arrival
+NA_az340	GI.RETA..HHZ	14.5246	-91.6949	ambiguous first P arrival
+EU_az030	GL.AMC.00.HHZ	16.0477	-61.6659	ambiguous first P arrival
+EU_az030	GL.CAG.00.HHZ	16.0525	-61.6634	ambiguous first P arrival
+EU_az030	GL.ECG.00.HHZ	16.0400	-61.6572	ambiguous first P arrival
+EU_az030	GL.MML.00.HHZ	16.0445	-61.6691	ambiguous first P arrival
+CAR_az003	GL.SCG.00.HHZ	16.0264	-61.6860	polarity reversed
+EU_az030	GL.STG.00.HHZ	16.0859	-61.6824	polarity reversed
+CAR_az003	GL.TAG.00.HHZ	16.0391	-61.6683	polarity reversed
+NA_az340	GS.ASL8.00.BHZ	34.9453	-106.4566	ambiguous first P arrival
+NA_az340	GS.ASL9.00.BHZ	34.9453	-106.4566	ambiguous first P arrival
+NA_az340	GS.DEC04.01.HHZ	39.8786	-88.8594	polarity reversed
+NA_az340	GS.DEC05.01.HHZ	39.8701	-88.8663	polarity reversed
+NA_az340	GS.DEC06.01.HHZ	39.8967	-88.9464	polarity reversed
+NA_az340	GS.DEC09.01.HHZ	39.8746	-88.9241	SNR below 2.0
+NA_az340	GS.DEC13.01.HHZ	39.9012	-88.8787	polarity reversed
+NA_az340	GS.KAN01.01.HHZ	37.1534	-97.7590	ambiguous first P arrival
+NA_az340	GS.KAN05.01.HHZ	37.1086	-97.8723	ambiguous first P arrival
+NA_az340	GS.KAN06.01.HHZ	37.2480	-97.8586	SNR below 2.0
+NA_az340	GS.KAN08.01.HHZ	37.2267	-97.9709	ambiguous first P arrival
+NA_az340	GS.KAN09.01.HHZ	37.1361	-97.6183	ambiguous first P arrival
+NA_az340	GS.KAN10.01.HHZ	37.1235	-98.0951	ambiguous first P arrival
+NA_az340	GS.KAN12.01.HHZ	37.2974	-97.9980	ambiguous first P arrival
+NA_az340	GS.KAN13.01.HHZ	37.0129	-97.4778	ambiguous first P arrival
+NA_az340	GS.KAN14.01.HHZ	36.9568	-97.9630	ambiguous first P arrival
+NA_az340	GS.KAN16.01.HHZ	37.2256	-98.0647	SNR below 2.0
+NA_az340	GS.KAN17.01.HHZ	37.0441	-97.7648	ambiguous first P arrival
+NA_az340	GS.NE02.00.HHZ	41.3533	-100.0916	ambiguous first P arrival
+NA_az340	GS.OK029.00.HHZ	35.7966	-97.4549	ambiguous first P arrival
+NA_az340	GS.OK031.00.HHZ	35.9531	-96.8391	ambiguous first P arrival
+NA_az340	GS.OK038.00.HHZ	36.4782	-98.7422	ambiguous first P arrival
+NA_az340	GS.OK051.00.HHZ	36.5052	-96.8360	ambiguous first P arrival
+NA_az340	GS.OK052.00.HHZ	35.9936	-96.8028	ambiguous first P arrival
+AF_az100	GT.DBIC.00.BHZ	6.6701	-4.8565	polarity reversed
+NA_az340	I0.PER..HHZ	53.6826	-116.0421	response removal failed
+NA_az340	IE.BCYI..HHZ	44.3155	-113.4054	ambiguous first P arrival
+NA_az340	IE.GTRI..HHZ	43.8307	-112.6349	ambiguous first P arrival
+NA_az340	IE.ICI..HHZ	44.3303	-112.9415	ambiguous first P arrival
+NA_az340	IE.LJI..HHZ	43.8227	-112.8526	ambiguous first P arrival
+NA_az340	IE.LLRI..HHZ	43.7225	-112.9333	ambiguous first P arrival
+EU_az030	II.BORG.00.BHZ	64.7474	-21.3268	ambiguous first P arrival
+SA_az181	II.EFI.00.BHZ	-51.6753	-58.0637	array left out, grade D
+EU_az030	II.ESK.00.BHZ	55.3167	-3.2050	ambiguous first P arrival
+SA_az181	II.HOPE.00.BHZ	-54.2836	-36.4879	array left out, grade D
+NA_az340	II.PFO.00.BHZ	33.6107	-116.4555	ambiguous first P arrival
+AF_az100	II.SHEL.00.BHZ	-15.9594	-5.7455	polarity reversed
+NA_az340	II.XPFO.20.BHZ	33.6107	-116.4555	ambiguous first P arrival
+EU_az030	IM.EKB1..BHZ	55.3093	-3.1770	ambiguous first P arrival
+EU_az030	IM.EKB2..BHZ	55.3168	-3.1717	ambiguous first P arrival
+EU_az030	IM.EKB3..BHZ	55.3249	-3.1682	ambiguous first P arrival
+EU_az030	IM.EKR10..BHZ	55.3104	-3.0609	ambiguous first P arrival
+EU_az030	IM.EKR8..BHZ	55.3163	-3.0878	ambiguous first P arrival
+EU_az030	IM.EKR9..BHZ	55.3137	-3.0732	ambiguous first P arrival
+NA_az340	IM.NV31..BHZ	38.4328	-118.1554	ambiguous first P arrival
+NA_az340	IM.PD31..BHZ	42.7672	-109.5581	ambiguous first P arrival
+NA_az340	IM.TX31..BHZ	29.3343	-103.6677	ambiguous first P arrival
+NA_az340	IU.ANMO.00.HHZ	34.9459	-106.4572	ambiguous first P arrival
+NA_az340	IU.COR.10.HHZ	44.5855	-123.3046	ambiguous first P arrival
+NA_az340	IU.HKT.00.HHZ	29.9648	-95.8381	ambiguous first P arrival
+AF_az100	IU.RCBR.10.HHZ	-5.8274	-35.9014	ambiguous first P arrival
+NA_az340	IU.RSSD.10.HHZ	44.1212	-104.0359	ambiguous first P arrival
+EU_az030	IU.SFJD.10.HHZ	66.9961	-50.6208	polarity reversed
+NA_az340	IU.TUC.00.HHZ	32.3098	-110.7847	ambiguous first P arrival
+NA_az340	IU.WCI.10.HHZ	38.2289	-86.2939	ambiguous first P arrival
+NA_az340	IW.DLMT.00.BHZ	45.3625	-112.5964	ambiguous first P arrival
+NA_az340	IW.LOHW.00.BHZ	43.6124	-110.6038	ambiguous first P arrival
+NA_az340	IW.MFID.00.BHZ	43.4151	-115.8278	ambiguous first P arrival
+NA_az340	IW.MOOW.00.BHZ	43.7486	-110.7448	ambiguous first P arrival
+NA_az340	IW.PLID.00.BHZ	45.0876	-116.0002	ambiguous first P arrival
+NA_az340	IW.SNOW.00.BHZ	43.4599	-110.7541	ambiguous first P arrival
+NA_az340	IW.TPAW.00.BHZ	43.4896	-110.9567	ambiguous first P arrival
+NA_az340	KY.CUSSO.00.HHZ	36.5522	-89.3297	ambiguous first P arrival
+NA_az340	LD.CPNY..HHZ	40.7911	-73.9602	polarity reversed
+NA_az340	LD.CUNY..HHZ	40.7349	-73.8176	flat trace
+NA_az340	LD.FMMC..HHZ	40.1376	-76.2585	ambiguous first P arrival
+NA_az340	LD.HCNY..HHZ	42.6968	-74.3984	SNR below 2.0
+NA_az340	LD.MMNY..HHZ	42.7317	-77.9065	polarity reversed
+NA_az340	LD.MSNJ..HHZ	40.8841	-74.1815	polarity reversed
+NA_az340	LD.PAL..HHZ	41.0056	-73.9079	polarity reversed
+NA_az340	LD.SDMD..HHZ	39.4102	-76.8403	ambiguous first P arrival
+NA_az340	LD.TUPA..HHZ	40.1662	-75.1864	polarity reversed
+NA_az340	LD.WADE..HHZ	38.6794	-75.2496	polarity reversed
+NA_az340	LM.L48A..BHZ	41.9438	-84.4329	SNR below 2.0
+EU_az030	MQ.MVM.00.HHZ	14.5545	-60.8955	ambiguous first P arrival
+EU_az030	MQ.ZAM.00.HHZ	14.5856	-61.0228	ambiguous first P arrival
+NA_az340	MU.MUH1..HHZ	40.2282	-81.1458	SNR below 2.0
+NA_az340	MX.CCIG..BHZ	16.2818	-92.1368	ambiguous first P arrival
+NA_az340	MX.HPIG..BHZ	26.9368	-105.6640	ambiguous first P arrival
+NA_az340	MX.ZAIG..BHZ	22.7692	-102.5671	ambiguous first P arrival
+NA_az340	N4.154A..HHZ	32.6131	-83.1066	ambiguous first P arrival
+NA_az340	N4.237B..HHZ	32.0015	-95.8084	ambiguous first P arrival
+NA_az340	N4.250A..HHZ	31.9778	-86.2677	ambiguous first P arrival
+NA_az340	N4.441B..HHZ	30.7498	-93.1898	ambiguous first P arrival
+NA_az340	N4.735B..HHZ	28.8553	-97.8082	ambiguous first P arrival
+NA_az340	N4.ABTX..HHZ	32.6238	-99.6431	ambiguous first P arrival
+NA_az340	N4.BGNE..HHZ	41.4083	-98.1502	ambiguous first P arrival
+NA_az340	N4.D62A.00.HHZ	47.0819	-69.0501	polarity reversed
+NA_az340	N4.E28B..HHZ	46.5748	-100.6934	ambiguous first P arrival
+NA_az340	N4.I62A..HHZ	43.8743	-71.3359	polarity reversed
+NA_az340	N4.J55A..HHZ	43.2657	-77.8167	polarity reversed
+NA_az340	N4.K22A..HHZ	42.6507	-106.5240	ambiguous first P arrival
+NA_az340	N4.K30B..HHZ	42.6742	-99.6131	ambiguous first P arrival
+NA_az340	N4.K57A..HHZ	42.7313	-76.5163	polarity reversed
+NA_az340	N4.L56A..HHZ	42.1365	-77.5591	polarity reversed
+NA_az340	N4.M44A..HHZ	41.3882	-88.0432	ambiguous first P arrival
+NA_az340	N4.M52A..HHZ	41.5405	-81.3570	polarity reversed
+NA_az340	N4.MDND..HHZ	47.8481	-99.6029	ambiguous first P arrival
+NA_az340	N4.N41A..HHZ	40.7077	-90.8552	ambiguous first P arrival
+NA_az340	N4.N53A..HHZ	40.8065	-80.8377	polarity reversed
+NA_az340	N4.N62A..HHZ	40.9313	-73.4677	polarity reversed
+NA_az340	N4.O20A..HHZ	40.1348	-108.2416	ambiguous first P arrival
+NA_az340	N4.O48B.00.HHZ	40.2571	-85.1553	polarity reversed
+NA_az340	N4.P43A..HHZ	39.6409	-89.5213	polarity reversed
+NA_az340	N4.R61A..HHZ	38.3303	-75.3390	polarity reversed
+NA_az340	N4.S44A..HHZ	37.6936	-89.2551	ambiguous first P arrival
+NA_az340	N4.S54A..HHZ	37.7997	-81.3114	polarity reversed
+NA_az340	N4.SFIN..HHZ	40.3790	-87.0967	ambiguous first P arrival
+NA_az340	N4.SUSD..HHZ	44.4429	-98.9556	ambiguous first P arrival
+NA_az340	N4.T45B..HHZ	37.0159	-88.6459	polarity reversed
+NA_az340	N4.W57A..HHZ	35.1529	-79.9928	ambiguous first P arrival
+NA_az340	N4.WHTX..HHZ	31.9913	-97.4561	ambiguous first P arrival
+NA_az340	N4.Y45B..HHZ	33.8656	-89.5431	ambiguous first P arrival
+NA_az340	N4.Z35B..HHZ	33.3309	-97.2530	ambiguous first P arrival
+EU_az030	NA.SABW..HHZ	17.6280	-63.2316	ambiguous first P arrival
+EU_az030	NA.SEUG..HHZ	17.4783	-62.9739	ambiguous first P arrival
+NA_az340	NC.AFD..HHZ	38.9460	-120.9690	ambiguous first P arrival
+NA_az340	NC.BBGB..HHZ	36.5785	-121.0396	ambiguous first P arrival
+NA_az340	NC.CMW..HHZ	37.5405	-121.8873	polarity reversed
+NA_az340	NC.GDXB..HHZ	38.8080	-122.7953	ambiguous first P arrival
+NA_az340	NC.KBO..HHZ	42.2124	-124.2260	ambiguous first P arrival
+NA_az340	NC.KCT..HHZ	40.4756	-124.3375	ambiguous first P arrival
+NA_az340	NC.KEB..HHZ	42.8722	-124.3343	ambiguous first P arrival
+NA_az340	NC.KHBB..HHZ	40.6599	-123.2197	ambiguous first P arrival
+NA_az340	NC.KHMB..HHZ	40.8747	-123.7326	low correlation with aligned P stack
+NA_az340	NC.KMPB..HHZ	40.4172	-124.1208	ambiguous first P arrival
+NA_az340	NC.LBR.01.HHZ	41.4094	-122.0678	ambiguous first P arrival
+NA_az340	NC.LDH..HHZ	40.5119	-121.5816	ambiguous first P arrival
+NA_az340	NC.LDL.01.HHZ	41.3814	-122.2937	ambiguous first P arrival
+NA_az340	NC.LGY.01.HHZ	41.3449	-122.1958	ambiguous first P arrival
+NA_az340	NC.LMC..HHZ	41.2742	-122.1220	ambiguous first P arrival
+NA_az340	NC.MCB..HHZ	37.6444	-118.8968	ambiguous first P arrival
+NA_az340	NC.MDPB..HHZ	37.6323	-119.0794	ambiguous first P arrival
+NA_az340	NC.MDY..HHZ	37.6580	-119.0122	SNR below 2.0
+NA_az340	NC.MINS..HHZ	37.6538	-119.0609	ambiguous first P arrival
+NA_az340	NC.MMLB..HHZ	37.6591	-118.9791	ambiguous first P arrival
+NA_az340	NC.PAGB..HHZ	35.7307	-120.2499	SNR below 2.0
+NA_az340	NC.PMPB..HHZ	36.2159	-120.8013	ambiguous first P arrival
+NA_az340	NE.VT1.00.HHZ	44.3206	-72.7513	polarity reversed
+NA_az340	NE.WES.00.HHZ	42.3848	-71.3218	ambiguous first P arrival
+NA_az340	NE.WVL.00.HHZ	44.5646	-69.6617	polarity reversed
+NA_az340	NM.CGM3.00.HHZ	37.2978	-89.6582	ambiguous first P arrival
+NA_az340	NM.FVM..HHZ	37.9812	-90.4273	ambiguous first P arrival
+NA_az340	NM.GLAT.00.HHZ	36.2690	-89.2880	ambiguous first P arrival
+NA_az340	NM.HALT.00.HHZ	35.9110	-89.3400	ambiguous first P arrival
+NA_az340	NM.HBAR.00.HHZ	35.5550	-90.6570	ambiguous first P arrival
+NA_az340	NM.HDBT.00.HHZ	35.1530	-90.0580	ambiguous first P arrival
+NA_az340	NM.HICK.00.HHZ	36.5410	-89.2290	ambiguous first P arrival
+NA_az340	NM.LNXT.00.HHZ	36.1010	-89.4910	ambiguous first P arrival
+NA_az340	NM.LPAR.00.HHZ	35.6020	-90.3000	ambiguous first P arrival
+NA_az340	NM.MGMO..HHZ	37.1540	-92.2687	ambiguous first P arrival
+NA_az340	NM.PBMO..HHZ	36.7785	-90.4297	ambiguous first P arrival
+NA_az340	NM.PEBM.00.HHZ	36.1130	-89.8620	ambiguous first P arrival
+NA_az340	NM.PENM.00.HHZ	36.4500	-89.6280	ambiguous first P arrival
+NA_az340	NM.PVMO..HHZ	36.4137	-89.6997	ambiguous first P arrival
+NA_az340	NM.SIUC.00.HHZ	37.7148	-89.2174	ambiguous first P arrival
+NA_az340	NM.USIN..HHZ	37.9650	-87.6660	ambiguous first P arrival
+NA_az340	NM.UTMT.01.HHZ	36.3497	-88.8636	ambiguous first P arrival
+NA_az340	NN.BEK..HHZ	39.8666	-120.3596	ambiguous first P arrival
+NA_az340	NN.CMK6..HHZ	39.3102	-118.1193	ambiguous first P arrival
+NA_az340	NN.DSP..HHZ	37.3680	-117.9722	ambiguous first P arrival
+NA_az340	NN.GMN..HHZ	37.3003	-117.2607	ambiguous first P arrival
+NA_az340	NN.LCH..HHZ	37.2329	-117.6459	ambiguous first P arrival
+NA_az340	NN.LHV..HHZ	38.2513	-118.5049	ambiguous first P arrival
+NA_az340	NN.LYSIM..HHZ	35.9639	-114.8466	ambiguous first P arrival
+NA_az340	NN.MOHS..HHZ	36.2547	-115.1384	ambiguous first P arrival
+NA_az340	NN.MZPB..HHZ	37.7008	-117.3838	ambiguous first P arrival
+NA_az340	NN.PAH..HHZ	39.7106	-119.3854	ambiguous first P arrival
+NA_az340	NN.PIO..HHZ	37.9472	-114.4914	ambiguous first P arrival
+NA_az340	NN.PNT..HHZ	39.0891	-119.5997	ambiguous first P arrival
+NA_az340	NN.PRN..HHZ	37.4065	-115.0512	ambiguous first P arrival
+NA_az340	NN.Q09A..HHZ	38.8340	-117.1816	ambiguous first P arrival
+NA_az340	NN.Q12A..HHZ	39.0400	-114.8299	ambiguous first P arrival
+NA_az340	NN.R11B..HHZ	38.3489	-115.5854	ambiguous first P arrival
+NA_az340	NN.REDF..HHZ	39.3900	-119.7647	ambiguous first P arrival
+NA_az340	NN.RYN..HHZ	38.6281	-118.5223	ambiguous first P arrival
+NA_az340	NN.S11A..HHZ	37.6444	-115.7472	ambiguous first P arrival
+NA_az340	NN.SHP..HHZ	36.5047	-115.1567	ambiguous first P arrival
+NA_az340	NN.SPR3..HHZ	38.9989	-114.3314	ambiguous first P arrival
+NA_az340	NN.TBRD..HHZ	39.1732	-119.9309	ambiguous first P arrival
+NA_az340	NN.UNVG..HHZ	36.1106	-115.1446	ambiguous first P arrival
+NA_az340	NN.V12A..HHZ	35.7266	-114.8511	ambiguous first P arrival
+NA_az340	NN.WAK..HHZ	38.5043	-119.4382	ambiguous first P arrival
+NA_az340	NN.WDEM..HHZ	39.5841	-119.8099	ambiguous first P arrival
+NA_az340	NN.WLDB..HHZ	36.7927	-116.6266	ambiguous first P arrival
+NA_az340	NN.WVA..HHZ	39.9444	-119.8250	ambiguous first P arrival
+NA_az340	NN.ZPR..HHZ	39.0131	-119.9376	polarity reversed
+NA_az340	NU.CNGN..HHZ	12.5000	-86.6985	ambiguous first P arrival
+NA_az340	NU.HERN..HHZ	12.6093	-86.8310	ambiguous first P arrival
+NA_az340	NU.NANN..HHZ	11.9390	-86.1213	ambiguous first P arrival
+NA_az340	NV.ENWF..HHZ	47.9598	-129.1245	polarity reversed
+NA_az340	NV.NC27..HHZ	47.7626	-127.7581	low correlation with aligned P stack
+NA_az340	NV.NC89..HHZ	48.6705	-126.8488	ambiguous first P arrival
+NA_az340	NW.HQIL.00.HHZ	41.7998	-87.8534	SNR below 2.0
+NA_az340	NY.TGTN..HHZ	61.5267	-128.2727	ambiguous first P arrival
+NA_az340	NY.WGLY..HHZ	63.2281	-123.4584	ambiguous first P arrival
+NA_az340	NY.WTLY..HHZ	60.1133	-128.7961	ambiguous first P arrival
+NA_az340	O2.CHAN..HHZ	35.6530	-96.7855	ambiguous first P arrival
+NA_az340	O2.DOVR..HHZ	35.9543	-97.9882	ambiguous first P arrival
+NA_az340	O2.DRUM..HHZ	35.9192	-96.6054	ambiguous first P arrival
+NA_az340	O2.MRSH..HHZ	36.1323	-97.6955	ambiguous first P arrival
+NA_az340	O2.PERK..HHZ	35.9261	-97.1295	ambiguous first P arrival
+NA_az340	O2.PERY..HHZ	36.2600	-97.2351	ambiguous first P arrival
+NA_az340	O2.SHWN..HHZ	35.3428	-97.0225	ambiguous first P arrival
+NA_az340	O2.SMNL..HHZ	35.2942	-96.5649	ambiguous first P arrival
+NA_az340	OH.CHWO..HHZ	38.9360	-82.5261	polarity reversed
+NA_az340	OH.MWLO..HHZ	40.5032	-84.5689	polarity reversed
+NA_az340	OH.P51A..HHZ	39.4818	-83.0601	polarity reversed
+NA_az340	OK.BLOK..HHZ	36.7606	-97.2150	ambiguous first P arrival
+NA_az340	OK.CHOK..HHZ	35.5611	-97.0613	ambiguous first P arrival
+NA_az340	OK.CROK..HHZ	36.5047	-97.9834	ambiguous first P arrival
+NA_az340	OK.CSTR..HHZ	35.6456	-98.6889	ambiguous first P arrival
+NA_az340	OK.DEOK..HHZ	35.8427	-96.4983	ambiguous first P arrival
+NA_az340	OK.ELIS..HHZ	36.0653	-99.4180	ambiguous first P arrival
+NA_az340	OK.FRLY..HHZ	35.4153	-97.4518	SNR below 2.0
+NA_az340	OK.HTCH..HHZ	36.0171	-98.3327	ambiguous first P arrival
+NA_az340	OK.MOOR..HHZ	35.3418	-97.6592	ambiguous first P arrival
+NA_az340	OK.NOKA..HHZ	36.6347	-98.9319	ambiguous first P arrival
+NA_az340	OK.SWND..HHZ	35.4055	-97.4380	ambiguous first P arrival
+NA_az340	OK.W35A..HHZ	35.1527	-96.8745	ambiguous first P arrival
+NA_az340	OK.X34A..HHZ	34.6010	-97.8326	ambiguous first P arrival
+NA_az340	OO.AXBA1..HHZ	45.8202	-129.7367	polarity reversed
+NA_az340	OO.AXCC1..HHZ	45.9547	-130.0090	low-band CC below 0.60
+NA_az340	OO.AXEC2..HHZ	45.9397	-129.9738	low-band CC below 0.60
+NA_az340	OO.HYS14..HHZ	44.5692	-125.1479	SNR below 2.0
+NA_az340	OO.HYSB1..HHZ	44.5098	-125.4053	ambiguous first P arrival
+EU_az030	OR.HUMLI.00.HHZ	64.0513	-21.3971	low-band CC below 0.60
+EU_az030	OR.INNST.00.HHZ	64.0689	-21.3260	low-band CC below 0.60
+EU_az030	OR.KOLDU.00.HHZ	64.0902	-21.2700	low-band CC below 0.60
+EU_az030	OR.KRIST.00.HHZ	64.0241	-21.5015	low-band CC below 0.60
+EU_az030	OR.LSKAR.00.HHZ	64.0339	-21.2996	low-band CC below 0.60
+EU_az030	OR.NESJV.00.HHZ	64.1155	-21.2351	low-band CC below 0.60
+EU_az030	OR.SKEGG.00.HHZ	64.1079	-21.2988	low-band CC below 0.60
+EU_az030	OR.SVIN.00.HHZ	64.0562	-21.4500	ambiguous first P arrival
+NA_az340	PB.B082..HHZ	33.5982	-116.5960	polarity reversed
+NA_az340	PB.B086..HHZ	33.5575	-116.5310	polarity reversed
+NA_az340	PB.B093..HHZ	33.5937	-116.7641	ambiguous first P arrival
+NA_az340	PE.PAKC..HHZ	41.3747	-77.9325	polarity reversed
+NA_az340	PE.PALR..HHZ	41.7251	-77.7601	polarity reversed
+NA_az340	PE.PAOC..HHZ	41.5160	-79.6811	polarity reversed
+NA_az340	PE.UPAO..HHZ	40.4825	-80.0206	polarity reversed
+EU_az030	PM.PMOZ..HHZ	32.8230	-17.1972	response removal failed
+EU_az030	PM.ROSA..BHZ	38.7208	-28.2470	SNR below 2.0
+NA_az340	PO.NANL..HHZ	56.5371	-61.6884	polarity reversed
+NA_az340	PO.NMSQ..HHZ	51.7133	-76.0237	polarity reversed
+EU_az030	PO.NWRL..HHZ	53.5253	-60.1424	low correlation with aligned P stack
+NA_az340	PQ.NAHA..HHZ	61.0311	-123.3902	ambiguous first P arrival
+NA_az340	PQ.NBC4..HHZ	55.6873	-120.6602	ambiguous first P arrival
+NA_az340	PQ.NBC7..HHZ	56.2678	-120.8426	ambiguous first P arrival
+NA_az340	PQ.NBC8..HHZ	56.5731	-122.4044	ambiguous first P arrival
+EU_az030	PR.CELP..BHZ	18.0749	-66.5792	polarity reversed
+EU_az030	PR.CRPR..BHZ	18.0064	-67.1096	polarity reversed
+EU_az030	PR.GCPR..BHZ	18.3091	-66.0837	polarity reversed
+NA_az340	PR.SMDR..BHZ	19.2898	-69.1882	ambiguous first P arrival
+EU_az030	PR.UUPR..BHZ	18.2528	-66.7202	polarity reversed
+NA_az340	PY.BPH01..HHZ	33.6110	-116.4555	ambiguous first P arrival
+NA_az340	PY.BPH02..HHZ	33.6106	-116.4550	ambiguous first P arrival
+NA_az340	PY.BPH03..HHZ	33.6102	-116.4555	ambiguous first P arrival
+NA_az340	PY.BPH04..HHZ	33.6106	-116.4560	ambiguous first P arrival
+NA_az340	PY.BPH05..HHZ	33.6125	-116.4552	ambiguous first P arrival
+NA_az340	PY.BPH06..HHZ	33.6105	-116.4525	ambiguous first P arrival
+NA_az340	PY.BPH07..HHZ	33.6081	-116.4553	ambiguous first P arrival
+NA_az340	PY.BPH08..HHZ	33.6106	-116.4579	ambiguous first P arrival
+NA_az340	PY.BPH09..HHZ	33.6126	-116.4599	ambiguous first P arrival
+NA_az340	PY.BPH10..HHZ	33.6125	-116.4520	ambiguous first P arrival
+NA_az340	PY.BPH11..HHZ	33.6055	-116.4519	ambiguous first P arrival
+NA_az340	PY.BPH12..HHZ	33.6056	-116.4600	ambiguous first P arrival
+NA_az340	PY.BPH13..HHZ	33.6092	-116.4600	ambiguous first P arrival
+NA_az340	PY.TPFO..HHZ	33.6060	-116.4544	ambiguous first P arrival
+NA_az340	RV.BDMTA..HHZ	54.8129	-118.9149	ambiguous first P arrival
+NA_az340	RV.BELVA..HHZ	49.5877	-114.3772	ambiguous first P arrival
+NA_az340	RV.BRLDA..HHZ	54.0920	-117.4033	polarity reversed
+NA_az340	RV.DEDWA..HHZ	56.6446	-117.3891	ambiguous first P arrival
+NA_az340	RV.EGLEA..HHZ	54.4571	-116.4405	ambiguous first P arrival
+NA_az340	RV.FAIRA..HHZ	56.1087	-118.8648	ambiguous first P arrival
+NA_az340	RV.FOXCA..HHZ	54.3980	-116.8082	ambiguous first P arrival
+NA_az340	RV.GODA..HHZ	55.8392	-119.5734	SNR below 2.0
+NA_az340	RV.HILA..BHZ	58.5561	-117.0203	polarity reversed
+NA_az340	RV.HSPGA..HHZ	49.3593	-113.6523	ambiguous first P arrival
+NA_az340	RV.KIMIA..HHZ	55.9938	-116.6072	ambiguous first P arrival
+NA_az340	RV.LGPLA..HHZ	53.1166	-115.3551	ambiguous first P arrival
+NA_az340	RV.MKRVA..HHZ	49.1430	-111.7755	ambiguous first P arrival
+NA_az340	RV.REDDA..HHZ	52.1793	-113.9034	ambiguous first P arrival
+NA_az340	RV.SNUFA..HHZ	54.6781	-117.5398	ambiguous first P arrival
+NA_az340	RV.STPRA..HHZ	55.6606	-115.8323	ambiguous first P arrival
+NA_az340	RV.SWHSA..HHZ	54.8994	-116.7518	ambiguous first P arrival
+NA_az340	RV.TONYA..HHZ	54.4054	-117.4908	ambiguous first P arrival
+NA_az340	RV.WAPA..BHZ	55.1833	-119.2536	SNR below 2.0
+NA_az340	RV.WTMTA..HHZ	55.6942	-119.2398	ambiguous first P arrival
+NA_az340	SC.Y22A..BHZ	33.9370	-106.9652	ambiguous first P arrival
+NA_az340	SN.HEL..HHZ	36.7246	-116.9759	ambiguous first P arrival
+NA_az340	SV.CEDA..HHZ	13.8028	-89.3949	ambiguous first P arrival
+NA_az340	SV.CNCH..HHZ	13.2763	-87.8337	ambiguous first P arrival
+NA_az340	SV.JAYA..HHZ	13.6542	-89.4489	ambiguous first P arrival
+NA_az340	SV.MTO3..HHZ	14.3989	-89.3606	ambiguous first P arrival
+NA_az340	SV.NUBE..HHZ	13.9022	-89.7799	ambiguous first P arrival
+NA_az340	SV.PACA..HHZ	13.4690	-88.3233	polarity reversed
+NA_az340	SV.PAVA..HHZ	13.7130	-88.9371	ambiguous first P arrival
+NA_az340	TA.121A..HHZ	32.5324	-107.7851	ambiguous first P arrival
+NA_az340	TA.435B..HHZ	30.7827	-97.5850	ambiguous first P arrival
+NA_az340	TA.833A..HHZ	28.3236	-99.3939	ambiguous first P arrival
+NA_az340	TA.L61B..HHZ	42.4498	-72.6802	polarity reversed
+NA_az340	TA.N23A..HHZ	40.8947	-105.9440	ambiguous first P arrival
+NA_az340	TA.P32M..BHZ	59.5898	-133.7147	ambiguous first P arrival
+NA_az340	TA.P33M..BHZ	60.2114	-132.8174	ambiguous first P arrival
+NA_az340	TA.Q24A..HHZ	38.9641	-105.1492	ambiguous first P arrival
+NA_az340	TA.Q32M..BHZ	58.9601	-132.2691	ambiguous first P arrival
+NA_az340	TA.R32K..BHZ	58.2747	-134.5181	ambiguous first P arrival
+NA_az340	TA.R33M..BHZ	59.3946	-130.9673	ambiguous first P arrival
+NA_az340	TA.S22A..HHZ	37.7461	-106.8293	ambiguous first P arrival
+NA_az340	TA.S32K..BHZ	57.4688	-134.5763	ambiguous first P arrival
+NA_az340	TA.S34M..BHZ	57.9128	-131.1312	ambiguous first P arrival
+NA_az340	TA.T25A..HHZ	37.1388	-104.4108	ambiguous first P arrival
+NA_az340	TA.T33K..BHZ	56.8144	-132.9524	ambiguous first P arrival
+NA_az340	TA.T35M..BHZ	56.9811	-130.2496	ambiguous first P arrival
+NA_az340	TA.U33K..BHZ	56.1146	-133.1210	ambiguous first P arrival
+NA_az340	TA.U35K..BHZ	55.9154	-130.0257	ambiguous first P arrival
+NA_az340	TA.V35K..BHZ	55.3279	-131.6150	ambiguous first P arrival
+NA_az340	TA.Y22D..HHZ	34.0739	-106.9210	ambiguous first P arrival
+NA_az340	TD.COP01..HHZ	52.9038	-115.3398	SNR below 2.0
+NA_az340	TD.TD002..HHZ	53.4394	-114.3876	ambiguous first P arrival
+NA_az340	TD.TD003..HHZ	53.3867	-114.5059	ambiguous first P arrival
+NA_az340	TD.TD004..HHZ	53.4686	-114.6265	ambiguous first P arrival
+NA_az340	TD.TD005..HHZ	53.0136	-115.4113	ambiguous first P arrival
+NA_az340	TD.TD008..HHZ	52.8041	-115.4318	ambiguous first P arrival
+NA_az340	TD.TD009..HHZ	52.3206	-116.3234	ambiguous first P arrival
+NA_az340	TD.TD010..HHZ	52.6386	-116.3330	ambiguous first P arrival
+NA_az340	TD.TD011..HHZ	52.5494	-115.5157	ambiguous first P arrival
+NA_az340	TD.TD012..HHZ	52.1313	-115.3969	ambiguous first P arrival
+NA_az340	TD.TD013..HHZ	52.5179	-115.0234	ambiguous first P arrival
+NA_az340	TD.TD016..HHZ	51.2103	-114.8355	ambiguous first P arrival
+NA_az340	TD.TD022..HHZ	51.1770	-114.2288	ambiguous first P arrival
+NA_az340	TD.TD023..HHZ	51.1106	-114.3052	SNR below 2.0
+NA_az340	TD.TD024..HHZ	51.0479	-114.3621	ambiguous first P arrival
+NA_az340	TD.TD025..HHZ	51.1614	-114.6763	ambiguous first P arrival
+NA_az340	TD.TD026..HHZ	51.2928	-114.7070	ambiguous first P arrival
+NA_az340	TD.TD027..HHZ	51.0508	-114.2318	ambiguous first P arrival
+NA_az340	TD.TD028..HHZ	51.2494	-114.5878	polarity reversed
+NA_az340	TD.TD029..HHZ	52.2171	-115.2001	ambiguous first P arrival
+NA_az340	TD.TD06A..HHZ	52.9499	-115.5206	ambiguous first P arrival
+NA_az340	TD.TD07A..HHZ	52.9837	-115.7448	ambiguous first P arrival
+NA_az340	TD.TD08A..HHZ	52.9476	-115.2776	ambiguous first P arrival
+NA_az340	TD.TD09A..HHZ	52.9250	-116.3897	ambiguous first P arrival
+NA_az340	TD.TD13A..HHZ	52.0077	-114.7682	SNR below 2.0
+NA_az340	TX.ALPN.00.HHZ	30.3745	-103.6385	ambiguous first P arrival
+NA_az340	TX.APMT.00.HHZ	33.3251	-100.1215	ambiguous first P arrival
+NA_az340	TX.BRDY.00.HHZ	31.2859	-98.9994	ambiguous first P arrival
+NA_az340	TX.DKNS.00.HHZ	33.6665	-100.9236	ambiguous first P arrival
+NA_az340	TX.DRIO.00.HHZ	29.4231	-100.6189	ambiguous first P arrival
+NA_az340	TX.DRZT.00.HHZ	36.4440	-100.2969	ambiguous first P arrival
+NA_az340	TX.EF00.1K.HHZ	29.1281	-98.3804	ambiguous first P arrival
+NA_az340	TX.EF02.00.HHZ	28.7755	-98.5311	ambiguous first P arrival
+NA_az340	TX.EF03.00.HHZ	28.9470	-97.9804	ambiguous first P arrival
+NA_az340	TX.EF04.00.HHZ	29.2100	-97.7899	ambiguous first P arrival
+NA_az340	TX.EF05.00.HHZ	28.9899	-97.5179	ambiguous first P arrival
+NA_az340	TX.FW01.00.HHZ	32.6840	-96.8783	ambiguous first P arrival
+NA_az340	TX.FW02.00.HHZ	32.9502	-97.3423	ambiguous first P arrival
+NA_az340	TX.FW03.00.HHZ	33.0396	-98.0652	ambiguous first P arrival
+NA_az340	TX.FW04.00.HHZ	32.8476	-96.9232	ambiguous first P arrival
+NA_az340	TX.FW06.00.HHZ	32.9726	-97.5569	ambiguous first P arrival
+NA_az340	TX.FW07.00.HHZ	32.7025	-97.7861	ambiguous first P arrival
+NA_az340	TX.FW09.00.HHZ	32.9228	-96.9139	ambiguous first P arrival
+NA_az340	TX.FW11.00.HHZ	32.7227	-97.1279	ambiguous first P arrival
+NA_az340	TX.FW12.00.HHZ	32.4991	-97.1488	ambiguous first P arrival
+NA_az340	TX.FW13.00.HHZ	32.3517	-97.4311	ambiguous first P arrival
+NA_az340	TX.FW14.00.HHZ	32.3991	-97.1923	ambiguous first P arrival
+NA_az340	TX.FW15.00.HHZ	32.7044	-97.3695	ambiguous first P arrival
+NA_az340	TX.FW16.00.HHZ	32.4819	-96.8972	ambiguous first P arrival
+NA_az340	TX.HBVL.00.HHZ	27.0650	-98.6696	ambiguous first P arrival
+NA_az340	TX.HNDO.00.HHZ	29.5288	-99.2808	ambiguous first P arrival
+NA_az340	TX.HNVL.00.HHZ	30.7564	-95.4667	ambiguous first P arrival
+NA_az340	TX.MB02.00.HHZ	31.1981	-102.0379	ambiguous first P arrival
+NA_az340	TX.MB04.00.HHZ	32.6254	-102.4880	ambiguous first P arrival
+NA_az340	TX.MLDN.00.HHZ	29.7828	-97.0686	ambiguous first P arrival
+NA_az340	TX.MNHN.00.HHZ	31.3402	-102.7614	ambiguous first P arrival
+NA_az340	TX.ODSA.00.HHZ	32.1201	-102.5491	ambiguous first P arrival
+NA_az340	TX.OZNA.00.HHZ	30.9219	-101.1271	ambiguous first P arrival
+NA_az340	TX.PB01.00.HHZ	30.9437	-103.7811	ambiguous first P arrival
+NA_az340	TX.PB02.00.HHZ	31.4090	-103.5102	ambiguous first P arrival
+NA_az340	TX.PB03.00.HHZ	31.0838	-103.5139	ambiguous first P arrival
+NA_az340	TX.PB05.00.HHZ	30.9198	-103.3247	ambiguous first P arrival
+NA_az340	TX.PB06.00.HHZ	31.6472	-103.2182	ambiguous first P arrival
+NA_az340	TX.PB07.00.HHZ	31.5794	-103.6679	ambiguous first P arrival
+NA_az340	TX.PB08.00.HHZ	30.8917	-102.9074	ambiguous first P arrival
+NA_az340	TX.PB10.00.HHZ	31.2836	-103.7546	ambiguous first P arrival
+NA_az340	TX.PB11.00.HHZ	31.9355	-104.0341	ambiguous first P arrival
+NA_az340	TX.PB12.00.HHZ	31.2133	-103.9577	ambiguous first P arrival
+NA_az340	TX.PECS.00.HHZ	31.3705	-103.8670	ambiguous first P arrival
+NA_az340	TX.PH02.00.HHZ	35.3909	-101.9474	ambiguous first P arrival
+NA_az340	TX.PH03.00.HHZ	35.3574	-101.5514	ambiguous first P arrival
+NA_az340	TX.PLPT.00.HHZ	32.8128	-98.3158	ambiguous first P arrival
+NA_az340	TX.POST.00.HHZ	33.0662	-101.5011	ambiguous first P arrival
+NA_az340	TX.RTBA.00.HHZ	36.4380	-102.7374	ambiguous first P arrival
+NA_az340	TX.SAND.00.HHZ	29.9547	-102.1233	ambiguous first P arrival
+NA_az340	TX.SGCY.00.HHZ	31.9144	-101.1264	ambiguous first P arrival
+NA_az340	TX.SMWD.00.HHZ	35.1046	-100.2425	ambiguous first P arrival
+NA_az340	TX.SN01.00.HHZ	32.8615	-100.8899	ambiguous first P arrival
+NA_az340	TX.SN02.00.HHZ	32.8645	-100.9111	ambiguous first P arrival
+NA_az340	TX.SN03.00.HHZ	32.9243	-100.9412	ambiguous first P arrival
+NA_az340	TX.SN05.00.HHZ	32.8784	-100.8843	ambiguous first P arrival
+NA_az340	TX.SN07.00.HHZ	33.0909	-100.8917	ambiguous first P arrival
+NA_az340	TX.SN08.00.HHZ	32.7826	-101.0607	ambiguous first P arrival
+NA_az340	TX.TREL.00.HHZ	32.7304	-96.0893	ambiguous first P arrival
+NA_az340	TX.VHRN.00.HHZ	30.7867	-104.9852	ambiguous first P arrival
+NA_az340	TX.WTFS.00.HHZ	33.7662	-98.4646	ambiguous first P arrival
+NA_az340	UM.BMMT.00.HHZ	47.4907	-112.8763	ambiguous first P arrival
+NA_az340	UM.CLMT.00.HHZ	46.8187	-112.7699	ambiguous first P arrival
+NA_az340	UM.COMT.00.HHZ	47.0788	-112.6144	ambiguous first P arrival
+NA_az340	UM.ESMT.00.HHZ	46.6566	-112.4426	ambiguous first P arrival
+NA_az340	UM.FPMT.00.HHZ	46.9988	-112.4026	ambiguous first P arrival
+NA_az340	UM.LGMT.00.HHZ	46.8814	-112.6051	ambiguous first P arrival
+NA_az340	UM.OGMT.00.HHZ	46.8864	-112.8878	ambiguous first P arrival
+NA_az340	UO.BEER..HHZ	44.1077	-123.8473	ambiguous first P arrival
+NA_az340	UO.BUCK..HHZ	44.1973	-122.9862	ambiguous first P arrival
+NA_az340	UO.CAVE..HHZ	42.1209	-123.5707	ambiguous first P arrival
+NA_az340	UO.CHIL..HHZ	42.6246	-121.7536	ambiguous first P arrival
+NA_az340	UO.DFAZ..HHZ	43.2405	-122.1093	ambiguous first P arrival
+NA_az340	UO.DING..HHZ	42.8619	-124.0540	polarity reversed
+NA_az340	UO.DRAN..HHZ	43.6972	-123.3487	ambiguous first P arrival
+NA_az340	UO.FHAC..HHZ	44.3386	-121.3395	ambiguous first P arrival
+NA_az340	UO.LAIR..HHZ	43.1615	-123.9314	ambiguous first P arrival
+NA_az340	UO.MARQ..HHZ	45.0659	-122.6685	ambiguous first P arrival
+NA_az340	UO.MINN..HHZ	45.2115	-123.2641	ambiguous first P arrival
+NA_az340	UO.PINE..HHZ	43.7921	-120.9407	ambiguous first P arrival
+NA_az340	UO.RAIN..HHZ	46.0829	-123.0108	ambiguous first P arrival
+NA_az340	UO.ROGE..HHZ	42.6955	-123.6654	ambiguous first P arrival
+NA_az340	UO.SISQ..HHZ	42.2754	-123.6323	ambiguous first P arrival
+NA_az340	UO.TOOM..HHZ	43.2848	-121.2347	ambiguous first P arrival
+NA_az340	UO.VERN..HHZ	45.8531	-123.2475	ambiguous first P arrival
+NA_az340	UO.WLOO..HHZ	44.5234	-122.7377	ambiguous first P arrival
+NA_az340	UO.WOOD..HHZ	42.2180	-122.3046	ambiguous first P arrival
+NA_az340	US.AHID.00.BHZ	42.7654	-111.1004	ambiguous first P arrival
+NA_az340	US.AMTX.00.BHZ	34.8837	-101.6808	ambiguous first P arrival
+NA_az340	US.BINY.00.BHZ	42.1993	-75.9861	polarity reversed
+NA_az340	US.BMO.00.BHZ	44.8525	-117.3060	ambiguous first P arrival
+NA_az340	US.BOZ.00.BHZ	45.5970	-111.6297	ambiguous first P arrival
+NA_az340	US.BRAL.00.BHZ	31.1687	-87.0506	ambiguous first P arrival
+NA_az340	US.BW06.00.BHZ	42.7667	-109.5583	ambiguous first P arrival
+NA_az340	US.CBKS.00.BHZ	38.8140	-99.7374	ambiguous first P arrival
+NA_az340	US.COWI.00.BHZ	46.1003	-89.1369	polarity reversed
+NA_az340	US.DUG.00.BHZ	40.1950	-112.8133	ambiguous first P arrival
+NA_az340	US.ECSD.00.BHZ	43.7337	-96.6141	ambiguous first P arrival
+NA_az340	US.EGMT.00.BHZ	48.0240	-109.7547	ambiguous first P arrival
+NA_az340	US.ELK.00.BHZ	40.7448	-115.2388	ambiguous first P arrival
+NA_az340	US.EYMN.00.BHZ	47.9462	-91.4953	ambiguous first P arrival
+NA_az340	US.GLMI.00.BHZ	44.8245	-84.6175	ambiguous first P arrival
+NA_az340	US.HAWA.00.BHZ	46.3925	-119.5327	ambiguous first P arrival
+NA_az340	US.HLID.00.BHZ	43.5625	-114.4138	ambiguous first P arrival
+NA_az340	US.HWUT.00.BHZ	41.6069	-111.5652	ambiguous first P arrival
+NA_az340	US.ISCO.00.BHZ	39.7997	-105.6134	ambiguous first P arrival
+NA_az340	US.JCT.00.BHZ	30.4794	-99.8022	ambiguous first P arrival
+NA_az340	US.KVTX.00.BHZ	27.5459	-97.8929	ambiguous first P arrival
+NA_az340	US.LAO.00.BHZ	46.6885	-106.2231	ambiguous first P arrival
+NA_az340	US.MNTX.00.BHZ	31.6985	-105.3821	ambiguous first P arrival
+NA_az340	US.MSO.00.BHZ	46.8292	-113.9406	ambiguous first P arrival
+NA_az340	US.MVCO.00.BHZ	37.1996	-108.4925	ambiguous first P arrival
+NA_az340	US.NEW.00.BHZ	48.2642	-117.1227	ambiguous first P arrival
+NA_az340	US.NHSC.00.BHZ	33.1067	-80.1778	ambiguous first P arrival
+NA_az340	US.NLWA.00.BHZ	47.3917	-123.8691	ambiguous first P arrival
+NA_az340	US.OGNE.00.BHZ	40.9451	-102.0330	ambiguous first P arrival
+NA_az340	US.RLMT.00.BHZ	45.1221	-109.2673	ambiguous first P arrival
+NA_az340	US.SDCO.00.BHZ	37.7456	-105.5012	ambiguous first P arrival
+NA_az340	US.TPNV.00.BHZ	36.9488	-116.2495	ambiguous first P arrival
+NA_az340	US.WMOK.00.BHZ	34.7379	-98.7807	ambiguous first P arrival
+NA_az340	US.WRAK.00.BHZ	56.4191	-132.3466	ambiguous first P arrival
+NA_az340	US.WUAZ.00.BHZ	35.5169	-111.3739	ambiguous first P arrival
+NA_az340	US.WVOR.00.BHZ	42.4339	-118.6367	ambiguous first P arrival
+NA_az340	UU.BGU.01.HHZ	40.9208	-113.0298	ambiguous first P arrival
+NA_az340	UU.BRWY.01.HHZ	41.6220	-109.5031	ambiguous first P arrival
+NA_az340	UU.BSUT.01.HHZ	40.5365	-110.7612	ambiguous first P arrival
+NA_az340	UU.CVRU.01.HHZ	38.9176	-111.1716	ambiguous first P arrival
+NA_az340	UU.ECUT.01.HHZ	39.1717	-112.1332	ambiguous first P arrival
+NA_az340	UU.FMC.01.HHZ	41.4081	-109.7779	ambiguous first P arrival
+NA_az340	UU.FOR1.01.HHZ	38.3689	-113.0938	ambiguous first P arrival
+NA_az340	UU.FOR2.01.HHZ	38.4950	-112.8723	polarity reversed
+NA_az340	UU.FOR3.01.HHZ	38.5133	-112.8809	ambiguous first P arrival
+NA_az340	UU.FORU.01.HHZ	38.4588	-112.8614	ambiguous first P arrival
+NA_az340	UU.GAWY.01.HHZ	41.7404	-109.8521	ambiguous first P arrival
+NA_az340	UU.HVU.01.HHZ	41.7797	-112.7750	ambiguous first P arrival
+NA_az340	UU.JLU.01.HHZ	40.6020	-111.4500	ambiguous first P arrival
+NA_az340	UU.KNB.01.HHZ	37.0166	-112.8220	ambiguous first P arrival
+NA_az340	UU.LCMT.01.HHZ	37.0118	-113.2439	ambiguous first P arrival
+NA_az340	UU.LIUT.01.HHZ	39.4241	-110.3251	ambiguous first P arrival
+NA_az340	UU.MPU.01.HHZ	40.0155	-111.6333	ambiguous first P arrival
+NA_az340	UU.MTPU.01.HHZ	38.0415	-112.1843	ambiguous first P arrival
+NA_az340	UU.NOQ.01.HHZ	40.6525	-112.1203	ambiguous first P arrival
+NA_az340	UU.PKCU.01.HHZ	37.4439	-112.3110	ambiguous first P arrival
+NA_az340	UU.PNSU.01.HHZ	39.6279	-110.2457	ambiguous first P arrival
+NA_az340	UU.PSUT.01.HHZ	38.5337	-113.8547	ambiguous first P arrival
+NA_az340	UU.SRU.01.HHZ	39.1108	-110.5238	ambiguous first P arrival
+NA_az340	UU.SVWY.01.HHZ	41.4503	-109.8647	ambiguous first P arrival
+NA_az340	UU.SWUT.01.HHZ	39.3286	-113.1954	ambiguous first P arrival
+NA_az340	UU.TCRU.01.HHZ	38.6095	-112.4472	ambiguous first P arrival
+NA_az340	UU.TCU.01.HHZ	41.1173	-111.4078	ambiguous first P arrival
+NA_az340	UU.TMU.01.HHZ	39.2965	-111.2082	ambiguous first P arrival
+NA_az340	UU.VRUT.01.HHZ	37.4618	-113.8569	ambiguous first P arrival
+NA_az340	UU.WPUT.01.HHZ	38.9975	-111.3589	ambiguous first P arrival
+NA_az340	UU.ZNPU.01.HHZ	37.3561	-113.1254	ambiguous first P arrival
+NA_az340	UW.BABR..HHZ	44.6213	-123.7892	ambiguous first P arrival
+NA_az340	UW.BBO..HHZ	42.8882	-122.6797	ambiguous first P arrival
+NA_az340	UW.BERY..HHZ	48.2641	-122.0960	ambiguous first P arrival
+NA_az340	UW.BLOW..HHZ	44.6837	-122.1862	ambiguous first P arrival
+NA_az340	UW.BRAN..BHZ	45.9734	-117.2277	ambiguous first P arrival
+NA_az340	UW.BST07..HHZ	47.6654	-122.3488	ambiguous first P arrival
+NA_az340	UW.BST08..HHZ	47.6805	-122.3656	ambiguous first P arrival
+NA_az340	UW.BST09..HHZ	47.6540	-122.3090	ambiguous first P arrival
+NA_az340	UW.BST10..HHZ	47.6750	-122.3069	ambiguous first P arrival
+NA_az340	UW.BST11..HHZ	47.6420	-122.3288	ambiguous first P arrival
+NA_az340	UW.CCRK..HHZ	46.5585	-119.8548	ambiguous first P arrival
+NA_az340	UW.DAVN..BHZ	47.8006	-118.2741	ambiguous first P arrival
+NA_az340	UW.DDRF..HHZ	46.4911	-119.0595	ambiguous first P arrival
+NA_az340	UW.DOSE..BHZ	47.7172	-122.9718	ambiguous first P arrival
+NA_az340	UW.EPH2..HHZ	47.3707	-119.6117	ambiguous first P arrival
+NA_az340	UW.FISH..HHZ	45.9306	-123.5591	ambiguous first P arrival
+NA_az340	UW.FMW..HHZ	46.9419	-121.6715	ambiguous first P arrival
+NA_az340	UW.FORK..BHZ	47.9475	-124.5662	ambiguous first P arrival
+NA_az340	UW.GBB..HHZ	46.6081	-119.6283	ambiguous first P arrival
+NA_az340	UW.GNW..BHZ	47.5641	-122.8250	ambiguous first P arrival
+NA_az340	UW.H2O..HHZ	46.3954	-119.4237	ambiguous first P arrival
+NA_az340	UW.HEBO..BHZ	45.2135	-123.7554	ambiguous first P arrival
+NA_az340	UW.HOOD..HHZ	45.3223	-121.6509	ambiguous first P arrival
+NA_az340	UW.IRON..HHZ	43.3580	-118.4743	ambiguous first P arrival
+NA_az340	UW.IZEE..HHZ	44.0820	-119.5042	ambiguous first P arrival
+NA_az340	UW.JEDS..HHZ	43.7516	-124.0490	ambiguous first P arrival
+NA_az340	UW.KENT..HHZ	45.2357	-120.6351	ambiguous first P arrival
+NA_az340	UW.KREP..HHZ	45.8852	-121.4597	ambiguous first P arrival
+NA_az340	UW.LCCR..HHZ	45.2059	-122.4784	ambiguous first P arrival
+NA_az340	UW.LNO..HHZ	45.8718	-118.2873	ambiguous first P arrival
+NA_az340	UW.LRIV..BHZ	48.0575	-123.5040	flat trace
+NA_az340	UW.LTY..BHZ	47.2545	-120.6664	ambiguous first P arrival
+NA_az340	UW.LUMI..HHZ	48.7201	-122.7063	ambiguous first P arrival
+NA_az340	UW.MANO..HHZ	46.9511	-120.7247	ambiguous first P arrival
+NA_az340	UW.MDW..HHZ	46.6128	-119.7635	ambiguous first P arrival
+NA_az340	UW.MOX..HHZ	46.5770	-120.2996	ambiguous first P arrival
+NA_az340	UW.OMAK..BHZ	48.3584	-119.3332	ambiguous first P arrival
+NA_az340	UW.OT3..HHZ	46.6688	-119.2340	ambiguous first P arrival
+NA_az340	UW.PHIN..HHZ	45.8952	-119.9278	ambiguous first P arrival
+NA_az340	UW.PRO..HHZ	46.2123	-119.6867	ambiguous first P arrival
+NA_az340	UW.RADR..BHZ	46.4218	-123.7990	ambiguous first P arrival
+NA_az340	UW.RATT..BHZ	47.4255	-121.8025	ambiguous first P arrival
+NA_az340	UW.RCM..HHZ	46.8356	-121.7330	ambiguous first P arrival
+NA_az340	UW.SHUK..BHZ	48.8528	-121.6770	ambiguous first P arrival
+NA_az340	UW.SNI2..HHZ	46.4648	-119.6552	ambiguous first P arrival
+NA_az340	UW.SP2..BHZ	47.5563	-122.2492	ambiguous first P arrival
+NA_az340	UW.STOR..HHZ	47.1881	-121.9888	ambiguous first P arrival
+NA_az340	UW.TOLT..BHZ	47.6947	-121.6895	polarity reversed
+NA_az340	UW.TUCA..HHZ	46.5139	-118.1455	ambiguous first P arrival
+NA_az340	UW.UMAT..HHZ	45.2904	-118.9595	ambiguous first P arrival
+NA_az340	UW.WA2..HHZ	46.7551	-119.5668	ambiguous first P arrival
+NA_az340	UW.WAT2..HHZ	47.6202	-120.1144	ambiguous first P arrival
+NA_az340	UW.WISH..BHZ	47.1160	-123.7714	ambiguous first P arrival
+NA_az340	UW.WOLL..HHZ	47.0573	-118.9210	ambiguous first P arrival
+NA_az340	UW.YACT..HHZ	45.9325	-122.4193	SNR below 2.0
+NA_az340	UW.YPT..HHZ	46.0483	-118.9632	ambiguous first P arrival
+EU_az030	VI.ASB..HHZ	64.7482	-21.3254	ambiguous first P arrival
+EU_az030	VI.BJA.00.HHZ	63.9459	-21.3026	polarity reversed
+EU_az030	VI.EDA.00.HHZ	64.0826	-21.3891	low-band CC below 0.60
+EU_az030	VI.FAG..HHZ	63.8748	-16.6536	ambiguous first P arrival
+EU_az030	VI.GIL..HHZ	66.0773	-16.3513	ambiguous first P arrival
+EU_az030	VI.GOD..HHZ	63.6598	-19.3224	low correlation with aligned P stack
+EU_az030	VI.HEI.00.HHZ	64.1998	-21.2360	ambiguous first P arrival
+EU_az030	VI.KAS.00.HHZ	64.0229	-21.8520	ambiguous first P arrival
+EU_az030	VI.SAN.00.HHZ	64.0560	-21.5701	low-band CC below 0.60
+EU_az030	VI.SKR..HHZ	64.5601	-18.3865	polarity reversed
+EU_az030	VI.SOL.00.HHZ	63.9290	-20.9436	ambiguous first P arrival
+EU_az030	VI.VOS.00.HHZ	63.8528	-21.7036	ambiguous first P arrival
+EU_az030	WI.ABD.00.HHZ	16.4744	-61.4881	ambiguous first P arrival
+EU_az030	WI.BIM.00.HHZ	14.5180	-61.0660	ambiguous first P arrival
+EU_az030	WI.CBE.00.HHZ	16.0670	-61.6111	ambiguous first P arrival
+EU_az030	WI.DHS.00.HHZ	16.2887	-61.7652	ambiguous first P arrival
+EU_az030	WI.DSD.00.HHZ	16.3128	-61.0660	ambiguous first P arrival
+EU_az030	WI.DSLB.00.HHZ	15.4380	-61.4210	ambiguous first P arrival
+EU_az030	WI.MAGL.00.HHZ	15.9494	-61.2822	ambiguous first P arrival
+EU_az030	WI.TDBA.00.HHZ	15.8550	-61.6354	ambiguous first P arrival
+EU_az030	WM.MAHO..HHZ	39.8959	4.2665	polarity reversed
+NA_az340	WU.ACTO..HHZ	43.6087	-80.0623	polarity reversed
+NA_az340	WU.BASO..HHZ	44.0133	-81.6649	polarity reversed
+NA_az340	WU.BMRO..HHZ	44.5951	-81.2175	polarity reversed
+NA_az340	WU.BRCO..HHZ	44.2436	-81.4421	ambiguous first P arrival
+NA_az340	WU.BUKO..HHZ	45.4424	-79.3991	ambiguous first P arrival
+NA_az340	WU.BWLO..HHZ	44.1174	-81.1383	polarity reversed
+NA_az340	WU.CLWO..HHZ	44.4490	-80.3014	polarity reversed
+NA_az340	WU.DELO..HHZ	44.5177	-77.6187	polarity reversed
+NA_az340	WU.DRCO..HHZ	43.8764	-78.7022	ambiguous first P arrival
+NA_az340	WU.DRWO..HHZ	43.8719	-78.7300	polarity reversed
+NA_az340	WU.ELFO..HHZ	43.1930	-81.3163	ambiguous first P arrival
+NA_az340	WU.MEDO..HHZ	43.1645	-78.4547	polarity reversed
+NA_az340	WU.PECO..HHZ	43.9341	-76.9939	polarity reversed
+NA_az340	WU.PEMO..HHZ	45.6773	-77.2467	polarity reversed
+NA_az340	WU.PKRO..HHZ	43.9643	-79.0716	polarity reversed
+NA_az340	WU.PLVO..HHZ	45.0397	-77.0753	ambiguous first P arrival
+NA_az340	WU.STCO..HHZ	43.2095	-79.1707	polarity reversed
+NA_az340	WU.TOBO..HHZ	45.2258	-81.5234	ambiguous first P arrival
+NA_az340	WU.TORO..HHZ	43.6135	-79.3434	polarity reversed
+NA_az340	WU.TYNO..HHZ	43.0949	-79.8699	polarity reversed
+NA_az340	WU.WLVO..HHZ	43.9235	-78.3970	polarity reversed
+NA_az340	WY.YDD.01.HHZ	44.3951	-110.5762	ambiguous first P arrival
+NA_az340	WY.YFT.01.HHZ	44.4513	-110.8358	ambiguous first P arrival
+NA_az340	WY.YHL.01.HHZ	44.8509	-111.1830	ambiguous first P arrival
+NA_az340	WY.YMP.01.HHZ	44.7402	-110.1560	ambiguous first P arrival
+NA_az340	WY.YMR.01.HHZ	44.6687	-110.9650	ambiguous first P arrival
+NA_az340	WY.YNE.01.HHZ	45.0076	-110.0080	ambiguous first P arrival
+NA_az340	WY.YNM.01.HHZ	44.7265	-110.7037	ambiguous first P arrival
+NA_az340	WY.YNR.01.HHZ	44.7155	-110.6792	ambiguous first P arrival
+NA_az340	WY.YTP.01.HHZ	44.3918	-110.2850	ambiguous first P arrival
+NA_az340	WY.YUF.01.HHZ	44.7126	-110.5117	ambiguous first P arrival
+NA_az340	X4.CVP01..HHZ	46.7271	-123.1012	ambiguous first P arrival
+NA_az340	X4.CVP03..HHZ	46.4716	-122.5544	ambiguous first P arrival
+NA_az340	X4.CVP05..HHZ	46.2703	-123.1781	ambiguous first P arrival
+NA_az340	X4.CVP06..HHZ	46.8115	-123.3033	polarity reversed
+NA_az340	X4.CVP08..HHZ	46.5963	-123.6681	ambiguous first P arrival
+NA_az340	X4.CVP09..HHZ	46.5593	-122.7878	ambiguous first P arrival
+NA_az340	X4.CVP10..HHZ	46.5999	-123.2964	ambiguous first P arrival
+NA_az340	X4.LR12..HHZ	46.9751	-123.0687	ambiguous first P arrival
+PAC_az250	XE.CC01..BHZ	-4.0458	-132.4745	SNR below 2.0
+PAC_az250	XE.CC02..BHZ	-4.4646	-132.5830	polarity reversed
+PAC_az250	XE.CC08..BHZ	-6.4816	-133.1233	polarity reversed
+PAC_az250	XE.CC09..BHZ	-6.7995	-133.2164	SNR below 2.0
+PAC_az250	XE.EC01..BHZ	-4.7261	-131.4852	SNR below 2.0
+PAC_az250	XE.EC05..BHZ	-7.8562	-132.3298	SNR below 2.0
+PAC_az250	XE.EE03..BHZ	-7.0644	-131.1788	SNR below 2.0
+PAC_az250	XE.WC01..BHZ	-4.1433	-133.6649	SNR below 2.0
+NA_az340	XL.MG01..HHZ	56.0548	-120.6380	ambiguous first P arrival
+NA_az340	XL.MG03..HHZ	55.9122	-120.4414	ambiguous first P arrival
+NA_az340	XL.MG04..HHZ	55.9914	-120.3380	ambiguous first P arrival
+NA_az340	XL.MG05..HHZ	55.8951	-120.3019	ambiguous first P arrival
+NA_az340	XL.MG06..HHZ	55.8721	-120.0415	ambiguous first P arrival
+NA_az340	XL.MG07..HHZ	55.7836	-120.4020	ambiguous first P arrival
+NA_az340	XL.MG08..HHZ	55.8412	-120.8731	ambiguous first P arrival
+NA_az340	XL.MG09..HHZ	55.7442	-120.7796	ambiguous first P arrival
+NA_az340	XP.CS08..BHZ	41.9275	-72.5960	polarity reversed
+NA_az340	XP.CS14..BHZ	41.9522	-71.8417	polarity reversed
+NA_az340	XP.CS15..BHZ	41.8946	-71.6551	polarity reversed
+AF_az100	XQ.LL1..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL2..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL3..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL4..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL5..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL6..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL7..HHZ	0.0000	0.0000	SNR below 2.0
+AF_az100	XQ.LL8..HHZ	0.0000	0.0000	SNR below 2.0
+NA_az340	XU.GRCO..HHZ	40.4466	-104.6382	ambiguous first P arrival
+NA_az340	XU.KE01..HHZ	40.3255	-104.5829	ambiguous first P arrival
+NA_az340	XU.LS02..HHZ	40.2506	-104.7057	ambiguous first P arrival
+NA_az340	YB.MOJA.00.HHZ	34.6670	-116.1775	ambiguous first P arrival
+NA_az340	YB.MOJB.00.HHZ	34.6807	-116.1550	ambiguous first P arrival
+NA_az340	YB.MOJC.00.HHZ	34.6855	-116.1338	polarity reversed
+NA_az340	YB.MOJD.00.HHZ	34.6930	-116.1148	ambiguous first P arrival
+NA_az340	YB.MOJE.00.HHZ	34.7000	-116.0824	ambiguous first P arrival
+NA_az340	YB.MOJI.00.HHZ	34.7381	-115.9552	ambiguous first P arrival
+NA_az340	YB.MOJJ.00.HHZ	34.7440	-115.9338	ambiguous first P arrival
+NA_az340	YB.MOJK.00.HHZ	34.7468	-115.9185	ambiguous first P arrival
+NA_az340	YB.MOJL.00.HHZ	34.7476	-115.8981	ambiguous first P arrival
+NA_az340	YB.MOJM.00.HHZ	34.7518	-115.8792	ambiguous first P arrival
+NA_az340	YB.MOJN.00.HHZ	34.7554	-115.8600	ambiguous first P arrival
+NA_az340	YB.MOJO.00.HHZ	34.7560	-115.8332	ambiguous first P arrival
+NA_az340	YB.MOJP.00.HHZ	34.7569	-115.8168	ambiguous first P arrival
+NA_az340	YB.MOJQ.00.HHZ	34.7609	-115.7952	ambiguous first P arrival
+NA_az340	YB.MOJR.00.HHZ	34.7603	-115.7735	ambiguous first P arrival
+NA_az340	YB.MOJS.00.HHZ	34.7729	-115.7439	ambiguous first P arrival
+NA_az340	YN.GVAR1..HHZ	33.6663	-116.7066	SNR below 2.0
+NA_az340	YN.JORD..HHZ	33.4722	-116.6450	low correlation with aligned P stack
+NA_az340	YN.TFRD..HHZ	33.4948	-116.6022	polarity reversed
+NA_az340	YO.KOTA..HHZ	60.1301	-124.0527	ambiguous first P arrival
+NA_az340	YO.TOAD..HHZ	58.8499	-125.2333	ambiguous first P arrival
+NA_az340	YV.ST01..HHZ	31.6074	-101.4638	ambiguous first P arrival
+NA_az340	YV.ST02..HHZ	31.6023	-101.4641	ambiguous first P arrival
+NA_az340	YV.ST03..HHZ	31.5973	-101.4637	ambiguous first P arrival
+NA_az340	YV.ST05..HHZ	31.5875	-101.4640	ambiguous first P arrival
+NA_az340	YV.ST06..HHZ	31.5819	-101.4568	ambiguous first P arrival
+NA_az340	YV.ST07..HHZ	31.5813	-101.4499	ambiguous first P arrival
+NA_az340	YV.ST08..HHZ	31.5818	-101.4421	ambiguous first P arrival
+NA_az340	YV.ST10..HHZ	31.5917	-101.4381	ambiguous first P arrival
+NA_az340	YV.ST11..HHZ	31.5973	-101.4380	ambiguous first P arrival
+NA_az340	YV.ST13..HHZ	31.6080	-101.4403	ambiguous first P arrival
+NA_az340	YX.UNM1..HHZ	36.9618	-104.8192	ambiguous first P arrival
+NA_az340	YX.UNM2..HHZ	36.8021	-104.8636	ambiguous first P arrival
+NA_az340	YX.UNM3..HHZ	36.8408	-105.0391	ambiguous first P arrival
+NA_az340	YX.UNM4..HHZ	36.9925	-105.0565	ambiguous first P arrival
+NA_az340	YX.UNM5..HHZ	37.1220	-104.7829	ambiguous first P arrival
+NA_az340	YX.UNM6..HHZ	37.3517	-104.7232	ambiguous first P arrival
+EU_az030	Z3.A165A.00.HHZ	46.9102	3.4984	polarity reversed
+EU_az030	Z3.A176A.00.HHZ	45.7178	4.0666	ambiguous first P arrival
+EU_az030	Z3.A184A.00.HHZ	44.8920	4.4516	ambiguous first P arrival
+EU_az030	Z3.A192B.00.HHZ	44.5006	4.5753	ambiguous first P arrival
+EU_az030	Z3.A201A.00.HHZ	43.5006	4.7917	ambiguous first P arrival
+NA_az340	ZC.MIDR..HHZ	18.9833	-69.0498	ambiguous first P arrival
+NA_az340	ZW.IFDF.00.HHZ	32.7756	-96.9044	ambiguous first P arrival
+Antarctica_az170	ZX.BRA09..HHZ	-62.3509	-58.0190	polarity reversed
+Antarctica_az170	ZX.BRA10..HHZ	-62.5418	-57.6636	polarity reversed

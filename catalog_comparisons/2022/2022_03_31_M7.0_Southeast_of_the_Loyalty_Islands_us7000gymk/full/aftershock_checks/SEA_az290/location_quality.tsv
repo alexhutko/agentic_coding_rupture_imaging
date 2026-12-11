@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+us6000dgb4	13	17.92438907557798	Used in location test
+us1000i3ui	17	16.73810898249994	Used in location test
+us7000h3h9	11	23.675351309776133	Used in location test
+us7000gyln	11	24.879426699297348	Used in location test
+us7000gz79	13	14.548330250560586	Used in location test
+us1000i0ez	0		Fewer than eight accepted first P arrivals
+us2000h9iv	0		Fewer than eight accepted first P arrivals
+us7000h7z0	0		Fewer than eight accepted first P arrivals
