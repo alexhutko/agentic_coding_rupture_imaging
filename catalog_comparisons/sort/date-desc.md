@@ -255,7 +255,7 @@ Sorted by date, descending.
 | 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 5 |
 | 2010-06-12 | [Nicobar Islands, India region](../2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md) | 7.5 | 10 |
 | 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 7 |
-| 2010-05-09 | [45 km SSW of Meulaboh, Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) | 7.2 | 5 |
+| 2010-05-09 | [45 km SSW of Meulaboh, Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) | 7.2 | 8 |
 | 2010-04-06 | [75 km E of Sinabang, Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md) | 7.8 | 9 |
 | 2010-04-04 | [Sierra El Mayor, B.C., Mexico](../2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) | 7.2 | 5 |
 | 2010-03-11 | [52 km NW of Santa Cruz, Chile](../2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md) | 7.0 | 4 |
@@ -405,5 +405,5 @@ Sorted by date, descending.
 | 2000-05-04 | [89 km E of Luwuk, Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) | 7.6 | 4 |
 | 2000-04-23 | [22 km NW of Añatuya, Argentina](../2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) | 7.0 | 2 |
 | 2000-03-28 | [Volcano Islands, Japan region](../2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md) | 7.6 | 3 |
-| 2000-02-25 | [Vanuatu region](../2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) | 7.1 | 3 |
+| 2000-02-25 | [Vanuatu region](../2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) | 7.1 | 2 |
 | 2000-01-08 | [117 km SSW of Hihifo, Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) | 7.2 | 4 |
