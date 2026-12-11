@@ -1,0 +1,5 @@
+aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
+us1000ecgj	30	20	6	6	6	6
+us10008vkq	30	20	6	3	0	0
+us1000cfb0	30	19	0	0	0	0
+us7000g7s9	30	21	1	1	1	0
