@@ -1,0 +1,74 @@
+array	station	latitude	longitude	reason
+AK_az000	AV.AMKA..BHZ	51.3784	179.3018	ambiguous first P arrival
+NA_az050	CI.CRP..BHZ	34.1362	-118.1270	polarity reversed
+NA_az050	CI.DLA..BHZ	33.8482	-118.0962	SNR below 2.0
+NA_az050	CI.LAF..BHZ	33.8689	-118.3314	SNR below 2.0
+NA_az050	CI.LGB..BHZ	33.9753	-118.1492	SNR below 2.0
+NA_az050	CI.LLS..BHZ	33.6845	-117.9430	SNR below 2.0
+NA_az050	CI.MLAC..BHZ	37.6302	-118.8361	polarity reversed
+NA_az050	CI.MSJ..BHZ	33.8080	-116.9679	low correlation with aligned P stack
+NA_az050	CI.PDM..BHZ	34.3034	-114.1415	SNR below 2.0
+NA_az050	CI.STC..BHZ	34.3030	-119.1868	SNR below 2.0
+ANT_az160	ER.RAY..BHZ	-77.521973	167.147461	array left out, grade D
+NEC_az300	GE.PMG.00.BHZ	-9.4092	147.1539	SNR below 2.0
+AU_az246	II.TAU.00.BHZ	-42.9082	147.3210	polarity reversed
+NEC_az300	IU.PMG.00.BHZ	-9.4047	147.1597	SNR below 2.0
+NA_az050	IU.POHA.00.BHZ	19.7573	-155.5326	SNR below 2.0
+NA_az050	NC.KCT..HHZ	40.4756	-124.3375	polarity reversed
+EA_az314	PS.MCSJ..BHZ	24.2900	153.9780	polarity reversed
+NA_az050	TA.K01A..BHZ	42.8088	-124.4692	polarity reversed
+NA_az050	TO.CHIO.01.HHZ	20.9761	-98.7337	flat trace
+NA_az050	TO.ELPO.01.HHZ	17.5939	-99.5152	SNR below 2.0
+NA_az050	TO.MULU.01.HHZ	19.4368	-99.1296	SNR below 2.0
+NA_az050	TO.OCOT.01.HHZ	17.2527	-99.5059	SNR below 2.0
+NA_az050	TO.PEMU.01.HHZ	20.8316	-98.7630	flat trace
+NA_az050	TO.SJVH.01.HHZ	18.6587	-99.2592	SNR below 2.0
+NA_az050	TO.TEMI.01.HHZ	18.8292	-99.2442	SNR below 2.0
+NA_az050	TO.TONI.01.HHZ	19.2124	-99.1460	SNR below 2.0
+NA_az050	TO.TOSU.01.HHZ	19.1636	-99.1446	SNR below 2.0
+NEC_az300	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+NEC_az300	X2.279..BHZ	39.6881	110.7240	SNR below 2.0
+SA_az138	XJ.CHAC..HHZ	-47.11742	-72.485832	array left out, grade D
+SA_az138	XJ.COCH..HHZ	-47.316528	-72.56958	array left out, grade D
+SA_az138	XJ.GUAD..HHZ	-46.8629	-72.692574	array left out, grade D
+SA_az138	XJ.HUDS..HHZ	-45.886181	-73.220688	array left out, grade D
+SA_az138	XJ.LATA..HHZ	-44.744282	-71.674797	array left out, grade D
+SA_az138	XJ.LOVE..HHZ	-46.191669	-72.797638	array left out, grade D
+SA_az138	XJ.MURT..HHZ	-46.455002	-72.68	array left out, grade D
+SA_az138	XJ.PSAN..HHZ	-46.592491	-72.542374	array left out, grade D
+SA_az138	XJ.TRANB..HHZ	-46.635441	-72.839523	array left out, grade D
+NA_az050	XK.UT59.30.BHZ	37.9790	-111.1982	SNR below 2.0
+NA_az050	XT.OT03.01.BHZ	44.4072	-122.4669	bad values
+NA_az050	XT.OT05.01.BHZ	43.8565	-121.4771	bad values
+NA_az050	XT.OT06.01.BHZ	43.4462	-120.8149	bad values
+NA_az050	XT.OT09.01.BHZ	42.6844	-119.1918	bad values
+NA_az050	XT.OT12.01.BHZ	41.7351	-117.6942	bad values
+ANT_az160	XV.MCM1.01.HHZ	-77.849998	166.550003	array left out, grade D
+NA_az050	XY.BN12.01.BHZ	54.3580	-128.5640	SNR below 2.0
+NA_az050	YH.POLE..HHZ	36.0055	-120.5744	response removal failed
+SA_az138	YJ.AGU01..BHZ	-45.150799	-73.508904	array left out, grade D
+SA_az138	YJ.AMG01..BHZ	-44.747501	-72.2136	array left out, grade D
+SA_az138	YJ.BAK01..BHZ	-47.183998	-71.973503	array left out, grade D
+SA_az138	YJ.CAL01..BHZ	-45.479301	-71.6035	array left out, grade D
+SA_az138	YJ.CHC01..BHZ	-46.541401	-71.7351	array left out, grade D
+ANT_az160	YJ.CHN01..BHZ	-46.9179	-72.7351	array left out, grade D
+SA_az138	YJ.COY01..BHZ	-45.5639	-72.091103	array left out, grade D
+SA_az138	YJ.CTS01..BHZ	-44.733898	-72.679604	array left out, grade D
+SA_az138	YJ.FNL01..BHZ	-46.551601	-72.221901	array left out, grade D
+SA_az138	YJ.HUM01..BHZ	-45.5578	-73.959099	array left out, grade D
+SA_az138	YJ.IBJ01..BHZ	-44.686001	-73.989899	array left out, grade D
+SA_az138	YJ.IMG01..BHZ	-44.401699	-73.0914	array left out, grade D
+SA_az138	YJ.ISM01..BHZ	-45.927601	-73.8312	array left out, grade D
+SA_az138	YJ.JEI02..BHZ	-46.831799	-71.995102	array left out, grade D
+SA_az138	YJ.SAD01..BHZ	-46.752899	-74.4599	array left out, grade D
+NA_az050	YS.PL05..BHZ	21.5070	-154.9944	SNR below 2.0
+NA_az050	YS.PL08..BHZ	20.8926	-153.2921	polarity reversed
+NA_az050	YS.PL10..BHZ	19.9791	-153.9024	SNR below 2.0
+NA_az050	YS.PL17..BHZ	18.4814	-152.1324	ambiguous first P arrival
+NA_az050	YS.PL20..BHZ	17.2975	-153.7008	polarity reversed
+NA_az050	YS.PL31..BHZ	18.7750	-156.4651	SNR below 2.0
+NA_az050	YS.PL33..BHZ	19.4777	-156.5101	polarity reversed
+NA_az050	YS.PL34..BHZ	19.8327	-156.9320	SNR below 2.0
+NA_az050	ZL.I01..BHZ	26.7139	-110.4672	ambiguous first P arrival
+NA_az050	ZL.N06..BHZ	27.1743	-111.1536	ambiguous first P arrival
+NA_az050	ZX.JOC..BHZ	34.0740	-106.9191	SNR below 2.0
