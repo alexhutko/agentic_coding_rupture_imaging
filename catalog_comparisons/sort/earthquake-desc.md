@@ -33,7 +33,7 @@ Sorted by earthquake, descending.
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 6 |
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) | 7.1 | 6 |
 | 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) | 7.2 | 3 |
-| 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) | 7.3 | 3 |
+| 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) | 7.3 | 6 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 6 |
 | 2021-08-12 | [South Sandwich Islands](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
 | 2020-06-18 | [south of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) | 7.4 | 10 |
@@ -132,7 +132,7 @@ Sorted by earthquake, descending.
 | 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 12 |
 | 2003-07-15 | [Carlsberg Ridge](../2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md) | 7.6 | 5 |
 | 2015-05-30 | [Bonin Islands, Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) | 7.8 | 12 |
-| 2010-12-21 | [Bonin Islands, Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) | 7.4 | 8 |
+| 2010-12-21 | [Bonin Islands, Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) | 7.4 | 12 |
 | 2000-08-06 | [Bonin Islands, Japan region](../2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) | 7.4 | 3 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) | 8.4 | 6 |
 | 2023-11-08 | [Banda Sea](../2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) | 7.1 | 1 |
@@ -141,7 +141,7 @@ Sorted by earthquake, descending.
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/full/README.md) | 7.1 | 4 |
 | 2007-09-30 | [Auckland Islands, New Zealand region](../2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md) | 7.4 | 4 |
 | 2001-06-23 | [Arequipa, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
-| 2025-12-08 | [Aomori Prefecture, Japan](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md) | 7.6 | 4 |
+| 2025-12-08 | [Aomori Prefecture, Japan](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md) | 7.6 | 10 |
 | 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
 | 2009-07-15 | [97 km WSW of Te Anau, New Zealand](../2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/full/README.md) | 7.8 | 5 |
 | 2007-09-02 | [97 km S of Lata, Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 6 |
@@ -150,7 +150,7 @@ Sorted by earthquake, descending.
 | 2004-09-05 | [94 km SE of Shing?, Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) | 7.2 | 9 |
 | 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 2 |
 | 2014-04-12 | [93 km SSE of Kirakira, Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.md) | 7.6 | 9 |
-| 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 3 |
+| 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
 | 2014-04-18 | [9 km ENE of Coyuquilla Norte, Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) | 7.2 | 4 |
 | 2012-08-31 | [89 km E of Sulangan, Philippines](../2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/full/README.md) | 7.6 | 11 |
 | 2000-05-04 | [89 km E of Luwuk, Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) | 7.6 | 4 |
@@ -165,11 +165,11 @@ Sorted by earthquake, descending.
 | 2009-11-09 | [77 km ENE of Ba, Fiji](../2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/full/README.md) | 7.3 | 10 |
 | 2000-05-12 | [75 km N of San Antonio de los Cobres, Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md) | 7.2 | 1 |
 | 2010-04-06 | [75 km E of Sinabang, Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md) | 7.8 | 9 |
-| 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 4 |
+| 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |
 | 2010-07-23 | [72 km S of Panubigan, Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) | 7.5 | 6 |
 | 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 6 |
-| 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 9 |
+| 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 0 |
 | 2014-04-19 | [70 km SW of Panguna, Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/full/README.md) | 7.5 | 7 |
 | 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
@@ -177,7 +177,7 @@ Sorted by earthquake, descending.
 | 2016-12-08 | [69 km WSW of Kirakira, Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) | 7.8 | 11 |
 | 2001-10-12 | [69 km SSE of Inarajan Village, Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 5 |
 | 2012-04-12 | [69 km ENE of San Luis, Mexico](../2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md) | 7.0 | 2 |
-| 2010-07-23 | [68 km W of Gadung, Philippines](../2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) | 7.3 | 5 |
+| 2010-07-23 | [68 km W of Gadung, Philippines](../2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) | 7.3 | 8 |
 | 2002-09-08 | [68 km ESE of Aitape, Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) | 7.6 | 2 |
 | 2002-03-31 | [67 km ENE of Hualien City, Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) | 7.1 | 5 |
 | 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 5 |
@@ -254,7 +254,7 @@ Sorted by earthquake, descending.
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
 | 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 5 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
-| 2008-11-24 | [284 km WSW of Mil’kovo, Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) | 7.3 | 9 |
+| 2008-11-24 | [284 km WSW of Mil’kovo, Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) | 7.3 | 12 |
 | 2004-12-26 | [284 km WNW of Sabang, Indonesia](../2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) | 7.2 | 4 |
 | 2001-01-13 | [28 km SSW of Puerto El Triunfo, El Salvador](../2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) | 7.7 | 4 |
 | 2004-02-05 | [28 km S of Nabire, Indonesia](../2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/full/README.md) | 7.0 | 4 |
@@ -310,7 +310,7 @@ Sorted by earthquake, descending.
 | 2013-07-07 | [190 km ENE of Kokopo, Papua New Guinea](../2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/full/README.md) | 7.3 | 9 |
 | 2010-09-03 | [19 km NE of Methven, New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) | 7.0 | 1 |
 | 2023-12-02 | [19 km E of Gamut, Philippines](../2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md) | 7.6 | 8 |
-| 2017-01-10 | [189 km SSE of Tabiauan, Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/full/README.md) | 7.3 | 2 |
+| 2017-01-10 | [189 km SSE of Tabiauan, Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/full/README.md) | 7.3 | 9 |
 | 2018-12-20 | [187 km SE of Ust’-Kamchatsk Staryy, Russia](../2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/full/README.md) | 7.3 | 6 |
 | 2015-11-24 | [185 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md) | 7.6 | 5 |
 | 2021-03-04 | [182 km NE of Gisborne, New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 9 |
@@ -358,7 +358,7 @@ Sorted by earthquake, descending.
 | 2003-10-31 | [133 km ESE of Ishinomaki, Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 5 |
 | 2015-05-05 | [131 km SSW of Kokopo, Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md) | 7.5 | 7 |
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
-| 2026-04-01 | [129 km ESE of Bitung, Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) | 7.4 | 6 |
+| 2026-04-01 | [129 km ESE of Bitung, Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) | 7.4 | 9 |
 | 2024-01-22 | [128 km WNW of Aykol, China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/full/README.md) | 7.0 | 5 |
 | 2007-01-21 | [126 km WNW of Ternate, Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) | 7.5 | 5 |
 | 2003-01-20 | [126 km W of Kirakira, Solomon Islands](../2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/full/README.md) | 7.3 | 3 |
@@ -368,8 +368,8 @@ Sorted by earthquake, descending.
 | 2010-02-27 | [124 km W of Lebu, Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) | 7.4 | 2 |
 | 2020-01-28 | [123 km NNW of Lucea, Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md) | 7.7 | 4 |
 | 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 5 |
-| 2011-03-09 | [120 km SE of ?funato, Japan](../2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) | 7.3 | 2 |
-| 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 4 |
+| 2011-03-09 | [120 km SE of ?funato, Japan](../2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) | 7.3 | 9 |
+| 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 8 |
 | 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 2 |
 | 2003-09-25 | [119 km ESE of Shizunai-furukawach?, Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) | 7.4 | 4 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
