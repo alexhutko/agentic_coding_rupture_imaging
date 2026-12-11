@@ -158,7 +158,7 @@ Sorted by earthquake, descending.
 | 2009-01-03 | [86 km WNW of Manokwari, Indonesia](../2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/full/README.md) | 7.4 | 6 |
 | 2017-11-19 | [85 km ENE of Tadine, New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 9 |
 | 2023-05-10 | [82 km WNW of Hihifo, Tonga](../2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) | 7.6 | 11 |
-| 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 4 |
+| 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 9 |
 | 2016-01-30 | [80 km S of Mil’kovo, Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md) | 7.2 | 13 |
 | 2006-04-20 | [80 km NE of Tilichiki, Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/full/README.md) | 7.6 | 7 |
 | 2013-04-16 | [79 km ESE of Kh?sh, Iran](../2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.md) | 7.7 | 11 |
@@ -317,7 +317,7 @@ Sorted by earthquake, descending.
 | 2023-08-28 | [180 km NNE of Gili Air, Indonesia](../2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 8 |
 | 2007-11-29 | [18 km WNW of Basse-Pointe, Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/full/README.md) | 7.4 | 6 |
 | 2022-11-22 | [18 km SW of Malango, Solomon Islands](../2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
-| 2011-07-10 | [177 km ESE of Ishinomaki, Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 3 |
+| 2011-07-10 | [177 km ESE of Ishinomaki, Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 10 |
 | 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 7 |
 | 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 8 |
 | 2001-01-26 | [17 km NW of Bhach?u, India](../2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) | 7.7 | 8 |
@@ -372,14 +372,14 @@ Sorted by earthquake, descending.
 | 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 8 |
 | 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 5 |
 | 2003-09-25 | [119 km ESE of Shizunai-furukawach?, Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) | 7.4 | 4 |
-| 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
+| 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 7 |
 | 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 9 |
 | 2011-01-13 | [118 km NNE of Tadine, New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md) | 7.0 | 8 |
 | 2004-09-05 | [118 km ESE of Shing?, Japan](../2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/full/README.md) | 7.4 | 5 |
 | 2000-01-08 | [117 km SSW of Hihifo, Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) | 7.2 | 4 |
 | 2003-05-26 | [116 km NE of Tobelo, Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 6 |
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
-| 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
+| 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 8 |
 | 2013-09-24 | [113 km NW of Bela, Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 9 |
 | 2013-02-06 | [112 km WSW of Lata, Solomon Islands](../2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 4 |
 | 2014-04-13 | [112 km S of Kirakira, Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/full/README.md) | 7.4 | 9 |

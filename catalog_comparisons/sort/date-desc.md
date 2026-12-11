@@ -98,7 +98,7 @@ Sorted by date, descending.
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 10 |
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 11 |
-| 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
+| 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 8 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
 | 2020-06-18 | [south of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) | 7.4 | 10 |
 | 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 12 |
@@ -119,7 +119,7 @@ Sorted by date, descending.
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) | 7.1 | 10 |
 | 2018-12-05 | [166 km ESE of Tadine, New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md) | 7.5 | 10 |
 | 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 13 |
-| 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
+| 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 7 |
 | 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md) | 7.5 | 8 |
 | 2018-09-06 | [45 km S of Levuka, Fiji](../2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.md) | 7.9 | 10 |
 | 2018-08-29 | [238 km ESE of Tadine, New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/full/README.md) | 7.1 | 8 |
@@ -163,7 +163,7 @@ Sorted by date, descending.
 | 2015-09-16 | [Illapel, Chile](../2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md) | 8.3 | 7 |
 | 2015-09-16 | [25 km WNW of Illapel, Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md) | 7.0 | 1 |
 | 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 6 |
-| 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 4 |
+| 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 9 |
 | 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 3 |
 | 2015-05-30 | [Bonin Islands, Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) | 7.8 | 12 |
 | 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) | 7.3 | 11 |
@@ -228,7 +228,7 @@ Sorted by date, descending.
 | 2011-08-24 | [64 km ESE of Contamana, Peru](../2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) | 7.0 | 5 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 5 |
 | 2011-08-20 | [64 km S of Port-Vila, Vanuatu](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 6 |
-| 2011-07-10 | [177 km ESE of Ishinomaki, Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 3 |
+| 2011-07-10 | [177 km ESE of Ishinomaki, Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 10 |
 | 2011-07-06 | [Kermadec Islands region](../2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) | 7.6 | 10 |
 | 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 12 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 9 |
