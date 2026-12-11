@@ -72,7 +72,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_EU_az005.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 40 isolated maxima from 11 to 75 s, weighted by beam power. Its slope is 1.91 km/s and its free intercept is 7.7 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 5°). N stations = 1355. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 40 isolated maxima from 11 to 75 s, weighted by beam power. Its slope is 1.91 km/s and its free intercept is 7.7 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 5°). N stations = 1355. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_EU_az005.pdf)**
 
@@ -96,7 +96,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_NA_az090.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 43 isolated maxima from 11 to 104 s, weighted by beam power. Its slope is 2.66 km/s and its free intercept is -39.9 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 90°). N stations = 380. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 43 isolated maxima from 11 to 104 s, weighted by beam power. Its slope is 2.66 km/s and its free intercept is -39.9 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 90°). N stations = 380. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_NA_az090.pdf)**
 
@@ -120,7 +120,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_AS_az300.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 300°). N stations = 82. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 300°). N stations = 82. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_AS_az300.pdf)**
 
@@ -144,7 +144,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_NA_az040.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 32 isolated maxima from 11 to 91 s, weighted by beam power. Its slope is 2.63 km/s and its free intercept is -44.2 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 40°). N stations = 84. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 32 isolated maxima from 11 to 91 s, weighted by beam power. Its slope is 2.63 km/s and its free intercept is -44.2 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 40°). N stations = 84. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_NA_az040.pdf)**
 
@@ -168,7 +168,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_PAC_az200.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 200°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 200°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_PAC_az200.pdf)**
 
@@ -192,7 +192,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_AU_az250.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 250°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 250°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_AU_az250.pdf)**
 
@@ -216,7 +216,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_JK_az276.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 276°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 276°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_JK_az276.pdf)**
 
@@ -240,7 +240,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_CAR_az084.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 84°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 84°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_CAR_az084.pdf)**
 
@@ -264,7 +264,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_SEA_az281.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 281°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 281°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_SEA_az281.pdf)**
 
@@ -288,7 +288,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_WA_az349.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 349°). N stations = 163. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 349°). N stations = 163. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_WA_az349.pdf)**
 
@@ -312,7 +312,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_SA_az095.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 95°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 95°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_SA_az095.pdf)**
 
@@ -336,7 +336,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_EA_az283.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 283°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 283°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_EA_az283.pdf)**
 
@@ -360,7 +360,7 @@ Figure 1. Vertical P seismograms for Chignik, Alaska. The map colors accepted st
 
 **[Beam power and source locations](Chignik_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 56. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Chignik, Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 56. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Chignik_fig3_velocity_GLOBAL_LF.pdf)**
 

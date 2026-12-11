@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_EU_az310.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 310°). N stations = 138. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 310°). N stations = 138. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_EU_az310.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_NEC_az040.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 40°). N stations = 57. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 40°). N stations = 57. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_NEC_az040.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_EU_az000.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_EU_az000.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_JP_az090.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 11 isolated maxima from 15 to 39 s, weighted by beam power. Its slope is 6.52 km/s and its free intercept is -103.4 km. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 90°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 11 isolated maxima from 15 to 39 s, weighted by beam power. Its slope is 6.52 km/s and its free intercept is -103.4 km. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 90°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_JP_az090.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_WA_az293.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 293°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 293°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_WA_az293.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_EA_az063.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 63°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 63°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_EA_az063.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Bhach u India. The map colors accepted stat
 
 **[Beam power and source locations](Bhach_u_India_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 44. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bhach u India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 44. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bhach_u_India_fig3_velocity_GLOBAL_LF.pdf)**
 

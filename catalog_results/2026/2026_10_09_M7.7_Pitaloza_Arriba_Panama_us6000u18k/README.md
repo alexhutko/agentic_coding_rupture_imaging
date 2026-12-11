@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors acce
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_AK_az330.pdf)**
 
-Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 330°). N stations = 355. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 330°). N stations = 355. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pitaloza_Arriba_Panama_fig3_velocity_AK_az330.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors acce
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 323. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 323. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pitaloza_Arriba_Panama_fig3_velocity_EU_az030.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors acce
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_SA_az150.pdf)**
 
-Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 150°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 150°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pitaloza_Arriba_Panama_fig3_velocity_SA_az150.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors acce
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_SA_az158.pdf)**
 
-Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 158°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pitaloza Arriba Panama. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 158°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pitaloza_Arriba_Panama_fig3_velocity_SA_az158.pdf)**
 

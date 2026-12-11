@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 
 LETTERS = "ABCD"
+COMBINE = "A"  # only arrays with this grade take part when several arrays are combined
 AGREE_KM = 50.0  # two methods agree when their sources are this close in the same second
 CLUTTER = 0.20  # share of the BP map brighter than 20% of its maximum
 
@@ -68,7 +69,7 @@ def bp_grade(stations, distance_range, azimuth_range, clutter, seconds, other=()
     """
     lost, left_out, reasons = array_shape(stations, distance_range, azimuth_range)
     if not one_point_fits:
-        # In images with more stations, 7 of 36 such arrays agreed with the largest array.
+        # In images with more stations, 27 of 117 such arrays agreed with the largest array.
         left_out = True
         reasons.append("the image of one point is larger than the map")
     if clutter > CLUTTER:

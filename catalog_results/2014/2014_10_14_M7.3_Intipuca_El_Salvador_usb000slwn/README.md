@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Intipuca El Salvador. The map colors accept
 
 **[Beam power and source locations](Intipuca_El_Salvador_fig2_summary_EU_az035.pdf)**
 
-Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 497. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 497. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Intipuca_El_Salvador_fig3_velocity_EU_az035.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Intipuca El Salvador. The map colors accept
 
 **[Beam power and source locations](Intipuca_El_Salvador_fig2_summary_AK_az315.pdf)**
 
-Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 315°). N stations = 105. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 315°). N stations = 105. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Intipuca_El_Salvador_fig3_velocity_AK_az315.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Intipuca El Salvador. The map colors accept
 
 **[Beam power and source locations](Intipuca_El_Salvador_fig2_summary_SA_az140.pdf)**
 
-Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 140°). N stations = 78. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 140°). N stations = 78. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Intipuca_El_Salvador_fig3_velocity_SA_az140.pdf)**
 
@@ -147,7 +147,7 @@ Figure 1. Vertical P seismograms for Intipuca El Salvador. The map colors accept
 
 **[Beam power and source locations](Intipuca_El_Salvador_fig2_summary_AF_az085.pdf)**
 
-Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 85°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 85°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Intipuca_El_Salvador_fig3_velocity_AF_az085.pdf)**
 
@@ -171,7 +171,7 @@ Figure 1. Vertical P seismograms for Intipuca El Salvador. The map colors accept
 
 **[Beam power and source locations](Intipuca_El_Salvador_fig2_summary_SA_az149.pdf)**
 
-Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 149°). N stations = 78. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Intipuca El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 149°). N stations = 78. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Intipuca_El_Salvador_fig3_velocity_SA_az149.pdf)**
 

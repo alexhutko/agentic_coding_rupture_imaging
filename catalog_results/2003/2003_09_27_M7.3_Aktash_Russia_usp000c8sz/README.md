@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_EU_az300.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 300°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 300°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_EU_az300.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_NA_az005.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 5°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 5°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_NA_az005.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_JP_az110.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 110°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 110°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_JP_az110.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_AF_az240.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 5 isolated maxima from 21 to 79 s, weighted by beam power. Its slope is -1.40 km/s and its free intercept is 195.1 km. Each curve in panel c is normalized to its own maximum. Africa (azimuth 240°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 5 isolated maxima from 21 to 79 s, weighted by beam power. Its slope is -1.40 km/s and its free intercept is 195.1 km. Each curve in panel c is normalized to its own maximum. Africa (azimuth 240°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_AF_az240.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_WA_az265.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 265°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 265°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_WA_az265.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_EA_az112.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 7 isolated maxima from 11 to 79 s, weighted by beam power. Its slope is 1.42 km/s and its free intercept is 41.5 km. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 112°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 7 isolated maxima from 11 to 79 s, weighted by beam power. Its slope is 1.42 km/s and its free intercept is 41.5 km. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 112°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_EA_az112.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Aktash Russia. The map colors accepted stat
 
 **[Beam power and source locations](Aktash_Russia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Aktash Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Aktash_Russia_fig3_velocity_GLOBAL_LF.pdf)**
 

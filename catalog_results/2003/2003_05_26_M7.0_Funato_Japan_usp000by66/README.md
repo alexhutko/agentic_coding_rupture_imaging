@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Funato Japan. The map colors accepted stati
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_EU_az320.pdf)**
 
-Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 192. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 192. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Funato_Japan_fig3_velocity_EU_az320.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Funato Japan. The map colors accepted stati
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_NA_az035.pdf)**
 
-Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 128. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 128. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Funato_Japan_fig3_velocity_NA_az035.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Funato Japan. The map colors accepted stati
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_AS_az270.pdf)**
 
-Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 270°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 270°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Funato_Japan_fig3_velocity_AS_az270.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Funato Japan. The map colors accepted stati
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_WA_az303.pdf)**
 
-Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 303°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 303°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Funato_Japan_fig3_velocity_WA_az303.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Funato Japan. The map colors accepted stati
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Funato Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Funato_Japan_fig3_velocity_GLOBAL_LF.pdf)**
 

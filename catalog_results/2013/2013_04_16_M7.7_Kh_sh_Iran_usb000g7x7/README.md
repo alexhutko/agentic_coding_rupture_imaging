@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_EU_az315.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 466. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 466. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_EU_az315.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_AK_az005.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 5°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 5°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_AK_az005.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_JP_az095.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 95°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 95°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_JP_az095.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_AF_az210.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 210°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 210°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_AF_az210.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_NEC_az045.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 45°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 45°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_NEC_az045.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_WA_az306.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 306°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 306°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_WA_az306.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_EA_az071.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 71°). N stations = 72. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 71°). N stations = 72. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_EA_az071.pdf)**
 
@@ -242,7 +242,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_AU_az120.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_AU_az120.pdf)**
 
@@ -266,7 +266,7 @@ Figure 1. Vertical P seismograms for Kh sh Iran. The map colors accepted station
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 15. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kh sh Iran. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 15. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kh_sh_Iran_fig3_velocity_GLOBAL_LF.pdf)**
 

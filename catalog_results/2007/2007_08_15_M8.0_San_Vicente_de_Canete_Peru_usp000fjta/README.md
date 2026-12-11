@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Pisco, Peru. The map colors accepted statio
 
 **[Beam power and source locations](Pisco_fig2_summary_NA_az345.pdf)**
 
-Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 345°). N stations = 720. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 345°). N stations = 720. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pisco_fig3_velocity_NA_az345.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Pisco, Peru. The map colors accepted statio
 
 **[Beam power and source locations](Pisco_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pisco_fig3_velocity_EU_az030.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Pisco, Peru. The map colors accepted statio
 
 **[Beam power and source locations](Pisco_fig2_summary_ANT_az170.pdf)**
 
-Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 20 isolated maxima from 14 to 149 s, weighted by beam power. Its slope is 1.77 km/s and its free intercept is 11.2 km. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 12. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
+Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 20 isolated maxima from 14 to 149 s, weighted by beam power. Its slope is 1.77 km/s and its free intercept is 11.2 km. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 12. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
 
 **[Rupture migration](Pisco_fig3_velocity_ANT_az170.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Pisco, Peru. The map colors accepted statio
 
 **[Beam power and source locations](Pisco_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pisco, Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pisco_fig3_velocity_GLOBAL_LF.pdf)**
 

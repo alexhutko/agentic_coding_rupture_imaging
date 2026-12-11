@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stati
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 307. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 307. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Inapari_Peru_fig3_velocity_EU_az030.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stati
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_NA_az340.pdf)**
 
-Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 295. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 295. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Inapari_Peru_fig3_velocity_NA_az340.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stati
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_ANT_az170.pdf)**
 
-Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 15. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
+Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 15. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
 
 **[Rupture migration](Inapari_Peru_fig3_velocity_ANT_az170.pdf)**
 
@@ -147,7 +147,7 @@ Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stati
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_AF_az100.pdf)**
 
-Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 100°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 100°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Inapari_Peru_fig3_velocity_AF_az100.pdf)**
 
@@ -171,7 +171,7 @@ Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stati
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 23. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Inapari Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 23. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Inapari_Peru_fig3_velocity_GLOBAL_LF.pdf)**
 

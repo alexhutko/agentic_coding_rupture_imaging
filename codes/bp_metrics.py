@@ -1212,7 +1212,7 @@ def write_summary(filename, ev, par, run, results):
         add("  arrays in the sum: %s" % ", ".join(res["members"]))
         if len(res["left_out"]) > 0:
             add(
-                "  left out because of quality grade C or D: %s"
+                "  left out because of a quality grade below A, or stations shared with another array: %s"
                 % ", ".join(res["left_out"])
             )
         lines.extend(metric_lines(res["m_root"], res["arf_root"], "  "))

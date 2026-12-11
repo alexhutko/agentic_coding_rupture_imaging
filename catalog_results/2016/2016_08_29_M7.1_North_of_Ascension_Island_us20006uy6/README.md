@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for North of Ascension Island. The map colors a
 
 **[Beam power and source locations](North_of_Ascension_Island_fig2_summary_EU_az025.pdf)**
 
-Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 452. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 452. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](North_of_Ascension_Island_fig3_velocity_EU_az025.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for North of Ascension Island. The map colors a
 
 **[Beam power and source locations](North_of_Ascension_Island_fig2_summary_SA_az245.pdf)**
 
-Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 245°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 245°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](North_of_Ascension_Island_fig3_velocity_SA_az245.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for North of Ascension Island. The map colors a
 
 **[Beam power and source locations](North_of_Ascension_Island_fig2_summary_WA_az041.pdf)**
 
-Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 41°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 41°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](North_of_Ascension_Island_fig3_velocity_WA_az041.pdf)**
 

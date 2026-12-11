@@ -69,7 +69,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AS_az335.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 335°). N stations = 127. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 335°). N stations = 127. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_AS_az335.pdf)**
 
@@ -93,7 +93,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AK_az045.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 45°). N stations = 131. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 45°). N stations = 131. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_AK_az045.pdf)**
 
@@ -117,7 +117,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AU_az135.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 135°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 135°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_AU_az135.pdf)**
 
@@ -141,7 +141,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AF_az270.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 270°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 270°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_AF_az270.pdf)**
 
@@ -165,7 +165,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_JP_az000.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 0°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 0°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_JP_az000.pdf)**
 
@@ -189,7 +189,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_JK_az008.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 8°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 8°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_JK_az008.pdf)**
 
@@ -213,7 +213,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_SEA_az312.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 312°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 312°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_SEA_az312.pdf)**
 
@@ -237,7 +237,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_EA_az328.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 328°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 328°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_EA_az328.pdf)**
 
@@ -261,7 +261,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_EA_az009.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 9°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 9°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_EA_az009.pdf)**
 
@@ -285,7 +285,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AU_az153.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 153°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 153°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_AU_az153.pdf)**
 
@@ -309,7 +309,7 @@ Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Banda_Sea_fig3_velocity_GLOBAL_LF.pdf)**
 

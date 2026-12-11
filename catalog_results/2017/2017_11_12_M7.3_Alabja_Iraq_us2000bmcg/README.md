@@ -71,7 +71,7 @@ Figure 1. Vertical P seismograms for Alabja Iraq. The map colors accepted statio
 
 **[Beam power and source locations](Alabja_Iraq_fig2_summary_EU_az310.pdf)**
 
-Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 310°). N stations = 327. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 310°). N stations = 327. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Alabja_Iraq_fig3_velocity_EU_az310.pdf)**
 
@@ -95,7 +95,7 @@ Figure 1. Vertical P seismograms for Alabja Iraq. The map colors accepted statio
 
 **[Beam power and source locations](Alabja_Iraq_fig2_summary_AK_az000.pdf)**
 
-Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 221. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 221. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Alabja_Iraq_fig3_velocity_AK_az000.pdf)**
 
@@ -119,7 +119,7 @@ Figure 1. Vertical P seismograms for Alabja Iraq. The map colors accepted statio
 
 **[Beam power and source locations](Alabja_Iraq_fig2_summary_AS_az100.pdf)**
 
-Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 100°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 100°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Alabja_Iraq_fig3_velocity_AS_az100.pdf)**
 
@@ -143,7 +143,7 @@ Figure 1. Vertical P seismograms for Alabja Iraq. The map colors accepted statio
 
 **[Beam power and source locations](Alabja_Iraq_fig2_summary_EU_az260.pdf)**
 
-Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 260°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 260°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Alabja_Iraq_fig3_velocity_EU_az260.pdf)**
 
@@ -167,7 +167,7 @@ Figure 1. Vertical P seismograms for Alabja Iraq. The map colors accepted statio
 
 **[Beam power and source locations](Alabja_Iraq_fig2_summary_AF_az190.pdf)**
 
-Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 190°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 190°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Alabja_Iraq_fig3_velocity_AF_az190.pdf)**
 
@@ -191,7 +191,7 @@ Figure 1. Vertical P seismograms for Alabja Iraq. The map colors accepted statio
 
 **[Beam power and source locations](Alabja_Iraq_fig2_summary_EA_az077.pdf)**
 
-Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 77°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Alabja Iraq. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 77°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Alabja_Iraq_fig3_velocity_EA_az077.pdf)**
 

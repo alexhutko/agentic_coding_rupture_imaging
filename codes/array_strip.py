@@ -25,7 +25,8 @@ def settings(path):
 def draw_maps(axes, folder, event, point_source=False, titles=True, dot=14):
     """Draw the maps on three axes. Returns the circles, for a color bar.
 
-    point_source: a red line where the image of one point source at the star is half as bright as its peak.
+    point_source: a red oval on the BP map, the contour at 50% of the peak of the array response function (ARF).
+    The ARF is the BP image of a synthetic point source at the star, with the same stations and weights.
     """
     info = settings(next(folder.glob("*_settings.tsv")))
     where = {"lat": float(event["lat"]), "lon": float(event["lon"])}

@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_AS_az330.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 330°). N stations = 136. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 330°). N stations = 136. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_AS_az330.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_AK_az015.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 15°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 15°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_AK_az015.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_Antarctica_az165.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 165°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 165°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_Antarctica_az165.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_AU_az165.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 165°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 165°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_AU_az165.pdf)**
 
@@ -166,7 +166,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_AS_az260.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 260°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 260°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_AS_az260.pdf)**
 
@@ -190,7 +190,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_AU_az115.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 6 isolated maxima from 23 to 111 s, weighted by beam power. Its slope is 2.28 km/s and its free intercept is -4.6 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 115°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 6 isolated maxima from 23 to 111 s, weighted by beam power. Its slope is 2.28 km/s and its free intercept is -4.6 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 115°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_AU_az115.pdf)**
 
@@ -214,7 +214,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_JK_az358.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 358°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 358°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_JK_az358.pdf)**
 
@@ -238,7 +238,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_SEA_az272.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 272°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 272°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_SEA_az272.pdf)**
 
@@ -262,7 +262,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_EA_az330.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 330°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 330°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_EA_az330.pdf)**
 
@@ -286,7 +286,7 @@ Figure 1. Vertical P seismograms for Manokwari Indonesia. The map colors accepte
 
 **[Beam power and source locations](Manokwari_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 13. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Manokwari Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 13. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Manokwari_Indonesia_fig3_velocity_GLOBAL_LF.pdf)**
 

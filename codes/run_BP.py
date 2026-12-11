@@ -50,6 +50,7 @@ import bp_data  # noqa: E402
 import bp_metrics  # noqa: E402
 import bp_params  # noqa: E402
 import bp_stack  # noqa: E402
+import grades  # noqa: E402
 import imaging_options
 import sebp
 
@@ -1360,7 +1361,7 @@ def main():
             if (
                 multiple_regional
                 and res["kind"] == "regional" and not res["overlaps"]
-                and res["grade"] in ("A", "B")
+                and res["grade"] == grades.COMBINE
             ):
                 bp_metrics.add_regional_power(total, fields)
             if not args.noanim:
@@ -1414,12 +1415,12 @@ def main():
 
     # Combined image of two or more regional arrays: the sum of the
     # normalized power cubes.  Each array was aligned on its own, so this is
-    # an incoherent sum of images, not a joint stack.  Arrays with quality
-    # grade C or D are left out: every array has the same say in the sum,
+    # an incoherent sum of images, not a joint stack.  Only arrays with
+    # quality grade A take part: every array has the same say in the sum,
     # and one noisy image would spoil it.
     combined = None
-    members = [res for res in regional if res["grade"] in ("A", "B") and not res["overlaps"]]
-    left_out = [res["name"] for res in regional if res["grade"] not in ("A", "B") or res["overlaps"]]
+    members = [res for res in regional if res["grade"] == grades.COMBINE and not res["overlaps"]]
+    left_out = [res["name"] for res in regional if res["grade"] != grades.COMBINE or res["overlaps"]]
     if len(members) >= 2:
         combined = bp_metrics.finish_combined(total, members, ev, out_dir, par)
         combined["left_out"] = left_out
@@ -1427,7 +1428,7 @@ def main():
             "  combined image: %s%s"
             % (
                 ", ".join(combined["members"]),
-                ("; left out (overlap or grade C/D): " + ", ".join(left_out))
+                ("; left out (overlap, or grade below A): " + ", ".join(left_out))
                 if left_out
                 else "",
             )

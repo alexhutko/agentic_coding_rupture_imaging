@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_EU_az345.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 345°). N stations = 587. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 345°). N stations = 587. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_EU_az345.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_NA_az060.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 60°). N stations = 296. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 60°). N stations = 296. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_NA_az060.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_AU_az240.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 8 isolated maxima from 11 to 26 s, weighted by beam power. Its slope is 1.69 km/s and its free intercept is 12.5 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 240°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 8 isolated maxima from 11 to 26 s, weighted by beam power. Its slope is 1.69 km/s and its free intercept is 12.5 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 240°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_AU_az240.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_PAC_az155.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 155°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 155°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_PAC_az155.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_AS_az295.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 295°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 295°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_AS_az295.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_NA_az010.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 10°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 10°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_NA_az010.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_JK_az258.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 258°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 258°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_JK_az258.pdf)**
 
@@ -242,7 +242,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_WA_az330.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 330°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 330°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_WA_az330.pdf)**
 
@@ -266,7 +266,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_EA_az260.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 260°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 260°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_EA_az260.pdf)**
 
@@ -290,7 +290,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_AU_az224.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 224°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 224°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_AU_az224.pdf)**
 
@@ -314,7 +314,7 @@ Figure 1. Vertical P seismograms for Attu Station Alaska. The map colors accepte
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 25 isolated maxima from 18 to 94 s, weighted by beam power. Its slope is 1.38 km/s and its free intercept is 45.2 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Attu Station Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 25 isolated maxima from 18 to 94 s, weighted by beam power. Its slope is 1.38 km/s and its free intercept is 45.2 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Attu_Station_Alaska_fig3_velocity_GLOBAL_LF.pdf)**
 

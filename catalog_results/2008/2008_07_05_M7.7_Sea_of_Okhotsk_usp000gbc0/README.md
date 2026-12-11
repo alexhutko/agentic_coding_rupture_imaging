@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_NA_az045.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 660. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 660. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_NA_az045.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_EU_az335.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 16 isolated maxima from 15 to 30 s, weighted by beam power. Its slope is 4.03 km/s and its free intercept is -9.3 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 550. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 16 isolated maxima from 15 to 30 s, weighted by beam power. Its slope is 4.03 km/s and its free intercept is -9.3 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 550. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_EU_az335.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AS_az250.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 250°). N stations = 78. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 250°). N stations = 78. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AS_az250.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AU_az175.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 175°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 175°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AU_az175.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AS_az285.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 285°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 285°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AS_az285.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_SEA_az236.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 236°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 236°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_SEA_az236.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_WA_az317.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 317°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 317°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_WA_az317.pdf)**
 
@@ -242,7 +242,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_EA_az254.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 254°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 254°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_EA_az254.pdf)**
 
@@ -266,7 +266,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AU_az196.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 196°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 196°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AU_az196.pdf)**
 
@@ -290,7 +290,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_GLOBAL_LF.pdf)**
 

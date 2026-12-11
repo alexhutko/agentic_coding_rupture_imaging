@@ -72,7 +72,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_SA_az355.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 355°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 355°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_SA_az355.pdf)**
 
@@ -96,7 +96,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_AF_az100.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 100°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 100°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_AF_az100.pdf)**
 
@@ -120,7 +120,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_AU_az200.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 9 isolated maxima from 15 to 43 s, weighted by beam power. Its slope is 3.96 km/s and its free intercept is -54.8 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 200°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 9 isolated maxima from 15 to 43 s, weighted by beam power. Its slope is 3.96 km/s and its free intercept is -54.8 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 200°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_AU_az200.pdf)**
 
@@ -144,7 +144,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_SA_az045.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 16 isolated maxima from 13 to 61 s, weighted by beam power. Its slope is 5.91 km/s and its free intercept is -71.4 km. Each curve in panel c is normalized to its own maximum. South America (azimuth 45°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 16 isolated maxima from 13 to 61 s, weighted by beam power. Its slope is 5.91 km/s and its free intercept is -71.4 km. Each curve in panel c is normalized to its own maximum. South America (azimuth 45°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_SA_az045.pdf)**
 
@@ -168,7 +168,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_CAR_az354.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 354°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 354°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_CAR_az354.pdf)**
 
@@ -192,7 +192,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_SA_az358.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 358°). N stations = 49. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 358°). N stations = 49. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_SA_az358.pdf)**
 
@@ -216,7 +216,7 @@ Figure 1. Vertical P seismograms for Drake Passage. The map colors accepted stat
 
 **[Beam power and source locations](Drake_Passage_fig2_summary_AU_az191.pdf)**
 
-Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 191°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Drake Passage. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 191°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Drake_Passage_fig3_velocity_AU_az191.pdf)**
 

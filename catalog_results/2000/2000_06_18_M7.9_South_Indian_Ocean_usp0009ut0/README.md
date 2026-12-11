@@ -69,7 +69,7 @@ Figure 1. Vertical P seismograms for South Indian Ocean. The map colors accepted
 
 **[Beam power and source locations](South_Indian_Ocean_fig2_summary_EU_az330.pdf)**
 
-Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 330°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 330°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](South_Indian_Ocean_fig3_velocity_EU_az330.pdf)**
 
@@ -93,7 +93,7 @@ Figure 1. Vertical P seismograms for South Indian Ocean. The map colors accepted
 
 **[Beam power and source locations](South_Indian_Ocean_fig2_summary_JP_az015.pdf)**
 
-Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 15°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 15°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](South_Indian_Ocean_fig3_velocity_JP_az015.pdf)**
 
@@ -117,7 +117,7 @@ Figure 1. Vertical P seismograms for South Indian Ocean. The map colors accepted
 
 **[Beam power and source locations](South_Indian_Ocean_fig2_summary_AF_az275.pdf)**
 
-Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 11 to 58 s, weighted by beam power. Its slope is 3.56 km/s and its free intercept is 5.6 km. Each curve in panel c is normalized to its own maximum. Africa (azimuth 275°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 11 to 58 s, weighted by beam power. Its slope is 3.56 km/s and its free intercept is 5.6 km. Each curve in panel c is normalized to its own maximum. Africa (azimuth 275°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](South_Indian_Ocean_fig3_velocity_AF_az275.pdf)**
 
@@ -141,7 +141,7 @@ Figure 1. Vertical P seismograms for South Indian Ocean. The map colors accepted
 
 **[Beam power and source locations](South_Indian_Ocean_fig2_summary_WA_az312.pdf)**
 
-Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 312°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 312°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](South_Indian_Ocean_fig3_velocity_WA_az312.pdf)**
 
@@ -165,7 +165,7 @@ Figure 1. Vertical P seismograms for South Indian Ocean. The map colors accepted
 
 **[Beam power and source locations](South_Indian_Ocean_fig2_summary_EA_az028.pdf)**
 
-Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 28°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. South Indian Ocean. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 28°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](South_Indian_Ocean_fig3_velocity_EA_az028.pdf)**
 

@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Eastern Kamchatka, Russia. The map colors a
 
 **[Beam power and source locations](Eastern_Kamchatka_fig2_summary_EU_az335.pdf)**
 
-Figure 2. Eastern Kamchatka, Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 498. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Eastern Kamchatka, Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 498. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Eastern_Kamchatka_fig3_velocity_EU_az335.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Eastern Kamchatka, Russia. The map colors a
 
 **[Beam power and source locations](Eastern_Kamchatka_fig2_summary_NA_az050.pdf)**
 
-Figure 2. Eastern Kamchatka, Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 50°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Eastern Kamchatka, Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 50°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Eastern_Kamchatka_fig3_velocity_NA_az050.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Eastern Kamchatka, Russia. The map colors a
 
 **[Beam power and source locations](Eastern_Kamchatka_fig2_summary_WA_az321.pdf)**
 
-Figure 2. Eastern Kamchatka, Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 321°). N stations = 58. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Eastern Kamchatka, Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 321°). N stations = 58. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Eastern_Kamchatka_fig3_velocity_WA_az321.pdf)**
 

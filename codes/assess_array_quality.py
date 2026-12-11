@@ -21,6 +21,7 @@ from matplotlib import cm
 from scipy.spatial import ConvexHull, cKDTree
 from importlib.resources import files
 from bp_stack import dist_az, KM_PER_DEG
+from grades import COMBINE
 from review_array_tracks import METHODS, table, load_tracks, combined
 from rupture_velocity import draw
 from plot_paired_imaging import footer, save
@@ -179,7 +180,7 @@ def denali_fault(event):
 
 
 def combination(out, event, arrays, movie=True, grades=None):
-    """Combine the positions of several arrays. grades: rows of grades.grade_folder. Only A and B take part."""
+    """Combine the positions of several arrays. grades: rows of grades.grade_folder. Only grade A takes part."""
     if len(arrays) < 2:
         return False
     tracks = load_tracks(event, arrays)
@@ -189,7 +190,7 @@ def combination(out, event, arrays, movie=True, grades=None):
         short = {"third_root_BP": "BP", "second_root_BP": "BP"}
         for track in tracks:
             track["methods"] = {code: m for code, m in track["methods"].items()
-                                if good.get(track["name"], {}).get(short.get(code, code), "D") in "AB"}
+                                if good.get(track["name"], {}).get(short.get(code, code)) == COMBINE}
         tracks = [track for track in tracks if track["methods"]]
         if len(tracks) < 2:
             return False
@@ -333,7 +334,7 @@ def combination(out, event, arrays, movie=True, grades=None):
     )
     footer(
         fig,
-        "Each circle is the weighted median of at least two arrays that see one clear source in the same second. Only arrays of grade A or B take part. Weights favor clear sources, a quiet start, a narrow point-source response, and stations that no other array uses."
+        "Each circle is the weighted median of at least two arrays that see one clear source in the same second. Only arrays of grade A take part. Weights favor clear sources, a quiet start, a narrow point-source response, and stations that no other array uses."
         + fault_note,
     )
     save(fig, out, prefix + "_equal_and_quality_weighted_arrays")

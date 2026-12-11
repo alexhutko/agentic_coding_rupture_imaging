@@ -26,3 +26,5 @@ date	work
 2026-12-11	Imaged the 25 earthquakes without a good array again with the new stations. 23 of them now have one.
 2026-12-11	Added a rule that leaves out arrays whose image of one point is larger than the map, and corrected the multi-CMT results.
 2026-12-11	Wrote three new paper drafts for review, and found and corrected three errors in the published tests of the grades while checking every number.
+2026-12-11	Changed the combined results to arrays of grade A only, and explained the red oval (ARF) in the same way on every page.
+2026-12-11	Drew 630 arrays again with two ARF contours, 50% and 25%, for review.

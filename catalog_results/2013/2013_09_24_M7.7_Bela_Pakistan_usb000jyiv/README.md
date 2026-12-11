@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Bela Pakistan. The map colors accepted stat
 
 **[Beam power and source locations](Bela_Pakistan_fig2_summary_EU_az315.pdf)**
 
-Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 24 isolated maxima from 13 to 59 s, weighted by beam power. Its slope is 1.77 km/s and its free intercept is 55.5 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 371. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 24 isolated maxima from 13 to 59 s, weighted by beam power. Its slope is 1.77 km/s and its free intercept is 55.5 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 371. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bela_Pakistan_fig3_velocity_EU_az315.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Bela Pakistan. The map colors accepted stat
 
 **[Beam power and source locations](Bela_Pakistan_fig2_summary_NEC_az050.pdf)**
 
-Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 50°). N stations = 53. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 50°). N stations = 53. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bela_Pakistan_fig3_velocity_NEC_az050.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Bela Pakistan. The map colors accepted stat
 
 **[Beam power and source locations](Bela_Pakistan_fig2_summary_AF_az210.pdf)**
 
-Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 210°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 210°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bela_Pakistan_fig3_velocity_AF_az210.pdf)**
 
@@ -147,7 +147,7 @@ Figure 1. Vertical P seismograms for Bela Pakistan. The map colors accepted stat
 
 **[Beam power and source locations](Bela_Pakistan_fig2_summary_AK_az000.pdf)**
 
-Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bela_Pakistan_fig3_velocity_AK_az000.pdf)**
 
@@ -171,7 +171,7 @@ Figure 1. Vertical P seismograms for Bela Pakistan. The map colors accepted stat
 
 **[Beam power and source locations](Bela_Pakistan_fig2_summary_WA_az306.pdf)**
 
-Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 306°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 306°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bela_Pakistan_fig3_velocity_WA_az306.pdf)**
 
@@ -195,7 +195,7 @@ Figure 1. Vertical P seismograms for Bela Pakistan. The map colors accepted stat
 
 **[Beam power and source locations](Bela_Pakistan_fig2_summary_EA_az071.pdf)**
 
-Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 71°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bela Pakistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 71°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bela_Pakistan_fig3_velocity_EA_az071.pdf)**
 

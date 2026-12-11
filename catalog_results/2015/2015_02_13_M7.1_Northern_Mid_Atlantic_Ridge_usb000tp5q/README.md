@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_EU_az070.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 70°). N stations = 121. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 70°). N stations = 121. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_EU_az070.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_NA_az285.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 285°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 285°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_NA_az285.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_SA_az205.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 205°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 205°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_SA_az205.pdf)**
 
@@ -147,7 +147,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_AK_az350.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 350°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 350°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_AK_az350.pdf)**
 
@@ -171,7 +171,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_CAR_az229.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 229°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 229°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_CAR_az229.pdf)**
 
@@ -195,7 +195,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_WA_az080.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 80°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 80°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_WA_az080.pdf)**
 
@@ -219,7 +219,7 @@ Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. The map colors
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_SA_az209.pdf)**
 
-Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 209°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Northern Mid Atlantic Ridge. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 209°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Northern_Mid_Atlantic_Ridge_fig3_velocity_SA_az209.pdf)**
 

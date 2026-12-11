@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_NA_az035.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 762. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 762. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_NA_az035.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_EU_az330.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 330°). N stations = 434. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 330°). N stations = 434. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_EU_az330.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_AS_az260.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 260°). N stations = 130. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 260°). N stations = 130. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_AS_az260.pdf)**
 
@@ -147,7 +147,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_AU_az210.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 20 to 57 s, weighted by beam power. Its slope is 2.31 km/s and its free intercept is -27.0 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 210°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 20 to 57 s, weighted by beam power. Its slope is 2.31 km/s and its free intercept is -27.0 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 210°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_AU_az210.pdf)**
 
@@ -171,7 +171,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_AS_az280.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 280°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 280°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_AS_az280.pdf)**
 
@@ -195,7 +195,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_SEA_az235.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 235°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 235°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_SEA_az235.pdf)**
 
@@ -219,7 +219,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_WA_az312.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 312°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 312°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_WA_az312.pdf)**
 
@@ -243,7 +243,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_EA_az277.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 277°). N stations = 57. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 277°). N stations = 57. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_EA_az277.pdf)**
 
@@ -267,7 +267,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_AU_az185.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 185°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 185°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_AU_az185.pdf)**
 
@@ -291,7 +291,7 @@ Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted statio
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 45. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Namie Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 45. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Namie_Japan_fig3_velocity_GLOBAL_LF.pdf)**
 

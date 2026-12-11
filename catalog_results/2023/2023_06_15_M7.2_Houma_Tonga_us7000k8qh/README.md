@@ -72,7 +72,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_AK_az025.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_AK_az025.pdf)**
 
@@ -96,7 +96,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_SA_az110.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_SA_az110.pdf)**
 
@@ -120,7 +120,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_AU_az245.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_AU_az245.pdf)**
 
@@ -144,7 +144,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_AK_az000.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_AK_az000.pdf)**
 
@@ -168,7 +168,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_ANT_az160.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_ANT_az160.pdf)**
 
@@ -192,7 +192,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_SA_az134.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 134°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 134°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_SA_az134.pdf)**
 
@@ -216,7 +216,7 @@ Figure 1. Vertical P seismograms for Houma Tonga. The map colors accepted statio
 
 **[Beam power and source locations](Houma_Tonga_fig2_summary_AU_az259.pdf)**
 
-Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 259°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 259°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Houma_Tonga_fig3_velocity_AU_az259.pdf)**
 

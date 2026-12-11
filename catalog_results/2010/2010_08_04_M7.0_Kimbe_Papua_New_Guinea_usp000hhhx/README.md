@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_AS_az325.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 325°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 325°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_AS_az325.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_AK_az020.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_AK_az020.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_PAC_az130.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 130°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 130°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_PAC_az130.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_ANT_az180.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 180°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 180°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_ANT_az180.pdf)**
 
@@ -166,7 +166,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_JK_az340.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 340°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 340°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_JK_az340.pdf)**
 
@@ -190,7 +190,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_EA_az332.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 332°). N stations = 168. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 332°). N stations = 168. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_EA_az332.pdf)**
 
@@ -214,7 +214,7 @@ Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors acce
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kimbe Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kimbe_Papua_New_Guinea_fig3_velocity_GLOBAL_LF.pdf)**
 

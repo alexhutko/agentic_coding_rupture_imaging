@@ -75,7 +75,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_EU_az315.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_EU_az315.pdf)**
 
@@ -99,7 +99,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_AK_az020.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 95. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 95. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_AK_az020.pdf)**
 
@@ -123,7 +123,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_AU_az160.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 160°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 160°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_AU_az160.pdf)**
 
@@ -147,7 +147,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_EU_az000.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_EU_az000.pdf)**
 
@@ -171,7 +171,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_WA_az309.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 309°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 309°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_WA_az309.pdf)**
 
@@ -195,7 +195,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_AU_az171.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 171°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 171°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_AU_az171.pdf)**
 
@@ -219,7 +219,7 @@ Figure 1. Vertical P seismograms for Katsuren haebaru Japan. The map colors acce
 
 **[Beam power and source locations](Katsuren_haebaru_Japan_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 13. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Katsuren haebaru Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 13. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Katsuren_haebaru_Japan_fig3_velocity_GLOBAL_LF.pdf)**
 

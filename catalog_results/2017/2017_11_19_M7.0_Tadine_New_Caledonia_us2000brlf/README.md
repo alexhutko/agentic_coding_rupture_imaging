@@ -73,7 +73,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_AK_az035.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 35°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 35°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_AK_az035.pdf)**
 
@@ -97,7 +97,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_JP_az335.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 335°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 335°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_JP_az335.pdf)**
 
@@ -121,7 +121,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_ANT_az180.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 180°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 180°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_ANT_az180.pdf)**
 
@@ -145,7 +145,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_JK_az331.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 331°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 331°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_JK_az331.pdf)**
 
@@ -169,7 +169,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_SEA_az293.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 293°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 293°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_SEA_az293.pdf)**
 
@@ -193,7 +193,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_EA_az318.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 318°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 318°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_EA_az318.pdf)**
 
@@ -217,7 +217,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 14 isolated maxima from 22 to 94 s, weighted by beam power. Its slope is 0.91 km/s and its free intercept is 3.5 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 14 isolated maxima from 22 to 94 s, weighted by beam power. Its slope is 0.91 km/s and its free intercept is 3.5 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_GLOBAL_LF.pdf)**
 

@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Pedro Bay Alaska. The map colors accepted s
 
 **[Beam power and source locations](Pedro_Bay_Alaska_fig2_summary_EU_az015.pdf)**
 
-Figure 2. Pedro Bay Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 15°). N stations = 500. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pedro Bay Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 15°). N stations = 500. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pedro_Bay_Alaska_fig3_velocity_EU_az015.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Pedro Bay Alaska. The map colors accepted s
 
 **[Beam power and source locations](Pedro_Bay_Alaska_fig2_summary_NA_az100.pdf)**
 
-Figure 2. Pedro Bay Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 100°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pedro Bay Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 100°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pedro_Bay_Alaska_fig3_velocity_NA_az100.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Pedro Bay Alaska. The map colors accepted s
 
 **[Beam power and source locations](Pedro_Bay_Alaska_fig2_summary_WA_az358.pdf)**
 
-Figure 2. Pedro Bay Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 358°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Pedro Bay Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 358°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Pedro_Bay_Alaska_fig3_velocity_WA_az358.pdf)**
 

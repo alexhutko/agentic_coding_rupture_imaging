@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Dolinsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_EU_az325.pdf)**
 
-Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 201. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 201. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Dolinsk_Russia_fig3_velocity_EU_az325.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Dolinsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_NA_az040.pdf)**
 
-Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 40°). N stations = 148. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 40°). N stations = 148. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Dolinsk_Russia_fig3_velocity_NA_az040.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Dolinsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_AS_az275.pdf)**
 
-Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 275°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 275°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Dolinsk_Russia_fig3_velocity_AS_az275.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Dolinsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_PAC_az120.pdf)**
 
-Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 120°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 120°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Dolinsk_Russia_fig3_velocity_PAC_az120.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Dolinsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_EA_az246.pdf)**
 
-Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 246°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 246°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Dolinsk_Russia_fig3_velocity_EA_az246.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Dolinsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 49. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Dolinsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 49. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Dolinsk_Russia_fig3_velocity_GLOBAL_LF.pdf)**
 

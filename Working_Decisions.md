@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-11 06:30 UTC · Only grade A is combined, and one name for the red oval
+
+**Only arrays with grade A are combined (investigator decision).** Before, grades A and B took part. The rule holds for the combined positions of BP, MUSIC and CS, each by its own grade, and for the combined BP map. In the images of December 6, 53% of the earthquakes have at least two such arrays for BP. With more stations it is 88%, for the 225 earthquakes calculated so far. The published images still include all arrays until they are made again. [Effect on Denali and on the catalog](guides/combined-arrays.md#example-the-2002-denali-earthquake)
+
+**The red oval on BP maps** is now described in the same way on every page: the contour at 50% of the peak of the array response function (ARF), the image of a synthetic point source. No image was changed. Whether to draw 25% instead is open. [Definition](guides/backprojection.md#image-sampling-and-beam-power)
+
+**Table of all arrays:** 188 arrays with grade D now also list the reason "the image of one point is larger than the map". No grade changed. [Grades](guides/grades.md#what-it-means-for-the-catalog)
+
 ## 2026-12-11 03:15 UTC · One more reason for grade D, and corrected multi-CMT results
 
 **New rule, for the investigator to confirm.** An array gets grade D when the image of a single point source is larger than the map. Such an array cannot show where the source is. In the images with more stations, 7 of 36 such arrays agreed with the largest array (19%), against 61% for grade C. (An earlier version of this note said none of 147. That count was wrong: on the smaller maps such arrays never have a clear source, so they could not agree.) The rule became necessary because clutter is now measured on a wider map, which alone would be too lenient. It changes none of the 1,640 grades of the December images. [Rules](guides/grades.md)

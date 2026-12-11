@@ -73,7 +73,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_NA_az045.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_NA_az045.pdf)**
 
@@ -97,7 +97,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_JP_az305.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 305°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 305°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_JP_az305.pdf)**
 
@@ -121,7 +121,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_ANT_az160.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 160°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 160°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_ANT_az160.pdf)**
 
@@ -145,7 +145,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_AU_az255.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 255°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 255°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_AU_az255.pdf)**
 
@@ -169,7 +169,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_AK_az355.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 9 isolated maxima from 12 to 58 s, weighted by beam power. Its slope is 2.04 km/s and its free intercept is 32.5 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 355°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 9 isolated maxima from 12 to 58 s, weighted by beam power. Its slope is 2.04 km/s and its free intercept is 32.5 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 355°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_AK_az355.pdf)**
 
@@ -193,7 +193,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_JK_az323.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 323°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 323°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_JK_az323.pdf)**
 
@@ -217,7 +217,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_SEA_az290.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 290°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 290°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_SEA_az290.pdf)**
 
@@ -241,7 +241,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_SA_az137.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 137°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 137°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_SA_az137.pdf)**
 
@@ -265,7 +265,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_EA_az318.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 318°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 318°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_EA_az318.pdf)**
 
@@ -289,7 +289,7 @@ Figure 1. Vertical P seismograms for Kermadec Islands region. The map colors acc
 
 **[Beam power and source locations](Kermadec_Islands_region_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Kermadec Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Kermadec_Islands_region_fig3_velocity_GLOBAL_LF.pdf)**
 

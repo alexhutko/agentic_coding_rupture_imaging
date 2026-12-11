@@ -72,7 +72,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_NA_az035.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 8 isolated maxima from 32 to 80 s, weighted by beam power. Its slope is 1.15 km/s and its free intercept is -3.7 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 499. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 8 isolated maxima from 32 to 80 s, weighted by beam power. Its slope is 1.15 km/s and its free intercept is -3.7 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 499. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_NA_az035.pdf)**
 
@@ -96,7 +96,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_AS_az310.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 310°). N stations = 162. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 310°). N stations = 162. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_AS_az310.pdf)**
 
@@ -120,7 +120,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_AU_az260.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 260°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 260°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_AU_az260.pdf)**
 
@@ -144,7 +144,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_TW_az309.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Taiwan (azimuth 309°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Taiwan (azimuth 309°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_TW_az309.pdf)**
 
@@ -168,7 +168,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_SEA_az294.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 294°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 294°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_SEA_az294.pdf)**
 
@@ -192,7 +192,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_EA_az314.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 314°). N stations = 128. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 314°). N stations = 128. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_EA_az314.pdf)**
 
@@ -216,7 +216,7 @@ Figure 1. Vertical P seismograms for Lata Solomon Islands. The map colors accept
 
 **[Beam power and source locations](Lata_Solomon_Islands_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 39. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Lata Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 39. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Lata_Solomon_Islands_fig3_velocity_GLOBAL_LF.pdf)**
 

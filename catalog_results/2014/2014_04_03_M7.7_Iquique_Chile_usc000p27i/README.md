@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stat
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_NA_az340.pdf)**
 
-Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 21 isolated maxima from 14 to 43 s, weighted by beam power. Its slope is 1.82 km/s and its free intercept is 19.5 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 111. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 21 isolated maxima from 14 to 43 s, weighted by beam power. Its slope is 1.82 km/s and its free intercept is 19.5 km. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 111. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Iquique_Chile_fig3_velocity_NA_az340.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stat
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Iquique_Chile_fig3_velocity_EU_az030.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stat
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_CAR_az359.pdf)**
 
-Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 359°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 359°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Iquique_Chile_fig3_velocity_CAR_az359.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stat
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Iquique Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Iquique_Chile_fig3_velocity_GLOBAL_LF.pdf)**
 

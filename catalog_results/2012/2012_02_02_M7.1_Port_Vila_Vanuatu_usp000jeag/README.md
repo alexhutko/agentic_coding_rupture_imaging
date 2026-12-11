@@ -71,7 +71,7 @@ Figure 1. Vertical P seismograms for Port Vila Vanuatu. The map colors accepted 
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_AK_az030.pdf)**
 
-Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 30°). N stations = 89. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 30°). N stations = 89. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Port_Vila_Vanuatu_fig3_velocity_AK_az030.pdf)**
 
@@ -95,7 +95,7 @@ Figure 1. Vertical P seismograms for Port Vila Vanuatu. The map colors accepted 
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_NEC_az330.pdf)**
 
-Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 330°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 330°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Port_Vila_Vanuatu_fig3_velocity_NEC_az330.pdf)**
 
@@ -119,7 +119,7 @@ Figure 1. Vertical P seismograms for Port Vila Vanuatu. The map colors accepted 
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_EA_az323.pdf)**
 
-Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 323°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 323°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Port_Vila_Vanuatu_fig3_velocity_EA_az323.pdf)**
 
@@ -143,7 +143,7 @@ Figure 1. Vertical P seismograms for Port Vila Vanuatu. The map colors accepted 
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 25 isolated maxima from 11 to 53 s, weighted by beam power. Its slope is 1.97 km/s and its free intercept is -10.3 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 25 isolated maxima from 11 to 53 s, weighted by beam power. Its slope is 1.97 km/s and its free intercept is -10.3 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Port_Vila_Vanuatu_fig3_velocity_GLOBAL_LF.pdf)**
 

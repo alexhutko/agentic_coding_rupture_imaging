@@ -27,7 +27,7 @@ These programs make images of where and when a large earthquake radiated P waves
 | Correlation (CCC) | Normalized cross-correlation coefficient, from −1 to 1. Here usually between one station's first P and the stack of the other stations. |
 | MCCC | Multichannel cross-correlation, the method of VanDecar and Crosson (1990) for relative arrival times |
 | Third-root stack (N = 3) | A stack of the cube roots of the traces, with signs kept, then cubed. It favors arrivals seen at most stations. |
-| Point-source response | The image the same array would make of a single point source. It shows how much of an image's width comes from the array itself. |
+| Array response function (ARF), or point-source response | The BP image of a synthetic point source, made with the same stations and weights. It shows how much of an image's width comes from the array itself. On BP maps, the red oval is its contour at 50% of its peak. |
 | Slowness correction (SEBP) | A correction to P travel times that varies across the source region, measured from nearby earthquakes of known location |
 | Fast and full | Two ready-made groups of settings. Fast uses a 4 km source grid. Full uses 2 km and, where it passes a test, a slowness correction. |
 | Data center | An organization that delivers seismograms, such as EarthScope |
@@ -73,7 +73,7 @@ This makes an image of the 2009 M7.7 Vanuatu earthquake from stations in northea
 
 1. **Figure 1:** the stations and their aligned P waves. Do the first arrivals line up?
 2. **Figure 2:** the path of the rupture.
-3. **Figure 4:** the point-source response. How wide would a single point look?
+3. **Figure 4:** the array response function (ARF). How wide would a single point look?
 
 If the `venv` line fails, `virtualenv .venv` does the same thing. Add `--no-movie` to skip the movies. [Vanuatu earthquake](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h2g9) · [NECESSArray data](https://doi.org/10.7914/SN/YP_2009)
 
@@ -184,7 +184,7 @@ With an upper frequency of 1 Hz, regional BP forms a stack every 0.26 s. [Why 0.
 
 ## Station selection and P alignment
 
-Before you interpret a rupture path, look at three things: whether the first P waves line up, where the accepted stations are, and how wide the array's point-source response is. [Station maps and seismograms](station-selection.md) · [Print this guide](../pdfs/guides/README.pdf)
+Before you interpret a rupture path, look at three things: whether the first P waves line up, where the accepted stations are, and how wide the array response function (ARF) is. [Station maps and seismograms](station-selection.md) · [Print this guide](../pdfs/guides/README.pdf)
 
 ## Credits for the methods
 

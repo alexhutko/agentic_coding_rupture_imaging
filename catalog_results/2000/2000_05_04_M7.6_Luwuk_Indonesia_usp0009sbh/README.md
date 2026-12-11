@@ -69,7 +69,7 @@ Figure 1. Vertical P seismograms for Luwuk Indonesia. The map colors accepted st
 
 **[Beam power and source locations](Luwuk_Indonesia_fig2_summary_AS_az305.pdf)**
 
-Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 17 isolated maxima from 13 to 85 s, weighted by beam power. Its slope is 1.12 km/s and its free intercept is 53.2 km. Each curve in panel c is normalized to its own maximum. Asia (azimuth 305°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 17 isolated maxima from 13 to 85 s, weighted by beam power. Its slope is 1.12 km/s and its free intercept is 53.2 km. Each curve in panel c is normalized to its own maximum. Asia (azimuth 305°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Luwuk_Indonesia_fig3_velocity_AS_az305.pdf)**
 
@@ -93,7 +93,7 @@ Figure 1. Vertical P seismograms for Luwuk Indonesia. The map colors accepted st
 
 **[Beam power and source locations](Luwuk_Indonesia_fig2_summary_NEC_az010.pdf)**
 
-Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 10°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 10°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Luwuk_Indonesia_fig3_velocity_NEC_az010.pdf)**
 
@@ -117,7 +117,7 @@ Figure 1. Vertical P seismograms for Luwuk Indonesia. The map colors accepted st
 
 **[Beam power and source locations](Luwuk_Indonesia_fig2_summary_PAC_az085.pdf)**
 
-Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 85°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 85°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Luwuk_Indonesia_fig3_velocity_PAC_az085.pdf)**
 
@@ -141,7 +141,7 @@ Figure 1. Vertical P seismograms for Luwuk Indonesia. The map colors accepted st
 
 **[Beam power and source locations](Luwuk_Indonesia_fig2_summary_WA_az307.pdf)**
 
-Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 307°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 307°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Luwuk_Indonesia_fig3_velocity_WA_az307.pdf)**
 
@@ -165,7 +165,7 @@ Figure 1. Vertical P seismograms for Luwuk Indonesia. The map colors accepted st
 
 **[Beam power and source locations](Luwuk_Indonesia_fig2_summary_EA_az001.pdf)**
 
-Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 1°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 1°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Luwuk_Indonesia_fig3_velocity_EA_az001.pdf)**
 
@@ -189,7 +189,7 @@ Figure 1. Vertical P seismograms for Luwuk Indonesia. The map colors accepted st
 
 **[Beam power and source locations](Luwuk_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 36. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Luwuk Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 36. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Luwuk_Indonesia_fig3_velocity_GLOBAL_LF.pdf)**
 

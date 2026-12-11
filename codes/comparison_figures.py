@@ -160,7 +160,7 @@ def report(
             cb.ax.tick_params(labelsize=7)
             footer(
                 fig,
-                f"{title}. The first map shows the time-integrated third-root point-source response on the same stations and weights. Its black contour is half power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
+                f"{title}. The first map shows the array response function (ARF): the third-root BP image of a synthetic point source, summed over time, with the same stations and weights. Its black contour is at 50% of its peak power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
             )
             save(fig, out, prefix + "_" + filenames[i] + "_fig4_resolution")
     if movie:

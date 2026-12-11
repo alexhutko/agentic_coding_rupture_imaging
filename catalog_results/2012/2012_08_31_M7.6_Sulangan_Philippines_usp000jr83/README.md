@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_EU_az325.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_EU_az325.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AK_az050.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 88. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 88. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_AK_az050.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AF_az260.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 6 isolated maxima from 17 to 22 s, weighted by beam power. Its slope is -0.66 km/s and its free intercept is 115.6 km. Each curve in panel c is normalized to its own maximum. Africa (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 6 isolated maxima from 17 to 22 s, weighted by beam power. Its slope is -0.66 km/s and its free intercept is 115.6 km. Each curve in panel c is normalized to its own maximum. Africa (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_AF_az260.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AU_az170.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 170°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 170°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_AU_az170.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_NEC_az000.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_NEC_az000.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_WA_az310.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 310°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 310°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_WA_az310.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AU_az172.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 172°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 172°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_AU_az172.pdf)**
 
@@ -242,7 +242,7 @@ Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accept
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Sulangan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Sulangan_Philippines_fig3_velocity_GLOBAL_LF.pdf)**
 

@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Bengkulu Indonesia. The map colors accepted
 
 **[Beam power and source locations](Bengkulu_Indonesia_fig2_summary_EU_az320.pdf)**
 
-Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 97. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 97. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bengkulu_Indonesia_fig3_velocity_EU_az320.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Bengkulu Indonesia. The map colors accepted
 
 **[Beam power and source locations](Bengkulu_Indonesia_fig2_summary_NEC_az025.pdf)**
 
-Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 25°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 25°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bengkulu_Indonesia_fig3_velocity_NEC_az025.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Bengkulu Indonesia. The map colors accepted
 
 **[Beam power and source locations](Bengkulu_Indonesia_fig2_summary_WA_az308.pdf)**
 
-Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 308°). N stations = 83. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 308°). N stations = 83. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bengkulu_Indonesia_fig3_velocity_WA_az308.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Bengkulu Indonesia. The map colors accepted
 
 **[Beam power and source locations](Bengkulu_Indonesia_fig2_summary_EA_az022.pdf)**
 
-Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 22°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 22°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bengkulu_Indonesia_fig3_velocity_EA_az022.pdf)**
 
@@ -166,7 +166,7 @@ Figure 1. Vertical P seismograms for Bengkulu Indonesia. The map colors accepted
 
 **[Beam power and source locations](Bengkulu_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bengkulu Indonesia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bengkulu_Indonesia_fig3_velocity_GLOBAL_LF.pdf)**
 

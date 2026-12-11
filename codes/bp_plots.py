@@ -990,7 +990,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         + ev["place"]
         + ". Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above "
         + format(par["peak_fraction"], ".0%")
-        + " of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. "
+        + " of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. "
         "Gray lines mark constant radial speeds. "
         + (f"The dashed line fits epicentral distance at {fit['n']} isolated maxima from "
            f"{fit['start']:g} to {fit['end']:g} s, weighted by beam power. Its slope is "
@@ -1442,7 +1442,7 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
         "the Nth-root stack for one array, normalized to its maximum; circles are the location of the "
         "largest beam power at each second, colored by time after origin, area proportional to power "
         "(same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays "
-        "with BP quality grade A or B; each array was aligned separately, so this is an incoherent sum, "
+        "with BP quality grade A; each array was aligned separately, so this is an incoherent sum, "
         "not a joint stack. "
         "GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where "
         "needed. Bottom: largest beam power against time for every array, and a table of the rupture "

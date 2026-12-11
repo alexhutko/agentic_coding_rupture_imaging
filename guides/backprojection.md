@@ -118,7 +118,7 @@ The M9.1 Sumatra–Andaman map is larger toward the north. It reaches 480 km wes
 
 **The maps show power**, the mean of the squared stack. Amplitude is the square root of power, so a peak at 25% of the maximum power is at 50% of the maximum amplitude.
 
-**The point-source test** gives every station the same simple P pulse at its predicted time. It then uses the same weights, stacking and averaging as the real data.
+**The point-source test** gives every station the same simple synthetic P pulse at its predicted time. It then uses the same weights, stacking and averaging as the real data. The image is the **array response function (ARF)**, also called the point-source response. **The red oval on the BP maps is its contour at 50% of its peak power.** A lower contour is wider and shows more sidelobes: at 25% of the peak power, the oval is typically 1.4 times as wide.
 
 Points where P would not be a direct arrival at some stations are left blank.
 
@@ -130,7 +130,7 @@ Points where P would not be a direct arrival at some stations are left blank.
 
 **Figure 3. Along the rupture.** Positions are projected onto the main direction of the rupture. A backward branch gets its own fit if it is longer than a quarter of the rupture. One of its two lines is forced through the origin and the other is not.
 
-**Figure 4. Point-source test.** The left side shows up to six moments from the data and the right side the same from the point source. Use it to judge how much of the apparent size and motion comes from the array.
+**Figure 4. Array response function (ARF).** The left side shows up to six moments from the data and the right side the same from the point source. Use it to judge how much of the apparent size and motion comes from the array.
 
 **Dots on the maps** mark single, isolated peaks above 5% of the maximum power, with a size that fits the point-source response. Use `-peakfraction` to change the 5%. Their colors give the time, from dark blue (early) to dark red (late). [Station comparison with EarthScope](../validation/earthscope-stations/README.md) · The colors follow [Lay et al. (2016), Figure 3](https://doi.org/10.1002/2016GL069931).
 

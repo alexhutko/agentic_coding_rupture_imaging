@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_AK_az040.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 40°). N stations = 268. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 40°). N stations = 268. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_AK_az040.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_AS_az325.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 325°). N stations = 116. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 325°). N stations = 116. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_AS_az325.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_AU_az165.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 165°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 165°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_AU_az165.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_JP_az000.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 0°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 0°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_JP_az000.pdf)**
 
@@ -166,7 +166,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_JK_az348.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 348°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Japan and Korea (azimuth 348°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_JK_az348.pdf)**
 
@@ -190,7 +190,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_SEA_az302.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 302°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 302°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_SEA_az302.pdf)**
 
@@ -214,7 +214,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_EA_az318.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 318°). N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 318°). N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_EA_az318.pdf)**
 
@@ -238,7 +238,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_EA_az354.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 354°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 354°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_EA_az354.pdf)**
 
@@ -262,7 +262,7 @@ Figure 1. Vertical P seismograms for Bulolo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Bulolo_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 37. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Bulolo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 37. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Bulolo_Papua_New_Guinea_fig3_velocity_GLOBAL_LF.pdf)**
 

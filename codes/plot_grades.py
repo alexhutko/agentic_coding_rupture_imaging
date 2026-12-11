@@ -1,6 +1,7 @@
 """Figures for guides/grades.md and guides/combined-arrays.md, from the published catalog."""
 
 import csv
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -12,6 +13,7 @@ from matplotlib.colors import Normalize
 
 from array_strip import draw_maps
 from assess_array_quality import denali_fault
+from grades import COMBINE, grade_folder
 from review_array_tracks import combined, load_tracks
 from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
 
@@ -77,32 +79,39 @@ def shares():
     plt.close(fig)
 
 
-def denali(catalog):
-    """Combine the Denali arrays in three ways, and compare with the mapped surface rupture."""
-    with (REPO / "guides/grades/arrays.tsv").open() as stream:
-        grade = {(r["event"], r["array"]): r["BP"] for r in csv.DictReader(stream, delimiter="\t")}
+def denali(catalog, newer=None):
+    """Combine the Denali arrays of grade A, and compare with the mapped surface rupture.
+
+    newer: folder with the images of the same earthquake from a later set of stations.
+    """
     name, where = folder(catalog, "2002_11_03_M7.9_Denali")
     e = dict(lat=float(catalog[name]["lat"]), lon=float(catalog[name]["lon"]))
-    arrays = [(p.parent.name, p.parent) for p in sorted(where.glob("*_az*/*_peaks.tsv"))]
-    tracks = load_tracks(e, arrays)
-    good = [t for t in tracks if grade.get((name, t["name"]), "D") in "AB"]
     fault = denali_fault(e)
-    fig, axes = plt.subplots(1, 3, figsize=(13.5, 4.5), sharex=True, sharey=True)
-    clock = Normalize(0, 100)
-    weights = combined(good, "third_root_BP")[1]
-    for ax, title in zip(axes, ("Each array alone", "Equal votes, all arrays", "Weighted, grades A and B")):
+    panels, rows = [], []
+    for place, label in ((where, "Grade A combined"), (newer, "With more stations")):
+        if place is None:
+            continue
+        arrays = [(p.parent.name, p.parent) for p in sorted(Path(place).glob("*_az*/*_peaks.tsv"))]
+        grade = {a: grade_folder(f, e)["BP"] for a, f in arrays}
+        tracks = load_tracks(e, arrays)
+        good = [t for t in tracks if grade[t["name"]] == COMBINE]
+        if not panels:
+            one = [t["methods"]["third_root_BP"] for t in tracks]
+            panels.append((f"Each of {len(tracks)} arrays alone",
+                           np.vstack([np.column_stack((m["t"], m["x"], m["y"]))[m["keep"]] for m in one])))
+        positions, weights = combined(good, "third_root_BP")[:2]
+        panels.append((f"{label}: {len(good)} arrays", positions[:, [0, 3, 4]]))
+        rows += [(t["name"], len(t["ids"]), "A", np.sqrt(t["area"] / np.pi),
+                  int(t["methods"]["third_root_BP"]["keep"].sum()),
+                  int(t["methods"]["third_root_BP"]["signal"].sum()), w) for t, w in zip(good, weights)]
+    fig, axes = plt.subplots(1, len(panels), figsize=(4.5 * len(panels), 4.5), sharex=True, sharey=True)
+    for ax, (title, d) in zip(axes, panels):
         ax.plot(*fault.T, ".", ms=2.5, color="#795846", zorder=1)
-        if title.startswith("Each"):
-            points = [np.column_stack((t["methods"]["third_root_BP"]["t"], t["methods"]["third_root_BP"]["x"],
-                                       t["methods"]["third_root_BP"]["y"]))[t["methods"]["third_root_BP"]["keep"]] for t in tracks]
-            d = np.vstack(points)
-        else:
-            q = combined(tracks if title.startswith("Equal") else good, "third_root_BP")[0]
-            d = q[:, [0, 1, 2]] if title.startswith("Equal") else q[:, [0, 3, 4]]
         d = d[d[:, 0] <= 100]
-        dots = ax.scatter(d[:, 1], d[:, 2], c=d[:, 0], s=DOT_AREA * 16, cmap=SOURCE_TIME, norm=clock, zorder=3, **DOT_EDGE)
+        dots = ax.scatter(d[:, 1], d[:, 2], c=d[:, 0], s=DOT_AREA * 16, cmap=SOURCE_TIME, norm=Normalize(0, 100),
+                          zorder=3, **DOT_EDGE)
         ax.plot(0, 0, "*", ms=13, mfc="white", mec="black", zorder=5)
-        ax.set_title(title, fontsize=16, fontweight="bold")
+        ax.set_title(title, fontsize=15, fontweight="bold")
         ax.set(xlim=(-90, 340), ylim=(-200, 110), aspect="equal", xticks=[0, 100, 200, 300], yticks=[-100, 0, 100])
         ax.tick_params(labelsize=12)
         ax.set_xlabel("East (km)", fontsize=13)
@@ -111,19 +120,18 @@ def denali(catalog):
     axes[0].set_ylabel("North (km)", fontsize=13)
     fig.subplots_adjust(left=0.06, right=0.925, top=0.92, bottom=0.08, wspace=0.07)
     fig.canvas.draw()
-    box = axes[2].get_position()
+    box = axes[-1].get_position()
     bar = fig.colorbar(dots, cax=fig.add_axes([0.937, box.y0, 0.012, box.height]))
     bar.set_label("Time after origin (s)", fontsize=13)
     fig.savefig(REPO / "guides/combined-arrays/denali.png", dpi=80, bbox_inches="tight", pad_inches=0.1)
     plt.close(fig)
-    return [(t["name"], len(t["ids"]), grade.get((name, t["name"])), np.sqrt(t["area"] / np.pi),
-             int(t["methods"]["third_root_BP"]["keep"].sum()), int(t["methods"]["third_root_BP"]["signal"].sum()), w)
-            for t, w in zip(good, weights)]
+    return rows
 
 
 if __name__ == "__main__":
     catalog = events()
     examples(catalog)
     shares()
-    for row in denali(catalog):
+    # Optional argument: folder with newer images of the Denali earthquake.
+    for row in denali(catalog, *sys.argv[1:2]):
         print(*row)

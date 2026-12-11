@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_EU_az325.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 650. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 650. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_EU_az325.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_NA_az050.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 50°). N stations = 902. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 50°). N stations = 902. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_NA_az050.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AU_az210.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 210°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 210°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AU_az210.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AS_az270.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 270°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 270°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AS_az270.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_PAC_az140.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 7 isolated maxima from 45 to 51 s, weighted by beam power. Its slope is 3.47 km/s and its free intercept is -39.7 km. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 140°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 7 isolated maxima from 45 to 51 s, weighted by beam power. Its slope is 3.47 km/s and its free intercept is -39.7 km. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 140°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_PAC_az140.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_EU_az000.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_EU_az000.pdf)**
 
@@ -218,7 +218,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AU_az160.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 160°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 160°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AU_az160.pdf)**
 
@@ -242,7 +242,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_SEA_az232.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 232°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 232°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_SEA_az232.pdf)**
 
@@ -266,7 +266,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_WA_az319.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 319°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 319°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_WA_az319.pdf)**
 
@@ -290,7 +290,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_EA_az276.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 276°). N stations = 58. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 276°). N stations = 58. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_EA_az276.pdf)**
 
@@ -314,7 +314,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AU_az203.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 203°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 203°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AU_az203.pdf)**
 
@@ -338,7 +338,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 68. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 68. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_GLOBAL_LF.pdf)**
 

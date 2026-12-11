@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Balkanabat Turkmenistan. The map colors acc
 
 **[Beam power and source locations](Balkanabat_Turkmenistan_fig2_summary_EU_az310.pdf)**
 
-Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 310°). N stations = 85. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 310°). N stations = 85. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Balkanabat_Turkmenistan_fig3_velocity_EU_az310.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Balkanabat Turkmenistan. The map colors acc
 
 **[Beam power and source locations](Balkanabat_Turkmenistan_fig2_summary_NEC_az075.pdf)**
 
-Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 75°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Northeast China (azimuth 75°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Balkanabat_Turkmenistan_fig3_velocity_NEC_az075.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Balkanabat Turkmenistan. The map colors acc
 
 **[Beam power and source locations](Balkanabat_Turkmenistan_fig2_summary_AK_az000.pdf)**
 
-Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 29. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
+Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 29. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
 
 **[Rupture migration](Balkanabat_Turkmenistan_fig3_velocity_AK_az000.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Balkanabat Turkmenistan. The map colors acc
 
 **[Beam power and source locations](Balkanabat_Turkmenistan_fig2_summary_EA_az074.pdf)**
 
-Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 74°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 74°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Balkanabat_Turkmenistan_fig3_velocity_EA_az074.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Balkanabat Turkmenistan. The map colors acc
 
 **[Beam power and source locations](Balkanabat_Turkmenistan_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 39. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Balkanabat Turkmenistan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 39. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Balkanabat_Turkmenistan_fig3_velocity_GLOBAL_LF.pdf)**
 

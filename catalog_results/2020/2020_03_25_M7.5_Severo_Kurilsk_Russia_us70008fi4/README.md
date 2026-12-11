@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Severo Kurilsk Russia. The map colors accep
 
 **[Beam power and source locations](Severo_Kurilsk_Russia_fig2_summary_EU_az335.pdf)**
 
-Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 490. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 490. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Severo_Kurilsk_Russia_fig3_velocity_EU_az335.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Severo Kurilsk Russia. The map colors accep
 
 **[Beam power and source locations](Severo_Kurilsk_Russia_fig2_summary_AK_az050.pdf)**
 
-Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 33 isolated maxima from 11 to 58 s, weighted by beam power. Its slope is 2.51 km/s and its free intercept is 17.6 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 140. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 33 isolated maxima from 11 to 58 s, weighted by beam power. Its slope is 2.51 km/s and its free intercept is 17.6 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 140. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Severo_Kurilsk_Russia_fig3_velocity_AK_az050.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Severo Kurilsk Russia. The map colors accep
 
 **[Beam power and source locations](Severo_Kurilsk_Russia_fig2_summary_AU_az210.pdf)**
 
-Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 210°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 210°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Severo_Kurilsk_Russia_fig3_velocity_AU_az210.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Severo Kurilsk Russia. The map colors accep
 
 **[Beam power and source locations](Severo_Kurilsk_Russia_fig2_summary_AS_az245.pdf)**
 
-Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 245°). N stations = 15. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
+Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 245°). N stations = 15. Passband 0.25–1 Hz. Signed Nth- root stack, N = 3.
 
 **[Rupture migration](Severo_Kurilsk_Russia_fig3_velocity_AS_az245.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Severo Kurilsk Russia. The map colors accep
 
 **[Beam power and source locations](Severo_Kurilsk_Russia_fig2_summary_WA_az323.pdf)**
 
-Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 323°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 323°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Severo_Kurilsk_Russia_fig3_velocity_WA_az323.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Severo Kurilsk Russia. The map colors accep
 
 **[Beam power and source locations](Severo_Kurilsk_Russia_fig2_summary_AU_az204.pdf)**
 
-Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 204°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Severo Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 204°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Severo_Kurilsk_Russia_fig3_velocity_AU_az204.pdf)**
 

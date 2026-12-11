@@ -74,7 +74,7 @@ Figure 1. Vertical P seismograms for Gamut Philippines. The map colors accepted 
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AK_az010.pdf)**
 
-Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 10°). N stations = 140. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 10°). N stations = 140. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Gamut_Philippines_fig3_velocity_AK_az010.pdf)**
 
@@ -98,7 +98,7 @@ Figure 1. Vertical P seismograms for Gamut Philippines. The map colors accepted 
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_EU_az320.pdf)**
 
-Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 75. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 75. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Gamut_Philippines_fig3_velocity_EU_az320.pdf)**
 
@@ -122,7 +122,7 @@ Figure 1. Vertical P seismograms for Gamut Philippines. The map colors accepted 
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AF_az245.pdf)**
 
-Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 245°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 245°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Gamut_Philippines_fig3_velocity_AF_az245.pdf)**
 
@@ -146,7 +146,7 @@ Figure 1. Vertical P seismograms for Gamut Philippines. The map colors accepted 
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AU_az170.pdf)**
 
-Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 9 isolated maxima from 14 to 87 s, weighted by beam power. Its slope is 2.19 km/s and its free intercept is -10.7 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 170°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 9 isolated maxima from 14 to 87 s, weighted by beam power. Its slope is 2.19 km/s and its free intercept is -10.7 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 170°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Gamut_Philippines_fig3_velocity_AU_az170.pdf)**
 
@@ -170,7 +170,7 @@ Figure 1. Vertical P seismograms for Gamut Philippines. The map colors accepted 
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_WA_az309.pdf)**
 
-Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 309°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 309°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Gamut_Philippines_fig3_velocity_WA_az309.pdf)**
 
@@ -194,7 +194,7 @@ Figure 1. Vertical P seismograms for Gamut Philippines. The map colors accepted 
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AU_az182.pdf)**
 
-Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 182°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
+Figure 2. Gamut Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red oval is the contour at 50% of the peak power of the array response function (ARF), the image of a synthetic point source, at its strongest time. It is shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 182°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.
 
 **[Rupture migration](Gamut_Philippines_fig3_velocity_AU_az182.pdf)**
 
