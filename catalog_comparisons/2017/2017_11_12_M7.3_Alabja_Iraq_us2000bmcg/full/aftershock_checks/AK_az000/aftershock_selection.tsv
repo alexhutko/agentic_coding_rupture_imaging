@@ -1,8 +1,8 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usb000l4lf	72	51	15	14	0	0
-usb000l43r	72	43	5	3	3	1
-us2000c2ue	72	69	27	14	0	0
-usb000l5tj	72	48	23	16	15	15
-usb000l5em	72	51	0	0	0	0
-us1000c1fi	72	68	1	1	1	0
-usb000l5tg	72	51	0	0	0	0
+usb000l4lf	100	28	8	6	6	6
+usb000l43r	100	24	3	0	0	0
+us2000c2ue	100	36	16	8	1	0
+usb000l5tj	100	26	11	6	5	4
+usb000l5em	100	28	0	0	0	0
+us1000c1fi	100	34	1	1	1	0
+usb000l5tg	100	28	0	0	0	0
