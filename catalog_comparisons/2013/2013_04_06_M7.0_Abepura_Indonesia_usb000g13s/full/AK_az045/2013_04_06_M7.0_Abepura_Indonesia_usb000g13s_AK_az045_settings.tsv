@@ -13,6 +13,11 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-1.46 6.34
 travel_time_model	iasp91
 bounds_lon_lat	137.52087802187597 139.43112197812403 -4.470323140570195 -2.5636768594298047
+calculated_bounds_lon_lat	135.93501511480213 141.01698488519787 -6.0531992984980665 -0.9808007015019338
+clutter_percent	13.2
+clutter_drawn_map_percent	79.0
+above_80_percent_level_percent	0.5
+above_80_percent_level_drawn_map_percent	3.5
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	1.972044717121968
 waveform_dt_s	0.02
@@ -22,7 +27,7 @@ source_step_s	1.0
 comparison_movie_layouts	four
 movie_zoom_padding	0.5
 source_start_s	-10.0
-accepted_stations	95
+accepted_stations	98
 minimum_first_P_CCC	0.55
 reference_window_step_s	1.0
 source_end_s	100.0
@@ -32,3 +37,6 @@ skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
 calibration_assessment	3 eligible nearby earthquakes in the available archived records
+deconvolution_smearing_radius_km	11.6
+deconvolution_spacing_km	5
+deconvolution_stations	98
