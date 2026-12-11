@@ -1,12 +1,28 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-3J	1	Deep OCean Test ARray DOCTAR (OBS part)		https://www.fdsn.org/networks/detail/3J_2011/
-6A	23	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
-BL	3	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
-CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-CU	1	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
-ES	6	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
-IB	6	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
-II	7	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IU	8	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+3D	7	Morocco-Muenster	10.7914/SN/3D_2010	https://www.fdsn.org/networks/detail/3D_2010/
+6A	20	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
+8E	1	Mammoth Mountain Broadband Experiment		https://www.fdsn.org/networks/detail/8E_2011/
+AF	3	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AW	2	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
+BL	1	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+CI	9	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+ES	4	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	4	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+IB	4	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
+II	8	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	21	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+LD	1	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+TA	1	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+XD	1	Passive seismic study of a magma-dominated rift: the Salton Trough	10.7914/SN/XD_2011	https://www.fdsn.org/networks/detail/XD_2011/
+XI	1	Superior Province Rifting Earthscope Experiment	10.7914/SN/XI_2011	https://www.fdsn.org/networks/detail/XI_2011/
+XT	1	Deformation and Magmatic Modification of a Steep Continental Margin, Western ID-Eastern OR	10.7914/SN/XT_2011	https://www.fdsn.org/networks/detail/XT_2011/
+YN	1	San Jacinto Fault Zone Experiment	10.7914/SN/YN_2010	https://www.fdsn.org/networks/detail/YN_2010/
+YT	18	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+ZI	5	CoMITAC Morocco-Bristol Network	10.7914/SN/ZI_2011	https://www.fdsn.org/networks/detail/ZI_2011/
+ZM	5	A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica	10.7914/SN/ZM_2007	https://www.fdsn.org/networks/detail/ZM_2007/

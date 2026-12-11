@@ -1,0 +1,75 @@
+array	station	latitude	longitude	reason
+EU_az035	3D.MM09..HHZ	30.586	-7.2009	array left out, grade D
+EU_az035	3D.MM10..HHZ	30.5299	-7.9284	array left out, grade D
+EU_az035	3D.MM11..HHZ	30.645901	-8.5964	array left out, grade D
+EU_az035	3D.MM12..HHZ	30.405199	-8.827	array left out, grade D
+EU_az035	3D.MM13..HHZ	30.5392	-9.5835	array left out, grade D
+EU_az035	3D.MM14..HHZ	30.0424	-9.1694	array left out, grade D
+EU_az035	3D.MM15..HHZ	31.1991	-8.8973	array left out, grade D
+AF_az095	6A.WP02..HHZ	-21.3047	14.4751	ambiguous first P arrival
+AF_az095	6A.WP07..HHZ	-20.3636	13.5200	flat trace
+AF_az095	6A.WP19..HHZ	-19.0438	14.4791	ambiguous first P arrival
+AF_az095	6A.WP27..HHZ	-17.4340	13.2736	ambiguous first P arrival
+AF_az095	6H.BANH..HHZ	-22.6348	33.2637	polarity reversed
+AF_az095	6H.BERG..BHZ	-25.4266	31.4469	polarity reversed
+AF_az095	6H.CHOK..BHZ	-24.5103	33.0078	polarity reversed
+AF_az095	6H.ESPU..BHZ	-20.4561	32.7705	polarity reversed
+AF_az095	6H.FUNH..BHZ	-23.0973	34.3782	polarity reversed
+AF_az095	6H.HOMO..BHZ	-23.8815	35.2291	SNR below 2.0
+AF_az095	6H.MASS..HHZ	-21.5885	32.9213	polarity reversed
+AF_az095	6H.PNDA..BHZ	-22.6902	31.0144	polarity reversed
+AF_az095	6H.SIRH..BHZ	-22.9474	31.2222	polarity reversed
+NA_az345	8E.MB03..HHZ	37.638859	-119.033936	array left out, grade D
+ANT_az155	AI.BELA..BHZ	-77.875	-34.6269	array left out, grade D
+ANT_az155	AU.MAW..BHZ	-67.603996	62.870998	array left out, grade D
+ANT_az155	AW.VNA2..BHZ	-70.925	-7.393	array left out, grade D
+ANT_az155	AW.VNA3..BHZ	-71.242	-9.664	array left out, grade D
+EU_az035	BL.PEXB..HHZ	-12.10584	-48.30085	array left out, grade D
+NA_az345	CI.BEL..HHZ	34.0006	-115.9982	array left out, grade D
+NA_az345	CI.CTC..HHZ	33.65516	-115.99006	array left out, grade D
+NA_az345	CI.FHO..HHZ	34.09355	-116.93588	array left out, grade D
+NA_az345	CI.NBS..HHZ	34.78035	-116.55798	array left out, grade D
+NA_az345	CI.NSS2..HHZ	33.55553	-115.94586	array left out, grade D
+NA_az345	CI.PLM..HHZ	33.35361	-116.86265	array left out, grade D
+NA_az345	CI.RCT..HHZ	36.30523	-119.24384	array left out, grade D
+NA_az345	CI.SHO..HHZ	35.8996	-116.27515	array left out, grade D
+NA_az345	CI.WGR..HHZ	34.51085	-119.27407	array left out, grade D
+Antarctica_az205	ER.E1S..BHZ	-77.5304	167.1397	ambiguous first P arrival
+Antarctica_az205	ER.NKB..BHZ	-77.5220	167.1475	ambiguous first P arrival
+EU_az035	ES.CFUE..HHZ	28.6468	-13.9359	array left out, grade D
+EU_az035	ES.EBAJ..HHZ	28.5399	-16.3434	array left out, grade D
+EU_az035	ES.EGOM..HHZ	28.1594	-17.2096	array left out, grade D
+EU_az035	ES.EHIG..HHZ	28.5567	-17.8062	array left out, grade D
+EU_az035	G.FDF.00.BHZ	14.734971	-61.146311	array left out, grade D
+EU_az035	G.MBO.00.BHZ	14.392024	-16.955467	array left out, grade D
+ANT_az155	GE.SNAA..BHZ	-71.6707	-2.8379	array left out, grade D
+EU_az035	IB.M204..HHZ	30.864603	-9.047147	array left out, grade D
+EU_az035	IB.M207..HHZ	31.187525	-8.062423	array left out, grade D
+EU_az035	IB.M211..HHZ	30.922541	-7.24542	array left out, grade D
+EU_az035	IB.M213..BHZ	32.21339	-8.554559	array left out, grade D
+NA_az345	LD.FOR..HHZ	40.8603	-73.8852	array left out, grade D
+AF_az095	NJ.TORO..BHZ	10.9860	8.1180	ambiguous first P arrival
+NA_az345	TA.H17A..BHZ	44.3951	-110.576202	array left out, grade D
+Antarctica_az205	XC.PIG1..HHZ	-75.0167	-100.7486	ambiguous first P arrival
+Antarctica_az205	XC.PIG2..HHZ	-75.0107	-100.7866	ambiguous first P arrival
+Antarctica_az205	XC.PIG3..HHZ	-75.0092	-100.7309	ambiguous first P arrival
+Antarctica_az205	XC.PIG4..HHZ	-75.0203	-100.7237	ambiguous first P arrival
+Antarctica_az205	XC.PIG5..HHZ	-75.0201	-100.8027	ambiguous first P arrival
+NA_az345	XD.A07A..BHZ	32.618301	-116.571297	array left out, grade D
+NA_az345	XI.SC03..BHZ	50.254002	-89.094002	array left out, grade D
+NA_az345	XT.D10..BHZ	43.822102	-115.130203	array left out, grade D
+NA_az345	YN.SFTR..HHZ	33.640999	-116.750198	array left out, grade D
+Antarctica_az205	YT.BEAR..BHZ	-74.5476	-111.8511	polarity reversed
+Antarctica_az205	YT.DNTW..BHZ	-76.4512	-107.7769	ambiguous first P arrival
+ANT_az155	YT.DUFK..BHZ	-82.8619	-53.2006	array left out, grade D
+ANT_az155	YT.MECK..BHZ	-75.2808	-72.185	array left out, grade D
+Antarctica_az205	YT.MPAT..BHZ	-78.0297	-155.0221	polarity reversed
+ANT_az155	YT.PECA..BHZ	-85.6124	-68.5525	array left out, grade D
+Antarctica_az205	YT.UPTW..BHZ	-77.5781	-109.0374	polarity reversed
+EU_az035	ZI.MB16..HHZ	29.7026	-9.5269	array left out, grade D
+EU_az035	ZI.MB17..HHZ	29.758909	-8.97758	array left out, grade D
+EU_az035	ZI.MB18..HHZ	30.08408	-8.46033	array left out, grade D
+EU_az035	ZI.MB20..HHZ	29.902901	-7.2914	array left out, grade D
+EU_az035	ZI.MB21..HHZ	30.088511	-6.87492	array left out, grade D
+ANT_az155	ZM.AGO3..BHZ	-82.753998	28.583401	array left out, grade D
+ANT_az155	ZM.P061..BHZ	-84.499603	77.223801	array left out, grade D
