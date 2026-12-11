@@ -46,17 +46,18 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 06:50:00 UTC
+RUPTURE IMAGING   2026-12-11 07:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $183.73 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 0.95 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 7% | weekly 8% | read 2026-12-11 06:47 UTC
+Claude, at API prices  $186.66 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 1.00 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 12% | weekly 9% | read 2026-12-11 06:56 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
 Phase                  Full catalog published (December 6 images). Grades for BP,
-                       MUSIC and CS are in the program since December 11. Only arrays
-                       of grade A are combined. The public pages are being rewritten.
+                       MUSIC, CS and multi-CMT are in the program since December 11.
+                       Only arrays of grade A are combined. The new multi-CMT method
+                       has solutions for 130 earthquakes of M7.5 and larger.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on

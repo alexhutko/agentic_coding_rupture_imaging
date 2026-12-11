@@ -3,28 +3,29 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-11 06:50:00 UTC
+RUPTURE IMAGING   2026-12-11 07:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $183.73 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 0.95 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 7% | weekly 8% | read 2026-12-11 06:47 UTC
+Claude, at API prices  $186.66 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 1.00 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 12% | weekly 9% | read 2026-12-11 06:56 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              794.5008 core-h | now 22.2 busy | peak 51.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              797.3613 core-h | now 12.1 busy | peak 51.9 | cap 50
+CPU allocation         31 reserved (31 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      125.69 GB | cap 500 GB
-Project disk           289.02 GB | cap 600 GB
+Project disk           290.39 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  Full catalog published (December 6 images). Grades for BP,
-                       MUSIC and CS are in the program since December 11. Only arrays
-                       of grade A are combined. The public pages are being rewritten.
+                       MUSIC, CS and multi-CMT are in the program since December 11.
+                       Only arrays of grade A are combined. The new multi-CMT method
+                       has solutions for 130 earthquakes of M7.5 and larger.
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -46,11 +47,11 @@ Current constraint     The catalog images date from December 6. Only the 2021 Ch
 Questions for operator  1) Red oval on BP maps: 50% or 25% of the ARF peak? 2) Confirm
                        the rule: an array gets grade D when the image of one point is
                        larger than the map? 3) One vote per region when P waves are
-                       matched, with 10 km spacing? 4) The new multi-CMT method in the
-                       program? 5) Which rupture-speed rule? 6) The new event-page
-                       layout (28 examples)? 7) Let the W-phase source move below
-                       M7.5, for the magnitude only? Then the catalog images are made
-                       again once. | Current_sticking_points.md
+                       matched, with 10 km spacing? 4) Which rupture-speed rule? 5)
+                       The new event-page layout (28 examples)? 6) Let the W-phase
+                       source move below M7.5, for the magnitude only? Then the
+                       catalog images are made again once. |
+                       Current_sticking_points.md
 Full catalog and validation published.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
@@ -76,17 +77,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 06:47 UTC
-Active time            5.08 h, of which 1.48 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 06:57 UTC
+Active time            5.13 h, of which 1.49 h thinking (running commands not
             included)
-Cost at API prices     $183.73 for the tokens used, at published prices
-Commands run           1,452
-5-hour limit           7% used now | highest 100% | 1.7 h above 80% since 2026-12-10
-Weekly limit           8% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $186.66 for the tokens used, at published prices
+Commands run           1,469
+5-hour limit           12% used now | highest 100% | 1.7 h above 80% since 2026-12-10
+Weekly limit           9% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              0.95            0.32              $41.70      247
+opus-5-5 / xhigh              1.00            0.32              $44.63      264
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -139,5 +140,7 @@ What Claude did
 2026-12-11  Changed the combined results to arrays of grade A only, and explained the
             red oval (ARF) in the same way on every page.
 2026-12-11  Drew 630 arrays again with two ARF contours, 50% and 25%, for review.
+2026-12-11  Replaced the multi-CMT method in the program, calculated the 144
+            earthquakes of M7.5 and larger, and published 130 solutions with grades.
 
 ```
