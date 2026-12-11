@@ -1,0 +1,11 @@
+array	station	latitude	longitude	reason
+AK_az000	AV.AKT..HHZ	54.1349	-165.7720	SNR below 2.0
+EU_az310	CA.CADI..BHZ	42.3393	1.8349	polarity reversed
+EU_az310	CH.FUSIO..HHZ	46.4548	8.6629	low correlation with aligned P stack
+NEC_az075	II.ERM.00.BHZ	42.0150	143.1572	polarity reversed
+NEC_az075	IU.DAV.00.BHZ	7.0697	125.5791	SNR below 2.0
+NEC_az075	IU.GUMO.00.BHZ	13.5893	144.8684	low correlation with aligned P stack
+EU_az310	MN.AQU..BHZ	42.3540	13.4050	SNR below 2.0
+EU_az310	US.BINY..BHZ	42.1993	-75.9861	SNR below 2.0
+NEC_az075	XC.Y45.01.BHZ	43.7644	108.6762	SNR below 2.0
+EU_az310	YV.MOL..BHZ	62.5698	7.5467	ambiguous first P arrival
