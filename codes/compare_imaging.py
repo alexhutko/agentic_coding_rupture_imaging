@@ -640,13 +640,19 @@ def run(args):
                     "above_80_percent_level_drawn_map_percent": (small > 0.8 * small.max()).mean(),
                 }
                 if os.environ.get("RUPTURE_KEEP_MAPS"):
-                    # A private copy for reviews of the map size. It is not part of the results.
+                    # Private copies for reviews of the map size and for the deconvolution, not part of the results.
                     store = Path(os.environ["RUPTURE_KEEP_MAPS"])
                     store.mkdir(parents=True, exist_ok=True)
                     np.savez_compressed(
                         store / (prefix + ".npz"), lat=lat, lon=lon, drawn=drawn_bounds,
                         bp=(total / total.max()).reshape(len(lat), len(lon)).astype("f2"),
                         arf=(arf / arf.max()).reshape(len(lat), len(lon)).astype("f2"))
+                    part = np.arange(0, trace.shape[1], max(1, int(round(0.1 / dt))))
+                    (store / "waves").mkdir(exist_ok=True)
+                    np.savez_compressed(
+                        store / "waves" / (prefix + ".npz"), drawn=drawn_bounds, traces=trace[:, part].astype("f4"),
+                        t=t0 + dt * part, shift=sh, station_lat=slat[keep], station_lon=slon[keep],
+                        stations=sid, weight=weight)
             if getattr(args, "save_fields", False):
                 # The maps summed over the rupture and the P waves, for publication figures.
                 shown = [np.where(valid, np.maximum(f - floor, 0), 0).sum(axis=0).reshape(len(lat), len(lon)).astype("f4")
