@@ -1,0 +1,13 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	AK_az040	A	A	A	292	48.0	44.8	3.0	8	8	13	none
+yes	AS_az315	A	A	A	114	57.5	48.9	1.4	23	18	19	none
+yes	AU_az233	B	B	B	50	14.9	36.3	5.4	18	10	7	distance range 15°
+yes	AU_az245	B	B	B	50	14.6	43.2	5.2	12	9	10	distance range 15°
+yes	Antarctica_az175	A	A	C	49	23.4	34.7	6.3	12	6	5	none
+yes	EA_az319	A	A	A	49	37.0	45.3	2.5	30	16	21	none
+no	GLOBAL_LF	D	D	D	45	56.3	298.2	1.8	0	0	1	BP and MUSIC never agree; weak signal
+yes	SEA_az276	A	A	A	34	28.4	46.2	2.8	18	13	19	none
+no	AU_az175	D	D	D	18	7.4	12.9	21.8	15	1	4	18 stations; distance range 7°; azimuth range 13°; the image of one point is larger than the map; clutter 22%; weak signal
+no	JK_az335	D	C	D	13	13.7	32.8	9.2	12	5	4	13 stations; distance range 14°; weak signal
+yes	NEC_az000	C	B	C	13	44.4	34.7	2.6	11	7	5	13 stations; weak signal
+yes	AS_az265	C	D	D	12	40.7	9.7	6.8	7	9	5	12 stations; azimuth range 10°

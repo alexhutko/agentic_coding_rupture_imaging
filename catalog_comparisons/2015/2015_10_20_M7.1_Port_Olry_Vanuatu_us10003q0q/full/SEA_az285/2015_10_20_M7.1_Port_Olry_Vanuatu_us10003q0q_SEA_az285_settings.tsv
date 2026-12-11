@@ -1,0 +1,42 @@
+quantity	value
+event	2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	-0.46
+clock	catalog origin and full-array mean differential P time
+depth_km	135.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	-1.26 6.54
+travel_time_model	iasp91
+bounds_lon_lat	166.18622531230614 168.41937468769385 -15.93873374404173 -13.78026625595827
+calculated_bounds_lon_lat	164.67884948391944 169.92675051608055 -17.395699298498066 -12.323300701501935
+clutter_percent	1.5
+clutter_drawn_map_percent	8.2
+above_80_percent_level_percent	0.2
+above_80_percent_level_drawn_map_percent	1.3
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	2.1003274681841133
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	43
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	1 eligible nearby earthquakes in the available archived records
+deconvolution_smearing_radius_km	13.5
+deconvolution_spacing_km	5
+deconvolution_stations	43
