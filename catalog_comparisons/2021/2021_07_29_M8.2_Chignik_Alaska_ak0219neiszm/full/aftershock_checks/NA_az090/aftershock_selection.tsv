@@ -1,7 +1,7 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-ak021bwmmasc	100	12	9	6	1	0
-ak0219p0hp3k	100	12	11	6	0	0
-ak0219nmyhv7	100	12	9	5	0	0
-ak0219nkfrum	100	13	7	4	1	0
-ak021bwpwxny	100	13	5	1	1	0
-ak0219nmy1jo	100	12	2	2	2	0
+ak021bwmmasc	100	14	5	4	0	0
+ak0219p0hp3k	100	13	9	8	5	5
+ak0219nmyhv7	100	13	10	9	9	9
+ak0219nkfrum	100	14	4	2	2	0
+ak021bwpwxny	100	15	1	1	1	0
+ak0219nmy1jo	100	13	0	0	0	0
