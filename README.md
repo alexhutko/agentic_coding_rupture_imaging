@@ -46,17 +46,18 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 01:20:00 UTC
+RUPTURE IMAGING   2026-12-11 01:30:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $135.57 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 3.90 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 83% | weekly 46% | read 2026-12-11 01:19 UTC
-Opus 5.5, time above 80% of 5-hour limit: high 1.11 h | recorded since 2026-12-10
-Phase                  Full catalog published (December 6 images). New W-phase
-                       magnitudes published December 10. New page layout, array rules
-                       and station spacing are under review.
+Claude, at API prices  $139.59 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.01 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 92% | weekly 47% | read 2026-12-11 01:28 UTC
+Opus 5.5, time above 80% of 5-hour limit: high 1.25 h | recorded since 2026-12-10
+Phase                  Full catalog published (December 6 images). Grades for BP,
+                       MUSIC and CS, and rules for combining arrays, are in the
+                       program since December 11. The public pages are being
+                       rewritten.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
