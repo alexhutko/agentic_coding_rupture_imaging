@@ -1,0 +1,31 @@
+array	station	latitude	longitude	reason
+SA_az120	2B.EW06..HHZ	-26.849167	-66.127972	array left out, grade D
+PAC_az020	5A.LEOS..BHZ	-14.2220	-169.4224	polarity reversed
+PAC_az020	5A.SAVE..BHZ	-13.7428	-172.2563	ambiguous first P arrival
+AU_az305	7K.SOC10..BHZ	-29.7119	137.0624	SNR below 2.0
+ANT_az175	AI.ESPZ..BHZ	-63.3981	-56.9964	low correlation with aligned P stack
+ANT_az175	AI.ORCD..BHZ	-60.7381	-44.7361	polarity reversed
+AU_az320	AU.COEN..BHZ	-13.9574	143.174896	array left out, grade D
+AU_az320	AU.WB7..BHZ	-19.840799	134.379501	array left out, grade D
+AU_az305	AU.WB8..BHZ	-19.8139	134.3808	polarity reversed
+PAC_az020	IU.RAO.00.BHZ	-29.2450	-177.9290	SNR below 2.0
+EA_az326	JP.CBIJ..BHZ	27.095699	142.184494	array left out, grade D
+EA_az326	JP.JOW..BHZ	26.836	128.272507	array left out, grade D
+AU_az305	JP.YOJ..BHZ	24.4672	123.0113	ambiguous first P arrival
+AU_az305	PS.BAG..BHZ	16.4108	120.5797	ambiguous first P arrival
+PAC_az020	PS.MCSJ..BHZ	24.2900	153.9780	ambiguous first P arrival
+TW_az326	TW.YULB..BHZ	23.3925	121.297096	array left out, grade D
+SA_az120	X6.EW11..BHZ	-26.666201	-67.676201	array left out, grade D
+SA_az141	X6.EW15..BHZ	-26.7444	-68.1629	ambiguous first P arrival
+AU_az305	YM.06..BHZ	23.7897	122.2103	polarity reversed
+AU_az305	YM.10..BHZ	23.6177	122.1041	polarity reversed
+AU_az305	YM.18..BHZ	23.1696	122.0159	polarity reversed
+AU_az305	YM.22..BHZ	22.9616	121.9732	polarity reversed
+AU_az305	YM.26..BHZ	22.7103	121.8549	polarity reversed
+TW_az326	YM.TGN21..HHZ	24.2089	121.4897	array left out, grade D
+AU_az305	YM.TGS01..HHZ	23.7025	120.1930	ambiguous first P arrival
+SA_az120	ZD.G01..HHZ	-4.4516	-106.260498	array left out, grade D
+SA_az120	ZD.G04..BHZ	-4.5553	-106.126602	array left out, grade D
+SA_az120	ZD.G16..HHZ	-4.7169	-105.584198	array left out, grade D
+SA_az141	ZL.ARRO..BHZ	-30.4076	-69.2454	SNR below 2.0
+SA_az141	ZL.DOCA..BHZ	-30.9492	-69.0827	SNR below 2.0

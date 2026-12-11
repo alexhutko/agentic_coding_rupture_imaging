@@ -1,0 +1,865 @@
+array	station	latitude	longitude	reason
+NA_az340	1E.AXF..BHZ	78.8800	-75.7833	polarity reversed
+NA_az340	1E.CNF..BHZ	79.6567	-80.7783	SNR below 2.0
+NA_az340	1E.IBFB..BHZ	80.6050	-79.5767	polarity reversed
+NA_az340	1E.IBFE..BHZ	80.6050	-79.5767	polarity reversed
+NA_az340	1E.MCF..BHZ	82.6483	-75.0417	polarity reversed
+NA_az340	1E.TQF..BHZ	81.4133	-76.8450	polarity reversed
+NA_az340	1E.WHI..BHZ	83.0883	-74.1467	polarity reversed
+NA_az340	2G.IUGFS..BHZ	45.7284	-111.9708	low correlation with aligned P stack
+NA_az340	3E.DHKY..HHZ	36.6354	-88.9410	polarity reversed
+NA_az340	3E.GHKY..HHZ	36.8226	-89.0621	polarity reversed
+NA_az340	3E.HFTN..HHZ	36.3663	-88.9569	polarity reversed
+NA_az340	3E.JBTN..HHZ	36.4595	-89.1762	polarity reversed
+NA_az340	3E.JLKY..HHZ	36.6244	-88.6525	polarity reversed
+NA_az340	3E.JRTN..HHZ	36.4428	-88.6480	polarity reversed
+NA_az340	3E.JYKY..HHZ	36.6609	-89.0867	polarity reversed
+NA_az340	3E.MMTN..HHZ	36.4344	-88.5388	polarity reversed
+NA_az340	3E.NKKY..HHZ	36.7336	-88.5202	polarity reversed
+NA_az340	3E.RMKY..HHZ	36.8420	-88.6480	polarity reversed
+NA_az340	3E.RPTN..HHZ	36.3481	-88.7635	polarity reversed
+NA_az340	3E.RSKY..HHZ	36.8657	-88.7275	polarity reversed
+NA_az340	3E.TWKY..HHZ	36.7264	-88.7990	polarity reversed
+NA_az340	3E.WBKY..HHZ	36.8773	-88.6125	flat trace
+NA_az340	4E.MARS..HHZ	36.7129	-122.1872	polarity reversed
+EU_az035	4G.LSVSC.00.BHZ	37.2602	-32.2981	gap
+Antarctica_az170	5J.1226..BHZ	-65.2453	-61.6462	SNR below 2.0
+Antarctica_az170	5J.1227..BHZ	-64.8045	-62.8183	SNR below 2.0
+NA_az340	7A.W01..BHZ	48.0797	-126.3425	polarity reversed
+NA_az340	7A.W02..BHZ	48.2593	-126.4968	SNR below 2.0
+NA_az340	7A.W03..BHZ	48.3875	-126.7287	SNR below 2.0
+NA_az340	7A.W05..BHZ	48.6675	-127.0134	SNR below 2.0
+NA_az340	7A.W06..BHZ	48.1827	-126.0647	SNR below 2.0
+NA_az340	7A.W08..BHZ	48.5645	-126.4011	SNR below 2.0
+NA_az340	7A.W09..BHZ	48.6880	-126.5770	SNR below 2.0
+NA_az340	7A.W10..BHZ	48.7879	-126.7022	SNR below 2.0
+NA_az340	7F.X101..HHZ	35.2363	-91.8707	ambiguous first P arrival
+EU_az035	8A.PW13..HHZ	39.7665	-8.9167	SNR below 2.0
+NA_az340	AG.FCAR.00.HHZ	35.8900	-92.1240	polarity reversed
+NA_az340	AG.HHAR.00.HHZ	36.2820	-93.9400	polarity reversed
+NA_az340	AG.LCAR.00.HHZ	36.0700	-91.1540	polarity reversed
+NA_az340	AG.WHAR.00.HHZ	35.2900	-92.2890	polarity reversed
+NA_az340	AG.WLAR.00.HHZ	33.6880	-93.1120	polarity reversed
+Antarctica_az170	AI.JUBA..BHZ	-62.2373	-58.6627	SNR below 2.0
+Antarctica_az170	AI.ORCD..BHZ	-60.7381	-44.7361	SNR below 2.0
+NA_az340	AK.BPAW..BHZ	64.0997	-150.9873	ambiguous first P arrival
+NA_az340	AK.CCB..BHZ	64.6453	-147.8053	low correlation with aligned P stack
+NA_az340	AK.COLD..BHZ	67.2269	-150.2038	low correlation with aligned P stack
+NA_az340	AK.DHY..BHZ	63.0753	-147.3759	low correlation with aligned P stack
+NA_az340	AK.DOT..BHZ	63.6487	-144.0674	SNR below 2.0
+NA_az340	AK.FYU..BHZ	66.5657	-145.2342	low correlation with aligned P stack
+NA_az340	AK.GLI..BHZ	60.8792	-147.0959	low correlation with aligned P stack
+NA_az340	AK.HDA..BHZ	64.4095	-146.9477	low correlation with aligned P stack
+NA_az340	AK.MCK..BHZ	63.7318	-148.9373	low correlation with aligned P stack
+NA_az340	AK.MDM..BHZ	64.9602	-148.2319	low correlation with aligned P stack
+NA_az340	AK.MLY..BHZ	65.0304	-150.7442	low correlation with aligned P stack
+NA_az340	AK.RIDG..BHZ	63.7399	-144.8462	low correlation with aligned P stack
+NA_az340	AK.SKN..BHZ	61.9800	-151.5317	ambiguous first P arrival
+NA_az340	AK.WRH..BHZ	64.4716	-148.0918	low correlation with aligned P stack
+NA_az340	AR.X18A..BHZ	34.5293	-109.9501	low correlation with aligned P stack
+NA_az340	AT.SKAG..BHZ	59.4601	-135.3290	ambiguous first P arrival
+NA_az340	AV.KABU..BHZ	58.2702	-155.2843	low correlation with aligned P stack
+NA_az340	AZ.BZN..HHZ	33.4915	-116.6670	low correlation with aligned P stack
+NA_az340	AZ.CRY..HHZ	33.5654	-116.7373	low correlation with aligned P stack
+NA_az340	AZ.FRD..HHZ	33.4947	-116.6022	low correlation with aligned P stack
+NA_az340	AZ.KNW..HHZ	33.7141	-116.7119	low correlation with aligned P stack
+NA_az340	AZ.PFO..HHZ	33.6117	-116.4594	low correlation with aligned P stack
+NA_az340	AZ.SMER..HHZ	33.4577	-117.1708	low correlation with aligned P stack
+NA_az340	AZ.SOL..HHZ	32.8410	-117.2480	ambiguous first P arrival
+NA_az340	AZ.TRO..HHZ	33.5234	-116.4257	low correlation with aligned P stack
+NA_az340	BK.CMB..HHZ	38.0346	-120.3865	low correlation with aligned P stack
+NA_az340	BK.HUMO..HHZ	42.6071	-122.9567	low correlation with aligned P stack
+NA_az340	BK.KCC.00.HHZ	37.3236	-119.3187	low correlation with aligned P stack
+NA_az340	BK.MNRC.00.HHZ	38.8787	-122.4428	polarity reversed
+NA_az340	BK.ORV.00.HHZ	39.5545	-121.5004	ambiguous first P arrival
+NA_az340	BK.SAO.00.HHZ	36.7640	-121.4472	low correlation with aligned P stack
+SA_az170	C.CCH2..BHZ	-36.6030	-72.0778	polarity reversed
+SA_az170	C.CL2C..BHZ	-34.8756	-70.3871	SNR below 2.0
+SA_az170	C.PEL1..BHZ	-33.1436	-70.6747	polarity reversed
+EU_az035	CA.CGAR..HHZ	41.2933	1.9137	bad values
+NA_az340	CC.SWFL..BHZ	46.1887	-122.2020	low correlation with aligned P stack
+NA_az340	CC.VALT..BHZ	46.2142	-122.1892	low correlation with aligned P stack
+NA_az340	CC.WIFE..BHZ	44.0597	-121.8175	low correlation with aligned P stack
+NA_az340	CI.BBS..HHZ	33.9214	-116.9806	low correlation with aligned P stack
+NA_az340	CI.BHP..HHZ	33.9905	-118.3617	ambiguous first P arrival
+NA_az340	CI.BLA2..HHZ	34.0693	-116.3899	low correlation with aligned P stack
+NA_az340	CI.BOM..HHZ	33.3646	-115.7296	low correlation with aligned P stack
+NA_az340	CI.BTP..HHZ	34.6822	-118.5740	low correlation with aligned P stack
+NA_az340	CI.CCC..HHZ	35.5249	-117.3645	ambiguous first P arrival
+NA_az340	CI.CHN..HHZ	33.9988	-117.6804	ambiguous first P arrival
+NA_az340	CI.CLC..HHZ	35.8157	-117.5975	low correlation with aligned P stack
+NA_az340	CI.DEV..HHZ	33.9360	-116.5779	low correlation with aligned P stack
+NA_az340	CI.DJJ..HHZ	34.1062	-118.4550	low correlation with aligned P stack
+NA_az340	CI.FMP..HHZ	33.7126	-118.2938	ambiguous first P arrival
+NA_az340	CI.GMR..HHZ	34.7846	-115.6599	low correlation with aligned P stack
+NA_az340	CI.GOR..HHZ	33.1537	-117.2292	low correlation with aligned P stack
+NA_az340	CI.HLL..HHZ	34.1764	-118.3597	ambiguous first P arrival
+NA_az340	CI.IDO..HHZ	33.7968	-116.2215	low correlation with aligned P stack
+NA_az340	CI.JRC2..HHZ	35.9825	-117.8089	low correlation with aligned P stack
+NA_az340	CI.JVA..HHZ	34.3662	-116.6127	low correlation with aligned P stack
+NA_az340	CI.LCG..HHZ	34.0003	-118.3779	ambiguous first P arrival
+NA_az340	CI.LDR..HHZ	34.9906	-118.3416	low correlation with aligned P stack
+NA_az340	CI.LFP..HHZ	34.3051	-118.4880	ambiguous first P arrival
+NA_az340	CI.LGB..HHZ	33.9753	-118.1492	low correlation with aligned P stack
+NA_az340	CI.LJR..HHZ	34.8076	-118.8678	low correlation with aligned P stack
+NA_az340	CI.LLS..HHZ	33.6845	-117.9430	ambiguous first P arrival
+NA_az340	CI.LPC..HHZ	34.3148	-117.5464	low correlation with aligned P stack
+NA_az340	CI.MCT..HHZ	34.2264	-116.0407	low correlation with aligned P stack
+NA_az340	CI.MGE..HHZ	33.8184	-116.3687	low correlation with aligned P stack
+NA_az340	CI.MLAC..HHZ	37.6302	-118.8361	low correlation with aligned P stack
+NA_az340	CI.MSC..HHZ	34.0385	-116.6479	low correlation with aligned P stack
+NA_az340	CI.MSJ..HHZ	33.8080	-116.9679	ambiguous first P arrival
+NA_az340	CI.MWC..HHZ	34.2236	-118.0583	low correlation with aligned P stack
+NA_az340	CI.PDR..HHZ	33.9627	-118.4370	ambiguous first P arrival
+NA_az340	CI.PLS..HHZ	33.7953	-117.6091	low correlation with aligned P stack
+NA_az340	CI.PSD..HHZ	33.8239	-116.5503	low correlation with aligned P stack
+NA_az340	CI.RUS..HHZ	34.0508	-118.0808	ambiguous first P arrival
+NA_az340	CI.RXH..HHZ	33.1831	-115.6226	low correlation with aligned P stack
+NA_az340	CI.SAL..HHZ	33.2801	-115.9858	polarity reversed
+NA_az340	CI.SES..HHZ	34.4369	-119.1375	ambiguous first P arrival
+NA_az340	CI.SLB..HHZ	33.4852	-115.8664	polarity reversed
+NA_az340	CI.SMS..HHZ	34.0144	-118.4562	ambiguous first P arrival
+NA_az340	CI.SRN..HHZ	33.8285	-117.7894	ambiguous first P arrival
+NA_az340	CI.TA2..HHZ	34.3820	-117.6782	polarity reversed
+NA_az340	CI.TEH..HHZ	35.2913	-118.4208	low correlation with aligned P stack
+NA_az340	CI.USC..HHZ	34.0192	-118.2863	ambiguous first P arrival
+NA_az340	CI.VES..HHZ	35.8409	-119.0847	ambiguous first P arrival
+NA_az340	CI.WTT..HHZ	33.9487	-118.2555	low correlation with aligned P stack
+NA_az000	CN.A11..HHZ	47.2431	-70.1969	array left out, grade D
+NA_az000	CN.A16..HHZ	47.468	-70.0096	array left out, grade D
+NA_az000	CN.A54..HHZ	47.4568	-70.4134	array left out, grade D
+NA_az000	CN.A61..HHZ	47.6936	-70.0914	array left out, grade D
+NA_az000	CN.A64..HHZ	47.8274	-69.8914	array left out, grade D
+NA_az340	CN.ATKO..HHZ	48.8231	-91.6004	polarity reversed
+NA_az000	CN.BCLQ..HHZ	46.9264	-71.1727	array left out, grade D
+NA_az340	CN.BMBC..BHZ	56.0449	-122.1336	SNR below 2.0
+NA_az340	CN.DAWY..BHZ	64.0647	-139.3937	low correlation with aligned P stack
+NA_az340	CN.DLBC..BHZ	58.4368	-130.0304	ambiguous first P arrival
+NA_az340	CN.DPQ..HHZ	46.6803	-72.7771	polarity reversed
+EU_az035	CN.DRLN..BHZ	49.2562	-57.5032	flat trace
+NA_az340	CN.EDM..BHZ	53.2230	-113.3497	low correlation with aligned P stack
+NA_az340	CN.EPLO..HHZ	49.6737	-93.7258	polarity reversed
+NA_az340	CN.EUNU..BHZ	80.0532	-86.4158	polarity reversed
+NA_az340	CN.FCC..BHZ	58.7592	-94.0884	polarity reversed
+NA_az340	CN.FNBB..BHZ	58.8903	-123.0099	low correlation with aligned P stack
+NA_az340	CN.FRB..BHZ	63.7469	-68.5451	polarity reversed
+NA_az340	CN.GAC..BHZ	45.7032	-75.4776	polarity reversed
+NA_az340	CN.HOPB..HHZ	49.3872	-121.4206	polarity reversed
+NA_az000	CN.ICQ..BHZ	49.5223	-67.2715	array left out, grade D
+NA_az340	CN.ILON..BHZ	69.3712	-81.8243	polarity reversed
+NA_az340	CN.INK..BHZ	68.3065	-133.5254	low correlation with aligned P stack
+NA_az340	CN.KAPO..BHZ	49.4510	-82.5077	polarity reversed
+NA_az340	CN.KGNO..BHZ	44.2272	-76.4934	polarity reversed
+NA_az340	CN.KILO..HHZ	48.4972	-79.7232	polarity reversed
+NA_az340	CN.KUKN..BHZ	67.8227	-115.0897	polarity reversed
+NA_az000	CN.LMQ..BHZ	47.5485	-70.3258	array left out, grade D
+NA_az340	CN.MALO..HHZ	50.0244	-79.7635	polarity reversed
+NA_az340	CN.MNTQ..BHZ	45.5003	-73.6228	polarity reversed
+NA_az340	CN.ORIO..HHZ	45.4515	-75.5110	polarity reversed
+NA_az340	CN.OTT..HHZ	45.3939	-75.7148	polarity reversed
+NA_az340	CN.PKLO..HHZ	51.4987	-90.3522	polarity reversed
+NA_az340	CN.PLBC..HHZ	59.4550	-136.3659	low correlation with aligned P stack
+NA_az340	CN.PNPO..HHZ	48.5957	-86.2846	polarity reversed
+NA_az340	CN.PNT..BHZ	49.3224	-119.6254	low correlation with aligned P stack
+NA_az340	CN.RES..BHZ	74.6892	-94.8962	polarity reversed
+NA_az340	CN.SADO..BHZ	44.7695	-79.1411	polarity reversed
+NA_az000	CN.SCHQ..BHZ	54.8324	-66.8332	array left out, grade D
+NA_az340	CN.SLEB..BHZ	51.1685	-118.1326	ambiguous first P arrival
+NA_az340	CN.SNB..BHZ	48.7751	-123.1723	low correlation with aligned P stack
+NA_az340	CN.SUNO..HHZ	46.6438	-81.3442	polarity reversed
+NA_az340	CN.ULM..BHZ	50.2503	-95.8750	polarity reversed
+NA_az340	CN.VDBQ..HHZ	45.9277	-75.5697	polarity reversed
+NA_az340	CN.VIMO..HHZ	52.8173	-83.7449	polarity reversed
+NA_az340	CN.VLDQ..BHZ	48.1901	-77.7572	polarity reversed
+NA_az340	CN.WALA..BHZ	49.0590	-113.9110	low correlation with aligned P stack
+NA_az340	CN.WHY..BHZ	60.6597	-134.8825	low correlation with aligned P stack
+NA_az340	CN.WSLR..BHZ	50.1266	-122.9212	low correlation with aligned P stack
+NA_az340	CN.YKW1..HHZ	62.4822	-114.4843	polarity reversed
+NA_az340	CN.YKW3..BHZ	62.5616	-114.6099	polarity reversed
+NA_az340	CN.YOUB..HHZ	48.9010	-124.2618	low correlation with aligned P stack
+NA_az340	CO.CASEE.00.HHZ	34.9930	-82.9317	polarity reversed
+NA_az340	CO.JSC.00.HHZ	34.2818	-81.2597	polarity reversed
+EU_az035	DK.DBG..HHZ	74.3071	-20.2193	SNR below 2.0
+NA_az000	DK.ILULI..HHZ	69.212143	-51.104801	array left out, grade D
+NA_az000	DK.KULLO..HHZ	74.580498	-57.2201	array left out, grade D
+NA_az000	DK.NOR..HHZ	81.604698	-16.6609	array left out, grade D
+NA_az000	DK.NUUG..HHZ	71.5384	-53.1996	array left out, grade D
+NA_az340	DK.TULEG..HHZ	76.5374	-68.8237	polarity reversed
+NA_az340	ET.CPCT.00.HHZ	35.4500	-84.5220	SNR below 2.0
+NA_az340	ET.FPAL.00.HHZ	34.5400	-85.6110	polarity reversed
+NA_az340	ET.SWET.00.HHZ	35.2160	-85.9320	polarity reversed
+EU_az035	GU.RORO..HHZ	44.1125	8.0667	polarity reversed
+EU_az035	IB.E049..HHZ	39.1750	-4.8329	ambiguous first P arrival
+NA_az340	IM.IL31..BHZ	64.7714	-146.8866	low correlation with aligned P stack
+NA_az340	IM.NV31..BHZ	38.4328	-118.1554	SNR below 2.0
+NA_az340	IM.TKL..BHZ	35.6580	-83.7740	polarity reversed
+NA_az340	IM.TX31..BHZ	29.3343	-103.6677	low correlation with aligned P stack
+NA_az340	IM.TX32..BHZ	29.3340	-103.6677	low correlation with aligned P stack
+EU_az035	IP.PMST..BHZ	38.7368	-9.1833	polarity reversed
+NA_az340	IU.WCI.00.BHZ	38.2289	-86.2939	SNR below 2.0
+EU_az035	IV.CTL8.00.BHZ	45.2763	9.7622	polarity reversed
+EU_az035	IV.MDI..HHZ	45.7697	9.7160	SNR below 2.0
+EU_az035	IV.ZCCA..HHZ	44.3509	10.9765	low correlation with aligned P stack
+NA_az340	IW.DLMT..BHZ	45.3625	-112.5964	low correlation with aligned P stack
+NA_az340	IW.FXWY..BHZ	43.6381	-111.0268	low correlation with aligned P stack
+NA_az340	IW.IMW..BHZ	43.8930	-110.9434	low correlation with aligned P stack
+NA_az340	IW.LOHW..BHZ	43.6124	-110.6038	low correlation with aligned P stack
+NA_az340	IW.MOOW..BHZ	43.7486	-110.7448	low correlation with aligned P stack
+NA_az340	IW.PHWY..BHZ	41.3016	-105.4577	low correlation with aligned P stack
+NA_az340	IW.SMCO..BHZ	39.1776	-106.9739	low correlation with aligned P stack
+NA_az340	IW.SNOW..BHZ	43.4599	-110.7541	low correlation with aligned P stack
+NA_az340	IW.TPAW..BHZ	43.4896	-110.9567	low correlation with aligned P stack
+NA_az340	LD.ACCN..BHZ	43.3843	-73.6678	polarity reversed
+NA_az340	LD.BRNJ..HHZ	40.6827	-74.5657	polarity reversed
+NA_az340	LD.CUNY..BHZ	40.7349	-73.8176	SNR below 2.0
+NA_az340	LD.FOR..BHZ	40.8603	-73.8852	polarity reversed
+NA_az340	LD.HCNY..HHZ	42.6968	-74.3984	polarity reversed
+NA_az340	LD.KSPA..HHZ	41.5570	-75.7682	SNR below 2.0
+NA_az340	LD.LUPA..HHZ	40.5987	-75.3718	polarity reversed
+NA_az340	LD.MSNJ..HHZ	40.8841	-74.1815	polarity reversed
+NA_az340	LD.MVL..BHZ	39.9992	-76.3506	polarity reversed
+NA_az340	LD.NPNY..HHZ	41.7546	-74.1435	polarity reversed
+NA_az340	LD.ODNJ..HHZ	41.0829	-74.6056	polarity reversed
+NA_az340	LD.PAL..HHZ	41.0056	-73.9079	polarity reversed
+NA_az340	LD.PANJ..HHZ	40.3769	-74.7029	polarity reversed
+NA_az340	LD.PRNY..BHZ	42.4665	-76.5361	polarity reversed
+NA_az340	LD.SDMD..HHZ	39.4102	-76.8403	polarity reversed
+NA_az340	LD.TUPA..HHZ	40.1662	-75.1864	polarity reversed
+NA_az340	LD.WCNY..HHZ	43.9810	-75.6549	ambiguous first P arrival
+NA_az340	LD.WVNY..BHZ	42.4062	-78.6042	polarity reversed
+NA_az340	NC.AFD..HHZ	38.9460	-120.9690	low correlation with aligned P stack
+NA_az340	NC.BBGB..HHZ	36.5785	-121.0396	low correlation with aligned P stack
+NA_az340	NC.GDXB..HHZ	38.8080	-122.7953	low correlation with aligned P stack
+NA_az340	NC.KBO..HHZ	42.2124	-124.2260	ambiguous first P arrival
+NA_az340	NC.KCPB..HHZ	39.6863	-123.5824	low correlation with aligned P stack
+NA_az340	NC.KEB..HHZ	42.8722	-124.3343	polarity reversed
+NA_az340	NC.KHBB..HHZ	40.6599	-123.2197	low correlation with aligned P stack
+NA_az340	NC.KRP..HHZ	41.1577	-124.0233	low correlation with aligned P stack
+NA_az340	NC.KSXB..HHZ	41.8304	-123.8769	ambiguous first P arrival
+NA_az340	NC.LDH..HHZ	40.5119	-121.5816	ambiguous first P arrival
+NA_az340	NC.MMLB..HHZ	37.6591	-118.9791	ambiguous first P arrival
+NA_az000	NE.BRYW..BHZ	41.917	-71.537804	array left out, grade D
+NA_az000	NE.EMMW..BHZ	44.710201	-67.458	array left out, grade D
+NA_az000	NE.FFD..BHZ	43.470001	-71.653801	array left out, grade D
+NA_az000	NE.HNH..BHZ	43.705101	-72.286499	array left out, grade D
+NA_az000	NE.PQI..BHZ	46.670101	-68.013298	array left out, grade D
+NA_az340	NE.TRY..BHZ	42.7313	-73.6664	polarity reversed
+NA_az000	NE.WES..BHZ	42.3848	-71.3218	array left out, grade D
+NA_az000	NE.WVL..BHZ	44.564701	-69.661697	array left out, grade D
+NA_az340	NE.YLE..BHZ	41.3165	-72.9208	polarity reversed
+EU_az035	NL.ENV4.00.HHZ	52.8944	6.6337	SNR below 2.0
+EU_az035	NL.FDG1.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az035	NL.FDG2.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az035	NL.FDG3.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az035	NL.FDG4.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az035	NL.FSW2.00.HHZ	53.2135	7.1195	ambiguous first P arrival
+EU_az035	NL.NIW1.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az035	NL.NIW2.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az035	NL.NIW3.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az035	NL.NIW4.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az035	NL.SUH1.00.HHZ	53.2113	6.2110	polarity reversed
+EU_az035	NL.SUH2.00.HHZ	53.2113	6.2110	polarity reversed
+EU_az035	NL.SUH3.00.HHZ	53.2113	6.2110	polarity reversed
+EU_az035	NL.SUH4.00.HHZ	53.2113	6.2110	polarity reversed
+NA_az340	NM.BLO..HHZ	39.1719	-86.5222	polarity reversed
+NA_az340	NM.GLAT.00.HHZ	36.2690	-89.2880	polarity reversed
+NA_az340	NM.GNAR.00.HHZ	35.9650	-90.0180	polarity reversed
+NA_az340	NM.HALT.00.HHZ	35.9110	-89.3400	polarity reversed
+NA_az340	NM.HBAR.00.HHZ	35.5550	-90.6570	polarity reversed
+NA_az340	NM.HENM.00.HHZ	36.7160	-89.4720	polarity reversed
+NA_az340	NM.HICK.00.HHZ	36.5410	-89.2290	polarity reversed
+NA_az340	NM.LPAR.00.HHZ	35.6020	-90.3000	polarity reversed
+NA_az340	NM.MGMO..HHZ	37.1540	-92.2687	polarity reversed
+NA_az340	NM.MPH..HHZ	35.1230	-89.9320	polarity reversed
+NA_az340	NM.OLIL..HHZ	38.7338	-88.0991	polarity reversed
+NA_az340	NM.PARM.00.HHZ	36.6640	-89.7520	polarity reversed
+NA_az340	NM.PBMO..HHZ	36.7785	-90.4297	polarity reversed
+NA_az340	NM.PEBM.00.HHZ	36.1130	-89.8620	polarity reversed
+NA_az340	NM.PENM.00.HHZ	36.4500	-89.6280	polarity reversed
+NA_az340	NM.PVMO..BHZ	36.4137	-89.6997	polarity reversed
+NA_az340	NM.SIUC..HHZ	37.7148	-89.2174	polarity reversed
+NA_az340	NM.SLM.00.HHZ	38.6361	-90.2364	polarity reversed
+NA_az340	NM.UALR..HHZ	34.7751	-92.3429	polarity reversed
+NA_az340	NM.USIN..HHZ	37.9650	-87.6660	polarity reversed
+NA_az340	NM.UTMT.01.HHZ	36.3497	-88.8636	polarity reversed
+NA_az340	NN.DNY..BHZ	41.0813	-119.2766	flat trace
+NA_az340	NV.NC89..HHZ	48.6705	-126.8488	SNR below 2.0
+NA_az340	NV.NCBC..HHZ	48.4275	-126.1752	flat trace
+NA_az340	PE.PAGS..BHZ	40.2277	-76.7222	polarity reversed
+NA_az340	PE.PSUB..BHZ	39.9273	-75.4513	polarity reversed
+NA_az340	PE.PSWB..BHZ	41.3055	-76.0152	polarity reversed
+NA_az340	PE.UPAO..BHZ	40.4825	-80.0206	polarity reversed
+NA_az340	PE.WRPS..BHZ	40.7942	-77.8653	polarity reversed
+EU_az035	PM.PMOZ..BHZ	32.8230	-17.1972	response removal failed
+EU_az035	PM.ROSA..BHZ	38.7208	-28.2470	SNR below 2.0
+NA_az340	PN.PPBLO..BHZ	39.1720	-86.5220	polarity reversed
+NA_az340	PN.PPCWF..BHZ	40.0220	-86.9080	polarity reversed
+NA_az340	PN.PPEGH..BHZ	39.0430	-86.7360	polarity reversed
+NA_az340	PN.PPNAF..BHZ	38.3330	-85.9310	polarity reversed
+NA_az340	PO.ACTO..HHZ	43.6087	-80.0624	polarity reversed
+NA_az340	PO.BANO..HHZ	45.0198	-77.9280	polarity reversed
+NA_az340	PO.BASO..HHZ	44.0133	-81.6648	polarity reversed
+NA_az340	PO.BMRO..HHZ	44.5952	-81.2174	polarity reversed
+NA_az340	PO.BRCO..HHZ	44.2437	-81.4423	polarity reversed
+NA_az340	PO.BUKO..HHZ	45.4423	-79.3989	polarity reversed
+NA_az340	PO.BWLO..HHZ	44.1174	-81.1382	polarity reversed
+NA_az340	PO.DREO..HHZ	43.8724	-78.7040	polarity reversed
+NA_az340	PO.DRWO..HHZ	43.8719	-78.7300	polarity reversed
+NA_az340	PO.KLBO..HHZ	45.3566	-80.2132	polarity reversed
+NA_az340	PO.MEDO..HHZ	43.1646	-78.4546	polarity reversed
+NA_az340	PO.PECO..HHZ	43.9340	-76.9939	polarity reversed
+NA_az340	PO.PEMO..HHZ	45.6773	-77.2466	polarity reversed
+NA_az340	PO.PKRO..HHZ	43.9643	-79.0714	polarity reversed
+NA_az340	PO.PLIO..HHZ	41.7505	-82.6284	polarity reversed
+NA_az340	PO.PLVO..HHZ	45.0396	-77.0754	polarity reversed
+NA_az340	PO.TOBO..HHZ	45.2257	-81.5234	polarity reversed
+NA_az340	PO.WLVO..HHZ	43.9236	-78.3970	polarity reversed
+NA_az340	SC.Y22A..BHZ	33.9370	-106.9652	low correlation with aligned P stack
+NA_az340	TA.034A..BHZ	27.0647	-98.6833	ambiguous first P arrival
+NA_az340	TA.035A..BHZ	26.9379	-98.1023	ambiguous first P arrival
+NA_az340	TA.128A..BHZ	32.6213	-102.4850	ambiguous first P arrival
+NA_az340	TA.129A..BHZ	32.6309	-101.8662	ambiguous first P arrival
+NA_az340	TA.130A..BHZ	32.5961	-100.9652	ambiguous first P arrival
+NA_az340	TA.131A..BHZ	32.6737	-100.3888	low correlation with aligned P stack
+NA_az340	TA.135A..BHZ	32.5573	-97.4099	low correlation with aligned P stack
+NA_az340	TA.136A..BHZ	32.4746	-96.5297	polarity reversed
+NA_az340	TA.137A..BHZ	32.5973	-95.7559	polarity reversed
+NA_az340	TA.138A..BHZ	32.6604	-95.0887	polarity reversed
+NA_az340	TA.139A..BHZ	32.6795	-94.3927	polarity reversed
+NA_az340	TA.228A..BHZ	32.1180	-102.5918	ambiguous first P arrival
+NA_az340	TA.229A..BHZ	31.9671	-101.8107	low correlation with aligned P stack
+NA_az340	TA.230A..BHZ	31.8878	-101.1124	ambiguous first P arrival
+NA_az340	TA.231A..BHZ	31.9353	-100.3163	low correlation with aligned P stack
+NA_az340	TA.237A..BHZ	32.0015	-95.8084	polarity reversed
+NA_az340	TA.238A..BHZ	32.0034	-95.1203	polarity reversed
+NA_az340	TA.239A..BHZ	32.0179	-94.4707	polarity reversed
+NA_az340	TA.330A..BHZ	31.4063	-101.1752	ambiguous first P arrival
+NA_az340	TA.331A..BHZ	31.3085	-100.4266	low correlation with aligned P stack
+NA_az340	TA.332A..BHZ	31.3829	-99.7423	low correlation with aligned P stack
+NA_az340	TA.333A..BHZ	31.3249	-98.9841	low correlation with aligned P stack
+NA_az340	TA.337A..BHZ	31.3159	-95.8854	polarity reversed
+NA_az340	TA.338A..BHZ	31.3567	-95.3106	polarity reversed
+NA_az340	TA.339A..BHZ	31.3331	-94.5560	polarity reversed
+NA_az340	TA.340A..BHZ	31.4167	-93.8896	polarity reversed
+NA_az340	TA.429A..BHZ	30.6248	-101.8938	polarity reversed
+NA_az340	TA.430A..BHZ	30.7866	-101.2362	ambiguous first P arrival
+NA_az340	TA.431A..BHZ	30.6824	-100.6079	low correlation with aligned P stack
+NA_az340	TA.432A..BHZ	30.8755	-99.7937	low correlation with aligned P stack
+NA_az340	TA.436A..BHZ	30.7702	-96.7960	low correlation with aligned P stack
+NA_az340	TA.437A..BHZ	30.8292	-96.1386	ambiguous first P arrival
+NA_az340	TA.438A..BHZ	30.7500	-95.4741	polarity reversed
+NA_az340	TA.439A..BHZ	30.7937	-94.7660	polarity reversed
+NA_az340	TA.440A..BHZ	30.7456	-93.9587	polarity reversed
+NA_az340	TA.529A..BHZ	30.1246	-102.2204	polarity reversed
+NA_az340	TA.530A..BHZ	30.1489	-101.3379	polarity reversed
+NA_az340	TA.531A..BHZ	30.1645	-100.5464	polarity reversed
+NA_az340	TA.532A..BHZ	30.1278	-99.9049	ambiguous first P arrival
+NA_az340	TA.534A..BHZ	30.0284	-98.4753	low correlation with aligned P stack
+NA_az340	TA.536A..BHZ	30.0756	-97.0652	low correlation with aligned P stack
+NA_az340	TA.537A..BHZ	30.0799	-96.3155	low correlation with aligned P stack
+NA_az340	TA.538A..BHZ	30.2219	-95.4900	polarity reversed
+NA_az340	TA.539A..BHZ	30.1084	-94.7236	polarity reversed
+NA_az340	TA.540A..BHZ	30.2093	-93.9796	polarity reversed
+NA_az340	TA.632A..BHZ	29.5071	-99.7863	polarity reversed
+NA_az340	TA.633A..BHZ	29.4591	-99.1766	low correlation with aligned P stack
+NA_az340	TA.636A..BHZ	29.4810	-97.0570	low correlation with aligned P stack
+NA_az340	TA.637A..BHZ	29.4390	-96.3324	ambiguous first P arrival
+NA_az340	TA.732A..BHZ	28.7292	-99.9707	polarity reversed
+NA_az340	TA.733A..BHZ	28.7192	-99.2939	low correlation with aligned P stack
+NA_az340	TA.734A..BHZ	28.8473	-98.5576	ambiguous first P arrival
+NA_az340	TA.735A..BHZ	28.8553	-97.8081	low correlation with aligned P stack
+NA_az340	TA.736A..BHZ	28.9550	-97.0673	low correlation with aligned P stack
+NA_az340	TA.737A..BHZ	28.7639	-96.4402	low correlation with aligned P stack
+NA_az340	TA.832A..BHZ	28.2844	-99.9743	polarity reversed
+NA_az340	TA.833A..BHZ	28.3236	-99.3939	low correlation with aligned P stack
+NA_az340	TA.835A..BHZ	28.2870	-97.8297	low correlation with aligned P stack
+NA_az340	TA.933A..BHZ	27.6133	-99.2746	polarity reversed
+NA_az340	TA.934A..BHZ	27.6018	-98.5192	polarity reversed
+NA_az340	TA.936A..BHZ	27.4208	-97.3091	ambiguous first P arrival
+NA_az340	TA.A25A..BHZ	48.9388	-103.1128	polarity reversed
+NA_az340	TA.A26A..BHZ	48.8973	-102.0380	polarity reversed
+NA_az340	TA.A27A..BHZ	48.9533	-101.2407	polarity reversed
+NA_az340	TA.A28A..BHZ	48.9096	-100.2669	polarity reversed
+NA_az340	TA.A29A..BHZ	48.9228	-99.2321	polarity reversed
+NA_az340	TA.A30A..BHZ	48.9402	-98.3009	polarity reversed
+NA_az340	TA.B25A..BHZ	48.2716	-103.1613	polarity reversed
+NA_az340	TA.B26A..BHZ	48.3762	-102.2341	polarity reversed
+NA_az340	TA.B27A..BHZ	48.4044	-101.2600	polarity reversed
+NA_az340	TA.B28A..BHZ	48.4492	-100.3616	polarity reversed
+NA_az340	TA.B29A..BHZ	48.4649	-99.3535	polarity reversed
+NA_az340	TA.B30A..BHZ	48.4505	-98.3286	polarity reversed
+NA_az340	TA.BGNE..BHZ	41.4083	-98.1502	polarity reversed
+NA_az340	TA.C25A..BHZ	47.7124	-103.2558	polarity reversed
+NA_az340	TA.C26A..BHZ	47.8259	-102.0957	polarity reversed
+NA_az340	TA.C27A..BHZ	47.7139	-101.5029	polarity reversed
+NA_az340	TA.C28A..BHZ	47.7157	-100.3871	polarity reversed
+NA_az340	TA.C30A..BHZ	47.7026	-98.4783	polarity reversed
+NA_az340	TA.D25A..BHZ	47.1508	-103.3203	polarity reversed
+NA_az340	TA.D26A..BHZ	47.0301	-102.4357	polarity reversed
+NA_az340	TA.D27A..BHZ	47.1081	-101.5254	polarity reversed
+NA_az340	TA.D28A..BHZ	47.1929	-100.5692	polarity reversed
+NA_az340	TA.D29A..BHZ	47.0605	-99.5957	polarity reversed
+NA_az340	TA.D30A..BHZ	47.1082	-98.7576	polarity reversed
+NA_az340	TA.D31A..BHZ	47.0481	-97.7226	polarity reversed
+NA_az340	TA.E25A..BHZ	46.5009	-103.4013	polarity reversed
+NA_az340	TA.E26A..BHZ	46.4712	-102.4621	polarity reversed
+NA_az340	TA.E27A..BHZ	46.4293	-101.5645	polarity reversed
+NA_az340	TA.E28A..BHZ	46.5748	-100.6934	polarity reversed
+NA_az340	TA.E29A..BHZ	46.5682	-99.6420	polarity reversed
+NA_az340	TA.E30A..BHZ	46.5021	-98.9098	polarity reversed
+NA_az340	TA.E32A..BHZ	46.5927	-97.0701	polarity reversed
+NA_az340	TA.F20A..BHZ	45.8006	-108.1488	low correlation with aligned P stack
+NA_az340	TA.F25A..BHZ	45.9256	-103.4576	polarity reversed
+NA_az340	TA.F26A..BHZ	45.8512	-102.6697	polarity reversed
+NA_az340	TA.F27A..BHZ	45.8727	-102.0203	polarity reversed
+NA_az340	TA.F28A..BHZ	45.8485	-100.8005	polarity reversed
+NA_az340	TA.F29A..BHZ	45.8336	-99.8273	polarity reversed
+NA_az340	TA.F30A..BHZ	45.8356	-99.0250	polarity reversed
+NA_az340	TA.G03D..BHZ	45.2115	-123.2641	low correlation with aligned P stack
+NA_az340	TA.G05D..BHZ	45.2422	-121.3167	polarity reversed
+NA_az340	TA.G20A..BHZ	45.2202	-108.2141	low correlation with aligned P stack
+NA_az340	TA.G23A..BHZ	45.2012	-105.3907	low correlation with aligned P stack
+NA_az340	TA.G24A..BHZ	45.3280	-104.4163	polarity reversed
+NA_az340	TA.G25A..BHZ	45.1935	-103.4173	polarity reversed
+NA_az340	TA.G26A..BHZ	45.2937	-102.5990	polarity reversed
+NA_az340	TA.G27A..BHZ	45.3791	-101.9310	polarity reversed
+NA_az340	TA.G28A..BHZ	45.0749	-100.9161	polarity reversed
+NA_az340	TA.G29A..BHZ	45.1926	-99.9234	polarity reversed
+NA_az340	TA.G30A..BHZ	45.1293	-99.1446	polarity reversed
+NA_az340	TA.H17A..BHZ	44.3951	-110.5762	low correlation with aligned P stack
+NA_az340	TA.H19A..BHZ	44.6704	-108.9857	low correlation with aligned P stack
+NA_az340	TA.H20A..BHZ	44.4868	-107.9990	low correlation with aligned P stack
+NA_az340	TA.H21A..BHZ	44.6277	-107.0423	low correlation with aligned P stack
+NA_az340	TA.H22A..BHZ	44.5943	-106.3521	low correlation with aligned P stack
+NA_az340	TA.H23A..BHZ	44.5620	-105.4007	low correlation with aligned P stack
+NA_az340	TA.H24A..BHZ	44.7473	-104.5524	polarity reversed
+NA_az340	TA.H25A..BHZ	44.6215	-103.5981	polarity reversed
+NA_az340	TA.H26A..BHZ	44.6168	-102.7739	polarity reversed
+NA_az340	TA.H27A..BHZ	44.6329	-102.0775	polarity reversed
+NA_az340	TA.H28A..BHZ	44.6751	-101.0206	polarity reversed
+NA_az340	TA.H29A..BHZ	44.6261	-100.2125	polarity reversed
+NA_az340	TA.H32A..BHZ	44.5041	-97.4363	polarity reversed
+NA_az340	TA.H33A..BHZ	44.6812	-96.7434	polarity reversed
+NA_az340	TA.H34A..BHZ	44.6673	-95.7770	polarity reversed
+NA_az340	TA.I19A..BHZ	44.0363	-108.9943	low correlation with aligned P stack
+NA_az340	TA.I20A..BHZ	43.9496	-108.1283	low correlation with aligned P stack
+NA_az340	TA.I21A..BHZ	43.8122	-107.2920	low correlation with aligned P stack
+NA_az340	TA.I22A..BHZ	43.8924	-106.4840	low correlation with aligned P stack
+NA_az340	TA.I23A..BHZ	43.9605	-105.4629	low correlation with aligned P stack
+NA_az340	TA.I24A..BHZ	43.8594	-104.6263	low correlation with aligned P stack
+NA_az340	TA.I25A..BHZ	44.0196	-103.7324	low correlation with aligned P stack
+NA_az340	TA.I26A..BHZ	44.0309	-102.8596	polarity reversed
+NA_az340	TA.I27A..BHZ	44.0690	-102.0525	polarity reversed
+NA_az340	TA.I28A..BHZ	43.9996	-101.1692	polarity reversed
+NA_az340	TA.I29A..BHZ	44.0215	-100.3034	polarity reversed
+NA_az340	TA.I30A..BHZ	43.9143	-99.4262	polarity reversed
+NA_az340	TA.I31A..BHZ	44.0297	-98.5352	polarity reversed
+NA_az340	TA.I32A..BHZ	44.0271	-97.4643	polarity reversed
+NA_az340	TA.I33A..BHZ	44.0475	-96.7989	polarity reversed
+NA_az340	TA.I34A..BHZ	44.0392	-95.8600	polarity reversed
+NA_az340	TA.I35A..BHZ	43.8565	-94.9829	polarity reversed
+NA_az340	TA.J01D..BHZ	43.1614	-123.9314	ambiguous first P arrival
+NA_az340	TA.J04D..BHZ	43.2405	-122.1093	low correlation with aligned P stack
+NA_az340	TA.J19A..BHZ	43.2649	-109.0531	low correlation with aligned P stack
+NA_az340	TA.J20A..BHZ	43.3531	-108.0842	low correlation with aligned P stack
+NA_az340	TA.J21A..BHZ	43.3459	-107.4459	low correlation with aligned P stack
+NA_az340	TA.J22A..BHZ	43.4126	-106.4785	low correlation with aligned P stack
+NA_az340	TA.J23A..BHZ	43.4036	-105.5524	low correlation with aligned P stack
+NA_az340	TA.J24A..BHZ	43.3305	-104.6613	low correlation with aligned P stack
+NA_az340	TA.J25A..BHZ	43.3901	-103.8026	low correlation with aligned P stack
+NA_az340	TA.J26A..BHZ	43.3126	-103.0752	polarity reversed
+NA_az340	TA.J27A..BHZ	43.2526	-102.0069	polarity reversed
+NA_az340	TA.J28A..BHZ	43.4239	-101.2359	polarity reversed
+NA_az340	TA.J29A..BHZ	43.4061	-100.3253	polarity reversed
+NA_az340	TA.J30A..BHZ	43.3248	-99.4922	polarity reversed
+NA_az340	TA.J31A..BHZ	43.2915	-98.7396	polarity reversed
+NA_az340	TA.J32A..BHZ	43.3719	-97.8476	polarity reversed
+NA_az340	TA.J33A..BHZ	43.3185	-96.9667	polarity reversed
+NA_az340	TA.J34A..BHZ	43.2844	-95.9579	polarity reversed
+NA_az340	TA.J35A..BHZ	43.3655	-95.2078	polarity reversed
+NA_az340	TA.K04D..BHZ	42.6246	-121.7535	ambiguous first P arrival
+NA_az340	TA.K22A..BHZ	42.6507	-106.5240	low correlation with aligned P stack
+NA_az340	TA.K23A..BHZ	42.7546	-105.6251	low correlation with aligned P stack
+NA_az340	TA.K24A..BHZ	42.7225	-104.8152	low correlation with aligned P stack
+NA_az340	TA.K25A..BHZ	42.6120	-103.8705	low correlation with aligned P stack
+NA_az340	TA.K26A..BHZ	42.7016	-103.1783	polarity reversed
+NA_az340	TA.K27A..BHZ	42.7036	-102.2364	polarity reversed
+NA_az340	TA.K28A..BHZ	42.7136	-101.3665	polarity reversed
+NA_az340	TA.K29A..BHZ	42.7612	-100.3182	polarity reversed
+NA_az340	TA.K30A..BHZ	42.6742	-99.6131	polarity reversed
+NA_az340	TA.K32A..BHZ	42.6597	-97.9723	polarity reversed
+NA_az340	TA.K33A..BHZ	42.6052	-97.0012	polarity reversed
+NA_az340	TA.K34A..BHZ	42.6865	-96.0957	polarity reversed
+NA_az340	TA.K35A..BHZ	42.7218	-95.2328	polarity reversed
+NA_az340	TA.KMSC..BHZ	35.1420	-81.3333	polarity reversed
+NA_az340	TA.KSCO..BHZ	39.0112	-102.6273	low correlation with aligned P stack
+NA_az340	TA.L02D..BHZ	42.1578	-123.6031	low correlation with aligned P stack
+NA_az340	TA.L25A..BHZ	42.1548	-103.9657	low correlation with aligned P stack
+NA_az340	TA.L26A..BHZ	42.0367	-103.0795	low correlation with aligned P stack
+NA_az340	TA.L27A..BHZ	42.0837	-102.3154	polarity reversed
+NA_az340	TA.L28A..BHZ	42.0073	-101.5196	polarity reversed
+NA_az340	TA.L29A..BHZ	42.0641	-100.4779	polarity reversed
+NA_az340	TA.L30A..BHZ	41.9492	-99.7196	polarity reversed
+NA_az340	TA.L31A..BHZ	42.1760	-98.8387	polarity reversed
+NA_az340	TA.L32A..BHZ	42.0045	-98.0080	polarity reversed
+NA_az340	TA.L33A..BHZ	42.1659	-97.2724	polarity reversed
+NA_az340	TA.L34A..BHZ	41.9666	-96.3762	polarity reversed
+NA_az340	TA.L35A..BHZ	42.1123	-95.5448	polarity reversed
+NA_az340	TA.M25A..BHZ	41.4347	-104.0551	low correlation with aligned P stack
+NA_az340	TA.M26A..BHZ	41.4661	-103.1427	low correlation with aligned P stack
+NA_az340	TA.M27A..BHZ	41.5281	-102.3872	polarity reversed
+NA_az340	TA.M28A..BHZ	41.3956	-101.3715	polarity reversed
+NA_az340	TA.M29A..BHZ	41.4441	-100.6892	polarity reversed
+NA_az340	TA.M30A..BHZ	41.5371	-99.8723	polarity reversed
+NA_az340	TA.M31A..BHZ	41.3440	-98.9766	polarity reversed
+NA_az340	TA.M33A..BHZ	41.5726	-97.1950	polarity reversed
+NA_az340	TA.M34A..BHZ	41.5025	-96.5830	polarity reversed
+NA_az340	TA.M35A..BHZ	41.4665	-95.6945	polarity reversed
+NA_az340	TA.MDND..BHZ	47.8481	-99.6029	polarity reversed
+NA_az340	TA.N23A..BHZ	40.8947	-105.9440	ambiguous first P arrival
+NA_az340	TA.N26A..BHZ	40.8289	-103.2221	low correlation with aligned P stack
+NA_az340	TA.N27A..BHZ	40.8063	-102.5367	low correlation with aligned P stack
+NA_az340	TA.N28A..BHZ	40.6873	-101.5406	polarity reversed
+NA_az340	TA.N29A..BHZ	40.8189	-100.6264	polarity reversed
+NA_az340	TA.N30A..BHZ	40.7957	-100.1001	polarity reversed
+NA_az340	TA.N31A..BHZ	40.8235	-98.9544	polarity reversed
+NA_az340	TA.N32A..BHZ	40.7639	-98.2955	polarity reversed
+NA_az340	TA.N33A..BHZ	40.7384	-97.4506	polarity reversed
+NA_az340	TA.N34A..BHZ	40.8378	-96.5005	polarity reversed
+NA_az340	TA.N35A..BHZ	40.8612	-95.6425	polarity reversed
+NA_az340	TA.O20A..BHZ	40.1348	-108.2416	low correlation with aligned P stack
+NA_az340	TA.O26A..BHZ	40.2422	-103.3128	low correlation with aligned P stack
+NA_az340	TA.O27A..BHZ	40.1900	-102.4794	low correlation with aligned P stack
+NA_az340	TA.O28A..BHZ	40.1262	-101.7735	polarity reversed
+NA_az340	TA.O29A..BHZ	40.1253	-100.7977	polarity reversed
+NA_az340	TA.O30A..BHZ	40.1791	-100.0571	polarity reversed
+NA_az340	TA.O31A..BHZ	40.1521	-99.3261	polarity reversed
+NA_az340	TA.O32A..BHZ	40.2610	-98.2764	polarity reversed
+NA_az340	TA.O33A..BHZ	40.0755	-97.5845	polarity reversed
+NA_az340	TA.O34A..BHZ	40.1831	-96.6936	polarity reversed
+NA_az340	TA.O35A..BHZ	40.2665	-95.9097	polarity reversed
+NA_az340	TA.O36A..BHZ	40.1315	-94.9645	polarity reversed
+NA_az340	TA.P26A..BHZ	39.5602	-103.3465	low correlation with aligned P stack
+NA_az340	TA.P27A..BHZ	39.5559	-102.5782	low correlation with aligned P stack
+NA_az340	TA.P28A..BHZ	39.5732	-101.7548	low correlation with aligned P stack
+NA_az340	TA.P29A..BHZ	39.6021	-100.9316	polarity reversed
+NA_az340	TA.P30A..BHZ	39.5442	-100.2468	polarity reversed
+NA_az340	TA.P31A..BHZ	39.5211	-99.3783	polarity reversed
+NA_az340	TA.P32A..BHZ	39.6223	-98.6011	polarity reversed
+NA_az340	TA.P33A..BHZ	39.4363	-97.6946	polarity reversed
+NA_az340	TA.P34A..BHZ	39.5471	-96.8268	polarity reversed
+NA_az340	TA.P35A..BHZ	39.5286	-96.0188	polarity reversed
+NA_az340	TA.P36A..BHZ	39.6204	-95.2060	polarity reversed
+NA_az340	TA.Q26A..BHZ	38.9234	-103.5195	low correlation with aligned P stack
+NA_az340	TA.Q28A..BHZ	39.0623	-101.8309	low correlation with aligned P stack
+NA_az340	TA.Q29A..BHZ	38.8905	-100.9787	low correlation with aligned P stack
+NA_az340	TA.Q30A..BHZ	38.9772	-100.2207	polarity reversed
+NA_az340	TA.Q31A..BHZ	39.0048	-99.3950	polarity reversed
+NA_az340	TA.Q32A..BHZ	38.9908	-98.5596	polarity reversed
+NA_az340	TA.Q33A..BHZ	38.9982	-97.8327	polarity reversed
+NA_az340	TA.Q34A..BHZ	38.9214	-96.9408	polarity reversed
+NA_az340	TA.Q35A..BHZ	38.8586	-96.0368	polarity reversed
+NA_az340	TA.Q36A..BHZ	38.9612	-95.4609	polarity reversed
+NA_az340	TA.Q37A..BHZ	38.8763	-94.4522	polarity reversed
+NA_az340	TA.R11A..BHZ	38.3489	-115.5854	low correlation with aligned P stack
+NA_az340	TA.R26A..BHZ	38.3009	-103.4470	low correlation with aligned P stack
+NA_az340	TA.R27A..BHZ	38.2859	-102.7980	low correlation with aligned P stack
+NA_az340	TA.R28A..BHZ	38.3423	-101.8106	low correlation with aligned P stack
+NA_az340	TA.R29A..BHZ	38.4243	-101.1383	low correlation with aligned P stack
+NA_az340	TA.R30A..BHZ	38.2844	-100.2769	polarity reversed
+NA_az340	TA.R31A..BHZ	38.2888	-99.5271	polarity reversed
+NA_az340	TA.R32A..BHZ	38.4225	-98.7111	polarity reversed
+NA_az340	TA.R33A..BHZ	38.3081	-97.9842	polarity reversed
+NA_az340	TA.R34A..BHZ	38.3008	-97.2470	polarity reversed
+NA_az340	TA.R35A..BHZ	38.3231	-96.1988	polarity reversed
+NA_az340	TA.R36A..BHZ	38.3237	-95.5040	polarity reversed
+NA_az340	TA.R37A..BHZ	38.3133	-94.8294	polarity reversed
+NA_az340	TA.S26A..BHZ	37.6216	-103.4711	low correlation with aligned P stack
+NA_az340	TA.S28A..BHZ	37.5899	-101.8979	low correlation with aligned P stack
+NA_az340	TA.S29A..BHZ	37.6199	-101.1180	low correlation with aligned P stack
+NA_az340	TA.S31A..BHZ	37.6193	-99.4845	polarity reversed
+NA_az340	TA.S32A..BHZ	37.7001	-98.9363	polarity reversed
+NA_az340	TA.S33A..BHZ	37.5936	-98.0016	polarity reversed
+NA_az340	TA.S34A..BHZ	37.7009	-97.1111	polarity reversed
+NA_az340	TA.S35A..BHZ	37.6821	-96.3190	polarity reversed
+NA_az340	TA.S36A..BHZ	37.7240	-95.5923	polarity reversed
+NA_az340	TA.S37A..BHZ	37.7597	-94.8279	polarity reversed
+NA_az340	TA.SFIN..BHZ	40.3790	-87.0967	polarity reversed
+NA_az340	TA.SPMN..BHZ	45.2246	-92.8037	polarity reversed
+NA_az340	TA.T26A..BHZ	37.1747	-103.5933	low correlation with aligned P stack
+NA_az340	TA.T27A..BHZ	37.0614	-102.7214	low correlation with aligned P stack
+NA_az340	TA.T28A..BHZ	37.1204	-102.1136	low correlation with aligned P stack
+NA_az340	TA.T29A..BHZ	37.1565	-101.2942	low correlation with aligned P stack
+NA_az340	TA.T32A..BHZ	37.1797	-98.9247	polarity reversed
+NA_az340	TA.T33A..BHZ	37.0824	-98.2444	polarity reversed
+NA_az340	TA.T34A..BHZ	37.0222	-97.1883	polarity reversed
+NA_az340	TA.T35A..BHZ	36.9161	-96.5121	polarity reversed
+NA_az340	TA.T36A..BHZ	37.0605	-95.8789	polarity reversed
+NA_az340	TA.T37A..BHZ	37.1230	-94.9176	polarity reversed
+NA_az340	TA.TIGA..BHZ	31.4389	-83.5898	polarity reversed
+NA_az340	TA.TUL1..BHZ	35.9104	-95.7919	polarity reversed
+NA_az340	TA.U27A..BHZ	36.4213	-102.8246	low correlation with aligned P stack
+NA_az340	TA.U28A..BHZ	36.3793	-102.2243	low correlation with aligned P stack
+NA_az340	TA.U29A..BHZ	36.4519	-101.2702	low correlation with aligned P stack
+NA_az340	TA.U31A..BHZ	36.3695	-99.8508	low correlation with aligned P stack
+NA_az340	TA.U32A..BHZ	36.3795	-99.0014	polarity reversed
+NA_az340	TA.U33A..BHZ	36.4327	-98.1135	polarity reversed
+NA_az340	TA.U34A..BHZ	36.4365	-97.5354	polarity reversed
+NA_az340	TA.U35A..BHZ	36.3709	-96.7318	polarity reversed
+NA_az340	TA.U36A..BHZ	36.3927	-95.7325	polarity reversed
+NA_az340	TA.U37A..BHZ	36.4060	-95.1161	polarity reversed
+NA_az340	TA.U38A..BHZ	36.4394	-94.3857	polarity reversed
+NA_az340	TA.V27A..BHZ	35.7569	-102.8361	low correlation with aligned P stack
+NA_az340	TA.V28A..BHZ	35.7505	-102.2243	low correlation with aligned P stack
+NA_az340	TA.V29A..BHZ	35.8734	-101.5209	low correlation with aligned P stack
+NA_az340	TA.V30A..BHZ	35.7623	-100.6892	low correlation with aligned P stack
+NA_az340	TA.V32A..BHZ	35.7202	-99.0437	low correlation with aligned P stack
+NA_az340	TA.V33A..BHZ	35.8209	-98.2862	polarity reversed
+NA_az340	TA.V34A..BHZ	35.8345	-97.5176	polarity reversed
+NA_az340	TA.V35A..BHZ	35.7626	-96.8378	polarity reversed
+NA_az340	TA.V36A..BHZ	35.7863	-95.9425	polarity reversed
+NA_az340	TA.V37A..BHZ	35.8830	-95.1410	polarity reversed
+NA_az340	TA.V38A..BHZ	35.8626	-94.4077	polarity reversed
+NA_az340	TA.W18A..BHZ	35.1181	-109.7357	ambiguous first P arrival
+NA_az340	TA.W28A..BHZ	35.2574	-102.2063	low correlation with aligned P stack
+NA_az340	TA.W29A..BHZ	35.1212	-101.6476	low correlation with aligned P stack
+NA_az340	TA.W30A..BHZ	35.1818	-100.5770	low correlation with aligned P stack
+NA_az340	TA.W31A..BHZ	35.1864	-99.9435	low correlation with aligned P stack
+NA_az340	TA.W33A..BHZ	35.1518	-98.4686	polarity reversed
+NA_az340	TA.W34A..BHZ	35.2352	-97.7733	polarity reversed
+NA_az340	TA.W35A..BHZ	35.1527	-96.8745	polarity reversed
+NA_az340	TA.W36A..BHZ	35.1393	-96.2264	polarity reversed
+NA_az340	TA.W37A..BHZ	35.1380	-95.4269	polarity reversed
+NA_az340	TA.W38A..BHZ	35.0704	-94.5184	polarity reversed
+NA_az340	TA.X28A..BHZ	34.5185	-102.1973	low correlation with aligned P stack
+NA_az340	TA.X29A..BHZ	34.4452	-101.7008	low correlation with aligned P stack
+NA_az340	TA.X30A..BHZ	34.4461	-100.8740	low correlation with aligned P stack
+NA_az340	TA.X32A..BHZ	34.4214	-99.2854	low correlation with aligned P stack
+NA_az340	TA.X34A..BHZ	34.6010	-97.8326	low correlation with aligned P stack
+NA_az340	TA.X35A..BHZ	34.3995	-96.9731	polarity reversed
+NA_az340	TA.X36A..BHZ	34.5704	-96.3520	polarity reversed
+NA_az340	TA.X37A..BHZ	34.5892	-95.3713	polarity reversed
+NA_az340	TA.X38A..BHZ	34.6692	-94.8288	polarity reversed
+NA_az340	TA.Y22D..BHZ	34.0739	-106.9210	low correlation with aligned P stack
+NA_az340	TA.Y28A..BHZ	33.9086	-102.2479	low correlation with aligned P stack
+NA_az340	TA.Y29A..BHZ	33.8602	-101.6712	ambiguous first P arrival
+NA_az340	TA.Y30A..BHZ	33.8766	-100.8978	low correlation with aligned P stack
+NA_az340	TA.Y35A..BHZ	33.9059	-97.0374	polarity reversed
+NA_az340	TA.Y36A..BHZ	33.8996	-96.2848	polarity reversed
+NA_az340	TA.Y37A..BHZ	33.9789	-95.6210	polarity reversed
+NA_az340	TA.Y38A..BHZ	33.9278	-94.7311	polarity reversed
+NA_az340	TA.Y39A..BHZ	33.9380	-94.0936	polarity reversed
+NA_az340	TA.Z28A..BHZ	33.2884	-102.3866	ambiguous first P arrival
+NA_az340	TA.Z29A..BHZ	33.2595	-101.7062	low correlation with aligned P stack
+NA_az340	TA.Z30A..BHZ	33.2861	-101.1282	low correlation with aligned P stack
+NA_az340	TA.Z34A..BHZ	33.3712	-97.9158	low correlation with aligned P stack
+NA_az340	TA.Z35A..BHZ	33.3308	-97.2530	polarity reversed
+NA_az340	TA.Z36A..BHZ	33.2702	-96.4344	polarity reversed
+NA_az340	TA.Z37A..BHZ	33.1981	-95.6229	polarity reversed
+NA_az340	TA.Z38A..BHZ	33.2599	-94.9851	polarity reversed
+NA_az340	TA.Z39A..BHZ	33.2418	-94.1822	polarity reversed
+EU_az035	TT.TAMR.00.HHZ	37.0469	9.1091	polarity reversed
+EU_az035	TT.THTN.00.HHZ	35.5616	8.6881	polarity reversed
+NA_az340	UO.DBO..BHZ	43.1187	-123.2444	low correlation with aligned P stack
+NA_az340	US.AAM..BHZ	42.3012	-83.6567	polarity reversed
+NA_az340	US.ACSO..BHZ	40.2319	-82.9820	polarity reversed
+NA_az340	US.AGMN..BHZ	48.2977	-95.8619	polarity reversed
+NA_az340	US.BINY..BHZ	42.1993	-75.9861	polarity reversed
+NA_az340	US.BLA..BHZ	37.2113	-80.4205	polarity reversed
+NA_az340	US.BOZ..BHZ	45.5970	-111.6297	low correlation with aligned P stack
+NA_az340	US.BRAL..BHZ	31.1687	-87.0506	polarity reversed
+NA_az340	US.BW06.00.BHZ	42.7667	-109.5583	low correlation with aligned P stack
+NA_az340	US.CBKS..BHZ	38.8140	-99.7374	polarity reversed
+NA_az340	US.CBN..BHZ	38.2046	-77.3732	polarity reversed
+NA_az340	US.CNNC..BHZ	35.2393	-77.8901	polarity reversed
+NA_az340	US.COWI..BHZ	46.1003	-89.1369	polarity reversed
+NA_az340	US.DGMT..BHZ	48.4702	-104.1959	polarity reversed
+NA_az340	US.ECSD..BHZ	43.7337	-96.6141	polarity reversed
+NA_az340	US.EGAK..BHZ	64.7774	-141.1581	ambiguous first P arrival
+NA_az340	US.EGMT..BHZ	48.0240	-109.7547	low correlation with aligned P stack
+NA_az340	US.ELK..BHZ	40.7448	-115.2388	polarity reversed
+NA_az340	US.EYMN..BHZ	47.9462	-91.4953	polarity reversed
+NA_az340	US.GLMI..BHZ	44.8245	-84.6175	polarity reversed
+NA_az340	US.GOGA..BHZ	33.4148	-83.4733	polarity reversed
+NA_az340	US.HDIL..BHZ	40.5559	-89.2940	polarity reversed
+NA_az340	US.HLID..BHZ	43.5625	-114.4138	low correlation with aligned P stack
+NA_az340	US.ISCO..BHZ	39.7997	-105.6134	low correlation with aligned P stack
+NA_az340	US.JFWS..BHZ	42.9142	-90.2481	polarity reversed
+NA_az340	US.KSU1..BHZ	39.1009	-96.6094	polarity reversed
+NA_az340	US.LAO..BHZ	46.6885	-106.2231	polarity reversed
+NA_az000	US.LBNH..BHZ	44.2401	-71.9259	array left out, grade D
+NA_az340	US.LKWY.00.BHZ	44.5652	-110.4000	low correlation with aligned P stack
+NA_az340	US.LONY..BHZ	44.6197	-74.5829	polarity reversed
+NA_az340	US.LRAL..BHZ	33.0399	-86.9978	polarity reversed
+NA_az340	US.MCWV..BHZ	39.6581	-79.8456	polarity reversed
+NA_az340	US.MIAR..BHZ	34.5454	-93.5765	polarity reversed
+NA_az340	US.MNTX..BHZ	31.6985	-105.3821	SNR below 2.0
+NA_az340	US.MSO..BHZ	46.8292	-113.9406	low correlation with aligned P stack
+NA_az340	US.MVCO..BHZ	37.1996	-108.4925	low correlation with aligned P stack
+NA_az340	US.NATX..BHZ	31.7598	-94.6610	polarity reversed
+NA_az340	US.NCB..BHZ	43.9708	-74.2236	polarity reversed
+NA_az340	US.NEW..BHZ	48.2642	-117.1227	low correlation with aligned P stack
+NA_az340	US.NHSC..BHZ	33.1067	-80.1778	polarity reversed
+NA_az340	US.OGNE..BHZ	40.9451	-102.0330	polarity reversed
+NA_az340	US.OXF..BHZ	34.5118	-89.4092	polarity reversed
+NA_az000	US.PKME..BHZ	45.2644	-69.2917	array left out, grade D
+NA_az340	US.RLMT..BHZ	45.1221	-109.2673	low correlation with aligned P stack
+NA_az340	US.TPNV..BHZ	36.9488	-116.2495	ambiguous first P arrival
+NA_az340	US.TZTN.00.BHZ	36.5439	-83.5490	polarity reversed
+NA_az340	US.VBMS..BHZ	32.2185	-90.5177	polarity reversed
+NA_az340	UU.CTU..HHZ	40.6925	-111.7503	low correlation with aligned P stack
+NA_az340	UU.CVRU..HHZ	38.9176	-111.1716	low correlation with aligned P stack
+NA_az340	UU.HMU..HHZ	37.9380	-110.7418	low correlation with aligned P stack
+NA_az340	UU.HVU..HHZ	41.7797	-112.7750	low correlation with aligned P stack
+NA_az340	UU.KNB..HHZ	37.0166	-112.8220	low correlation with aligned P stack
+NA_az340	UU.LCMT..HHZ	37.0118	-113.2439	low correlation with aligned P stack
+NA_az340	UU.MPU..HHZ	40.0155	-111.6333	ambiguous first P arrival
+NA_az340	UU.MTPU..HHZ	38.0415	-112.1843	polarity reversed
+NA_az340	UU.PKCU..HHZ	37.4439	-112.3110	low correlation with aligned P stack
+NA_az340	UU.TMU..HHZ	39.2965	-111.2082	low correlation with aligned P stack
+NA_az340	UW.BRAN..BHZ	45.9734	-117.2277	low correlation with aligned P stack
+NA_az340	UW.HEBO..BHZ	45.2135	-123.7554	low correlation with aligned P stack
+NA_az340	UW.KENT..BHZ	45.2357	-120.6351	low correlation with aligned P stack
+NA_az340	UW.LCCR..BHZ	45.2059	-122.4784	ambiguous first P arrival
+NA_az340	UW.MEAN..HHZ	47.6226	-122.3054	SNR below 2.0
+NA_az340	UW.SQM..BHZ	48.0737	-123.0481	ambiguous first P arrival
+NA_az340	UW.TAKO..BHZ	43.7433	-124.0825	polarity reversed
+NA_az340	UW.TOLT..BHZ	47.6947	-121.6895	low correlation with aligned P stack
+NA_az340	UW.TREE..BHZ	42.7258	-120.8934	ambiguous first P arrival
+NA_az340	WY.YFT..HHZ	44.4513	-110.8358	ambiguous first P arrival
+NA_az340	WY.YHB..HHZ	44.7508	-111.1962	low correlation with aligned P stack
+NA_az340	WY.YMR..HHZ	44.6687	-110.9650	low correlation with aligned P stack
+NA_az340	WY.YNR..HHZ	44.7155	-110.6792	low correlation with aligned P stack
+NA_az340	WY.YUF..HHZ	44.7126	-110.5117	low correlation with aligned P stack
+NA_az340	X4.GC01..BHZ	28.2472	-96.6062	low correlation with aligned P stack
+NA_az340	X4.GC06..BHZ	28.8759	-97.0345	low correlation with aligned P stack
+NA_az340	X4.GC10..BHZ	29.3485	-97.3376	low correlation with aligned P stack
+NA_az340	X4.GC14..BHZ	29.7641	-97.7709	polarity reversed
+NA_az340	X4.GC16..BHZ	29.9304	-98.0072	low correlation with aligned P stack
+NA_az340	X4.GC17..BHZ	30.0323	-98.1602	low correlation with aligned P stack
+NA_az340	X4.GC19..BHZ	30.2620	-98.3100	low correlation with aligned P stack
+NA_az340	X4.GC20..BHZ	30.3099	-98.4044	low correlation with aligned P stack
+NA_az340	X4.GC24..BHZ	28.8301	-97.0106	low correlation with aligned P stack
+NA_az340	X5.CHIN..BHZ	62.6367	-74.2360	SNR below 2.0
+NA_az340	X5.KIMN..BHZ	62.8507	-69.8795	polarity reversed
+NA_az340	X5.MARN..BHZ	71.3263	-79.3736	polarity reversed
+NA_az340	X5.MNGN..BHZ	64.6635	-72.4343	polarity reversed
+NA_az000	X5.PNGN..BHZ	66.143471	-65.711548	array left out, grade D
+EU_az035	XB.PM21..BHZ	33.7205	-5.3197	SNR below 2.0
+EU_az035	XB.PM22..BHZ	33.2947	-5.1071	SNR below 2.0
+EU_az035	XB.PM23..BHZ	33.1280	-5.0300	SNR below 2.0
+EU_az035	XB.PM24..BHZ	32.9953	-4.8979	SNR below 2.0
+EU_az035	XB.PM25..BHZ	32.8757	-4.8880	SNR below 2.0
+EU_az035	XB.PM26..BHZ	32.5245	-4.5659	SNR below 2.0
+EU_az035	XB.PM28..BHZ	32.2317	-4.6171	SNR below 2.0
+EU_az035	XB.PM29..BHZ	32.0844	-4.3913	SNR below 2.0
+EU_az035	XB.PM30..BHZ	31.8634	-4.2718	SNR below 2.0
+EU_az035	XB.PM31..BHZ	32.7063	-4.7195	SNR below 2.0
+EU_az035	XB.PM32..BHZ	31.5680	-4.1914	SNR below 2.0
+EU_az035	XB.PM33..BHZ	31.4318	-4.2427	SNR below 2.0
+EU_az035	XB.PM34..BHZ	31.2912	-4.1068	SNR below 2.0
+EU_az035	XB.PM35..BHZ	31.0463	-3.9958	SNR below 2.0
+EU_az035	XB.PS11..BHZ	36.8728	-4.6805	SNR below 2.0
+EU_az035	XB.PS17..BHZ	37.2934	-5.3916	SNR below 2.0
+NA_az340	XN.TOL0..HHZ	44.6764	-123.9997	ambiguous first P arrival
+NA_az340	XR.SC04..BHZ	34.5228	-105.8119	ambiguous first P arrival
+NA_az340	XR.SC19..BHZ	33.5188	-105.9744	ambiguous first P arrival
+NA_az340	XV.BB3..BHZ	44.5168	-107.9037	low correlation with aligned P stack
+NA_az340	XV.BH1A..BHZ	44.9762	-108.5814	low correlation with aligned P stack
+NA_az340	XV.BH1B..BHZ	44.8160	-108.2337	low correlation with aligned P stack
+NA_az340	XV.BH1C..BHZ	44.9327	-107.7657	low correlation with aligned P stack
+NA_az340	XV.BH1D..BHZ	44.8301	-107.3141	low correlation with aligned P stack
+NA_az340	XV.BH1E..BHZ	44.2004	-106.9609	low correlation with aligned P stack
+NA_az340	XV.BH1F..BHZ	45.2754	-106.6453	low correlation with aligned P stack
+NA_az340	XV.BH1G..BHZ	45.4887	-105.8625	low correlation with aligned P stack
+NA_az340	XV.BH1H..BHZ	44.9536	-105.0730	low correlation with aligned P stack
+NA_az340	XV.BH2A..BHZ	44.6863	-108.6094	low correlation with aligned P stack
+NA_az340	XV.BH2B..BHZ	45.2000	-108.2583	low correlation with aligned P stack
+NA_az340	XV.BH2C..BHZ	44.1383	-107.8283	low correlation with aligned P stack
+NA_az340	XV.BH2D..BHZ	44.6576	-107.5400	low correlation with aligned P stack
+NA_az340	XV.BH2E..BHZ	43.8939	-106.8805	low correlation with aligned P stack
+NA_az340	XV.BH2F..BHZ	45.0976	-106.6306	low correlation with aligned P stack
+NA_az340	XV.BH2G..BHZ	44.7908	-106.0168	low correlation with aligned P stack
+NA_az340	XV.BH3A..BHZ	44.2466	-108.7351	low correlation with aligned P stack
+NA_az340	XV.BH3C..BHZ	44.7094	-107.9565	ambiguous first P arrival
+NA_az340	XV.BH3D..BHZ	44.4173	-107.3900	low correlation with aligned P stack
+NA_az340	XV.BH3E..BHZ	43.5933	-106.8928	low correlation with aligned P stack
+NA_az340	XV.BH3F..BHZ	44.8265	-106.6405	low correlation with aligned P stack
+NA_az340	XV.BH4A..BHZ	43.7049	-108.7120	low correlation with aligned P stack
+NA_az340	XV.BH4C..BHZ	43.5158	-107.7108	low correlation with aligned P stack
+NA_az340	XV.BH4D..BHZ	44.0553	-107.2723	low correlation with aligned P stack
+NA_az340	XV.BH4F..BHZ	44.2671	-106.5942	low correlation with aligned P stack
+NA_az340	XV.BH4G..BHZ	44.1912	-105.7840	low correlation with aligned P stack
+NA_az340	XV.BH5G..BHZ	43.6403	-106.0300	low correlation with aligned P stack
+NA_az340	XV.BHM1..BHZ	44.6612	-106.9523	low correlation with aligned P stack
+NA_az340	XV.BHM2..BHZ	44.6170	-107.1197	low correlation with aligned P stack
+NA_az340	XV.BHM3..BHZ	44.6062	-107.2033	low correlation with aligned P stack
+NA_az340	XV.BHM4..BHZ	44.5748	-107.2953	low correlation with aligned P stack
+NA_az340	XV.BHM5..BHZ	44.5391	-107.5368	low correlation with aligned P stack
+NA_az340	XV.BHM6..BHZ	44.5485	-107.8236	low correlation with aligned P stack
+NA_az340	XV.BHM7..BHZ	44.4934	-108.3130	low correlation with aligned P stack
+NA_az340	XV.BHN1..BHZ	44.7505	-107.5049	SNR below 2.0
+SA_az170	XY.U41B..HHZ	-36.3961	-72.8359	SNR below 2.0
+SA_az170	XY.U59B..HHZ	-35.9129	-72.3997	SNR below 2.0
+NA_az340	XZ.GRIN..BHZ	60.2805	-143.3210	low correlation with aligned P stack
+NA_az340	Y8.S01..HHZ	36.3190	-89.5326	polarity reversed
+NA_az340	Y8.S02..HHZ	36.3184	-89.5327	polarity reversed
+NA_az340	Y8.S03..HHZ	36.3178	-89.5327	polarity reversed
+NA_az340	Y8.S04..HHZ	36.3173	-89.5327	polarity reversed
+NA_az340	Y8.S05..HHZ	36.3166	-89.5327	polarity reversed
+NA_az340	Y8.S06..HHZ	36.3160	-89.5327	polarity reversed
+NA_az340	Y8.S07..HHZ	36.3154	-89.5327	polarity reversed
+NA_az340	Y8.S08..HHZ	36.3149	-89.5328	polarity reversed
+NA_az340	Y8.S09..HHZ	36.3143	-89.5328	polarity reversed
+NA_az340	Y8.S10..HHZ	36.3137	-89.5328	polarity reversed
+NA_az340	Y8.S11..HHZ	36.3137	-89.5335	polarity reversed
+NA_az340	Y8.S12..HHZ	36.3137	-89.5343	polarity reversed
+NA_az340	Y8.S13..HHZ	36.3137	-89.5350	polarity reversed
+NA_az340	Y8.S14..HHZ	36.3137	-89.5357	polarity reversed
+NA_az340	Y8.S15..HHZ	36.3137	-89.5364	polarity reversed
+NA_az340	Y8.S16..HHZ	36.3138	-89.5371	polarity reversed
+NA_az340	Y8.S17..HHZ	36.3138	-89.5379	polarity reversed
+NA_az340	Y8.S18..HHZ	36.3138	-89.5386	polarity reversed
+NA_az340	Y8.S19..HHZ	36.3138	-89.5393	polarity reversed
+EU_az035	YF.LUCA..HHZ	37.0415	-2.1824	SNR below 2.0
+SA_az170	YM.V04..BHZ	-39.3882	-71.9411	SNR below 2.0
+Antarctica_az170	YT.PECA..BHZ	-85.6124	-68.5525	flat trace
+Antarctica_az170	YT.WHIT..BHZ	-82.6823	-104.3867	flat trace
+Antarctica_az170	YT.WILS..BHZ	-80.0396	-80.5587	flat trace
+NA_az340	YX.A02..BHZ	40.7752	-115.3135	low correlation with aligned P stack
+NA_az340	YX.A05..BHZ	40.6683	-115.4553	low correlation with aligned P stack
+NA_az340	YX.B02..BHZ	40.8929	-115.8244	low correlation with aligned P stack
+NA_az340	YX.B08..BHZ	40.6516	-115.4040	low correlation with aligned P stack
+NA_az340	YX.B09..BHZ	40.6323	-115.3685	low correlation with aligned P stack
+NA_az340	YX.B16..BHZ	40.4298	-115.0423	low correlation with aligned P stack
+NA_az340	YX.B17..BHZ	40.4012	-114.9379	ambiguous first P arrival
+NA_az340	YX.C01..BHZ	40.6768	-116.0593	low correlation with aligned P stack
+NA_az340	YX.C02..BHZ	40.6388	-116.0059	low correlation with aligned P stack
+NA_az340	YX.C03..BHZ	40.5907	-115.9512	low correlation with aligned P stack
+NA_az340	YX.C04..BHZ	40.5546	-115.9181	ambiguous first P arrival
+NA_az340	YX.C05..BHZ	40.5183	-115.8436	ambiguous first P arrival
+NA_az340	YX.C07..BHZ	40.4509	-115.7474	ambiguous first P arrival
+NA_az340	YX.C16..BHZ	40.2319	-115.2090	low correlation with aligned P stack
+NA_az340	YX.C17..BHZ	40.1988	-115.1478	low correlation with aligned P stack
+NA_az340	YX.C18..BHZ	40.1870	-115.0506	low correlation with aligned P stack
+NA_az340	YX.D02..BHZ	40.5306	-114.6351	low correlation with aligned P stack
+NA_az340	YX.D03..BHZ	39.9071	-115.0029	low correlation with aligned P stack
+EU_az035	YY.K200..HHZ	65.6944	-16.7654	ambiguous first P arrival
+NA_az340	Z2.CFWY..BHZ	44.1304	-111.0286	low correlation with aligned P stack
+NA_az340	Z2.CSR..BHZ	44.4622	-109.8609	low correlation with aligned P stack
+NA_az340	Z2.EHMT..BHZ	45.0668	-111.1915	low correlation with aligned P stack
+NA_az340	Z2.HPWY..BHZ	44.8782	-109.6527	low correlation with aligned P stack
+NA_az340	Z2.IPID..BHZ	44.4176	-111.3708	low correlation with aligned P stack
+NA_az340	Z2.RRWY..BHZ	44.4509	-109.5260	low correlation with aligned P stack
+NA_az340	Z2.SGMT..BHZ	45.0069	-109.9923	low correlation with aligned P stack
+NA_az340	Z2.SNFF..BHZ	44.1531	-109.6038	ambiguous first P arrival
+NA_az340	Z2.SRMT..BHZ	45.1965	-110.9018	low correlation with aligned P stack
+NA_az340	Z2.WYMT..BHZ	44.7606	-111.1783	SNR below 2.0
+NA_az340	Z9.W10..BHZ	31.9025	-83.8937	polarity reversed
+NA_az340	Z9.W11..BHZ	31.9587	-83.9083	polarity reversed
+NA_az340	Z9.W14..BHZ	32.0938	-83.8987	polarity reversed
+NA_az340	Z9.W15A..BHZ	32.1380	-83.8985	polarity reversed
+NA_az340	Z9.W15B..BHZ	32.1380	-83.8985	polarity reversed
+NA_az340	Z9.W18..BHZ	32.2725	-83.9017	polarity reversed
+NA_az340	Z9.W23..BHZ	32.5234	-83.8860	polarity reversed
+SA_az170	ZE.GB3S..HHZ	-33.6000	-71.2110	SNR below 2.0

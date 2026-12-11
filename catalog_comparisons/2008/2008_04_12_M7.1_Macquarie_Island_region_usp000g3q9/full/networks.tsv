@@ -1,21 +1,21 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-2B	17	PUDEL Network, Argentina, 2007-2009	10.14470/7O092361	https://www.fdsn.org/networks/detail/2B_2007/
+2B	18	PUDEL Network, Argentina, 2007-2009	10.14470/7O092361	https://www.fdsn.org/networks/detail/2B_2007/
 5A	2	Samoa Lithosphere Integrated Seismic-Petrologic Expedition	10.7914/SN/5A_2005	https://www.fdsn.org/networks/detail/5A_2005/
-AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
-AU	9	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
-G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+AI	2	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AU	11	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	9	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 IC	1	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	11	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	1	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+JP	2	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 MY	7	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
 PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 TW	7	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
-X6	33	SLIP - Seismic Lithospheric Imaging of the Puna Plateau	10.7914/SN/X6_2007	https://www.fdsn.org/networks/detail/X6_2007/
+X6	34	SLIP - Seismic Lithospheric Imaging of the Puna Plateau	10.7914/SN/X6_2007	https://www.fdsn.org/networks/detail/X6_2007/
 XD	1	Development of A Power and Communication for Remote Autonomous GPS and Seismic Stations in Antarctica	10.7914/SN/XD_2007	https://www.fdsn.org/networks/detail/XD_2007/
-YM	5	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
+YM	4	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
 YT	5	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
 ZB	16	Sumatra Segmentation and Aftershocks Deployment	10.7914/h3xt-a129	https://www.fdsn.org/networks/detail/ZB_2007/
 ZD	3	Seismcity of Quebrada-Discovery-gofur- Transforms ( QDG)		https://www.fdsn.org/networks/detail/ZD_2007/
