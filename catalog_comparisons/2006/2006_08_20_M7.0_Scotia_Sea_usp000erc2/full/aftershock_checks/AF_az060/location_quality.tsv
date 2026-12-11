@@ -1,0 +1,5 @@
+event	coherent_first_P	location_error_km	result
+usp000ercp	28	10.554024037817172	Used in location test
+usp000esjz	23	32.17278714621163	Used in location test
+usp000erga	0		Fewer than eight accepted first P arrivals
+usp000erfn	0		Fewer than eight accepted first P arrivals

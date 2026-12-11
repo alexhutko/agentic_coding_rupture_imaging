@@ -1,5 +1,5 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000ercp	45	29	29	28	28	28
-usp000esjz	45	35	28	26	23	23
-usp000erga	45	44	1	1	1	0
-usp000erfn	45	29	1	1	1	0
+usp000ercp	50	29	29	28	28	28
+usp000esjz	50	35	28	26	23	23
+usp000erga	50	44	1	1	1	0
+usp000erfn	50	29	1	1	1	0

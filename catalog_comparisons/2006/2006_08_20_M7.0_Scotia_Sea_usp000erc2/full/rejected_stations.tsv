@@ -1,0 +1,38 @@
+array	station	latitude	longitude	reason
+AF_az060	1B.BURO..HHZ	0.8609	30.1708	SNR below 2.0
+AU_az180	7J.CP14..BHZ	-26.9297	117.6008	ambiguous first P arrival
+AF_az060	AF.GRM..BHZ	-33.3130	26.5080	ambiguous first P arrival
+AF_az060	AF.POGA..BHZ	-27.3460	31.7070	polarity reversed
+AF_az060	AF.ZOMB..BHZ	-15.3833	35.3500	response removal failed
+AU_az180	AU.FORT..BHZ	-30.7790	128.0590	polarity reversed
+AU_az180	AU.KMBL..BHZ	-31.3669	121.8821	polarity reversed
+AU_az180	AU.MCQ..BHZ	-54.4986	158.9561	SNR below 2.0
+AU_az180	AU.MUN..BHZ	-31.9783	116.2083	ambiguous first P arrival
+AU_az180	AU.NWAO..BHZ	-32.9268	117.2333	polarity reversed
+AU_az180	AU.TOO..BHZ	-37.5714	145.4906	polarity reversed
+AU_az180	G.DRV.00.BHZ	-66.6649	140.0021	ambiguous first P arrival
+SA_az320	G.HDC..BHZ	10.0021	-84.1114	ambiguous first P arrival
+SA_az320	G.MPG.00.BHZ	5.1101	-52.6445	ambiguous first P arrival
+AF_az060	II.SUR.00.BHZ	-32.3797	20.8117	ambiguous first P arrival
+AU_az180	IU.CASY.10.HHZ	-66.2792	110.5354	polarity reversed
+AU_az180	IU.NWAO.00.BHZ	-32.9277	117.2390	polarity reversed
+SA_az320	IU.OTAV.00.BHZ	0.2376	-78.4508	ambiguous first P arrival
+SA_az320	IU.SJG.00.BHZ	18.1091	-66.1500	ambiguous first P arrival
+AU_az180	NZ.BFZ.10.HHZ	-40.6796	176.2462	polarity reversed
+AU_az180	NZ.BKZ.10.HHZ	-39.1657	176.4925	polarity reversed
+AU_az180	NZ.HIZ.10.HHZ	-38.5129	174.8557	polarity reversed
+AU_az180	NZ.KHZ.10.HHZ	-42.4160	173.5390	polarity reversed
+AU_az180	NZ.ODZ.10.HHZ	-45.0440	170.6446	polarity reversed
+AU_az180	NZ.OUZ.10.HHZ	-35.2197	173.5961	polarity reversed
+AU_az180	NZ.QRZ.10.HHZ	-40.8255	172.5291	polarity reversed
+SA_az320	PR.CBYP..BHZ	18.2717	-65.8566	ambiguous first P arrival
+SA_az320	PR.CRPR..BHZ	18.0064	-67.1096	ambiguous first P arrival
+SA_az320	PR.HUMP..BHZ	18.1421	-65.8489	ambiguous first P arrival
+SA_az320	PR.MPR..BHZ	18.2117	-67.1398	ambiguous first P arrival
+AU_az180	X8.MG03..BHZ	-37.1784	140.6093	ambiguous first P arrival
+AU_az180	X8.MG05..BHZ	-37.5406	140.9241	polarity reversed
+AU_az180	X8.MG06..BHZ	-37.8647	140.8707	polarity reversed
+AF_az060	XB.CM09.02.BHZ	4.2340	9.3280	polarity reversed
+AF_az060	XB.CM13.02.BHZ	4.5880	9.4620	flat trace
+SA_az320	YO.CABA.01.BHZ	10.2361	-85.3434	ambiguous first P arrival
+SA_az320	YO.FINA.01.BHZ	10.4338	-85.2083	ambiguous first P arrival
