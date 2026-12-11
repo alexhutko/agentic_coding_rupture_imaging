@@ -1,0 +1,100 @@
+array	station	latitude	longitude	reason
+AU_az075	5A.BUTIA..BHZ	-8.5104	151.0925	SNR below 2.0
+AF_az320	5H.COO35..HHZ	22.5885	59.2864	SNR below 2.0
+AF_az320	5H.COO47..HHZ	22.4233	59.8256	flat trace
+SEA_az038	5K.GSW02.00.HHZ	23.6959	121.3823	low correlation with aligned P stack
+AS_az010	5K.GSW03.00.HHZ	23.7034	121.3849	low correlation with aligned P stack
+SEA_az038	5K.GSW04.00.HHZ	23.7116	121.3846	low correlation with aligned P stack
+AU_az075	7M.CCL3..HHZ	-25.2758	117.0371	polarity reversed
+AU_az075	7M.CE3S..HHZ	-25.4041	119.3264	polarity reversed
+AU_az075	7M.CEKI..HHZ	-26.1813	118.7397	polarity reversed
+AU_az075	7M.CWWB..HHZ	-24.7716	117.3876	polarity reversed
+AF_az290	AF.DODT..BHZ	-6.1860	35.7480	ambiguous first P arrival
+AF_az290	AF.LBB..BHZ	-11.6310	27.4850	SNR below 2.0
+AF_az290	AF.MZM..BHZ	-11.4340	34.0350	response removal failed
+AF_az290	AF.SKRH..BHZ	-22.8270	44.7330	ambiguous first P arrival
+AF_az290	AF.SOE..HHZ	-32.7120	25.5620	ambiguous first P arrival
+AF_az290	AF.ZOMB..BHZ	-15.3833	35.3500	response removal failed
+Antarctica_az180	AI.ESPZ..BHZ	-63.3981	-56.9964	SNR below 2.0
+Antarctica_az180	AI.ORCD..BHZ	-60.7381	-44.7361	polarity reversed
+Antarctica_az180	AI.SMAI..BHZ	-68.1302	-67.1059	SNR below 2.0
+AU_az075	AU.AS31..BHZ	-23.6660	133.9040	polarity reversed
+AU_az120	AU.MCQ..BHZ	-54.4983	158.9403	SNR below 2.0
+AU_az120	AU.NFK..BHZ	-29.0433	167.9389	ambiguous first P arrival
+AU_az120	AU.NIUE..BHZ	-19.0763	-169.9272	ambiguous first P arrival
+AU_az075	AU.YNG..BHZ	-34.2980	148.3963	SNR below 2.0
+SA_az198	C1.MG04..HHZ	-52.8572	-71.5700	polarity reversed
+AF_az290	G.FOMA.00.BHZ	-24.9757	46.9789	ambiguous first P arrival
+AF_az290	G.RER.00.BHZ	-21.1712	55.7399	polarity reversed
+AF_az290	GE.KIBK..BHZ	-2.3591	38.0433	polarity reversed
+AF_az290	GE.KMBO.10.HHZ	-1.1268	37.2523	ambiguous first P arrival
+AS_az010	GE.LHMI..BHZ	5.2288	96.9472	polarity reversed
+AF_az290	GE.LODK..BHZ	3.4219	35.3616	ambiguous first P arrival
+AF_az290	GT.BOSA.00.BHZ	-28.6141	25.2555	polarity reversed
+AU_az075	IU.FUNA.00.BHZ	-8.5259	179.1966	SNR below 2.0
+Antarctica_az180	IU.PMSA.00.BHZ	-64.7744	-64.0489	ambiguous first P arrival
+Antarctica_az180	IU.SBA.00.BHZ	-77.8492	166.7572	low correlation with aligned P stack
+AU_az075	ND.MARNC.00.HHZ	-21.4809	168.0305	ambiguous first P arrival
+AF_az290	NR.NE209..BHZ	-21.4035	23.7718	polarity reversed
+AU_az120	NZ.ODZ.10.HHZ	-45.0440	170.6446	low correlation with aligned P stack
+AU_az120	NZ.OUZ.10.HHZ	-35.2197	173.5961	polarity reversed
+AU_az120	NZ.RPZ.10.HHZ	-43.7146	171.0539	ambiguous first P arrival
+AF_az290	PF.BON.00.HHZ	-21.2397	55.7092	ambiguous first P arrival
+AF_az290	PF.CAM.00.HHZ	-20.9293	55.6471	ambiguous first P arrival
+AF_az290	PF.CRA.00.HHZ	-21.2234	55.7578	ambiguous first P arrival
+AF_az290	PF.CSS.00.HHZ	-21.2464	55.6845	ambiguous first P arrival
+AF_az290	PF.DSM.00.HHZ	-21.2486	55.7141	polarity reversed
+AF_az290	PF.FJS.00.HHZ	-21.2295	55.7223	ambiguous first P arrival
+AF_az290	PF.FLR.00.HHZ	-21.2407	55.7329	ambiguous first P arrival
+AF_az290	PF.FOR.00.HHZ	-21.2619	55.7187	ambiguous first P arrival
+AF_az290	PF.GBS.00.HHZ	-21.2739	55.7793	ambiguous first P arrival
+AF_az290	PF.GPN.00.HHZ	-21.2398	55.7525	ambiguous first P arrival
+AF_az290	PF.GPS.00.HHZ	-21.2674	55.7616	ambiguous first P arrival
+AF_az290	PF.HDL.00.HHZ	-21.2507	55.7906	ambiguous first P arrival
+AF_az290	PF.HIM.00.HHZ	-21.2111	55.7202	ambiguous first P arrival
+AF_az290	PF.MAID.00.HHZ	-21.0797	55.3831	ambiguous first P arrival
+AF_az290	PF.MVL.00.HHZ	-21.0568	55.2633	ambiguous first P arrival
+AF_az290	PF.PRO.00.HHZ	-20.8989	55.4526	ambiguous first P arrival
+AF_az290	PF.RER.90.HHZ	-21.1709	55.7404	ambiguous first P arrival
+AF_az290	PF.RVL.00.HHZ	-21.2559	55.7005	ambiguous first P arrival
+AF_az290	PF.SNE.00.HHZ	-21.2391	55.7179	ambiguous first P arrival
+AF_az290	PF.VIL.00.HHZ	-21.2837	55.7250	ambiguous first P arrival
+AS_az010	TM.NAYO..BHZ	14.3152	101.3209	SNR below 2.0
+AS_az010	TM.NONG..BHZ	18.0635	103.1457	SNR below 2.0
+AS_az010	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+Antarctica_az180	XH.RS18..HHZ	-81.5937	177.3348	polarity reversed
+AS_az010	XN.NEP01..HHZ	27.8915	85.9002	SNR below 2.0
+AS_az010	XN.NEP02..HHZ	27.8725	85.8721	polarity reversed
+AS_az010	XN.NEP03..HHZ	27.9227	85.8646	polarity reversed
+AS_az010	XN.NEP04..HHZ	27.8723	85.8868	polarity reversed
+AS_az010	XN.NEP05..HHZ	27.8725	85.8878	polarity reversed
+AS_az010	XN.NEP16..HHZ	27.8731	85.8873	SNR below 2.0
+AS_az010	XQ.NA400..HHZ	27.2828	84.9888	SNR below 2.0
+AU_az025	YS.LMBR..BHZ	-8.7922	120.6631	SNR below 2.0
+AU_az025	YS.PAGL..BHZ	-8.5091	120.4916	low correlation with aligned P stack
+AU_az075	YS.PPLA..BHZ	-10.6113	123.3805	SNR below 2.0
+Antarctica_az180	YT.DEVL..BHZ	-81.4755	161.9730	SNR below 2.0
+AF_az290	YV.RUN01.00.HHZ	-20.9009	55.4835	ambiguous first P arrival
+AF_az290	YY.ABMD..HHZ	11.8317	35.5825	polarity reversed
+AF_az290	YY.BAHI..HHZ	11.5603	37.3837	polarity reversed
+AF_az290	YY.CHGE..HHZ	10.9614	36.5184	polarity reversed
+AF_az290	YY.DEBR..HHZ	10.6349	35.6623	ambiguous first P arrival
+AF_az290	YY.DLMN..HHZ	6.4242	39.8557	SNR below 2.0
+AF_az290	YY.GIDA..HHZ	8.9797	34.6103	polarity reversed
+AF_az290	YY.GINR..HHZ	7.1298	40.7153	polarity reversed
+AF_az290	YY.GOND..HHZ	12.5806	37.4476	polarity reversed
+AF_az290	YY.GORE..HHZ	8.1501	35.5330	ambiguous first P arrival
+AF_az290	YY.GUBA..HHZ	11.2707	35.2893	polarity reversed
+AF_az290	YY.GUBL..HHZ	11.1788	36.0052	SNR below 2.0
+AF_az290	YY.HARO..HHZ	9.8474	36.3099	polarity reversed
+AF_az290	YY.KIRE..HHZ	9.9571	36.8687	polarity reversed
+AF_az290	YY.MEND..HHZ	9.7867	35.1115	ambiguous first P arrival
+AF_az290	YY.MERT..HHZ	10.8764	38.2665	polarity reversed
+AF_az290	YY.MUKA..HHZ	12.0642	36.3737	polarity reversed
+AF_az290	YY.NEKE..HHZ	9.0890	36.5237	SNR below 2.0
+AF_az290	YY.SERE..HHZ	12.5134	37.0282	SNR below 2.0
+AF_az290	YY.SHAW..HHZ	11.9297	36.8702	polarity reversed
+AF_az290	YY.SHER..HHZ	10.5942	34.7862	polarity reversed
+AF_az290	YY.SILA..HHZ	12.7442	37.9891	polarity reversed
+AF_az290	YY.WADE..HHZ	5.7847	39.3020	polarity reversed
+AS_az010	ZO.BJ01.00.HHZ	29.5969	80.8672	polarity reversed

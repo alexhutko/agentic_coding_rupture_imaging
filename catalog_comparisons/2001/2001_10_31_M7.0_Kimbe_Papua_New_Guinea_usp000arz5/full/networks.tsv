@@ -1,13 +1,13 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+IC	5	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	5	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IU	20	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-KN	6	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KN	5	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 KZ	1	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
-TW	5	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+TW	6	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 YL	1	Himalayan Seismotectonics, Nepal and Tibet	10.7914/SN/YL_2001	https://www.fdsn.org/networks/detail/YL_2001/
 YT	4	West Kunlun 2001 transect	10.15778/RESIF.YT2001	https://www.fdsn.org/networks/detail/YT_2001/
 YY	3	NCISP1	10.7914/SN/YY_2000	https://www.fdsn.org/networks/detail/YY_2000/
-ZQ	15	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/
+ZQ	17	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/
