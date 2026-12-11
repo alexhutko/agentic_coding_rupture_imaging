@@ -1,0 +1,31 @@
+array	station	latitude	longitude	reason
+ANT_az185	GE.SNAA..BHZ	-71.6707	-2.8379	polarity reversed
+AS_az350	GE.UGM..HHZ	-7.9125	110.5231	ambiguous first P arrival
+AS_az350	IC.SSE.00.BHZ	31.0946	121.1886	ambiguous first P arrival
+ANT_az185	II.EFI.00.BHZ	-51.6753	-58.0637	ambiguous first P arrival
+AS_az350	II.ERM.00.BHZ	42.0150	143.1572	polarity reversed
+AS_az350	IU.MAJO.00.BHZ	36.5457	138.2041	ambiguous first P arrival
+ANT_az185	IU.SBA.00.BHZ	-77.8492	166.7572	polarity reversed
+AS_az350	IU.TATO.00.BHZ	24.9735	121.4971	ambiguous first P arrival
+EA_az354	PS.OGS..BHZ	27.0570	142.2030	ambiguous first P arrival
+ANT_az185	PS.SYO..BHZ	-69.0067	39.5850	polarity reversed
+AS_az350	TW.ANPB..BHZ	25.1828	121.5292	ambiguous first P arrival
+AS_az350	TW.TATO..BHZ	24.9754	121.4881	ambiguous first P arrival
+AS_az350	TW.TWGB..BHZ	22.8177	121.0799	ambiguous first P arrival
+AS_az350	TW.WFSB..BHZ	25.0715	121.7816	ambiguous first P arrival
+AS_az350	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+ANT_az185	XP.E014.02.BHZ	-76.9900	158.6232	polarity reversed
+ANT_az185	XP.E024.02.BHZ	-76.5394	155.2378	polarity reversed
+ANT_az185	XP.JNCT.02.BHZ	-76.9313	157.9008	polarity reversed
+ANT_az185	XP.MAGL.02.BHZ	-76.1381	162.4083	polarity reversed
+ANT_az185	XP.MINN.02.BHZ	-78.5504	166.8801	SNR below 2.0
+ANT_az185	XP.N020.02.BHZ	-77.4678	155.8180	polarity reversed
+ANT_az185	XP.N028.02.BHZ	-78.0296	153.6509	SNR below 2.0
+AS_az350	YL.HILE..BHZ	27.0482	87.3242	SNR below 2.0
+AS_az350	YL.JANA..BHZ	26.7106	85.9242	polarity reversed
+AS_az350	ZQ.154..BHZ	37.6667	117.8333	ambiguous first P arrival
+AS_az350	ZQ.155..BHZ	37.7167	117.7667	ambiguous first P arrival
+AS_az350	ZQ.160..BHZ	37.9750	117.3417	SNR below 2.0
+AS_az350	ZQ.167..BHZ	38.3333	116.6667	polarity reversed
+AS_az350	ZQ.195..BHZ	39.7462	113.9669	polarity reversed
+AS_az350	ZQ.196..BHZ	39.7597	113.8468	SNR below 2.0
