@@ -113,7 +113,7 @@ Sorted by earthquake, descending.
 | 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md) | 9.1 | 5 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 13 |
 | 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 12 |
-| 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 6 |
+| 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 8 |
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 4 |
 | 2011-09-15 | [Fiji region](../2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) | 7.3 | 8 |
@@ -364,7 +364,7 @@ Sorted by earthquake, descending.
 | 2003-01-20 | [126 km W of Kirakira, Solomon Islands](../2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/full/README.md) | 7.3 | 3 |
 | 2012-08-27 | [126 km S of Puerto El Triunfo, El Salvador](../2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md) | 7.3 | 3 |
 | 2012-02-02 | [125 km W of Port-Vila, Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 3 |
-| 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 7 |
+| 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 10 |
 | 2010-02-27 | [124 km W of Lebu, Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) | 7.4 | 2 |
 | 2020-01-28 | [123 km NNW of Lucea, Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md) | 7.7 | 4 |
 | 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 5 |

@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 212 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,302 arrays. 6 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 215 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,307 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,302 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,307 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -341,8 +341,8 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2021-09-08 | [Acapulco, Mexico](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
 | 2021-10-02 | [Vanuatu region](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 8 |
 | 2021-11-28 | [43 km NNW of Barranca, Peru](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
-| 2021-12-14 | [Flores Sea](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 6 |
-| 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 7 |
+| 2021-12-14 | [Flores Sea](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 8 |
+| 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 10 |
 | 2022-03-16 | [57 km ENE of Namie, Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 4 |
 | 2022-03-31 | [southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 3 |
 | 2022-05-26 | [10 km W of Azángaro, Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 2 |
