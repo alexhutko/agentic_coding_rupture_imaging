@@ -1,0 +1,6 @@
+event	coherent_first_P	location_error_km	result
+us20007ztn	38	30.93207611353808	Used in location test
+us10005c29	10	14.677845325074786	Used in location test
+us10006ugm	0		Fewer than eight accepted first P arrivals
+us1000602u	0		Fewer than eight accepted first P arrivals
+usb000l4bm	0		Fewer than eight accepted first P arrivals

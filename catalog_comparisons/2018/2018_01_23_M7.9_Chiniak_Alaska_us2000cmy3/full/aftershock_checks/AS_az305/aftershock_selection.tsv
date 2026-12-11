@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us2000cn1j	46	29	21	15	0	0
-us1000d1wy	46	16	8	4	0	0
-us2000cpuq	46	24	0	0	0	0
-us2000cngq	46	29	4	3	0	0
-us2000cpiw	46	29	1	1	1	0
-us1000d9wb	46	17	12	7	0	0
-us2000cn1e	46	29	7	6	0	0
-us1000d97r	46	17	1	1	1	0
+us2000cn1j	100	20	15	10	0	0
+us1000d9wb	100	14	10	4	0	0
+us2000cngq	100	19	4	3	0	0
+us1000d97r	100	14	1	1	1	0
+us1000d1wy	100	13	6	4	0	0
+us2000cn1e	100	20	5	5	0	0
+us2000cpiw	100	19	1	1	1	0
+us2000cpuq	100	16	0	0	0	0

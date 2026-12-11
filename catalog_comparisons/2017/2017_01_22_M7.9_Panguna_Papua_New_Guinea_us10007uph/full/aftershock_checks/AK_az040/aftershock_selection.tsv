@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us20007ztn	72	65	49	49	49	47
-us10005c29	72	54	24	16	0	0
-us10006ugm	72	70	29	22	6	5
-us1000602u	72	57	3	1	1	0
-usb000l4bm	72	35	0	0	0	0
+us20007ztn	100	24	17	17	16	16
+us10005c29	100	24	7	1	1	0
+us10006ugm	100	27	7	7	0	0
+us1000602u	100	25	0	0	0	0
+usb000l4bm	100	12	0	0	0	0

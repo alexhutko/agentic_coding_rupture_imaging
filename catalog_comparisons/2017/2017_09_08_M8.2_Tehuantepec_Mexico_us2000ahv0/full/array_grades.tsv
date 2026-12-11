@@ -1,0 +1,9 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	AK_az335	A	A	A	572	59.3	34.4	4.0	25	11	21	none
+yes	EU_az030	A	A	A	468	58.3	43.4	3.0	14	12	15	none
+yes	SA_az140	A	A	A	156	54.2	39.1	1.0	27	18	17	none
+yes	SA_az144	A	A	A	154	53.6	39.1	1.1	29	18	18	none
+no	SA_az080	D	C	C	36	43.6	31.0	28.2	4	2	4	clutter 28%; BP and MUSIC agree for only 4 s; weak signal
+yes	PAC_az265	A	A	A	30	37.6	45.7	1.1	15	15	11	none
+yes	GLOBAL_LF	B	D	B	20	59.1	289.5	1.8	4	3	4	BP and MUSIC agree for only 4 s
+no	CAR_az086	D	D	D	16	2.4	8.7	41.4	0	0	0	16 stations; distance range 2°; azimuth range 9°; the image of one point is larger than the map; clutter 41%; BP and MUSIC never agree; weak signal; many bright spots

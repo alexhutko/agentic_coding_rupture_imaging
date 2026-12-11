@@ -1,0 +1,14 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	EU_az010	A	A	A	1311	50.9	45.9	1.7	27	14	21	none
+yes	NA_az100	A	A	A	591	59.7	42.1	1.3	26	20	19	none
+yes	WA_az355	B	B	B	172	11.2	18.0	12.0	24	24	13	distance range 11°
+yes	NA_az050	A	A	A	142	53.7	39.5	4.2	12	10	9	none
+yes	CAR_az095	A	A	A	119	22.1	24.9	3.8	33	25	16	none
+yes	AS_az305	A	A	A	115	58.6	49.8	1.2	21	22	18	none
+yes	EA_az292	A	A	A	77	55.5	44.0	1.8	21	16	11	none
+yes	SA_az098	A	A	A	75	23.2	26.9	4.2	26	18	14	none
+yes	GLOBAL_LF	B	D	C	50	54.9	284.4	3.9	2	2	4	BP and MUSIC agree for only 2 s
+yes	SEA_az291	A	A	A	27	19.7	39.9	4.8	24	18	19	none
+yes	PAC_az210	B	B	C	21	28.1	38.5	11.7	3	2	2	BP and MUSIC agree for only 3 s
+yes	JK_az282	B	B	B	17	25.3	17.5	5.6	16	21	11	17 stations
+no	JP_az255	D	C	C	10	32.3	37.0	6.6	4	6	4	10 stations; BP and MUSIC agree for only 4 s; second alignment failed
