@@ -15,7 +15,7 @@ Sorted by date, descending.
 | 2026-06-24 | [20 km E of San Felipe, Venezuela](../2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md) | 7.2 | 3 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 0 |
 | 2026-06-07 | [25 km SW of Kablalan, Philippines](../2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/README.md) | 7.8 | 9 |
-| 2026-04-20 | [102 km ENE of Miyako, Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) | 7.4 | 4 |
+| 2026-04-20 | [102 km ENE of Miyako, Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) | 7.4 | 9 |
 | 2026-04-01 | [129 km ESE of Bitung, Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) | 7.4 | 9 |
 | 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 9 |
 | 2026-03-24 | [158 km W of Neiafu, Tonga](../2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) | 7.5 | 11 |
@@ -87,7 +87,7 @@ Sorted by date, descending.
 | 2021-08-12 | [South Sandwich Islands](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
 | 2021-08-11 | [60 km ENE of Pondaguitan, Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) | 7.1 | 5 |
 | 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 12 |
-| 2021-05-21 | [Southern Qinghai, China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 4 |
+| 2021-05-21 | [Southern Qinghai, China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 9 |
 | 2021-03-20 | [30 km E of Ishinomaki, Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 5 |
 | 2021-03-04 | [182 km NE of Gisborne, New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 10 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 13 |
@@ -145,9 +145,9 @@ Sorted by date, descending.
 | 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 0 |
 | 2016-08-29 | [north of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) | 7.1 | 3 |
 | 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) | 7.4 | 8 |
-| 2016-08-12 | [southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) | 7.2 | 2 |
+| 2016-08-12 | [southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) | 7.2 | 7 |
 | 2016-07-29 | [Pagan region, Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/full/README.md) | 7.7 | 10 |
-| 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) | 7.2 | 3 |
+| 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) | 7.2 | 7 |
 | 2016-04-28 | [3 km NW of Norsup, Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 3 |
 | 2016-04-16 | [27 km SSE of Muisne, Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md) | 7.8 | 8 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
@@ -179,7 +179,7 @@ Sorted by date, descending.
 | 2014-10-09 | [southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md) | 7.0 | 5 |
 | 2014-06-23 | [Rat Islands, Aleutian Islands, Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/full/README.md) | 7.9 | 13 |
 | 2014-04-19 | [70 km SW of Panguna, Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/full/README.md) | 7.5 | 7 |
-| 2014-04-18 | [9 km ENE of Coyuquilla Norte, Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) | 7.2 | 4 |
+| 2014-04-18 | [9 km ENE of Coyuquilla Norte, Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) | 7.2 | 5 |
 | 2014-04-13 | [112 km S of Kirakira, Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/full/README.md) | 7.4 | 9 |
 | 2014-04-12 | [93 km SSE of Kirakira, Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.md) | 7.6 | 9 |
 | 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 5 |
@@ -219,7 +219,7 @@ Sorted by date, descending.
 | 2012-03-25 | [23 km NE of Constitución, Chile](../2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md) | 7.1 | 3 |
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](../2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
 | 2012-02-02 | [125 km W of Port-Vila, Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 3 |
-| 2012-01-10 | [off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) | 7.2 | 6 |
+| 2012-01-10 | [off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) | 7.2 | 7 |
 | 2011-12-14 | [25 km SSE of Wau, Papua New Guinea](../2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) | 7.1 | 4 |
 | 2011-10-23 | [27 km NNE of Van, Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 6 |
 | 2011-10-21 | [Kermadec Islands region](../2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md) | 7.4 | 7 |
@@ -236,7 +236,7 @@ Sorted by date, descending.
 | 2011-03-11 | [47 km E of ?arai, Japan](../2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) | 7.9 | 0 |
 | 2011-03-11 | [272 km ESE of Kamaishi, Japan](../2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) | 7.7 | 2 |
 | 2011-03-09 | [120 km SE of ?funato, Japan](../2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) | 7.3 | 9 |
-| 2011-01-18 | [46 km WSW of Dalbandin, Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) | 7.2 | 5 |
+| 2011-01-18 | [46 km WSW of Dalbandin, Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) | 7.2 | 11 |
 | 2011-01-13 | [118 km NNE of Tadine, New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md) | 7.0 | 1 |
 | 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 7 |
 | 2011-01-01 | [26 km NNE of El Hoyo, Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md) | 7.0 | 2 |
@@ -291,7 +291,7 @@ Sorted by date, descending.
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 7 |
 | 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
-| 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](../2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 8 |
+| 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](../2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 9 |
 | 2008-02-20 | [56 km NW of Sinabang, Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) | 7.4 | 8 |
 | 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 10 |
 | 2007-12-09 | [south of the Fiji Islands](../2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md) | 7.8 | 8 |
