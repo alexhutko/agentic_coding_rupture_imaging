@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-11 14:00:00 UTC
+RUPTURE IMAGING   2026-12-11 14:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -15,11 +15,11 @@ Claude current limits used: 5-hour 78% | weekly 18% | read 2026-12-11 10:28 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              912.1963 core-h | now 0.1 busy | peak 61.2 | cap 50
+Local CPU              912.2652 core-h | now 1.2 busy | peak 61.2 | cap 50
 CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           353.39 GB | cap 600 GB
+Project disk           354.58 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -154,7 +154,7 @@ What Claude did
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-11 14:00:00 UTC
+RUPTURE IMAGING   2026-12-11 14:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -164,11 +164,11 @@ Claude current limits used: 5-hour 78% | weekly 18% | read 2026-12-11 10:28 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              912.1963 core-h | now 0.1 busy | peak 61.2 | cap 50
+Local CPU              912.2652 core-h | now 1.2 busy | peak 61.2 | cap 50
 CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           353.39 GB | cap 600 GB
+Project disk           354.58 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -316,7 +316,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-11 14:00:00 UTC
+RUPTURE IMAGING   2026-12-11 14:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -326,11 +326,11 @@ Claude current limits used: 5-hour 78% | weekly 18% | read 2026-12-11 10:28 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              912.1963 core-h | now 0.1 busy | peak 61.2 | cap 50
+Local CPU              912.2652 core-h | now 1.2 busy | peak 61.2 | cap 50
 CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           353.39 GB | cap 600 GB
+Project disk           354.58 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -485,7 +485,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-11 14:00:00 UTC
+RUPTURE IMAGING   2026-12-11 14:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -495,11 +495,11 @@ Claude current limits used: 5-hour 78% | weekly 18% | read 2026-12-11 10:28 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              912.1963 core-h | now 0.1 busy | peak 61.2 | cap 50
+Local CPU              912.2652 core-h | now 1.2 busy | peak 61.2 | cap 50
 CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      149.54 GB | cap 500 GB
-Project disk           353.39 GB | cap 600 GB
+Project disk           354.58 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
