@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000u4ty	72	69	47	47	47	47
-us7000ttis	72	69	7	1	1	0
-us6000u4lg	72	69	10	4	4	3
-us6000u45j	72	72	0	0	0	0
-us6000u4tx	72	69	8	5	0	0
+us6000u4ty	100	49	34	34	34	34
+us7000ttis	100	49	2	2	2	0
+us6000u4lg	100	49	6	3	0	0
+us6000u45j	100	51	0	0	0	0
+us6000u4tx	100	49	4	2	2	0
