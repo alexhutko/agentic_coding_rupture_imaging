@@ -111,7 +111,7 @@ Sorted by mag, ascending.
 | 2012-12-10 | [Banda Sea](../2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) | 7.1 | 10 |
 | 2013-02-06 | [112 km WSW of Lata, Solomon Islands](../2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 4 |
 | 2013-02-08 | [32 km SE of Lata, Solomon Islands](../2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/full/README.md) | 7.1 | 5 |
-| 2013-09-25 | [16 km WSW of Atiquipa, Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 2 |
+| 2013-09-25 | [16 km WSW of Atiquipa, Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 6 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 9 |
 | 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 6 |
 | 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 9 |
@@ -120,7 +120,7 @@ Sorted by mag, ascending.
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 6 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 10 |
 | 2015-10-20 | [31 km NE of Port-Olry, Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) | 7.1 | 10 |
-| 2015-12-04 | [southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 5 |
+| 2015-12-04 | [southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 13 |
 | 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 3 |
 | 2016-08-29 | [north of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) | 7.1 | 3 |
 | 2017-09-19 | [1 km S of Matzaco, Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 4 |
@@ -129,7 +129,7 @@ Sorted by mag, ascending.
 | 2018-08-29 | [238 km ESE of Tadine, New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/full/README.md) | 7.1 | 8 |
 | 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 10 |
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) | 7.1 | 10 |
-| 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](../2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 7 |
+| 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](../2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 9 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 4 |
 | 2019-11-14 | [141 km NW of Ternate, Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 8 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |

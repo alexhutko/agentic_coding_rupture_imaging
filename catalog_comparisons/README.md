@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 303 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,504 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 309 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,518 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,504 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,518 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -229,7 +229,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2013-07-15 | [South Sandwich Islands region](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) | 7.3 | 6 |
 | 2013-08-30 | [101 km SW of Atka, Alaska](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 4 |
 | 2013-09-24 | [113 km NW of Bela, Pakistan](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 9 |
-| 2013-09-25 | [16 km WSW of Atiquipa, Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 2 |
+| 2013-09-25 | [16 km WSW of Atiquipa, Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 6 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 9 |
 | 2013-10-25 | [off the east coast of Honshu, Japan](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 6 |
 | 2013-11-17 | [Scotia Sea](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.md) | 7.7 | 7 |
@@ -263,7 +263,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2015-10-26 | [Hindu Kush region, Afghanistan](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) | 7.5 | 12 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 6 |
 | 2015-11-24 | [185 km WNW of Iñapari, Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md) | 7.6 | 5 |
-| 2015-12-04 | [southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 5 |
+| 2015-12-04 | [southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 13 |
 | 2015-12-07 | [104 km W of Murghob, Tajikistan](2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) | 7.2 | 11 |
 | 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 3 |
 | 2016-01-30 | [80 km S of Mil’kovo, Russia](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md) | 7.2 | 13 |
@@ -307,7 +307,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 7 |
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
 | 2019-03-01 | [22 km NNE of Azángaro, Peru](2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 8 |
-| 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 7 |
+| 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 9 |
 | 2019-05-14 | [48 km NE of Kokopo, Papua New Guinea](2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md) | 7.6 | 7 |
 | 2019-05-26 | [Northern Peru](2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
 | 2019-06-15 | [Kermadec Islands, New Zealand](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md) | 7.3 | 10 |
