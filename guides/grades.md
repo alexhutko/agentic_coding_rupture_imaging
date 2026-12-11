@@ -66,8 +66,8 @@ The limits were chosen with these same images. The next images, from many more s
 
 | Regional arrays | A | B | C | D, left out |
 |---|---:|---:|---:|---:|
-| BP | 699 | 284 | 92 | 544 |
-| MUSIC | 826 | 335 | 128 | 329 |
-| CS | 552 | 385 | 239 | 442 |
+| BP | 700 | 280 | 100 | 560 |
+| MUSIC | 832 | 341 | 132 | 335 |
+| CS | 554 | 390 | 244 | 452 |
 
 **The images now in the catalog were made on December 6, 2026, before these rules.** Until they are made again, look up an array in the [table of all arrays](grades/arrays.tsv): its three grades, stations, ranges, clutter, agreement, and why letters were lost. [The rules as a program](../codes/grades.py) · [How arrays are combined](combined-arrays.md) · [Print this page](../pdfs/guides/grades.pdf)
