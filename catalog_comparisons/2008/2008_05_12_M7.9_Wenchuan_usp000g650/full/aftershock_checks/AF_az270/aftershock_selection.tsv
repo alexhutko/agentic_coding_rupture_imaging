@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000g68b	66	63	58	55	50	37
+usp000g6h2	66	60	51	49	48	46
+usp000g6y2	66	61	47	47	47	47
 usp000g01n	66	0	0	0	0	0
-usp000g6aj	66	62	21	12	0	0
-usp000gce9	66	56	7	0	0	0
-usp000g6h2	66	61	52	50	49	47
 usp000g6nv	66	62	35	25	0	0
 usp000g6pe	66	63	26	20	18	18
-usp000g6y2	66	61	47	47	47	47
+usp000gce9	66	56	7	0	0	0
+usp000g6aj	66	62	21	12	0	0

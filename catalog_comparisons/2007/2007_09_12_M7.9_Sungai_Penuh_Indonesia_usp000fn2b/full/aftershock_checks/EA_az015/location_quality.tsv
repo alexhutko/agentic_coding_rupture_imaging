@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+usp000fp5m	61	58.78433053789463	Used in location test
+usp000fn5c	55	31.843906983642043	Used in location test
+usp000fnns	50	5.077235630999634	Used in location test
+usp000fn5h	48	30.27861545049603	Used in location test
+usp000fr0h	42	40.93197032606874	Used in location test
+usp000fn6y	51	48.92723286217999	Used in location test
+usp000fszw	15		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000fp2p	30	0.8290248226453496	Used in location test
