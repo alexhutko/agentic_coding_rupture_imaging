@@ -1,33 +1,36 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1B	14	UGANDA		https://www.fdsn.org/networks/detail/1B_2006/
+5A	1	Samoa Lithosphere Integrated Seismic-Petrologic Expedition	10.7914/SN/5A_2005	https://www.fdsn.org/networks/detail/5A_2005/
 6E	7	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
-AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
-AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+7K	6	SOC - Southern Craton	10.7914/SN/7K_2007	https://www.fdsn.org/networks/detail/7K_2007/
+AF	3	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AU	6	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	12	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 HE	1	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
 IC	8	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	10	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	3	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+JP	4	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 KN	8	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
-KZ	11	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+KZ	10	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+NZ	1	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
 RO	4	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 TW	5	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
-X4	34	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
-XG	7	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+X4	49	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
+XG	10	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XO	13	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
 XS	27	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea	10.7914/SN/XS_2006	https://www.fdsn.org/networks/detail/XS_2006/
 XW	18	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XW2007	https://www.fdsn.org/networks/detail/XW_2007/
-XY	17	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
-YC	1	Partnership in Research and Education in Volcanology	10.7914/SN/YC_2006	https://www.fdsn.org/networks/detail/YC_2006/
+XY	18	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
 YL	32	Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey	10.7914/SN/YL_2005	https://www.fdsn.org/networks/detail/YL_2005/
-YM	21	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
+YM	20	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
 Z1	3	Northeast Tibet Plateu Seismic Experiment: Pilot	10.7914/SN/Z1_2006	https://www.fdsn.org/networks/detail/Z1_2006/
-Z4	15	DESIRE	10.14470/M97551339354	https://www.fdsn.org/networks/detail/Z4_2006/
-Z8	44	NCISP5	10.7914/SN/Z8_2006	https://www.fdsn.org/networks/detail/Z8_2006/
+Z4	19	DESIRE	10.14470/M97551339354	https://www.fdsn.org/networks/detail/Z4_2006/
+Z8	47	NCISP5	10.7914/SN/Z8_2006	https://www.fdsn.org/networks/detail/Z8_2006/
 ZE	10	AFAR07	10.7914/SN/ZE_2007	https://www.fdsn.org/networks/detail/ZE_2007/
 ZP	1	Africa Array- Uganda/Tanzania	10.7914/SN/ZP_2007	https://www.fdsn.org/networks/detail/ZP_2007/
 ZQ	1	Africa Array- S.Africa mine network		https://www.fdsn.org/networks/detail/ZQ_2006/
-ZS	3	Seismological Network in Northern Tanzania	10.15778/RESIF.ZS2007	https://www.fdsn.org/networks/detail/ZS_2007/
+ZS	5	Seismological Network in Northern Tanzania	10.15778/RESIF.ZS2007	https://www.fdsn.org/networks/detail/ZS_2007/

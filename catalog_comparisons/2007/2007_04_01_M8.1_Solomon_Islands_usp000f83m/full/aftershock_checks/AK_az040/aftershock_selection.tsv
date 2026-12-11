@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000f8cb	72	68	51	50	44	43
-usp000f8jn	72	70	47	40	36	36
-usp000f84p	72	65	40	16	9	8
-usp000f89g	72	69	27	16	0	0
-usp000f8fb	72	60	18	11	0	0
-usp000fckx	72	59	2	2	2	0
-usp000f8cq	72	61	10	7	0	0
-usp000f8va	72	71	16	15	0	0
+usp000f8cb	100	48	37	36	33	32
+usp000f8jn	100	49	34	31	28	28
+usp000f84p	100	47	30	6	6	6
+usp000f89g	100	49	22	14	0	0
+usp000f8fb	100	46	17	11	0	0
+usp000fckx	100	43	2	2	2	0
+usp000f8cq	100	46	10	7	0	0
+usp000f8va	100	50	12	11	0	0

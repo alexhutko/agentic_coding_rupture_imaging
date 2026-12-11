@@ -2,9 +2,11 @@ array_or_aftershock	assessment
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 8 (Previously selected earthquakes on disk)
 AK_az040	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 AS_az320	Withheld locations do not establish an improvement
-ANT_az175	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 AU_az265	Withheld locations do not establish an improvement
+ANT_az175	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 JK_az334	Differential P times do not resolve the weaker horizontal direction within 20 km
 TW_az313	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 SEA_az301	Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+EA_az320	Withheld locations do not establish an improvement
+AU_az240	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 GLOBAL_LF	Differential P times do not resolve the weaker horizontal direction within 20 km

@@ -2,9 +2,11 @@ array_or_aftershock	assessment
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 8 (Previously selected earthquakes on disk)
 EU_az325	Withheld locations do not establish an improvement
 AS_az015	Differential P times do not resolve the weaker horizontal direction within 20 km
-AF_az265	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 AU_az120	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AF_az265	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 TW_az033	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 SEA_az034	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 WA_az309	Withholding one earthquake leaves a nearly collinear calibration geometry
+EA_az014	Calibration earthquakes, 5 withheld locations, median error 33.6 to 20.2 km
+AU_az125	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 GLOBAL_LF	Withheld locations do not establish an improvement
