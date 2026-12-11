@@ -16,7 +16,7 @@ AI wrote the programs and these pages, directed by the investigator. All seismog
 
 [![Nagqu, China: maps from BP, MUSIC and CS](latest/us6000u43g.png)](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md)
 
-*The two newest earthquakes of M7.0 and larger in the catalog. Circles show where each method finds the source, second by second.* [When is each result ready?](#timing-of-results-after-the-origin-time)
+*The two newest earthquakes of M7.0 and larger in the catalog. Circles show where each method finds the source, second by second. Red oval: 25% of the peak of the array response function, the image of a synthetic point source.* [When is each result ready?](#timing-of-results-after-the-origin-time)
 
 <!-- /latest -->
 
@@ -46,13 +46,13 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 07:00:00 UTC
+RUPTURE IMAGING   2026-12-11 07:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $186.66 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 1.00 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 12% | weekly 9% | read 2026-12-11 06:56 UTC
+Claude, at API prices  $190.46 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 1.06 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 20% | weekly 10% | read 2026-12-11 07:10 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
 Phase                  Full catalog published (December 6 images). Grades for BP,
                        MUSIC, CS and multi-CMT are in the program since December 11.
