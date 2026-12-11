@@ -1,2 +1,43 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-GE	16	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+1A	1	Arlita	10.15778/RESIF.1A2009	https://www.fdsn.org/networks/detail/1A_2009/
+1D	1	Elevation change anomalies in West Antarctica and dynamics of subglacial water beneath ice streams and their tributaries	10.7914/SN/1D_2010	https://www.fdsn.org/networks/detail/1D_2010/
+1G	23	Seismic Imaging of the Ordos Plateau	10.7914/SN/1G_2010	https://www.fdsn.org/networks/detail/1G_2010/
+2C	21	Geophysical Study of Ice Stream Stick-slip dynamics	10.7914/SN/2C_2010	https://www.fdsn.org/networks/detail/2C_2010/
+6F	11	BILBY	10.7914/SN/6F_2008	https://www.fdsn.org/networks/detail/6F_2008/
+AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AK	3	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AU	18	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	1	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AW	3	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
+AZ	8	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	13	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CB	17	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CI	90	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	17	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+IC	9	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	7	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	18	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	4	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+LB	1	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+MY	7	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+NC	5	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+PS	4	Pacific21		https://www.fdsn.org/networks/detail/PS/
+RM	4	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+TA	5	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+TM	8	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TW	7	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+UO	2	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+UW	2	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XF	1	Collaborative Research: Relating glacier-generated seismicity to ice motion, basal processes and iceberg calving.	10.7914/SN/XF_2009	https://www.fdsn.org/networks/detail/XF_2009/
+XI	1	Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh	10.7914/SN/XI_2007	https://www.fdsn.org/networks/detail/XI_2007/
+XL	1	Collaborative Research: Dynamic controls on tidewater glacier retreat	10.7914/SN/XL_2008	https://www.fdsn.org/networks/detail/XL_2008/
+XZ	3	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
+YP	100	Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China	10.7914/SN/YP_2009	https://www.fdsn.org/networks/detail/YP_2009/
+YT	27	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+ZM	8	A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica	10.7914/SN/ZM_2007	https://www.fdsn.org/networks/detail/ZM_2007/

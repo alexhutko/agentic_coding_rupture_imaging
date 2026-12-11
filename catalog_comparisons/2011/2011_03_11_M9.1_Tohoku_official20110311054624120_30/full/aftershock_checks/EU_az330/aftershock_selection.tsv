@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000hvra	72	60	52	33	21	21
-usp000hw1y	72	47	39	11	9	9
-usp000hzw1	72	60	44	44	44	44
-usp000hxc7	72	50	36	35	29	28
-usp000hvrb	72	61	21	13	0	0
-usp000hw18	72	62	50	50	49	49
-usp000hvrf	72	58	2	2	2	0
-usp000j0c3	72	58	46	46	46	43
+usp000hvra	100	29	24	13	10	10
+usp000hw18	100	32	25	25	24	24
+usp000hw1y	100	22	17	2	2	0
+usp000j0c3	100	29	23	23	22	21
+usp000hvrb	100	30	12	5	5	4
+usp000hvrf	100	29	2	2	2	0
+usp000hxc7	100	23	16	16	11	11
+usp000hzw1	100	30	23	23	23	23
