@@ -1,7 +1,7 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-nc73666231	10	0	0	0	0	0
-nc73351710	10	0	0	0	0	0
-nc71127029	10	0	0	0	0	0
-nc73890906	10	0	0	0	0	0
-nc75103356	10	0	0	0	0	0
-nc73355700	10	0	0	0	0	0
+nc73666231	25	0	0	0	0	0
+nc73351710	25	0	0	0	0	0
+nc71127029	25	0	0	0	0	0
+nc73890906	25	0	0	0	0	0
+nc75103356	25	0	0	0	0	0
+nc73355700	25	0	0	0	0	0
