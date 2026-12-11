@@ -179,7 +179,6 @@ Sorted by arrays, ascending.
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
 | 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |
-| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
 | 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
 | 2003-05-26 | [27 km SSW of ?funato, Japan](../2003/2003_05_26_M7.0_Funato_Japan_usp000by66/full/README.md) | 7.0 | 7 |
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
@@ -219,6 +218,7 @@ Sorted by arrays, ascending.
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 7 |
 | 2019-05-14 | [48 km NE of Kokopo, Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md) | 7.6 | 7 |
 | 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 7 |
+| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 7 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
 | 2025-10-10 | [Drake Passage](../2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/full/README.md) | 7.6 | 7 |
 | 2026-10-09 | [10 km WSW of Pitaloza Arriba, Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md) | 7.7 | 7 |

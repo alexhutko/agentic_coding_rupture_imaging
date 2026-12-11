@@ -66,7 +66,7 @@ Sorted by earthquake, descending.
 | 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md) | 7.5 | 8 |
 | 2016-07-29 | [Pagan region, Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/full/README.md) | 7.7 | 10 |
 | 2007-10-31 | [Pagan region, Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/full/README.md) | 7.2 | 5 |
-| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
+| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 7 |
 | 2012-01-10 | [off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) | 7.2 | 7 |
 | 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 10 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
