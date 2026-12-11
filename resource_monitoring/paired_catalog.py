@@ -479,8 +479,18 @@ def render_event(row, preset, rebuild=False):
 
 
 def memory_for_event(row):
+    """Memory (GB) that is set aside. An earthquake that ran out of it gets twice as much the next time."""
+    raised = RUN / "memory" / row["event_name"]
+    if raised.is_file():
+        return int(raised.read_text())
     magnitude = float(row["mag"])
     return 24 if magnitude >= 8.5 else 10 if magnitude >= 7.7 else 5
+
+
+def raise_memory(row):
+    raised = RUN / "memory" / row["event_name"]
+    raised.parent.mkdir(parents=True, exist_ok=True)
+    raised.write_text(str(min(64, 2 * memory_for_event(row))))
 
 
 def guard(row, preset):
@@ -667,8 +677,12 @@ def run():
                     code = job.result()
                     if code:
                         retry[name] = time.monotonic() + (30 if code == os.EX_TEMPFAIL else 480)
+                        if code in (241, 247):  # stopped by the system because its memory was used up
+                            raise_memory(catalog[name])
+                            retry[name] = time.monotonic() + 30
                         if code != os.EX_TEMPFAIL:
-                            print(preset, name, "retry after worker exit", code, flush=True)
+                            print(preset, name, "retry after worker exit", code, "with",
+                                  memory_for_event(catalog[name]), "GB", flush=True)
             if release is not None:
                 release.result()
             publish_with_guard()

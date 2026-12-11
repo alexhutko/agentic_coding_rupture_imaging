@@ -16,6 +16,7 @@ These programs make images of where and when a large earthquake radiated P waves
 |---|---|
 | Can the image be trusted? | [Grades A to D](grades.md) |
 | How are several arrays combined? | [Combined arrays](combined-arrays.md) |
+| Can the smearing be taken out of a BP image? | [Deconvolution, in development](deconvolution.md) |
 | W phase or multi-CMT? | [One source, two, or several](multi-cmt.md#one-source-two-or-several) |
 | How soon after an earthquake? | [Timing of results](../validation/timing/after-origin.md) |
 

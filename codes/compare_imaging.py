@@ -457,7 +457,7 @@ def run(args):
         # The catalog calibration figure compares identical mainshock records with
         # and without the tested station travel-time correction.
         trials.append(("ordinary", standard[1], standard[2], prekeep, None))
-    clutter, shares = None, {}
+    clutter, shares, deconvolved = None, {}, []
     lobes, outlines, point_response = [], [], []
     peaks_rows = []
     counts = []
@@ -653,6 +653,26 @@ def run(args):
                         store / "waves" / (prefix + ".npz"), drawn=drawn_bounds, traces=trace[:, part].astype("f4"),
                         t=t0 + dt * part, shift=sh, station_lat=slat[keep], station_lon=slon[keep],
                         stations=sid, weight=weight)
+            if getattr(args, "deconvolve", False) and not args.spectral_only and args.array != "GLOBAL_LF":
+                # The sources that remain when the smearing of the array is taken out of the BP image.
+                import deconvolution
+
+                part = np.arange(0, trace.shape[1], max(1, int(round(deconvolution.DT / dt))))
+                found = deconvolution.sources(
+                    {k: float(ev[k]) for k in ("lat", "lon", "depth", "mag")}, trace[:, part], t0 + dt * part,
+                    np.asarray(sh), weight, slat[keep], slon[keep], drawn_bounds, table, band)
+                rows = found["dots"]
+                write_table(
+                    out / (prefix + "_deconvolved.tsv"),
+                    ("source_time_s", "latitude", "longitude", "east_km", "north_km", "relative_strength",
+                     "station_agreement", "kept"),
+                    [(f"{q[2]:g}", f"{ev['lat'] + q[1] / deconvolution.KM:.3f}",
+                      f"{ev['lon'] + q[0] / deconvolution.KM / np.cos(np.radians(ev['lat'])):.3f}",
+                      f"{q[0]:.0f}", f"{q[1]:.0f}", f"{q[3]:.3f}", f"{q[4]:.2f}", int(k))
+                     for q, k in zip(rows, found["keep"], strict=True)])
+                deconvolved = [("deconvolution_smearing_radius_km", f"{found['radius']:.1f}"),
+                               ("deconvolution_spacing_km", f"{found['spacing']:g}"),
+                               ("deconvolution_stations", found["stations"])]
             if getattr(args, "save_fields", False):
                 # The maps summed over the rupture and the P waves, for publication figures.
                 shown = [np.where(valid, np.maximum(f - floor, 0), 0).sum(axis=0).reshape(len(lat), len(lon)).astype("f4")
@@ -831,6 +851,7 @@ def run(args):
             ("sebp_input", Path(opt["sebp_table"]).name if opt["sebp_table"] else "none"),
             ("primary_travel_times", "Aftershock-calibrated" if opt["sebp_table"] else "Ordinary 1-D P times"),
             ("calibration_assessment", calibration_note),
+            *deconvolved,
         ],
     )
 
@@ -910,6 +931,8 @@ if __name__ == "__main__":
     p.add_argument("--no-media", action="store_true", help="Write numerical results only")
     p.add_argument("--save-fields", action="store_true",
                    help="Also save the maps summed over the rupture and the aligned P waves as NumPy arrays")
+    p.add_argument("--deconvolve", action="store_true",
+                   help="Also take the smearing of the array out of the BP image and write the sources that remain")
     p.add_argument("--slowness-only", action="store_true", help="Compare ordinary and tested calibrated P times with fixed station weights")
     p.add_argument("--option-media", action="store_true",
                    help="draw paired figures and movies for each station treatment and the supplied correction")
