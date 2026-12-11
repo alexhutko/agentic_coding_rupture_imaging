@@ -1,0 +1,234 @@
+array	station	latitude	longitude	reason
+AU_az235	2P.SWN00..HHZ	-31.37287	118.49077	array left out, grade D
+AU_az235	2P.SWN02..HHZ	-32.06812	118.39443	array left out, grade D
+AU_az235	2P.SWN15..HHZ	-33.18453	117.65945	array left out, grade D
+AU_az235	2P.SWN16..HHZ	-33.53399	118.51226	array left out, grade D
+AU_az235	2P.SWN20..HHZ	-33.84098	116.98074	array left out, grade D
+AU_az235	2P.SWN22..HHZ	-33.08253	119.69009	array left out, grade D
+AU_az235	2P.SWN23..HHZ	-34.33802	116.64501	array left out, grade D
+AU_az235	2P.SWN26..HHZ	-32.4326	118.92857	array left out, grade D
+AK_az010	AK.D20K..BHZ	68.7132	-156.6132	low correlation with aligned P stack
+AK_az010	AK.E22K..BHZ	68.1343	-151.8132	low correlation with aligned P stack
+AK_az010	AK.PS05..BHZ	66.8133	-150.6646	ambiguous first P arrival
+AK_az010	AK.PS07..BHZ	65.3106	-148.2791	SNR below 2.0
+AK_az010	AK.PS09..BHZ	63.9299	-145.7682	ambiguous first P arrival
+AU_az165	AU.ARPS.00.BHZ	-36.7699	141.8383	ambiguous first P arrival
+AU_az235	AU.BCON..BHZ	-30.33585	117.7649	array left out, grade D
+AU_az235	AU.BLDU..BHZ	-30.6147	116.709099	array left out, grade D
+AU_az235	AU.CARL.00.BHZ	-31.9835	115.926697	array left out, grade D
+AU_az235	AU.COOLG.00.HHZ	-30.95974	121.17585	array left out, grade D
+AU_az165	AU.GEXS.00.BHZ	-38.2008	144.2900	low correlation with aligned P stack
+AU_az235	AU.GNGN.00.HHZ	-31.35787	115.71467	array left out, grade D
+AU_az214	AU.KELC.00.BHZ	-35.979099	136.907806	array left out, grade D
+AU_az235	AU.KLBR.00.HHZ	-31.591499	117.754601	array left out, grade D
+AU_az235	AU.KLGGI..HHZ	-30.283214	121.761033	array left out, grade D
+AU_az235	AU.KLGHH..HHZ	-30.750014	121.752683	array left out, grade D
+AU_az235	AU.KMBL.00.HHZ	-31.3669	121.8821	array left out, grade D
+AU_az165	AU.LHI.00.BHZ	-31.5200	159.0613	SNR below 2.0
+AU_az165	AU.MCQ.00.BHZ	-54.4983	158.9403	low correlation with aligned P stack
+AU_az235	AU.MEEK..BHZ	-26.638	118.614998	array left out, grade D
+AU_az235	AU.MENZ.00.HHZ	-29.69411	121.02942	array left out, grade D
+AU_az165	AU.MGBR.00.BHZ	-37.7263	140.5728	low correlation with aligned P stack
+AU_az235	AU.MORW..BHZ	-29.0679	116.040298	array left out, grade D
+AU_az235	AU.MTKN.00.BHZ	-31.9333	115.773697	array left out, grade D
+AU_az235	AU.MUN.00.HHZ	-31.9783	116.212	array left out, grade D
+AU_az235	AU.ONGER..BHZ	-33.86366	118.39563	array left out, grade D
+AU_az170	AU.PHB.00.BHZ	-35.306999	149.1241	array left out, grade D
+AU_az235	AU.RKGY.00.HHZ	-34.6094	116.9773	array left out, grade D
+AU_az165	AU.SDAN.00.BHZ	-34.5073	139.3380	polarity reversed
+AU_az235	AU.WATNG..BHZ	-30.7323	118.19845	array left out, grade D
+AK_az010	AV.AKLV..BHZ	54.1626	-165.9556	low correlation with aligned P stack
+AK_az010	AV.AMKA..BHZ	51.3784	179.3019	polarity reversed
+AK_az010	AV.CEPE..BHZ	51.9644	179.6473	low correlation with aligned P stack
+AK_az010	AV.CLES..BHZ	52.8235	-169.8951	SNR below 2.0
+AK_az010	AV.GAEA..BHZ	51.7819	-178.7488	SNR below 2.0
+AK_az010	AV.GSMY..BHZ	52.0431	-176.0568	SNR below 2.0
+AK_az010	AV.ILNE..BHZ	60.0573	-153.0636	ambiguous first P arrival
+AK_az010	AV.IVE..BHZ	60.0163	-153.0185	low correlation with aligned P stack
+AK_az010	AV.LSSE..BHZ	51.9320	178.5670	SNR below 2.0
+AK_az010	AV.MCIR..BHZ	53.9505	-166.8942	SNR below 2.0
+AK_az010	AV.PN7A..BHZ	55.4329	-161.9973	low correlation with aligned P stack
+AK_az010	AV.TAFP..BHZ	51.8991	-177.9853	ambiguous first P arrival
+AK_az010	AV.ZRO..BHZ	54.0916	-165.9780	ambiguous first P arrival
+AS_az300	GE.GSI..BHZ	1.3039	97.5755	ambiguous first P arrival
+AS_az300	IC.KMI.10.HHZ	25.1483	102.7475	SNR below 2.0
+AK_az010	IM.IL31..BHZ	64.7714	-146.8866	ambiguous first P arrival
+AS_az300	IN.MNC..HHZ	8.2815	73.0598	polarity reversed
+AS_az300	IN.PBA..HHZ	11.6557	92.7439	polarity reversed
+AS_az300	IN.SHL..HHZ	25.5668	91.8559	polarity reversed
+AK_az010	IU.TIXI.00.BHZ	71.6341	128.8667	polarity reversed
+AK_az010	JP.JEM..BHZ	42.0185	143.1535	flat trace
+AK_az010	JP.JEW..BHZ	42.8427	141.4462	ambiguous first P arrival
+AK_az010	JP.JHJ2..BHZ	33.1153	139.8138	ambiguous first P arrival
+AK_az010	JP.JHS..BHZ	35.0018	133.1137	SNR below 2.0
+AK_az010	JP.JMM..BHZ	37.8690	140.7897	SNR below 2.0
+NEC_az320	JP.JMZ..BHZ	25.8198	131.2237	polarity reversed
+NEC_az320	JP.JNU..BHZ	33.1250	130.8767	SNR below 2.0
+AK_az010	JP.JSD..BHZ	38.0400	138.2572	flat trace
+AK_az010	JP.JWT..BHZ	35.2857	135.3987	SNR below 2.0
+AK_az010	JP.JYT..BHZ	36.2308	140.1907	SNR below 2.0
+AS_az300	KZ.ABKAR..BHZ	49.2556	59.9431	response removal failed
+AS_az300	KZ.BVAR..BHZ	53.0249	70.3885	response removal failed
+AS_az300	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+AS_az300	KZ.KUR14..BHZ	50.6144	78.5927	SNR below 2.0
+AS_az300	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+AS_az300	KZ.OTUK..BHZ	48.2443	73.3375	response removal failed
+AS_az300	KZ.PDGK..BHZ	43.3276	79.4849	ambiguous first P arrival
+AS_az300	MS.UBIN..HHZ	1.4179	103.9538	SNR below 2.0
+AS_az300	MY.KOM..BHZ	1.7922	103.8467	ambiguous first P arrival
+AS_az300	MY.KSM..BHZ	1.4733	110.3083	SNR below 2.0
+AU_az165	NZ.ODZ.10.HHZ	-45.0440	170.6446	ambiguous first P arrival
+AU_az165	NZ.RPZ.10.HHZ	-43.7146	171.0539	polarity reversed
+AS_az300	RM.SLV..HHZ	21.3252	103.9067	SNR below 2.0
+AU_az235	S1.AUALB..HHZ	-34.9995	117.9046	array left out, grade D
+AU_az235	S1.AUBUS..HHZ	-33.6601	115.3828	array left out, grade D
+AU_az235	S1.AUCAR..HHZ	-24.8851	113.6586	array left out, grade D
+AU_az214	S1.AUCAS..HHZ	-34.2637	135.7219	array left out, grade D
+AU_az235	S1.AUHAR..HHZ	-33.0927	115.8912	array left out, grade D
+AU_az235	S1.AUKAL..HHZ	-30.7637	121.4789	array left out, grade D
+AU_az235	S1.AUKAR..HHZ	-20.752	116.8178	array left out, grade D
+AU_az235	S1.AUKUL..HHZ	-32.6697	118.1522	array left out, grade D
+AU_az214	S1.AUMAR..HHZ	-34.8916	138.6357	array left out, grade D
+AU_az235	S1.AUMAZ..HHZ	-32.0069	116.0384	array left out, grade D
+AU_az214	S1.AUMBR..HHZ	-35.134	139.2859	array left out, grade D
+AU_az165	S1.AUMTC..HHZ	-37.6089	143.8771	low correlation with aligned P stack
+AU_az165	S1.AURSC..HHZ	-38.3680	144.8866	ambiguous first P arrival
+AS_az300	TM.CRAI.00.HHZ	20.2289	100.3734	SNR below 2.0
+AS_az300	TM.MHIT.00.HHZ	19.3149	97.9632	SNR below 2.0
+AS_az300	TM.PANO.00.HHZ	17.1476	104.6122	ambiguous first P arrival
+AS_az300	TM.SKLT.00.HHZ	7.1758	100.6157	ambiguous first P arrival
+AU_az235	WG.BT12A..HHZ	-31.99988	117.3983	array left out, grade D
+AU_az235	WG.BU08A..HHZ	-32.3928	115.7828	array left out, grade D
+AU_az235	WG.BX10A..HHZ	-33.50367	116.6529	array left out, grade D
+AU_az235	WG.WBL11..HHZ	-28.79508	117.00344	array left out, grade D
+AU_az235	WG.WBL13..HHZ	-28.78607	117.85008	array left out, grade D
+AU_az235	WG.WBL14..HHZ	-28.80089	118.24599	array left out, grade D
+AU_az235	WG.WBM11..HHZ	-29.22517	117.0063	array left out, grade D
+AU_az235	WG.WBM12..HHZ	-29.21525	117.27815	array left out, grade D
+AU_az235	WG.WBM13..HHZ	-29.21574	117.84193	array left out, grade D
+AU_az235	WG.WBM14..HHZ	-29.18618	118.20063	array left out, grade D
+AU_az235	WG.WBN11..HHZ	-29.59342	117.0342	array left out, grade D
+AU_az235	WG.WBN12..HHZ	-29.60878	117.40792	array left out, grade D
+AU_az235	WG.WBN14..HHZ	-29.60792	118.05993	array left out, grade D
+AU_az235	WG.WBO08..HHZ	-30.0532	115.819	array left out, grade D
+AU_az235	WG.WBO09..HHZ	-30.0291	116.1789	array left out, grade D
+AU_az235	WG.WBO10..HHZ	-29.98942	116.54846	array left out, grade D
+AU_az235	WG.WBO12..HHZ	-29.9365	117.4136	array left out, grade D
+AU_az235	WG.WBO13..HHZ	-30.03833	117.8461	array left out, grade D
+AU_az235	WG.WBO14..HHZ	-30.03096	118.2455	array left out, grade D
+AU_az235	WG.WBO15..HHZ	-30.0332	118.611	array left out, grade D
+AU_az235	WG.WBO17..HHZ	-30.0338	119.3726	array left out, grade D
+AU_az235	WG.WBO18..HHZ	-30.0539	119.8351	array left out, grade D
+AU_az235	WG.WBP08..HHZ	-30.3845	115.872	array left out, grade D
+AU_az235	WG.WBP09..HHZ	-30.3943	116.1862	array left out, grade D
+AU_az235	WG.WBP10..HHZ	-30.39278	116.59568	array left out, grade D
+AU_az235	WG.WBP12..HHZ	-30.4387	117.3835	array left out, grade D
+AU_az235	WG.WBP15..HHZ	-30.39472	118.5194	array left out, grade D
+AU_az235	WG.WBP16..HHZ	-30.3733	118.9272	array left out, grade D
+AU_az235	WG.WBP17..HHZ	-30.5045	119.367	array left out, grade D
+AU_az235	WG.WBP18..HHZ	-30.3986	119.7873	array left out, grade D
+AU_az235	WG.WBQ07..HHZ	-30.8862	115.40777	array left out, grade D
+AU_az235	WG.WBQ08..HHZ	-30.79813	115.8143	array left out, grade D
+AU_az235	WG.WBQ10..HHZ	-30.8945	116.7192	array left out, grade D
+AU_az235	WG.WBQ13..HHZ	-30.79885	117.78254	array left out, grade D
+AU_az235	WG.WBQ15..HHZ	-30.8035	118.6026	array left out, grade D
+AU_az235	WG.WBQ16..HHZ	-30.797	118.9826	array left out, grade D
+AU_az235	WG.WBQ17..HHZ	-30.8622	119.433	array left out, grade D
+AU_az235	WG.WBQ18..HHZ	-30.8385	119.7941	array left out, grade D
+AU_az235	WG.WBR07..HHZ	-31.20048	115.41128	array left out, grade D
+AU_az235	WG.WBR09..HHZ	-31.18243	116.18037	array left out, grade D
+AU_az235	WG.WBR11..HHZ	-31.2749	117.05836	array left out, grade D
+AU_az235	WG.WBR12..HHZ	-31.20278	117.37694	array left out, grade D
+AU_az235	WG.WBR13..HHZ	-31.1149	117.79523	array left out, grade D
+AU_az235	WG.WBR14..HHZ	-31.186	118.2491	array left out, grade D
+AU_az235	WG.WBR15..HHZ	-31.1828	118.5976	array left out, grade D
+AU_az235	WG.WBR16..HHZ	-31.2317	118.9738	array left out, grade D
+AU_az235	WG.WBR17..HHZ	-31.2212	119.3248	array left out, grade D
+AU_az235	WG.WBR18..HHZ	-31.1986	119.8026	array left out, grade D
+AU_az235	WG.WBS08..HHZ	-31.6612	115.74366	array left out, grade D
+AU_az235	WG.WBS09..HHZ	-31.50248	116.06467	array left out, grade D
+AU_az235	WG.WBS10..HHZ	-31.5651	116.62032	array left out, grade D
+AU_az235	WG.WBS11..HHZ	-31.5918	117.0121	array left out, grade D
+AU_az235	WG.WBS12..HHZ	-31.61825	117.39808	array left out, grade D
+AU_az235	WG.WBS14..HHZ	-31.6016	118.30005	array left out, grade D
+AU_az235	WG.WBS15..HHZ	-31.5686	118.5929	array left out, grade D
+AU_az235	WG.WBS18..HHZ	-31.6029	119.8123	array left out, grade D
+AU_az235	WG.WBT10..HHZ	-32.006	116.6282	array left out, grade D
+AU_az214	WG.WBT12..HHZ	-31.9811	117.5007	array left out, grade D
+AU_az235	WG.WBT13..HHZ	-31.93152	117.87559	array left out, grade D
+AU_az235	WG.WBT15..HHZ	-32.03339	118.52886	array left out, grade D
+AU_az235	WG.WBT17..HHZ	-32.0238	119.4002	array left out, grade D
+AU_az235	WG.WBT18..HHZ	-31.9965	119.7675	array left out, grade D
+AU_az235	WG.WBU09..HHZ	-32.40318	116.19966	array left out, grade D
+AU_az235	WG.WBU10..HHZ	-32.2771	116.58375	array left out, grade D
+AU_az235	WG.WBU11..HHZ	-32.37988	117.00828	array left out, grade D
+AU_az235	WG.WBU12..HHZ	-32.3626	117.42821	array left out, grade D
+AU_az235	WG.WBU13..HHZ	-32.41653	117.81067	array left out, grade D
+AU_az235	WG.WBU14..HHZ	-32.3557	118.13675	array left out, grade D
+AU_az235	WG.WBU15..HHZ	-32.3591	118.56761	array left out, grade D
+AU_az235	WG.WBU17..HHZ	-32.4248	119.4159	array left out, grade D
+AU_az235	WG.WBU18..HHZ	-32.3882	119.8396	array left out, grade D
+AU_az235	WG.WBV08..HHZ	-32.8218	115.6817	array left out, grade D
+AU_az235	WG.WBV10..HHZ	-32.79387	116.6041	array left out, grade D
+AU_az235	WG.WBV11..HHZ	-32.80355	116.9847	array left out, grade D
+AU_az235	WG.WBV12..HHZ	-32.7598	117.42271	array left out, grade D
+AU_az235	WG.WBV13..HHZ	-32.75605	117.76749	array left out, grade D
+AU_az235	WG.WBV15..HHZ	-32.80261	118.62595	array left out, grade D
+AU_az235	WG.WBV16..HHZ	-32.7955	119.03938	array left out, grade D
+AU_az235	WG.WBV17..HHZ	-32.82948	119.37833	array left out, grade D
+AU_az235	WG.WBV18..HHZ	-32.8113	119.7794	array left out, grade D
+AU_az235	WG.WBW09..HHZ	-33.19768	116.27244	array left out, grade D
+AU_az235	WG.WBW10..HHZ	-33.19934	116.58178	array left out, grade D
+AU_az235	WG.WBW11..HHZ	-33.2844	117.03033	array left out, grade D
+AU_az235	WG.WBW12..HHZ	-33.194	117.2898	array left out, grade D
+AU_az235	WG.WBW14..HHZ	-33.17112	118.07392	array left out, grade D
+AU_az235	WG.WBW15..HHZ	-33.11675	118.71765	array left out, grade D
+AU_az235	WG.WBW16..HHZ	-33.24159	118.96379	array left out, grade D
+AU_az235	WG.WBW17..HHZ	-33.18286	119.38876	array left out, grade D
+AU_az235	WG.WBX06..HHZ	-33.64541	115.05818	array left out, grade D
+AU_az235	WG.WBX08..HHZ	-33.57787	115.8637	array left out, grade D
+AU_az235	WG.WBX12..HHZ	-33.60335	117.40271	array left out, grade D
+AU_az235	WG.WBX13..HHZ	-33.62807	117.76567	array left out, grade D
+AU_az235	WG.WBX14..HHZ	-33.70773	118.25697	array left out, grade D
+AU_az235	WG.WBX16..HHZ	-33.63354	118.99572	array left out, grade D
+AU_az235	WG.WBX17..HHZ	-33.60543	119.35451	array left out, grade D
+AU_az235	WG.WBX18..HHZ	-33.48516	119.76459	array left out, grade D
+AU_az235	WG.WBY07..HHZ	-34.0098	115.3992	array left out, grade D
+AU_az235	WG.WBY08..HHZ	-33.9778	115.76578	array left out, grade D
+AU_az235	WG.WBY09..HHZ	-33.96193	116.13904	array left out, grade D
+AU_az235	WG.WBY12..HHZ	-34.039	117.413	array left out, grade D
+AU_az235	WG.WBY13..HHZ	-34.01728	117.886	array left out, grade D
+AU_az235	WG.WBY14..HHZ	-34.02474	118.14623	array left out, grade D
+AU_az235	WG.WBY15..HHZ	-34.14238	118.59114	array left out, grade D
+AU_az235	WG.WBZ06..HHZ	-34.29963	115.11847	array left out, grade D
+AU_az235	WG.WBZ08..HHZ	-34.4033	115.785	array left out, grade D
+AU_az235	WG.WBZ09..HHZ	-34.3985	116.1783	array left out, grade D
+AU_az235	WG.WBZ11..HHZ	-34.4008	116.9988	array left out, grade D
+AU_az235	WG.WBZ12..HHZ	-34.3655	117.5855	array left out, grade D
+AU_az235	WG.WBZ14..HHZ	-34.31781	118.06104	array left out, grade D
+AU_az235	WG.WBZ16..HHZ	-34.40286	118.92924	array left out, grade D
+AU_az235	WG.WBZ17..HHZ	-34.4437	119.38485	array left out, grade D
+AU_az235	WG.WCA09..HHZ	-34.75	116.217	array left out, grade D
+AU_az235	WG.WCA10..HHZ	-34.7957	116.58602	array left out, grade D
+AU_az235	WG.WCA12..HHZ	-34.8299	117.4146	array left out, grade D
+AU_az235	WG.WCA14..HHZ	-34.80142	118.19593	array left out, grade D
+AK_az010	YG.SE14.00.HHZ	60.0818	-139.7720	polarity reversed
+AK_az010	YG.SE15.00.HHZ	60.0905	-139.7876	polarity reversed
+AK_az010	YG.SE9.00.HHZ	60.0632	-139.7051	polarity reversed
+AK_az010	YG.SW2.00.HHZ	60.0149	-139.6244	polarity reversed
+AU_az165	ZX.ARAH..HHZ	-42.8369	171.2416	polarity reversed
+AU_az165	ZX.BLUE.10.HHZ	-42.4144	172.1149	SNR below 2.0
+AU_az165	ZX.CHIL.10.HHZ	-44.0958	169.0608	SNR below 2.0
+AU_az165	ZX.DBOY..HHZ	-42.9382	171.0739	low correlation with aligned P stack
+AU_az165	ZX.GLOR..HHZ	-42.6069	171.7245	polarity reversed
+AU_az165	ZX.HARK..HHZ	-43.1051	170.7790	ambiguous first P arrival
+AU_az165	ZX.HKGO..HHZ	-42.9790	171.0036	low correlation with aligned P stack
+AU_az165	ZX.KARA..HHZ	-43.5995	169.7828	SNR below 2.0
+AU_az165	ZX.KERE..HHZ	-42.9026	171.1378	low correlation with aligned P stack
+AU_az165	ZX.MONK..HHZ	-44.1206	168.5427	ambiguous first P arrival
+AU_az165	ZX.MOSQ..HHZ	-42.6560	171.5677	ambiguous first P arrival
+AU_az165	ZX.PRUA..HHZ	-43.1968	170.5278	low correlation with aligned P stack
+AU_az165	ZX.RICH..HHZ	-44.2242	168.4422	ambiguous first P arrival
+AU_az165	ZX.SELB..HHZ	-44.0118	168.8885	ambiguous first P arrival
+AU_az165	ZX.THOM..HHZ	-44.1174	168.6744	polarity reversed
+AU_az165	ZX.TURI2..HHZ	-42.7593	171.3224	ambiguous first P arrival
