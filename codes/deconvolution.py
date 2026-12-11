@@ -11,6 +11,9 @@ Each source carries its agreement: the mean correlation of the stations with its
 Sources on which the stations agree are confirmed far more often by arrays in other
 directions, so the agreement decides which dots are kept.
 
+The idea follows Yao, Shearer and Gerstoft (2012, GJI 190, 1152-1168), who removed the waveforms of
+the strongest sources of the 2011 Tohoku earthquake from the seismograms one after another.
+
 Tests with known ruptures and real arrays, and all the dials: guides/deconvolution.md.
 """
 
@@ -240,7 +243,7 @@ def dots(found, grid, times):
 
 def duration(mag):
     """Last source time that is searched (s)."""
-    return float(np.clip(40 * 10 ** (0.5 * (mag - 7.0)), 45, 420))
+    return float(np.clip(40 * 10 ** (0.5 * (mag - 7.0)), 45, 600))
 
 
 def sources(event, traces, time, shift, weight, lat, lon, bounds, table, band=(0.25, 1.0)):

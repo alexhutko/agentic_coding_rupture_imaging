@@ -35,3 +35,5 @@ date	work
 2026-12-11	Changed the CPU rule so that jobs are started by measured use.
 2026-12-11	Tested seven ways to match the P waves on 40 earthquakes, and put the investigator's proposal into the program.
 2026-12-11	Started the recalculation of all catalog images with the new stations, matching rule and grades.
+2026-12-11	Developed a deconvolution that takes the smearing of the array out of BP images, tested it on 156 known ruptures and 122 real arrays, and added it to the program.
+2026-12-11	Repaired the upload of the new catalog images, which had stopped at 07:30, and the memory limit that restarted some earthquakes.

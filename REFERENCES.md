@@ -29,6 +29,12 @@ Yao, Gerstoft, Shearer and Mecklenbräuker (2011) introduced the Tohoku spectral
 
 Yin and Denolle (2019) examined how aperture and frequency affect rupture-front resolution. Their 2021 study gives observed frequency-dependent radiation contours for Tohoku, Gorkha and Illapel. [Kinematic tests](https://doi.org/10.1093/gji/ggz048) · [Observed contours](https://doi.org/10.1029/2021AV000413) · [Reference comparisons and station overlap](validation/compressive-sensing/author-reference.md)
 
+## Removing the smearing from BP images
+
+Yao, Shearer and Gerstoft (2012) removed the waveforms of the strongest sources from the seismograms, one after another, for the 2011 Tohoku earthquake (subevent signal stripping). The [deconvolution](guides/deconvolution.md) follows this idea, removes a fifth of a waveform in each round, and keeps a source only if the stations agree on its waveform. [Paper](https://doi.org/10.1111/j.1365-246X.2012.05541.x)
+
+Two methods that work on the image were tested for comparison. Högbom (1974) introduced CLEAN, the repeated subtraction of the image of one point, in radio astronomy. Richardson (1972) and Lucy (1974) introduced the iterative deconvolution named after them. Wang, Takeuchi, Kawakatsu and Mori (2016) deconvolved BP images of the 2001 Kunlun earthquake with the image of an aftershock. [Högbom](https://ui.adsabs.harvard.edu/abs/1974A%26AS...15..417H) · [Richardson](https://doi.org/10.1364/JOSA.62.000055) · [Lucy](https://doi.org/10.1086/111605) · [Wang et al.](https://doi.org/10.1016/j.epsl.2016.05.051)
+
 ## Cartography
 
 The station and source maps use Natural Earth coastlines at 1:110 million and 1:10 million. Trench coordinates come from the file distributed with the IRIS DMC backprojection release. The brown-to-purple beam-power palette follows the presentation of Lay, Ye, Ammon, Dunham and Koper (2016). [Natural Earth vectors](https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19/geojson) · [IRIS DMC license](map_data/LICENSE-IRIS-DMC) · [IRIS DMC trench file](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/assets/global_trenches_AV.txt) · [Lay et al. (2016)](https://doi.org/10.1002/2016GL069931)

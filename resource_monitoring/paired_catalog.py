@@ -151,6 +151,25 @@ def inventory(row):
     return choices, "No array passed first-P selection"
 
 
+def rejected_stations(source, array):
+    """Stations of one array whose records were processed and rejected. Those left out only because a
+    better station stands within 10 km are not listed."""
+    path, names, rows = Path(source) / f"stations_{array}.txt", None, []
+    if not path.is_file():
+        return rows
+    for line in path.read_text().splitlines():
+        if line.startswith("#"):
+            names = line.lstrip("#").split()
+            continue
+        r = dict(zip(names, line.split(maxsplit=len(names) - 1), strict=False))
+        reason = r.get("REASON", "").strip()
+        if r["USED"] == "0" and not reason.startswith("within"):
+            place = "" if r["LOC"] in ("--", "-") else r["LOC"]
+            rows.append(dict(array=array, station=".".join((r["NET"], r["STA"], place, r["CHA"])),
+                             latitude=r["LAT"], longitude=r["LON"], reason=reason or "not recorded"))
+    return rows
+
+
 def settings(path):
     with path.open() as stream:
         return {r["quantity"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}
@@ -315,7 +334,7 @@ def render_event(row, preset, rebuild=False):
             if INCLUDE_CS:
                 cmd.append("--include-cs")
             if preset == "full":
-                cmd += ["--auto-sebp-dir", str(calibration_dir)]
+                cmd += ["--auto-sebp-dir", str(calibration_dir), "--deconvolve"]
             cache = STATE / "matched-methods/observations"
             if (cache / name / array / "band.npy").is_file() and source == PAST / name:
                 cmd += ["--input-cache", str(cache)]
@@ -377,7 +396,8 @@ def render_event(row, preset, rebuild=False):
         ev = next(iter(choices.values()))[2].copy()
         ev["id"] = name
         event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()),
-                      {array: record for array, (_, record, _) in choices.items()})
+                      {array: record for array, (_, record, _) in choices.items()},
+                      [r for array, (source, _, _) in choices.items() for r in rejected_stations(source, array)])
         graded = []
         if INCLUDE_CS:
             with (scratch / "array_grades.tsv").open() as stream:
@@ -405,6 +425,11 @@ def render_event(row, preset, rebuild=False):
             "",
             f"![Station arrays for {title}]({name}_station_arrays.png)",
             "",
+            *(["Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)", ""]
+              if (scratch / "rejected_stations.tsv").is_file() else []),
+            *([f"![Sources after the smearing is taken out of the BP images]({name}_deconvolved.png)", "",
+               f"In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF]({name}_deconvolved.pdf)", ""]
+              if (scratch / f"{name}_deconvolved.png").is_file() else []),
             f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)" + (f" · [CS]({name}_CS_fig5_arrays.pdf)" if INCLUDE_CS else ""),
             "",
             "| Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |",

@@ -24,6 +24,10 @@ REGIONS = {
     "South America": ((-17.0, -60.0), "#704a9c", (-58, 14, -83, -32)),
 }
 OTHER = "#7b8084"
+# One color for each array, in order of size. Gray is kept for rejected stations.
+ARRAY_COLORS = ("#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2", "#bcbd22", "#17becf",
+                "#0b3c5d", "#f4c20d", "#7a0177")
+LEFT_OUT = "array left out, grade D"  # reason in rejected_stations.tsv
 
 
 def region_for(lat, lon):
@@ -168,23 +172,40 @@ class StationMap:
         return self.ax.scatter(*self.xy(lon, lat), **kwargs)
 
 
-def event_station_map(fig, ax, event, arrays, rosters):
-    from bp_plots import array_name
-    import matplotlib.pyplot as plt
+def rejected_handles(geo, rejected):
+    """Draw stations that were downloaded and processed but not used, under all others and half transparent."""
+    handles = []
+    for left_out, label, style in (
+        (False, "Rejected stations", dict(facecolors=".45", linewidths=0)),
+        (True, "Arrays left out (grade D)", dict(facecolors="none", edgecolors=".35", linewidths=0.6)),
+    ):
+        rows = [q for q in rejected if (q["reason"] == LEFT_OUT) == left_out]
+        if not rows:
+            continue
+        geo.stations([float(q["longitude"]) for q in rows], [float(q["latitude"]) for q in rows],
+                     marker="^", s=11, alpha=0.5, zorder=2.2, **style)
+        handles.append(Line2D([], [], ls="", marker="^", markersize=4.8, alpha=0.6, color=".45",
+                              markerfacecolor="none" if left_out else ".45", markeredgecolor=".35" if left_out else "none",
+                              label=f"{label} (N={len(rows)})"))
+    return handles
 
-    lon = [float(q["longitude"]) for rr in rosters for q in rr] + [event["lon"]]
-    lat = [float(q["latitude"]) for rr in rosters for q in rr] + [event["lat"]]
+
+def event_station_map(fig, ax, event, arrays, rosters, rejected=()):
+    from bp_plots import array_name
+
+    lon = [float(q["longitude"]) for rr in (*rosters, rejected) for q in rr] + [event["lon"]]
+    lat = [float(q["latitude"]) for rr in (*rosters, rejected) for q in rr] + [event["lat"]]
     geo = StationMap(ax, lon, lat)
     geo.rings(event)
+    gray = rejected_handles(geo, rejected)
     handles = []
-    palette = plt.get_cmap("tab20")
     for i, ((name, _), rr) in enumerate(zip(arrays, rosters, strict=True)):
         label = f"{array_name(name)} (N={len(rr)})"
         cc = [float(q["first_P_CCC"]) for q in rr]
         colors = (
             dict(c=cc, cmap=STATION_CMAP, vmin=min(0.9999, min(cc)), vmax=1.0)
             if len(arrays) == 1
-            else dict(color=palette((2 * i) % 20))
+            else dict(color=ARRAY_COLORS[i % len(ARRAY_COLORS)])
         )
         im = geo.stations(
             [float(q["longitude"]) for q in rr],
@@ -206,7 +227,7 @@ def event_station_map(fig, ax, event, arrays, rosters):
                     ls="",
                     marker="^",
                     markersize=5.5,
-                    color=palette((2 * i) % 20),
+                    color=ARRAY_COLORS[i % len(ARRAY_COLORS)],
                     label=label,
                 )
             )
@@ -219,7 +240,7 @@ def event_station_map(fig, ax, event, arrays, rosters):
         edgecolors=".12",
         zorder=5,
     )
-    return handles
+    return handles + gray
 
 
 def compact_key(fig, handles, y=0.164):

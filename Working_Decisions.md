@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-11 18:20 UTC · Bright time colors everywhere, and rejected stations on the map
+
+**All circles and time scales use the bright colors (investigator decision).** The catalog images get them with the recalculation. In the older figures of the guides, tests and reference earthquakes the colors were exchanged in the vector files. Nothing else in these figures changed. Older test movies keep the colors they were made with.
+
+**The station map also shows rejected stations (investigator decision):** stations whose records were received and processed, but not used. They are gray and half transparent, under all others. Stations of arrays left out with grade D are open gray triangles. Stations that were only left out because a better one stands within 10 km are not shown. A table on each earthquake page lists every rejected station with its reason.
+
+**Four ruptures have a wider map** than others of their magnitude, because the slip of the USGS finite fault reaches beyond it: Sumatra 2004 (as before), Kunlun 2001, the Scotia Sea 2013 and Mandalay 2025. For the other 217 earthquakes with a USGS model, the slip fits inside the map.
+
 ## 2026-12-11 15:10 UTC · Evenly spread stations define the P wave
 
 **Stations at least 100 km apart now decide what the first P looks like, and every station is compared with their stack (investigator's proposal).** Before, every station had one vote, so a dense network could decide alone. For Chignik, 241 of 287 stations were in or near California.

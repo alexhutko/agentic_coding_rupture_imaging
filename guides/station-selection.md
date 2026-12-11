@@ -22,6 +22,8 @@ A rupture image is only as good as the alignment of its first P waves. This page
 6. **Compare each station with the stack of the core**, in the band used for the image. The correlation must be at least 0.55 for regional arrays, or 0.45 for the low-frequency global array.
 7. **Thin dense clusters.** Where two stations are within 10 km, keep the one with the better correlation.
 
+**What was rejected?** The station map of each earthquake shows rejected stations in gray, and a table next to it lists the reason for each one. Stations thinned in step 7 are not shown there.
+
 [VanDecar and Crosson (1990), BSSA 80, 150–169. VanDecar's own account is in chapter 3.](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39) · [The program](../codes/bp_align.py)
 
 **How large are the shifts?** For the 212 accepted West Asian stations of the Mandalay earthquake, the first pass moved the traces by 0.79 s (median) and at most 2.81 s. The second pass changed that by 0.14 s (median) and at most 0.84 s. [First-P selection in each band](../validation/passband-selection/README.md)

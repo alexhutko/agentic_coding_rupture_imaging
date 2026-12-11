@@ -312,6 +312,16 @@ def scale_by_magnitude(mag, depth, fast=False):
     return par
 
 
+# Ruptures that are longer than the map for their magnitude, according to the USGS finite faults.
+# Day, longitudes of the epicenter, and the map: west, east, south, north of the hypocenter (km).
+LONG_RUPTURES = (
+    ("2004-12-26", (90, 100), (-480.0, 280.0, -240.0, 1320.0)),  # Sumatra
+    ("2001-11-14", (88, 94), (-240.0, 480.0, -300.0, 300.0)),  # Kunlun, to the east
+    ("2013-11-17", (-50, -42), (-300.0, 480.0, -330.0, 330.0)),  # Scotia Sea
+    ("2025-03-28", (94, 98), (-300.0, 300.0, -560.0, 240.0)),  # Mandalay, to the south
+)
+
+
 def event_parameters(ev, fast=False):
     """Reserve search area and recording time for the full rupture.
 
@@ -322,8 +332,9 @@ def event_parameters(ev, fast=False):
     par = scale_by_magnitude(ev["mag"], ev["depth"], fast)
     date = str(ev["time"])[:10]
     par["grid_bounds_km"] = None
-    if date == "2004-12-26" and 90 < ev["lon"] < 100:
-        par["grid_bounds_km"] = (-480.0, 280.0, -240.0, 1320.0)
+    for day, (west, east), bounds in LONG_RUPTURES:
+        if date == day and west < ev["lon"] < east:
+            par["grid_bounds_km"] = bounds
     if date == "2011-03-11" and 140 < ev["lon"] < 145:
         par["t_end"] = 240.0
     return par

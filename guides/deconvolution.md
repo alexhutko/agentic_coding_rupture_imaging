@@ -8,6 +8,8 @@
 
 ## How it works
 
+The idea comes from Yao, Shearer and Gerstoft (2012), who removed the waveforms of the strongest sources of the 2011 Tohoku earthquake from the seismograms, one after another. [Paper](https://doi.org/10.1111/j.1365-246X.2012.05541.x)
+
 1. Find the strongest source in the image, in space and time.
 2. Stack the P waves that left this point at this time. The stack is the waveform of the source.
 3. Subtract 20% of this waveform from every seismogram, make the image again, and repeat until the strongest source left is below 3% of the first one.
@@ -40,6 +42,6 @@ This writes one more table, `*_deconvolved.tsv`, with the time, place, strength 
 - The strength is that of P waves from 0.25 to 1 Hz. It is not slip or moment.
 - A small or narrow array still gives a poor image. Use arrays of [grade A or B](grades.md).
 
-**Why not subtract the ARF from the image?** That was tested too, in full and tapered, and so was Richardson–Lucy deconvolution of the image. They find fewer sources and give more false ones, because the real smearing depends on how each station recorded each source. The ARF assumes that all stations recorded the same waveform.
+**Why not subtract the ARF from the image?** That was tested too, in full and tapered (the CLEAN method of radio astronomy, Högbom 1974), and so was Richardson–Lucy deconvolution of the image (Richardson 1972, Lucy 1974). [References](../REFERENCES.md#removing-the-smearing-from-bp-images) They find fewer sources and give more false ones, because the real smearing depends on how each station recorded each source. The ARF assumes that all stations recorded the same waveform.
 
 [The program](../codes/deconvolution.py) · [BP guide](backprojection.md) · [Print this guide](../pdfs/guides/deconvolution.pdf)

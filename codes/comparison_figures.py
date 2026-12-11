@@ -479,7 +479,11 @@ def event_station_figure(out, event, arrays):
     for _, folder in arrays:
         with next(Path(folder).glob("*_stations.tsv")).open() as stream:
             rosters.append([row for row in csv.DictReader(stream, delimiter="\t") if row["trial"] == "common"])
-    handles = event_station_map(fig, ax, event, arrays, rosters)
+    rejected = []
+    if (out / "rejected_stations.tsv").is_file():
+        with (out / "rejected_stations.tsv").open() as stream:
+            rejected = list(csv.DictReader(stream, delimiter="\t"))
+    handles = event_station_map(fig, ax, event, arrays, rosters, rejected)
     ratio=np.ptp(ax.get_xlim())/np.ptp(ax.get_ylim())
     fig.set_size_inches(np.clip(1.2+3.75*ratio,5.85,8.8),5.05)
     fig.subplots_adjust(left=.045,right=.955,top=.895,bottom=.258)
@@ -506,10 +510,39 @@ def by_station_count(arrays):
     return sorted(arrays, key=key)
 
 
-def event_figures(out, event, arrays, methods, records=None):
+def write_rejected(out, arrays, kept, rejected):
+    """List the stations with records that no published array uses.
+
+    rejected: rows of array, station, latitude, longitude, reason from the station selection.
+    """
+    from station_maps import LEFT_OUT
+
+    rows, used = {}, set()
+    for name, folder in arrays:
+        with next(Path(folder).glob("*_stations.tsv")).open() as stream:
+            for r in csv.DictReader(stream, delimiter="\t"):
+                if r["trial"] != "common":
+                    continue
+                if name in kept:
+                    used.add(r["station"])
+                elif name != "GLOBAL_LF":
+                    rows[r["station"]] = dict(array=name, station=r["station"], latitude=r["latitude"],
+                                              longitude=r["longitude"], reason=LEFT_OUT)
+    for r in rejected:
+        if r["array"] in kept and r["array"] != "GLOBAL_LF":
+            rows.setdefault(r["station"], r)
+    with (out / "rejected_stations.tsv").open("w") as stream:
+        writer = csv.DictWriter(stream, fieldnames=("array", "station", "latitude", "longitude", "reason"),
+                                delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(r for k, r in sorted(rows.items()) if k not in used)
+
+
+def event_figures(out, event, arrays, methods, records=None, rejected=()):
     """Summarize the station aperture and rupture migration using the published tracks."""
     from matplotlib.lines import Line2D
     from review_array_tracks import event_velocity
+    from station_maps import ARRAY_COLORS
     from plot_integrated_comparison import event_integrals
     out=Path(out)
     arrays=by_station_count(arrays)
@@ -525,10 +558,13 @@ def event_figures(out, event, arrays, methods, records=None):
             writer = csv.DictWriter(stream, fieldnames=["published", *grades[0]], delimiter="\t", lineterminator="\n")
             writer.writeheader()
             writer.writerows({"published": "yes" if r["array"] in kept else "no", **r} for r in grades)
+        write_rejected(out, arrays, kept, rejected)
         arrays = [a for a in arrays if a[0] in kept]
         grades = [r for r in grades if r["array"] in kept]
         letter = {(r["array"], m): r[SHORT[m]] for r in grades for m in methods}
     event_integrals(out, dict(event, place=name), arrays, methods, letter)
+    from plot_deconvolution import event_deconvolution
+    event_deconvolution(out, dict(event, place=name), arrays, letter)
     rosters=event_station_figure(out,event,arrays)
     event_velocity(out,event,arrays)
     combination(out, event, arrays, grades=grades)
@@ -559,7 +595,7 @@ def event_figures(out, event, arrays, methods, records=None):
             ok = np.array(
                 [r["touches_boundary"] == "0" and float(r["rival_fraction"]) < 0.8 for r in rows]
             ) & (h >= 0.05)
-            color = plt.get_cmap("tab20")(2 * i % 20)
+            color = ARRAY_COLORS[i % len(ARRAY_COLORS)]
             ax.plot(np.where(ok, x, np.nan), np.where(ok, y, np.nan), ".-", ms=4, lw=1, color=color)
             bx.plot(t, h, color=color, lw=1.1)
             recorded.append(Line2D([], [], color=color, label=f"{bp_plots.array_name(array)} (N={len(rosters[i])})", lw=1.6))
