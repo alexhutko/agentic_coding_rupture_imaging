@@ -31,7 +31,7 @@ Three lost letters make a D.
 ### Why these limits?
 
 - **Distance matters more than azimuth.** When all stations are at nearly the same distance, the array cannot tell a change of position from a change of time, and the image smears into a stripe. A narrow azimuth range blurs the image, but the source usually stays in the right place. So azimuth alone never removes an array.
-- **One point fills the map:** if the image of a single point (red line above) runs off the map, the array cannot show where the source is. None of 147 such arrays agreed with the largest array.
+- **One point fills the map:** if the image of a single point (red line above) runs off the map, the array cannot show where the source is. In a first test on 60 earthquakes with more stations, 7 of 36 such arrays agreed with the largest array (19%), against 61% for grade C.
 - **Clutter is measured on a map at least 560 km wide,** also where the figure shows a smaller one. Otherwise the same blur would count more for small earthquakes.
 - **Agreement is the best sign of a good image.** It needs no other array.
 
@@ -57,7 +57,7 @@ Clutter is not used here. A MUSIC map always has a bright background, and a CS m
 
 - **The clear step is between C and D,** for BP and MUSIC.
 - **CS is the least certain of the three,** even at grade A.
-- **The start of the rupture is the easy part.** Every array is aligned on the first P wave, so all arrays put the start at the hypocenter. White lines: the share when only seconds later than 10 s count. It is much lower, and about the same for the three methods. Only half to two thirds of the grade A images agree there.
+- **The start of the rupture is the easy part.** Every array is aligned on the first P wave, so all arrays put the start at the hypocenter. White lines: the share when only seconds later than 10 s count. It is much lower, partly because smaller earthquakes have few clear seconds after 10 s. Where two arrays of grade A or B do have five or more such seconds in common, 79% of the BP images agree, and their sources are typically 32 km apart.
 - 32% of the BP images with a D do agree. Most of them are cluttered.
 
 The limits were chosen with these same images. The next images, from many more stations, will be an independent test.
