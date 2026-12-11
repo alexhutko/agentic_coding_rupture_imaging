@@ -1,0 +1,69 @@
+array	station	latitude	longitude	reason
+NA_az035	AK.DCPH..BHZ	59.0906	-138.2154	SNR below 2.0
+NA_az035	AK.FALS..BHZ	54.8564	-163.4176	SNR below 2.0
+NA_az035	AV.AKGG..BHZ	54.1979	-165.9936	SNR below 2.0
+NA_az035	AV.AKLV..BHZ	54.1618	-165.9576	SNR below 2.0
+NA_az035	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+NA_az035	AV.OKCD..BHZ	53.4293	-168.1143	SNR below 2.0
+NA_az035	CC.SWFL..BHZ	46.1887	-122.2020	SNR below 2.0
+NA_az035	CI.BAK..BHZ	35.3444	-119.1044	SNR below 2.0
+NA_az035	CI.SCZ2..BHZ	33.9954	-119.6351	ambiguous first P arrival
+NA_az035	CI.SNCC..BHZ	33.2479	-119.5244	SNR below 2.0
+NA_az035	CI.WSS..BHZ	34.1717	-118.6497	ambiguous first P arrival
+NA_az035	CN.WHY..BHZ	60.6597	-134.8825	low correlation with aligned P stack
+SEA_az297	GE.GSI..BHZ	1.3039	97.5755	array left out, grade D
+AS_az310	GE.TNTI..HHZ	0.7718	127.3667	polarity reversed
+NA_az035	IM.IL31..BHZ	64.7714	-146.8866	ambiguous first P arrival
+NA_az035	IM.NV31..BHZ	38.4328	-118.1554	polarity reversed
+NA_az035	IM.NV32..BHZ	38.3343	-118.2995	SNR below 2.0
+NA_az035	IM.NV33..BHZ	38.4850	-118.4183	SNR below 2.0
+AS_az310	IU.DAV.00.BHZ	7.0697	125.5791	polarity reversed
+AS_az310	JP.JNU..BHZ	33.1250	130.8767	SNR below 2.0
+SEA_az297	MY.IPM..BHZ	4.4795	101.025497	array left out, grade D
+SEA_az297	MY.KKM..BHZ	6.0443	116.214699	array left out, grade D
+SEA_az297	MY.KSM..BHZ	1.4733	110.308296	array left out, grade D
+SEA_az297	MY.KUM..BHZ	5.2902	100.6492	array left out, grade D
+AS_az310	MY.LDM..BHZ	5.1777	118.4980	ambiguous first P arrival
+SEA_az297	MY.SBM..BHZ	2.4529	112.213997	array left out, grade D
+NA_az035	NR.NE72..BHZ	30.8484	-116.0586	SNR below 2.0
+NA_az035	PN.PPUHS..BHZ	45.9160	-119.3350	SNR below 2.0
+NA_az035	PO.VI03..HHZ	50.3427	-126.1807	polarity reversed
+NA_az035	PO.VI32..HHZ	50.6168	-127.2363	SNR below 2.0
+NA_az035	PO.VI57..HHZ	49.8394	-126.1009	polarity reversed
+AS_az310	PS.BAG..BHZ	16.4108	120.5797	ambiguous first P arrival
+EA_az314	PS.MCSJ..BHZ	24.2900	153.9780	polarity reversed
+AS_az310	PS.OGS..BHZ	27.0570	142.2030	polarity reversed
+SEA_az297	PS.PSI..BHZ	2.6938	98.923698	array left out, grade D
+NA_az035	TA.H02A..BHZ	44.6764	-123.9997	SNR below 2.0
+AS_az310	TW.TWGB..BHZ	22.8177	121.0799	polarity reversed
+AS_az310	TW.YULB..BHZ	23.3925	121.2971	low correlation with aligned P stack
+NA_az035	US.EGAK..BHZ	64.7774	-141.1581	low correlation with aligned P stack
+NA_az035	UW.MEGW..BHZ	46.2661	-123.8771	polarity reversed
+NA_az035	UW.TOLO..BHZ	44.6216	-123.9231	ambiguous first P arrival
+NA_az035	XC.OR011.00.BHZ	44.3969	-118.8360	flat trace
+NA_az035	XC.OR014.00.BHZ	44.2038	-119.0243	SNR below 2.0
+NA_az035	XC.OR025.00.BHZ	44.0303	-119.8616	SNR below 2.0
+NA_az035	XC.OR066.00.BHZ	43.3460	-119.1891	SNR below 2.0
+NA_az035	XH.SEQA1.01.HHZ	19.3218	-155.2363	polarity reversed
+NA_az035	XH.SEQA2.01.HHZ	19.3233	-155.2355	polarity reversed
+NA_az035	XH.SEQA3.01.HHZ	19.3219	-155.2345	polarity reversed
+NA_az035	XH.SEQA4.01.HHZ	19.3228	-155.2362	polarity reversed
+NA_az035	XH.SEQA5.01.HHZ	19.3226	-155.2347	polarity reversed
+NA_az035	XH.SEQA6.01.HHZ	19.3213	-155.2354	polarity reversed
+NA_az035	XR.GTM.01.BHZ	65.4015	-161.2778	SNR below 2.0
+NA_az035	XT.OT03.01.BHZ	44.4072	-122.4669	bad values
+SEA_az297	YM.TGC03..HHZ	23.8207	120.567001	array left out, grade D
+SEA_az297	YM.TGC04..HHZ	23.821501	120.673798	array left out, grade D
+TW_az310	YM.TGC05..HHZ	23.8057	120.744499	array left out, grade D
+TW_az310	YM.TGC11..HHZ	23.712299	121.387001	array left out, grade D
+AS_az310	YM.TGC12..HHZ	23.6853	121.4822	polarity reversed
+AS_az310	YM.TGN03..HHZ	24.7771	121.1230	SNR below 2.0
+NA_az035	YV.BING..BHZ	60.5169	-150.7040	low correlation with aligned P stack
+NA_az035	YV.CASW..BHZ	62.0056	-150.0535	low correlation with aligned P stack
+NA_az035	YV.NANC..BHZ	61.6954	-150.0294	low correlation with aligned P stack
+AS_az310	Z8.319..BHZ	36.0181	112.5726	SNR below 2.0
+AS_az310	Z8.327..BHZ	36.0163	111.1916	flat trace
+AS_az310	Z8.333..BHZ	36.0262	110.3850	polarity reversed
+AS_az310	Z8.352..BHZ	36.0375	107.3271	SNR below 2.0
+AS_az310	Z8.358..BHZ	36.0399	106.3337	SNR below 2.0
+AS_az310	ZC.SAIP.02.BHZ	15.2143	145.7519	polarity reversed
