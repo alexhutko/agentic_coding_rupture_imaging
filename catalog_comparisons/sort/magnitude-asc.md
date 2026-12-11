@@ -112,14 +112,14 @@ Sorted by mag, ascending.
 | 2013-02-06 | [112 km WSW of Lata, Solomon Islands](../2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 4 |
 | 2013-02-08 | [32 km SE of Lata, Solomon Islands](../2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/full/README.md) | 7.1 | 5 |
 | 2013-09-25 | [16 km WSW of Atiquipa, Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 2 |
-| 2013-10-15 | [4 km SE of Sagbayan, Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 3 |
+| 2013-10-15 | [4 km SE of Sagbayan, Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 9 |
 | 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 6 |
-| 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 5 |
+| 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 9 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 4 |
 | 2014-11-15 | [155 km NW of Ternate, Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/full/README.md) | 7.1 | 8 |
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 6 |
-| 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 2 |
-| 2015-10-20 | [31 km NE of Port-Olry, Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) | 7.1 | 4 |
+| 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 10 |
+| 2015-10-20 | [31 km NE of Port-Olry, Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) | 7.1 | 10 |
 | 2015-12-04 | [southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 5 |
 | 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 3 |
 | 2016-08-29 | [north of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) | 7.1 | 3 |
