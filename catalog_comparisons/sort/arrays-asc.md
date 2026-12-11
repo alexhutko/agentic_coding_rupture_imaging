@@ -32,7 +32,6 @@ Sorted by arrays, ascending.
 | 2002-08-19 | [south of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) | 7.7 | 2 |
 | 2002-09-08 | [68 km ESE of Aitape, Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) | 7.6 | 2 |
 | 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 2 |
-| 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 2 |
 | 2009-08-09 | [161 km S of ?yama, Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.md) | 7.1 | 2 |
 | 2009-10-07 | [143 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) | 7.4 | 2 |
 | 2010-02-27 | [124 km W of Lebu, Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) | 7.4 | 2 |
@@ -79,7 +78,6 @@ Sorted by arrays, ascending.
 | 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 3 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
 | 2011-07-10 | [177 km ESE of Ishinomaki, Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 3 |
-| 2012-02-02 | [125 km W of Port-Vila, Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 3 |
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](../2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
 | 2012-03-25 | [23 km NE of Constitución, Chile](../2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md) | 7.1 | 3 |
 | 2012-08-27 | [126 km S of Puerto El Triunfo, El Salvador](../2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md) | 7.3 | 3 |
@@ -164,6 +162,7 @@ Sorted by arrays, ascending.
 | 2005-09-09 | [135 km E of Kokopo, Papua New Guinea](../2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/full/README.md) | 7.6 | 5 |
 | 2006-01-27 | [196 km S of Ambon, Indonesia](../2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/full/README.md) | 7.6 | 5 |
 | 2007-01-21 | [126 km WNW of Ternate, Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) | 7.5 | 5 |
+| 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 5 |
 | 2007-09-02 | [97 km S of Lata, Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 5 |
 | 2007-10-31 | [Pagan region, Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/full/README.md) | 7.2 | 5 |
 | 2007-11-14 | [36 km ESE of Tocopilla, Chile](../2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/full/README.md) | 7.7 | 5 |
@@ -214,6 +213,7 @@ Sorted by arrays, ascending.
 | 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 6 |
 | 2011-08-20 | [64 km S of Port-Vila, Vanuatu](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 6 |
 | 2011-10-23 | [27 km NNE of Van, Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 6 |
+| 2012-02-02 | [125 km W of Port-Vila, Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 6 |
 | 2012-12-10 | [Banda Sea](../2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) | 7.1 | 6 |
 | 2013-01-05 | [110 km SW of Edna Bay, Alaska](../2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) | 7.5 | 6 |
 | 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) | 7.3 | 6 |
@@ -243,7 +243,6 @@ Sorted by arrays, ascending.
 | 2005-08-16 | [66 km ESE of Ishinomaki, Japan](../2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/full/README.md) | 7.2 | 7 |
 | 2005-10-08 | [21 km NNE of Muzaffar?b?d, Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md) | 7.6 | 7 |
 | 2006-04-20 | [80 km NE of Tilichiki, Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/full/README.md) | 7.6 | 7 |
-| 2006-12-26 | [30 km SW of Hengchun, Taiwan](../2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) | 7.1 | 7 |
 | 2007-09-12 | [87 km SW of Sungai Penuh, Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/full/README.md) | 7.9 | 7 |
 | 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 7 |
@@ -281,6 +280,7 @@ Sorted by arrays, ascending.
 | 2006-01-02 | [Fiji region](../2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/full/README.md) | 7.2 | 8 |
 | 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) | 8.0 | 8 |
 | 2006-05-16 | [Kermadec Islands region](../2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/full/README.md) | 7.4 | 8 |
+| 2006-12-26 | [30 km SW of Hengchun, Taiwan](../2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) | 7.1 | 8 |
 | 2007-08-08 | [35 km NNE of Rengasdengklok, Indonesia](../2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/full/README.md) | 7.5 | 8 |
 | 2007-09-13 | [153 km SSW of Padang, Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 8 |
 | 2007-12-09 | [south of the Fiji Islands](../2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md) | 7.8 | 8 |

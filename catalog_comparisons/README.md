@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 273 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,417 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 277 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,424 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,417 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,424 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -107,10 +107,10 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2006-07-17 | [226 km SSW of Singaparna, Indonesia](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/full/README.md) | 7.7 | 6 |
 | 2006-08-20 | [Scotia Sea](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 2 |
 | 2006-11-15 | [Kuril Islands](2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 11 |
-| 2006-12-26 | [30 km SW of Hengchun, Taiwan](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) | 7.1 | 7 |
+| 2006-12-26 | [30 km SW of Hengchun, Taiwan](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) | 7.1 | 8 |
 | 2007-01-13 | [Kuril Islands](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 9 |
 | 2007-01-21 | [126 km WNW of Ternate, Indonesia](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) | 7.5 | 5 |
-| 2007-03-25 | [119 km S of Isangel, Vanuatu](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 2 |
+| 2007-03-25 | [119 km S of Isangel, Vanuatu](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 5 |
 | 2007-04-01 | [Solomon Islands](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) | 8.1 | 9 |
 | 2007-08-01 | [56 km E of Luganville, Vanuatu](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 4 |
 | 2007-08-08 | [35 km NNE of Rengasdengklok, Indonesia](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/full/README.md) | 7.5 | 8 |
@@ -200,7 +200,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2011-10-23 | [27 km NNE of Van, Turkey](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 6 |
 | 2011-12-14 | [25 km SSE of Wau, Papua New Guinea](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) | 7.1 | 4 |
 | 2012-01-10 | [off the west coast of northern Sumatra](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) | 7.2 | 7 |
-| 2012-02-02 | [125 km W of Port-Vila, Vanuatu](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 3 |
+| 2012-02-02 | [125 km W of Port-Vila, Vanuatu](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 6 |
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
 | 2012-03-25 | [23 km NE of Constitución, Chile](2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md) | 7.1 | 3 |
 | 2012-04-11 | [Wharton Basin](2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md) | 8.6 | 8 |
