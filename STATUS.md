@@ -3,20 +3,20 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-11 02:00:00 UTC
+RUPTURE IMAGING   2026-12-11 02:10:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $140.46 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.02 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 93% | weekly 47% | read 2026-12-11 01:40 UTC
+Claude, at API prices  $141.34 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.04 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 0% | weekly 47% | read 2026-12-11 02:09 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: 0.00 h | recorded since 2026-12-10
-Local CPU              710.7686 core-h | now 0.0 busy | peak 51.9 | cap 50
+Local CPU              710.8058 core-h | now 0.3 busy | peak 51.9 | cap 50
 CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           259.02 GB | cap 600 GB
+Project disk           259.56 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -73,16 +73,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 01:40 UTC
-Active time            4.10 h, of which 1.15 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 02:09 UTC
+Active time            4.12 h, of which 1.16 h thinking (running commands not
             included)
-Cost at API prices     $140.46 for the tokens used, at published prices
-Commands run           1,146
-5-hour limit           93% used now | highest 100% | 1.4 h above 80% since 2026-12-10
+Cost at API prices     $141.34 for the tokens used, at published prices
+Commands run           1,150
+5-hour limit           0% used now | highest 100% | 1.4 h above 80% since 2026-12-10
 Weekly limit           47% used now | highest 47% | 0.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               4.02            1.12             $140.46    1,064
+opus-5-5 / high               4.04            1.13             $141.34    1,068
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
