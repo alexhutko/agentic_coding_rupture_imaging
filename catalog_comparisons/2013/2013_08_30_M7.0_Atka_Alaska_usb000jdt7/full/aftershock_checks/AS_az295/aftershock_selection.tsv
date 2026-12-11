@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usc000juwv	72	69	67	66	66	66
-usb000je9l	72	27	23	20	19	17
-usb000jgtm	72	59	47	21	0	0
-usb000ji3n	72	55	1	1	1	0
-usb000je3i	72	14	14	13	11	10
-usb000jibm	72	13	13	8	0	0
-usb000ki7c	72	34	3	2	2	0
-usb000l6mv	72	11	10	10	1	0
+usc000juwv	100	29	27	26	26	26
+usb000je9l	100	16	12	10	9	5
+usb000jgtm	100	19	16	9	2	0
+usb000ji3n	100	23	0	0	0	0
+usb000je3i	100	4	0	0	0	0
+usb000jibm	100	3	0	0	0	0
+usb000ki7c	100	11	0	0	0	0
+usb000l6mv	100	3	0	0	0	0

@@ -1,0 +1,42 @@
+quantity	value
+event	2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	0.64
+clock	catalog origin and full-array mean differential P time
+depth_km	31.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	-0.16 7.64
+travel_time_model	iasp91
+bounds_lon_lat	155.2593924329023 158.81820756709772 -58.558323140570195 -56.6516768594298
+calculated_bounds_lon_lat	152.30490439696652 161.7726956030335 -60.141199298498066 -55.06880070150193
+clutter_percent	1.3
+clutter_drawn_map_percent	8.8
+above_80_percent_level_percent	0.1
+above_80_percent_level_drawn_map_percent	1.0
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	1.9952623149688788
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	36
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	3 eligible nearby earthquakes in the available archived records
+deconvolution_smearing_radius_km	8.9
+deconvolution_spacing_km	4
+deconvolution_stations	36
