@@ -139,7 +139,6 @@ Sorted by arrays, descending.
 | 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 8 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 8 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 8 |
-| 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 8 |
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
 | 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md) | 7.5 | 8 |
 | 2018-08-29 | [238 km ESE of Tadine, New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/full/README.md) | 7.1 | 8 |
@@ -179,6 +178,7 @@ Sorted by arrays, descending.
 | 2026-10-09 | [10 km WSW of Pitaloza Arriba, Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md) | 7.7 | 7 |
 | 2025-10-10 | [Drake Passage](../2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/full/README.md) | 7.6 | 7 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
+| 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 7 |
 | 2019-05-14 | [48 km NE of Kokopo, Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md) | 7.6 | 7 |
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 7 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 7 |
@@ -220,12 +220,14 @@ Sorted by arrays, descending.
 | 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |
+| 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 6 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 6 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 6 |
 | 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
+| 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 6 |
 | 2018-02-16 | [4 km S of Pinotepa de Don Luis, Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) | 7.2 | 6 |
 | 2017-09-08 | [Tehuantepec, Mexico](../2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 6 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 6 |
@@ -340,7 +342,6 @@ Sorted by arrays, descending.
 | 2023-04-14 | [Java, Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 3 |
 | 2023-03-16 | [Kermadec Islands region](../2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 3 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
-| 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 3 |
 | 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
@@ -396,7 +397,6 @@ Sorted by arrays, descending.
 | 2023-11-08 | [Banda Sea](../2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) | 7.1 | 1 |
 | 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](../2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 1 |
 | 2023-01-18 | [156 km NW of Tobelo, Indonesia](../2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md) | 7.0 | 1 |
-| 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 1 |
 | 2022-09-14 | [209 km SSE of Isangel, Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
 | 2015-09-16 | [25 km WNW of Illapel, Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md) | 7.0 | 1 |
 | 2013-02-06 | [33 km NW of Lata, Solomon Islands](../2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/full/README.md) | 7.0 | 1 |

@@ -129,7 +129,7 @@ Sorted by earthquake, ascending.
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 5 |
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
 | 2010-10-25 | [215 km SW of Sungai Penuh, Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md) | 7.8 | 10 |
-| 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 8 |
+| 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 6 |
 | 2000-04-23 | [22 km NW of Añatuya, Argentina](../2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) | 7.0 | 2 |
 | 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 12 |
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
@@ -375,7 +375,7 @@ Sorted by earthquake, ascending.
 | 2001-12-12 | [south of Australia](../2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/full/README.md) | 7.1 | 3 |
 | 2002-08-19 | [south of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) | 7.7 | 2 |
 | 2007-12-09 | [south of the Fiji Islands](../2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md) | 7.8 | 8 |
-| 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 1 |
+| 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
 | 2020-06-18 | [south of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) | 7.4 | 10 |
 | 2021-08-12 | [South Sandwich Islands](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 7 |
@@ -387,7 +387,7 @@ Sorted by earthquake, ascending.
 | 2015-12-04 | [southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 13 |
 | 2016-08-12 | [southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) | 7.2 | 7 |
 | 2021-02-10 | [southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) | 7.7 | 4 |
-| 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 3 |
+| 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 7 |
 | 2023-05-19 | [southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.md) | 7.7 | 8 |
 | 2023-05-20 | [southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md) | 7.1 | 9 |
 | 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) | 7.5 | 8 |

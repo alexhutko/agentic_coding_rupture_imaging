@@ -68,13 +68,13 @@ Sorted by date, descending.
 | 2022-11-22 | [18 km SW of Malango, Solomon Islands](../2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
-| 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 1 |
+| 2022-11-09 | [south of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md) | 7.0 | 6 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
 | 2022-09-14 | [209 km SSE of Isangel, Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
 | 2022-09-10 | [70 km E of Kainantu, Papua New Guinea](../2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md) | 7.6 | 10 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
 | 2022-05-26 | [10 km W of Azángaro, Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
-| 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 3 |
+| 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 7 |
 | 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 10 |
 | 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 10 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 8 |
@@ -112,7 +112,7 @@ Sorted by date, descending.
 | 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
 | 2019-05-14 | [48 km NE of Kokopo, Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md) | 7.6 | 7 |
 | 2019-05-06 | [32 km NW of Bulolo, Papua New Guinea](../2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) | 7.1 | 9 |
-| 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 8 |
+| 2019-03-01 | [22 km NNE of Azángaro, Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/full/README.md) | 7.0 | 6 |
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 7 |
 | 2018-12-20 | [187 km SE of Ust’-Kamchatsk Staryy, Russia](../2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/full/README.md) | 7.3 | 12 |
