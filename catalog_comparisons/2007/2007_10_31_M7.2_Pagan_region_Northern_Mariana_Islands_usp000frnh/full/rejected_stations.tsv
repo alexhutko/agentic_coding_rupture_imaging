@@ -1,0 +1,283 @@
+array	station	latitude	longitude	reason
+NA_az035	AK.BPAW..BHZ	64.0997	-150.9873	ambiguous first P arrival
+NA_az035	AK.CAST..BHZ	63.4188	-152.0844	polarity reversed
+NA_az035	AK.CHUM..BHZ	63.8827	-152.3152	low correlation with aligned P stack
+NA_az035	AK.COLD..BHZ	67.2269	-150.2038	ambiguous first P arrival
+NA_az035	AK.DOT..BHZ	63.6487	-144.0674	ambiguous first P arrival
+NA_az035	AK.EYAK..BHZ	60.5487	-145.7500	polarity reversed
+NA_az035	AK.FALS..BHZ	54.8564	-163.4176	polarity reversed
+NA_az035	AK.FIB..BHZ	61.1656	-150.1775	SNR below 2.0
+NA_az035	AK.GAMB..BHZ	63.7758	-171.7036	polarity reversed
+NA_az035	AK.KTH..BHZ	63.5527	-150.9233	ambiguous first P arrival
+NA_az035	AK.MCK..BHZ	63.7318	-148.9373	ambiguous first P arrival
+NA_az035	AK.NIKH..BHZ	52.9721	-168.8550	polarity reversed
+NA_az035	AK.NIKO..BHZ	52.9378	-168.8687	polarity reversed
+NA_az035	AK.PAX..BHZ	62.9699	-145.4699	ambiguous first P arrival
+NA_az035	AK.PNL..BHZ	59.6670	-139.4014	ambiguous first P arrival
+NA_az035	AK.PPLA..BHZ	62.8962	-152.1894	polarity reversed
+NA_az035	AK.RAG..BHZ	60.3863	-144.6773	polarity reversed
+NA_az035	AK.RC01..BHZ	61.0889	-149.7390	polarity reversed
+NA_az035	AK.SII..BHZ	56.5593	-154.1842	polarity reversed
+NA_az035	AK.SPIA..BHZ	57.1766	-170.2478	polarity reversed
+NA_az035	AK.SWD..BHZ	60.1043	-149.4526	low correlation with aligned P stack
+NA_az035	AK.TNA..BHZ	65.5598	-167.9267	ambiguous first P arrival
+NA_az035	AK.TRF..BHZ	63.4502	-150.2893	ambiguous first P arrival
+NA_az035	AK.UNV..BHZ	53.8452	-166.5045	polarity reversed
+NA_az035	AT.CRAG..BHZ	55.4689	-133.1230	SNR below 2.0
+NA_az035	AT.OHAK..BHZ	57.2225	-153.2875	polarity reversed
+NA_az035	AT.PMR..BHZ	61.5922	-149.1308	ambiguous first P arrival
+NA_az035	AT.SDPT..BHZ	55.3493	-160.4766	polarity reversed
+NA_az035	AT.SKAG..BHZ	59.4601	-135.3290	ambiguous first P arrival
+NA_az035	AT.SMY..BHZ	52.7308	174.1031	polarity reversed
+AU_az225	AU.FITZ..BHZ	-18.0982	125.6403	SNR below 2.0
+AU_az175	AU.MCQ..BHZ	-54.4986	158.9561	SNR below 2.0
+NA_az035	AV.AKBB..BHZ	54.0975	-165.9338	low correlation with aligned P stack
+NA_az035	AV.AKGG..BHZ	54.1979	-165.9936	polarity reversed
+NA_az035	AV.AKLV..BHZ	54.1618	-165.9576	polarity reversed
+NA_az035	AV.AKMO..BHZ	54.0903	-166.0126	polarity reversed
+NA_az035	AV.AKRB..BHZ	54.1292	-166.0708	polarity reversed
+NA_az035	AV.AKT..HHZ	54.1349	-165.7720	polarity reversed
+NA_az035	AV.AMKA..BHZ	51.3784	179.3018	ambiguous first P arrival
+NA_az035	AV.AUL..HHZ	59.3822	-153.4376	polarity reversed
+NA_az035	AV.KABU..BHZ	58.2702	-155.2843	polarity reversed
+NA_az035	AV.KAKN..BHZ	58.2963	-155.0632	ambiguous first P arrival
+NA_az035	AV.OKCD..BHZ	53.4293	-168.1143	polarity reversed
+NA_az035	AV.OKCE..BHZ	53.4260	-168.1663	polarity reversed
+NA_az035	AV.OKFG..BHZ	53.4107	-167.9115	polarity reversed
+NA_az035	AV.OKSO..BHZ	53.3565	-168.1619	polarity reversed
+NA_az035	AV.SPBG..BHZ	61.2591	-152.3722	ambiguous first P arrival
+NA_az035	AV.SPCG..BHZ	61.2913	-152.0228	ambiguous first P arrival
+NA_az035	AV.SPCR..BHZ	61.2003	-152.2091	SNR below 2.0
+NA_az035	CI.OSI..BHZ	34.6145	-118.7235	SNR below 2.0
+NA_az035	CI.SDR..BHZ	32.7356	-116.9424	SNR below 2.0
+NA_az035	CN.DIB..HHZ	53.2025	-132.4767	SNR below 2.0
+NA_az035	CN.WHY..BHZ	60.6597	-134.8825	ambiguous first P arrival
+AS_az320	HE.KU6..HHZ	66.02547	29.89067	array left out, grade D
+AS_az320	HE.VAF..HHZ	63.0471	22.6683	array left out, grade D
+NA_az035	II.KDAK.00.BHZ	57.7828	-152.5835	ambiguous first P arrival
+NA_az035	IM.ATTUB..BHZ	52.8821	173.1643	polarity reversed
+NA_az035	IM.IL31..BHZ	64.7714	-146.8866	polarity reversed
+NA_az035	IM.NV31..BHZ	38.4328	-118.1554	polarity reversed
+NA_az035	IM.NV32..BHZ	38.3343	-118.2995	SNR below 2.0
+NA_az035	IM.NV33..BHZ	38.4850	-118.4183	SNR below 2.0
+NA_az035	IU.BILL.00.BHZ	68.0653	166.4531	ambiguous first P arrival
+AS_az320	KN.AAK..BHZ	42.633301	74.4944	array left out, grade D
+AS_az320	KN.CHM..BHZ	42.9986	74.751297	array left out, grade D
+AS_az320	KN.EKS2..BHZ	42.661499	73.777199	array left out, grade D
+AS_az320	KN.KBK..BHZ	42.656399	74.9478	array left out, grade D
+AS_az320	KN.TKM2..BHZ	42.920799	75.596603	array left out, grade D
+AS_az320	KN.UCH..BHZ	42.227501	74.513397	array left out, grade D
+AS_az320	KN.ULHL..BHZ	42.245602	76.241699	array left out, grade D
+AS_az320	KN.USP..BHZ	43.266899	74.499702	array left out, grade D
+AS_az320	KZ.AKTO..BHZ	50.434799	58.016399	array left out, grade D
+AS_az320	KZ.KNDC..BHZ	43.217201	76.965797	array left out, grade D
+AS_az320	KZ.PDG..BHZ	43.327518	79.48494	array left out, grade D
+AU_az225	MY.KKM..BHZ	6.0443	116.2147	ambiguous first P arrival
+AS_az320	NO.ARE0.00.BHZ	69.534866	25.505751	array left out, grade D
+AU_az175	NZ.BFZ.10.HHZ	-40.6796	176.2462	SNR below 2.0
+AU_az175	NZ.BKZ.10.HHZ	-39.1657	176.4925	polarity reversed
+AU_az175	NZ.HIZ.10.HHZ	-38.5129	174.8557	polarity reversed
+AU_az175	NZ.KHZ.10.HHZ	-42.4160	173.5390	polarity reversed
+AU_az175	NZ.ODZ.10.HHZ	-45.0440	170.6446	polarity reversed
+AU_az175	NZ.OUZ.10.HHZ	-35.2197	173.5961	polarity reversed
+AU_az175	NZ.QRZ.10.HHZ	-40.8255	172.5291	polarity reversed
+NA_az035	PN.PPUHS..BHZ	45.9160	-119.3350	SNR below 2.0
+NA_az035	TA.H02A..BHZ	44.6764	-123.9997	SNR below 2.0
+NA_az035	US.EGAK..BHZ	64.7774	-141.1581	polarity reversed
+NA_az035	US.ELK..BHZ	40.7448	-115.2388	polarity reversed
+NA_az035	UU.TCU..HHZ	41.1173	-111.4078	SNR below 2.0
+NA_az035	UW.MEGW..BHZ	46.2661	-123.8771	polarity reversed
+AS_az320	X4.A01..BHZ	36.432701	94.873199	array left out, grade D
+AS_az320	X4.C02..BHZ	35.6987	94.403198	array left out, grade D
+AS_az320	X4.C09..BHZ	33.861198	92.2509	array left out, grade D
+AS_az320	X4.C10..BHZ	33.257599	91.844299	array left out, grade D
+AS_az320	X4.C11..BHZ	32.7864	91.859802	array left out, grade D
+AS_az320	X4.C12..BHZ	31.985901	91.706902	array left out, grade D
+AS_az320	X4.C13..BHZ	33.996498	91.553497	array left out, grade D
+EA_az309	X4.D01..BHZ	34.1758	95.831596	array left out, grade D
+EA_az309	X4.D06..BHZ	33.790298	96.734398	array left out, grade D
+AS_az320	X4.D09..BHZ	35.115398	93.961098	array left out, grade D
+EA_az309	X4.D10..BHZ	34.370701	97.923401	array left out, grade D
+EA_az309	X4.D12..BHZ	33.408798	97.276703	array left out, grade D
+EA_az309	X4.D13..BHZ	33.012299	97.113197	array left out, grade D
+EA_az309	X4.D14..BHZ	32.950199	96.0821	array left out, grade D
+EA_az309	X4.D15..BHZ	32.8512	95.437401	array left out, grade D
+EA_az309	X4.D17..BHZ	33.724899	95.841904	array left out, grade D
+AS_az320	X4.D19..BHZ	34.2672	94.918404	array left out, grade D
+AS_az320	X4.D21..BHZ	31.869699	93.032997	array left out, grade D
+EA_az309	X4.D23..BHZ	31.542101	95.264503	array left out, grade D
+EA_az309	X4.D24..BHZ	31.160999	96.471497	array left out, grade D
+EA_az309	X4.D25..BHZ	31.994499	96.511703	array left out, grade D
+EA_az309	X4.D26..BHZ	32.459202	96.394203	array left out, grade D
+EA_az309	X4.F02..BHZ	33.833	97.102402	array left out, grade D
+EA_az309	X4.F04..BHZ	32.331402	95.973099	array left out, grade D
+EA_az309	X4.F05..BHZ	32.200298	96.431099	array left out, grade D
+EA_az309	X4.F13..BHZ	31.2393	95.913399	array left out, grade D
+AS_az320	X4.F14..BHZ	31.557199	94.6493	array left out, grade D
+AS_az320	X4.F17..BHZ	32.386101	91.710503	array left out, grade D
+EA_az309	X4.GS01..BHZ	34.271999	104.242104	array left out, grade D
+EA_az309	X4.GS03..BHZ	34.4305	102.2938	array left out, grade D
+EA_az309	X4.GS04..BHZ	35.054699	104.570503	array left out, grade D
+EA_az309	X4.GS05..BHZ	34.651501	103.542503	array left out, grade D
+EA_az309	X4.GS07..BHZ	34.348301	105.038696	array left out, grade D
+EA_az309	X4.GS08..BHZ	33.475498	104.997597	array left out, grade D
+EA_az309	X4.GS11..BHZ	33.911201	105.968498	array left out, grade D
+EA_az309	X4.GS12..BHZ	34.853199	105.749802	array left out, grade D
+EA_az309	X4.GS13..BHZ	35.6362	105.452797	array left out, grade D
+EA_az309	X4.GS14..BHZ	35.695	104.531799	array left out, grade D
+AS_az320	X4.GS16..BHZ	36.047699	106.058899	array left out, grade D
+EA_az309	X4.GS18..BHZ	32.865501	104.784698	array left out, grade D
+AS_az320	XK.HEF.00.HHZ	68.4062	23.6643	array left out, grade D
+AS_az320	XK.KEV.00.HHZ	69.7565	27.0036	array left out, grade D
+AS_az320	XK.LP01.00.HHZ	65.4468	27.5104	array left out, grade D
+AS_az320	XK.LP11.00.HHZ	65.5106	25.4928	array left out, grade D
+AS_az320	XK.LP12.00.HHZ	65.8962	26.4108	array left out, grade D
+AS_az320	XK.LP21.00.BHZ	66.0406	25.0303	array left out, grade D
+AS_az320	XK.LP33.00.HHZ	66.9745	27.3384	array left out, grade D
+AS_az320	XK.LP41.00.HHZ	67.0927	24.3786	array left out, grade D
+AS_az320	XK.LP42.00.HHZ	67.0622	25.5987	array left out, grade D
+AS_az320	XK.LP51.00.HHZ	67.4551	23.6436	array left out, grade D
+AS_az320	XK.LP53.00.HHZ	68.0843	27.1888	array left out, grade D
+AS_az320	XK.LP61.00.HHZ	67.9141	23.9322	array left out, grade D
+AS_az320	XK.LP71.00.HHZ	68.4924	24.7061	array left out, grade D
+AS_az320	XK.LP72.00.BHZ	68.9533	25.712	array left out, grade D
+AS_az320	XK.MSF.00.HHZ	65.911	29.04	array left out, grade D
+AS_az320	XK.SGF.00.HHZ	67.442	26.526	array left out, grade D
+AS_az320	XK.VRF.00.HHZ	67.748	29.609	array left out, grade D
+AS_az320	XO.JSO1..BHZ	35.425079	93.454933	array left out, grade D
+AS_az320	XO.JSO2..BHZ	35.168579	92.985191	array left out, grade D
+AS_az320	XO.JSO25..BHZ	34.642872	92.803757	array left out, grade D
+AS_az320	XO.JSO3..BHZ	34.375069	92.774681	array left out, grade D
+AS_az320	XO.KF111..BHZ	35.755829	94.969681	array left out, grade D
+AS_az320	XO.KF141..BHZ	36.030449	94.808746	array left out, grade D
+AS_az320	XO.KF66A..BHZ	35.354	94.950478	array left out, grade D
+AS_az320	XO.KF76A..BHZ	35.44437	94.943542	array left out, grade D
+EA_az309	XO.KF86N..BHZ	35.507622	95.045937	array left out, grade D
+EA_az309	XO.KF96A..BHZ	35.59795	95.101311	array left out, grade D
+AS_az320	XO.KSN2..HHZ	35.502998	94.683701	array left out, grade D
+AS_az320	XO.KSN3..HHZ	35.76012	94.620903	array left out, grade D
+AS_az320	XO.KSN4..HHZ	35.530548	94.240257	array left out, grade D
+EA_az309	XO.KSO1..HHZ	36.266609	95.265411	array left out, grade D
+NA_az035	XQ.ME48.01.BHZ	38.9063	-122.7603	low correlation with aligned P stack
+NA_az035	XT.OT03.01.BHZ	44.4072	-122.4669	bad values
+NA_az035	XU.N010..BHZ	47.0601	-124.1373	SNR below 2.0
+NA_az035	XZ.BARK..BHZ	60.4030	-142.4931	polarity reversed
+NA_az035	XZ.BARN..BHZ	61.0595	-141.6621	polarity reversed
+NA_az035	XZ.BERG..BHZ	60.3923	-143.7038	ambiguous first P arrival
+NA_az035	XZ.BGLC..BHZ	60.1205	-143.2841	SNR below 2.0
+NA_az035	XZ.GOAT..BHZ	60.5805	-144.7292	polarity reversed
+NA_az035	XZ.GRIN..BHZ	60.2805	-143.3210	ambiguous first P arrival
+NA_az035	XZ.ISLE..BHZ	60.6020	-142.3411	ambiguous first P arrival
+NA_az035	XZ.KIAG..BHZ	60.9231	-142.3607	ambiguous first P arrival
+NA_az035	XZ.KULT..BHZ	60.2474	-142.7234	low correlation with aligned P stack
+NA_az035	XZ.LOGN..BHZ	60.8241	-141.0048	ambiguous first P arrival
+NA_az035	XZ.MCAR..BHZ	61.3836	-143.0240	polarity reversed
+NA_az035	XZ.MESA..BHZ	60.1785	-141.9505	polarity reversed
+NA_az035	XZ.NICH..BHZ	60.2361	-143.9692	ambiguous first P arrival
+NA_az035	XZ.RKAV..BHZ	60.2994	-141.3478	ambiguous first P arrival
+NA_az035	XZ.SAMH..BHZ	60.1294	-140.7828	SNR below 2.0
+NA_az035	XZ.SUCK..BHZ	60.0720	-143.7790	SNR below 2.0
+NA_az035	XZ.TABL..BHZ	60.4399	-141.1443	ambiguous first P arrival
+NA_az035	XZ.VRDI..BHZ	61.2275	-143.4545	ambiguous first P arrival
+AS_az320	Y2.GARY..HHZ	31.726801	80.337402	array left out, grade D
+AS_az320	Y2.GUGE..HHZ	31.4769	79.664101	array left out, grade D
+AS_az320	Y2.NOMA..HHZ	32.442402	83.161903	array left out, grade D
+AS_az320	Y2.NPUK..HHZ	32.3904	81.157402	array left out, grade D
+AS_az320	Y2.RUTK..HHZ	33.368999	79.693298	array left out, grade D
+AS_az320	Y2.SQAH..HHZ	32.52	80.106903	array left out, grade D
+AS_az320	Y2.ZNBA..HHZ	32.040901	81.915802	array left out, grade D
+NA_az035	Y5.CZA..BHZ	52.4900	-110.8600	response removal failed
+NA_az035	Y5.NOR..BHZ	52.4701	-116.0776	polarity reversed
+NA_az035	YC.BELO..HHZ	55.9570	160.5889	polarity reversed
+NA_az035	YC.BERG..HHZ	55.9679	160.6348	polarity reversed
+NA_az035	YC.BESA..HHZ	55.9809	160.5733	polarity reversed
+NA_az035	YC.BEZD..HHZ	55.9119	160.5382	polarity reversed
+NA_az035	YC.BEZE..HHZ	55.9398	160.6479	polarity reversed
+NA_az035	YC.BEZF..HHZ	55.9399	160.6961	polarity reversed
+NA_az035	YC.BEZG..HHZ	55.9581	160.5568	polarity reversed
+NA_az035	YC.BEZH..HHZ	55.9650	160.4965	polarity reversed
+NA_az035	YV.ALPI..BHZ	61.2448	-149.5397	ambiguous first P arrival
+NA_az035	YV.AVAL..BHZ	60.3755	-149.3468	polarity reversed
+NA_az035	YV.BIGB..BHZ	61.5919	-149.8174	low correlation with aligned P stack
+NA_az035	YV.BING..BHZ	60.5169	-150.7040	ambiguous first P arrival
+NA_az035	YV.BLAK..BHZ	60.7746	-148.4171	ambiguous first P arrival
+NA_az035	YV.BYR..BHZ	62.6892	-150.2320	ambiguous first P arrival
+NA_az035	YV.CASW..BHZ	62.0056	-150.0535	ambiguous first P arrival
+NA_az035	YV.CLRS..BHZ	60.7458	-148.1780	polarity reversed
+NA_az035	YV.COOK..BHZ	60.7990	-151.0176	SNR below 2.0
+NA_az035	YV.DEVL..BHZ	60.5508	-149.5941	ambiguous first P arrival
+NA_az035	YV.DIVI..BHZ	60.2564	-149.3559	low correlation with aligned P stack
+NA_az035	YV.HEAD..BHZ	60.0084	-149.4095	polarity reversed
+NA_az035	YV.HOLG..BHZ	59.8351	-149.7697	ambiguous first P arrival
+NA_az035	YV.HOPE..BHZ	60.8738	-149.5977	polarity reversed
+NA_az035	YV.HOPJ..BHZ	60.7760	-149.4255	ambiguous first P arrival
+NA_az035	YV.INDI..BHZ	61.0010	-149.4979	polarity reversed
+NA_az035	YV.KASH..BHZ	61.8636	-150.0817	polarity reversed
+NA_az035	YV.KNIK..BHZ	61.4859	-149.6688	polarity reversed
+NA_az035	YV.LSKI..BHZ	60.4832	-150.4617	polarity reversed
+NA_az035	YV.LSUM..BHZ	60.6717	-149.4810	ambiguous first P arrival
+NA_az035	YV.MAIN..BHZ	60.5183	-148.0914	polarity reversed
+NA_az035	YV.MCDC..BHZ	61.3427	-149.5454	polarity reversed
+NA_az035	YV.MOOP..BHZ	60.4754	-149.3739	ambiguous first P arrival
+NA_az035	YV.MPEN..BHZ	60.7352	-150.4823	ambiguous first P arrival
+NA_az035	YV.NANC..BHZ	61.6954	-150.0294	ambiguous first P arrival
+NA_az035	YV.NSKI..BHZ	60.6622	-151.2770	SNR below 2.0
+NA_az035	YV.PERI..BHZ	60.7098	-147.9534	polarity reversed
+NA_az035	YV.PORT..BHZ	60.8049	-148.9316	polarity reversed
+NA_az035	YV.RUSS..BHZ	60.4881	-150.0316	polarity reversed
+NA_az035	YV.SNUG..BHZ	60.4731	-149.7468	ambiguous first P arrival
+NA_az035	YV.SOLD..BHZ	60.4641	-151.0815	SNR below 2.0
+NA_az035	YV.TUPA..BHZ	60.8045	-149.1872	polarity reversed
+NA_az035	YV.USKI..BHZ	60.4601	-150.1900	polarity reversed
+NA_az035	YV.WHIT..BHZ	60.7866	-148.6238	ambiguous first P arrival
+EA_az309	Z8.310..BHZ	35.938099	114.070801	array left out, grade D
+EA_az309	Z8.311..BHZ	35.956902	113.8909	array left out, grade D
+EA_az309	Z8.315..BHZ	35.985001	113.250603	array left out, grade D
+EA_az309	Z8.316..BHZ	36.003601	113.113503	array left out, grade D
+EA_az309	Z8.317..BHZ	35.999699	112.961098	array left out, grade D
+EA_az309	Z8.318..BHZ	36.0238	112.7631	array left out, grade D
+EA_az309	Z8.319..BHZ	36.018101	112.572601	array left out, grade D
+EA_az309	Z8.321..BHZ	36.0135	112.255798	array left out, grade D
+EA_az309	Z8.322..BHZ	36.010101	112.090797	array left out, grade D
+EA_az309	Z8.323..BHZ	36.02	111.919502	array left out, grade D
+EA_az309	Z8.324..BHZ	36.040501	111.744499	array left out, grade D
+EA_az309	Z8.328..BHZ	36.0243	111.0839	array left out, grade D
+EA_az309	Z8.329..BHZ	36.007	110.869102	array left out, grade D
+EA_az309	Z8.330..BHZ	36.012699	110.753304	array left out, grade D
+EA_az309	Z8.332..BHZ	36.045799	110.515999	array left out, grade D
+EA_az309	Z8.334..BHZ	36.039501	110.204697	array left out, grade D
+AS_az320	Z8.335..BHZ	36.0303	110.098999	array left out, grade D
+EA_az309	Z8.336..BHZ	36.073299	109.907204	array left out, grade D
+EA_az309	Z8.337..BHZ	36.066101	109.743103	array left out, grade D
+EA_az309	Z8.338..BHZ	36.036701	109.632599	array left out, grade D
+EA_az309	Z8.339..BHZ	36.063202	109.511803	array left out, grade D
+EA_az309	Z8.342..BHZ	36.0424	108.965599	array left out, grade D
+EA_az309	Z8.343..BHZ	36.0415	108.751297	array left out, grade D
+AS_az320	Z8.344..BHZ	36.0732	108.658997	array left out, grade D
+EA_az309	Z8.345..BHZ	36.065201	108.503304	array left out, grade D
+EA_az309	Z8.346..BHZ	36.0891	108.352798	array left out, grade D
+EA_az309	Z8.347..BHZ	36.060101	108.1717	array left out, grade D
+EA_az309	Z8.348..BHZ	36.058399	107.9748	array left out, grade D
+EA_az309	Z8.349..BHZ	36.0611	107.781601	array left out, grade D
+EA_az309	Z8.350..BHZ	36.058701	107.631401	array left out, grade D
+EA_az309	Z8.351..BHZ	36.050499	107.506599	array left out, grade D
+EA_az309	Z8.352..BHZ	36.037498	107.327103	array left out, grade D
+EA_az309	Z8.354..BHZ	36.032902	106.9888	array left out, grade D
+EA_az309	Z8.355..BHZ	36.051899	106.839203	array left out, grade D
+EA_az309	Z8.356..BHZ	36.036201	106.672401	array left out, grade D
+EA_az309	Z8.357..BHZ	36.039398	106.491898	array left out, grade D
+EA_az309	Z8.358..BHZ	36.039902	106.333702	array left out, grade D
+EA_az309	Z8.359..BHZ	36.011002	106.140404	array left out, grade D
+EA_az309	Z8.360..BHZ	36.027699	105.992203	array left out, grade D
+EA_az309	Z8.361..BHZ	36.010101	105.824097	array left out, grade D
+EA_az309	Z8.362..BHZ	36.008598	105.640999	array left out, grade D
+EA_az309	Z8.363..BHZ	35.999599	105.475998	array left out, grade D
+EA_az309	Z8.364..BHZ	36.000599	105.324898	array left out, grade D
+EA_az309	Z8.365..BHZ	35.987999	105.131699	array left out, grade D
+EA_az309	Z8.366..BHZ	35.9655	104.922897	array left out, grade D
+EA_az309	Z8.367..BHZ	35.9655	104.755402	array left out, grade D
+EA_az309	Z8.368..BHZ	35.9659	104.560097	array left out, grade D
+EA_az309	Z8.369..BHZ	35.968102	104.322701	array left out, grade D
+EA_az309	Z8.370..BHZ	35.9548	104.150002	array left out, grade D
+EA_az309	Z8.371..BHZ	35.948399	103.953903	array left out, grade D
+EA_az309	Z8.373..BHZ	35.941299	103.562599	array left out, grade D
