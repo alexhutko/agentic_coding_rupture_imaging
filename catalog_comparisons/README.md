@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 283 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,433 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 286 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,443 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,433 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,443 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -197,7 +197,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2011-09-03 | [133 km SSE of Isangel, Vanuatu](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) | 7.0 | 1 |
 | 2011-09-15 | [Fiji region](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) | 7.3 | 8 |
 | 2011-10-21 | [Kermadec Islands region](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md) | 7.4 | 7 |
-| 2011-10-23 | [27 km NNE of Van, Turkey](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 6 |
+| 2011-10-23 | [27 km NNE of Van, Turkey](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 8 |
 | 2011-12-14 | [25 km SSE of Wau, Papua New Guinea](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) | 7.1 | 8 |
 | 2012-01-10 | [off the west coast of northern Sumatra](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) | 7.2 | 7 |
 | 2012-02-02 | [125 km W of Port-Vila, Vanuatu](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 6 |
@@ -214,7 +214,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2012-10-28 | [206 km SW of Prince Rupert, Canada](2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/full/README.md) | 7.8 | 9 |
 | 2012-11-07 | [33 km S of Champerico, Guatemala](2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/full/README.md) | 7.4 | 5 |
 | 2012-12-07 | [234 km SE of ?funato, Japan](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md) | 7.3 | 9 |
-| 2012-12-10 | [Banda Sea](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) | 7.1 | 6 |
+| 2012-12-10 | [Banda Sea](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) | 7.1 | 10 |
 | 2013-01-05 | [110 km SW of Edna Bay, Alaska](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) | 7.5 | 6 |
 | 2013-02-06 | [Santa Cruz Islands](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 7 |
 | 2013-02-06 | [112 km WSW of Lata, Solomon Islands](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 4 |
@@ -222,7 +222,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2013-02-08 | [32 km SE of Lata, Solomon Islands](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/full/README.md) | 7.1 | 5 |
 | 2013-04-06 | [260 km WSW of Abepura, Indonesia](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/full/README.md) | 7.0 | 7 |
 | 2013-04-16 | [79 km ESE of Kh?sh, Iran](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.md) | 7.7 | 11 |
-| 2013-04-19 | [252 km ENE of Kuril’sk, Russia](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.md) | 7.2 | 5 |
+| 2013-04-19 | [252 km ENE of Kuril’sk, Russia](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.md) | 7.2 | 9 |
 | 2013-05-23 | [292 km SW of Vaini, Tonga](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md) | 7.4 | 8 |
 | 2013-05-24 | [Sea of Okhotsk](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) | 8.3 | 11 |
 | 2013-07-07 | [190 km ENE of Kokopo, Papua New Guinea](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/full/README.md) | 7.3 | 9 |
