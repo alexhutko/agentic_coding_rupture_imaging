@@ -1,11 +1,61 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1A	23	Sri Lanka temporary broadband network	10.14470/6N7561723039	https://www.fdsn.org/networks/detail/1A_2016/
+3J	13	Broadband Array in Longmenshan Seismic Gap	10.7914/SN/3J_2016	https://www.fdsn.org/networks/detail/3J_2016/
+7C	26	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton	10.7914/SN/7C_2015	https://www.fdsn.org/networks/detail/7C_2015/
+7M	11	Capricorn Orogen Passive-source Array	10.7914/SN/7M_2014	https://www.fdsn.org/networks/detail/7M_2014/
 8H	23	East Pamir	10.14470/3U7560589977	https://www.fdsn.org/networks/detail/8H_2015/
+9G	1	Impact of Supraglacial Lakes on Ice-Shelf Stability	10.7914/SN/9G_2016	https://www.fdsn.org/networks/detail/9G_2016/
 9H	7	Sarez Pamir aftershock seismic network	10.14470/4U7561589984	https://www.fdsn.org/networks/detail/9H_2016/
-BK	2	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
-CI	8	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+AK	69	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	11	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	22	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	14	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+BK	16	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+C8	4	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+CB	19	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CC	12	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+CI	7	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
 CK	1	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
-G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-KC	1	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
-XN	1	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
+CN	25	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	7	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+HV	4	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
+IC	10	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	12	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IN	1	National Seismic Network of India		https://www.fdsn.org/networks/detail/IN/
+IU	26	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	11	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+KC	2	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
+KG	1	Korean Seismic Network - KIGAM		https://www.fdsn.org/networks/detail/KG/
+KZ	7	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+MM	5	Myanmar National Seismic Network	10.7914/SN/MM	https://www.fdsn.org/networks/detail/MM/
+MY	7	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+NC	10	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NN	2	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NY	3	Yukon-Northwest Seismic Network	10.7914/SN/NY	https://www.fdsn.org/networks/detail/NY/
+NZ	9	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+OO	1	Ocean Observatories Initiative	10.7914/SN/OO	https://www.fdsn.org/networks/detail/OO/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PT	4	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
+RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+S1	16	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+TA	103	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+TJ	6	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
+TM	8	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TW	6	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+UO	9	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	2	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UW	10	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XH	7	Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf	10.7914/SN/XH_2014	https://www.fdsn.org/networks/detail/XH_2014/
+XN	2	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
+XV	9	Fault Locations and Alaska Tectonics from Seismicity	10.7914/SN/XV_2014	https://www.fdsn.org/networks/detail/XV_2014/
+YG	35	Fate and consequences of Yakutat terrane subduction beneath eastern Alaska and the Wrangell Volcanic Field	10.7914/SN/YG_2016	https://www.fdsn.org/networks/detail/YG_2016/
+YO	1	Yukon Observatory		https://www.fdsn.org/networks/detail/YO_2016/
+YT	31	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+Z1	8	Seismic Triggering Response for Earthquakes around Wellington NZ	10.7914/SN/Z1_2016	https://www.fdsn.org/networks/detail/Z1_2016/
+ZE	18	Southern Alaska Lithosphere and Mantle Observation Network	10.7914/SN/ZE_2015	https://www.fdsn.org/networks/detail/ZE_2015/

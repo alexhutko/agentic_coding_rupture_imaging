@@ -1,0 +1,13 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	Antarctica_az155	A	A	A	63	30.8	23.5	5.3	37	26	25	none
+yes	AU_az300	A	A	A	57	56.2	31.4	2.8	30	12	28	none
+yes	SA_az134	B	A	A	52	19.7	23.8	13.8	36	25	17	second alignment failed
+yes	SEA_az298	A	A	A	48	35.4	32.2	4.6	36	19	28	none
+yes	SA_az155	B	A	A	38	16.7	19.9	15.1	32	24	11	second alignment failed
+yes	AU_az285	A	A	A	30	23.6	36.9	4.8	35	22	23	none
+yes	EA_az323	C	C	C	30	8.9	36.2	12.4	30	19	12	distance range 9°
+yes	ANT_az200	B	B	B	19	32.3	33.2	4.6	26	32	34	19 stations
+no	JP_az315	D	C	C	17	53.5	13.0	23.6	10	9	10	17 stations; azimuth range 13°; clutter 24%; second alignment failed
+no	JK_az329	D	D	D	16	8.5	23.2	18.4	20	19	10	16 stations; distance range 9°; second alignment failed
+no	SA_az105	D	D	D	13	10.3	3.2	66.3	0	0	0	13 stations; distance range 10°; azimuth range 3°; the image of one point is larger than the map; clutter 66%; BP and MUSIC never agree
+yes	GLOBAL_LF	C	B	C	12	55.6	105.4	10.6	7	3	3	12 stations; P waves match poorly

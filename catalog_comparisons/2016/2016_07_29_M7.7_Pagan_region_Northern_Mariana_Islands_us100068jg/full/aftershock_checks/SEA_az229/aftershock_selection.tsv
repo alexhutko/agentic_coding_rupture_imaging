@@ -1,5 +1,5 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000jw4p	25	2	0	0	0	0
-usc000n3x6	25	2	0	0	0	0
-us10006c47	25	16	4	2	2	0
-us10006fl5	25	16	14	8	3	3
+usp000jw4p	27	2	0	0	0	0
+usc000n3x6	27	2	0	0	0	0
+us10006c47	27	17	4	2	2	0
+us10006fl5	27	17	15	8	3	3

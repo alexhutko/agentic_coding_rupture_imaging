@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us100077aj	46	40	33	20	1	0
-us10007bbx	46	26	20	12	12	12
-us10007rb1	46	38	1	1	1	0
-us10007a0b	46	33	19	3	3	3
-us10007ngm	46	35	2	2	2	0
-us100077ck	46	40	22	10	4	2
-us100077g5	46	40	4	3	0	0
-us10007dej	46	35	0	0	0	0
+us100077aj	48	40	34	19	0	0
+us10007bbx	48	28	22	14	14	14
+us10007rb1	48	39	1	1	1	0
+us10007a0b	48	36	21	3	3	3
+us10007ngm	48	36	3	3	0	0
+us100077ck	48	40	25	8	0	0
+us100077g5	48	40	5	4	0	0
+us10007dej	48	35	0	0	0	0
