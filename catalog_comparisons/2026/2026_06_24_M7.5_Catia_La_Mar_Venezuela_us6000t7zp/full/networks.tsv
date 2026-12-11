@@ -1,8 +1,0 @@
-network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-C8	2	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
-CN	24	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-DK	1	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
-GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-II	1	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-N4	4	Central and Eastern US Network	10.7914/SN/N4	https://www.fdsn.org/networks/detail/N4/
-NE	2	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
