@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000akac	10	9	4	4	3	3
-usp000am7t	10	9	2	2	2	0
-usp000anfx	10	6	0	0	0	0
-usp000akza	10	9	1	1	1	0
-usp000aj61	10	10	1	1	1	0
+usp000akac	14	8	3	3	2	2
+usp000am7t	14	10	2	2	2	0
+usp000anfx	14	5	0	0	0	0
+usp000akza	14	8	1	1	1	0
+usp000aj61	14	9	1	1	1	0
