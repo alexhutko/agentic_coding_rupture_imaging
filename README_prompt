@@ -1,18 +1,18 @@
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-11 03:00:00 UTC
+RUPTURE IMAGING   2026-12-11 03:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $156.43 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 0.22 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 33% | weekly 52% | read 2026-12-11 02:59 UTC
+Claude, at API prices  $161.53 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 0.37 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 46% | weekly 1% | read 2026-12-11 03:10 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | recorded since 2026-12-10
-Opus 5.5, time above 50% of weekly limit: xhigh 0.38 h | recorded since 2026-12-10
-Local CPU              731.6075 core-h | now 26.4 busy | peak 51.9 | cap 50
+Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
+Local CPU              734.3852 core-h | now 25.1 busy | peak 51.9 | cap 50
 CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           264.63 GB | cap 600 GB
+Project disk           265.43 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   4 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -39,13 +39,14 @@ Native BP in progress  0 imaging | 0 failed requests awaiting selection from dis
 Current constraint     The catalog images date from December 6. Only the 2021 Chignik
                        images use the stations gained on December 9-10 (489,259 to
                        581,570 usable records).
-Questions for operator  1) Wider maps for earthquakes below M7.5, so that blur does
-                       not count as clutter? 2) One vote per region when P waves are
-                       matched, with 10 km spacing? 3) The new multi-CMT method in the
-                       program? 4) Which rupture-speed rule? 5) The new event-page
-                       layout (28 examples)? 6) Let the W-phase source move below
-                       M7.5, for the magnitude only? Then the catalog images are made
-                       again once. | Current_sticking_points.md
+Questions for operator  1) Confirm the new rule: an array gets grade D when the image
+                       of one point is larger than the map? 2) One vote per region
+                       when P waves are matched, with 10 km spacing? 3) The new
+                       multi-CMT method in the program? 4) Which rupture-speed rule?
+                       5) The new event-page layout (28 examples)? 6) Let the W-phase
+                       source move below M7.5, for the magnitude only? Then the
+                       catalog images are made again once. |
+                       Current_sticking_points.md
 Full catalog and validation published.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
@@ -69,17 +70,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 02:59 UTC
-Active time            4.35 h, of which 1.26 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 03:10 UTC
+Active time            4.50 h, of which 1.28 h thinking (running commands not
             included)
-Cost at API prices     $156.43 for the tokens used, at published prices
-Commands run           1,238
-5-hour limit           33% used now | highest 100% | 1.4 h above 80% since 2026-12-10
-Weekly limit           52% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $161.53 for the tokens used, at published prices
+Commands run           1,277
+5-hour limit           46% used now | highest 100% | 1.4 h above 80% since 2026-12-10
+Weekly limit           1% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              0.22            0.09              $14.40       63
+opus-5-5 / xhigh              0.37            0.12              $19.51       97
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -125,6 +126,8 @@ What Claude did
             one figure and one table each.
 2026-12-11  Imaged the 25 earthquakes without a good array again with the new
             stations. 23 of them now have one.
+2026-12-11  Added a rule that leaves out arrays whose image of one point is larger
+            than the map, and corrected the multi-CMT results.
 
 
 Resume here
