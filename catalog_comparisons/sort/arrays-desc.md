@@ -13,6 +13,7 @@ Sorted by arrays, descending.
 | 2018-01-23 | [261 km SE of Chiniak, Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.md) | 7.9 | 12 |
 | 2015-10-26 | [Hindu Kush region, Afghanistan](../2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) | 7.5 | 12 |
 | 2015-05-30 | [Bonin Islands, Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) | 7.8 | 12 |
+| 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 12 |
 | 2010-12-21 | [Bonin Islands, Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) | 7.4 | 12 |
 | 2008-11-24 | [284 km WSW of Mil’kovo, Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) | 7.3 | 12 |
 | 2026-03-24 | [158 km W of Neiafu, Tonga](../2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) | 7.5 | 11 |
@@ -52,6 +53,7 @@ Sorted by arrays, descending.
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 9 |
 | 2021-03-04 | [182 km NE of Gisborne, New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 9 |
+| 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
 | 2017-07-17 | [Komandorskiye Ostrova, Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.md) | 7.7 | 9 |
 | 2017-01-22 | [35 km WNW of Panguna, Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md) | 7.9 | 9 |
 | 2017-01-10 | [189 km SSE of Tabiauan, Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/full/README.md) | 7.3 | 9 |
@@ -209,7 +211,6 @@ Sorted by arrays, descending.
 | 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 5 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
 | 2018-08-24 | [136 km W of Iñapari, Peru](../2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) | 7.1 | 5 |
-| 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 5 |
 | 2015-12-04 | [southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 5 |
 | 2015-11-24 | [185 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md) | 7.6 | 5 |
 | 2014-10-09 | [southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md) | 7.0 | 5 |
@@ -329,7 +330,6 @@ Sorted by arrays, descending.
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](../2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
 | 2012-02-02 | [125 km W of Port-Vila, Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 3 |
 | 2011-07-10 | [177 km ESE of Ishinomaki, Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 3 |
-| 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 3 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
 | 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 3 |
 | 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 3 |
@@ -382,7 +382,6 @@ Sorted by arrays, descending.
 | 2009-08-09 | [161 km S of ?yama, Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.md) | 7.1 | 2 |
 | 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 2 |
 | 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 2 |
-| 2003-08-21 | [56 km NW of Te Anau, New Zealand](../2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 2 |
 | 2002-09-08 | [68 km ESE of Aitape, Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) | 7.6 | 2 |
 | 2002-08-19 | [south of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) | 7.7 | 2 |
 | 2001-11-14 | [Southern Qinghai, China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) | 7.8 | 2 |
@@ -399,6 +398,7 @@ Sorted by arrays, descending.
 | 2011-09-03 | [133 km SSE of Isangel, Vanuatu](../2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) | 7.0 | 1 |
 | 2011-01-13 | [118 km NNE of Tadine, New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md) | 7.0 | 1 |
 | 2010-09-03 | [19 km NE of Methven, New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) | 7.0 | 1 |
+| 2003-08-21 | [56 km NW of Te Anau, New Zealand](../2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 1 |
 | 2001-08-21 | [295 km NE of Gisborne, New Zealand](../2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) | 7.1 | 1 |
 | 2000-05-12 | [75 km N of San Antonio de los Cobres, Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md) | 7.2 | 1 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 0 |

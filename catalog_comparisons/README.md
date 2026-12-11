@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 195 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,243 arrays. 6 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 198 of 401 earthquakes. The other pages still show the images of December 6. 395 produced images on 2,255 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,243 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,255 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -63,7 +63,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2003-06-20 | [105 km E of Cruzeiro do Sul, Brazil](2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/full/README.md) | 7.1 | 3 |
 | 2003-07-15 | [Carlsberg Ridge](2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md) | 7.6 | 5 |
 | 2003-08-04 | [Scotia Sea](2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) | 7.6 | 3 |
-| 2003-08-21 | [56 km NW of Te Anau, New Zealand](2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 2 |
+| 2003-08-21 | [56 km NW of Te Anau, New Zealand](2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 1 |
 | 2003-09-25 | [Tokachi-Oki](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) | 8.16 | 6 |
 | 2003-09-25 | [119 km ESE of Shizunai-furukawach?, Japan](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) | 7.4 | 4 |
 | 2003-09-27 | [29 km S of Aktash, Russia](2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
@@ -188,7 +188,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2011-03-11 | [47 km E of ?arai, Japan](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) | 7.9 | 0 |
 | 2011-03-11 | [272 km ESE of Kamaishi, Japan](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) | 7.7 | 2 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
-| 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 3 |
+| 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 12 |
 | 2011-07-06 | [Kermadec Islands region](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) | 7.6 | 10 |
 | 2011-07-10 | [177 km ESE of Ishinomaki, Japan](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) | 7.0 | 3 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 0 |
@@ -286,7 +286,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2017-07-17 | [Komandorskiye Ostrova, Russia region](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.md) | 7.7 | 9 |
 | 2017-09-08 | [Tehuantepec, Mexico](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 6 |
 | 2017-09-19 | [1 km S of Matzaco, Mexico](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 4 |
-| 2017-11-12 | [29 km S of ?alabja, Iraq](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 5 |
+| 2017-11-12 | [29 km S of ?alabja, Iraq](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
 | 2017-11-19 | [85 km ENE of Tadine, New Caledonia](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 6 |
 | 2018-01-10 | [203 km NNE of Barra Patuca, Honduras](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) | 7.5 | 7 |
 | 2018-01-14 | [37 km W of Atiquipa, Peru](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) | 7.1 | 7 |

@@ -112,7 +112,7 @@ Sorted by earthquake, descending.
 | 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md) | 9.1 | 11 |
 | 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md) | 9.1 | 5 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 13 |
-| 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 3 |
+| 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 12 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 6 |
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 4 |
@@ -195,7 +195,7 @@ Sorted by earthquake, descending.
 | 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 5 |
 | 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 4 |
 | 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 5 |
-| 2003-08-21 | [56 km NW of Te Anau, New Zealand](../2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 2 |
+| 2003-08-21 | [56 km NW of Te Anau, New Zealand](../2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 1 |
 | 2008-02-20 | [56 km NW of Sinabang, Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) | 7.4 | 8 |
 | 2007-08-01 | [56 km E of Luganville, Vanuatu](../2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 5 |
 | 2014-04-03 | [53 km SW of Iquique, Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md) | 7.7 | 6 |
@@ -252,7 +252,7 @@ Sorted by earthquake, descending.
 | 2000-10-04 | [29 km WNW of Luganville, Vanuatu](../2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/full/README.md) | 7.0 | 3 |
 | 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 4 |
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 7 |
-| 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 5 |
+| 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 9 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
 | 2008-11-24 | [284 km WSW of Mil’kovo, Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) | 7.3 | 12 |
 | 2004-12-26 | [284 km WNW of Sabang, Indonesia](../2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) | 7.2 | 4 |
