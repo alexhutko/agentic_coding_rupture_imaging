@@ -3,34 +3,34 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-11 17:40:01 UTC
+RUPTURE IMAGING   2026-12-11 17:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $229.42 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 2.55 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 35% | weekly 22% | read 2026-12-11 17:39 UTC
+Claude, at API prices  $231.94 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 2.60 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 41% | weekly 23% | read 2026-12-11 17:50 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1014.6721 core-h | now 50.3 busy | peak 63.2 | cap 50
-CPU allocation         67 reserved (67 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1021.9356 core-h | now 38.5 busy | peak 63.2 | cap 50
+CPU allocation         74 reserved (74 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      154.59 GB | cap 500 GB
-Project disk           368.94 GB | cap 600 GB
+Project disk           370.48 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   50 | within limits | reasoning floor xhigh; validation and
+Active worker groups   60 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  Full catalog published (December 6 images). Grades for BP,
-                       MUSIC, CS and multi-CMT are in the program since December 11.
-                       Only arrays of grade A are combined. The new multi-CMT method
-                       has solutions for 130 earthquakes of M7.5 and larger.
+Phase                  All catalog images are being made again (edition of December
+                       11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
+                       Only arrays of grade A are combined. A deconvolution that takes
+                       the smearing out of BP images is in development.
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 123/401 outcomes | 17 verified on
+BP, MUSIC and CS        Full-resolution catalog 142/401 outcomes | 52 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -41,31 +41,31 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog images date from December 6. Only the 2021 Chignik
-                       images use the stations gained on December 9-10 (489,259 to
-                       581,570 usable records).
-Questions for operator  1) Confirm the rule: an array gets grade D when the image of
-                       one point is larger than the map? 2) One vote per region when P
-                       waves are matched, with 10 km spacing? 3) Which rupture-speed
-                       rule? 4) The new event-page layout (28 examples)? 5) Let the
-                       W-phase source move below M7.5, for the magnitude only? Then
-                       the catalog images are made again once. |
+Current constraint     The catalog images are being made again with the stations
+                       gained on December 9-10, the new matching rule and the grades.
+                       Finished earthquakes are uploaded as they come. Others still
+                       show the images of December 6.
+Questions for operator  1) Is the deconvolution good enough to become a standard
+                       result? 2) Wider maps below M7.5? 3) Which rupture-speed rule?
+                       4) The new event-page layout (28 examples)? 5) Let the W-phase
+                       source move at every magnitude, for the magnitude only? |
                        Current_sticking_points.md
 Full catalog and validation published.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         Papers: when .status/papers/catalog_run.py ends (401
-                       earthquakes), run .status/papers/finish.sh, check the numbers,
-                       and publish to claude_review/Papers. Then, after the decisions
-                       below: the catalog images again, once, with the new stations,
-                       the new page layout and the new array rules.
+Next milestone         Standing order (December 11): finish the deconvolution, assess
+                       every result of the new edition, improve what is weak, test it,
+                       and make all images again, without waiting. Plan:
+                       .status/PLAN_2026-12-11.md. Running: paired_catalog.py
+                       run-with-cs (edition full-2026-12-11), decon/whole.py,
+                       band-test/run.sh.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,083 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,119 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
@@ -76,17 +76,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 17:39 UTC
-Active time            6.68 h, of which 1.76 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 17:50 UTC
+Active time            6.73 h, of which 1.78 h thinking (running commands not
             included)
-Cost at API prices     $229.42 for the tokens used, at published prices
-Commands run           1,758
-5-hour limit           35% used now | highest 100% | 1.7 h above 80% since 2026-12-10
-Weekly limit           22% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $231.94 for the tokens used, at published prices
+Commands run           1,784
+5-hour limit           41% used now | highest 100% | 1.7 h above 80% since 2026-12-10
+Weekly limit           23% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              2.55            0.60              $87.39      528
+opus-5-5 / xhigh              2.60            0.61              $89.91      552
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -152,5 +152,10 @@ What Claude did
             investigator's proposal into the program.
 2026-12-11  Started the recalculation of all catalog images with the new stations,
             matching rule and grades.
+2026-12-11  Developed a deconvolution that takes the smearing of the array out of BP
+            images, tested it on 156 known ruptures and 122 real arrays, and added it
+            to the program.
+2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
+            and the memory limit that restarted some earthquakes.
 
 ```
