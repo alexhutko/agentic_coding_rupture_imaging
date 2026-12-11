@@ -1,3 +1,4 @@
 array_or_aftershock	assessment
+Nearby earthquake search	prior 8 (Previously selected earthquakes on disk), after 0 (Previously selected earthquakes on disk)
 usp0006xpk	Earthquake records unavailable (FileNotFoundError)
 NA_az335	Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.

@@ -5,6 +5,6 @@ common	third_root_BP	0.2	20	20	19	111
 common	MUSIC	0.05	111	27	26	111
 common	MUSIC	0.1	111	26	25	111
 common	MUSIC	0.2	29	24	23	111
-common	CS	0.05	25	25	14	111
-common	CS	0.1	24	24	13	111
-common	CS	0.2	21	21	12	111
+common	CS	0.05	25	25	13	111
+common	CS	0.1	24	24	12	111
+common	CS	0.2	20	20	10	111

@@ -1,0 +1,63 @@
+array	station	latitude	longitude	reason
+NA_az335	BK.KCC..BHZ	37.3236	-119.3187	SNR below 2.0
+NA_az335	CI.SRN..BHZ	33.8285	-117.7894	SNR below 2.0
+NA_az335	IU.HRV..BHZ	42.5064	-71.5583	ambiguous first P arrival
+NA_az335	IU.PAYG.00.BHZ	-0.6742	-90.2861	ambiguous first P arrival
+NA_az335	NM.UALR..BHZ	34.7751	-92.3429	polarity reversed
+NA_az335	NM.UTMT..BHZ	36.3421	-88.8654	ambiguous first P arrival
+NA_az335	US.AAM..BHZ	42.3012	-83.6567	SNR below 2.0
+NA_az335	US.CBKS..BHZ	38.8140	-99.7374	ambiguous first P arrival
+NA_az335	US.JCT..BHZ	30.4794	-99.8022	polarity reversed
+NA_az335	US.MYNC..BHZ	35.0739	-84.1279	SNR below 2.0
+NA_az335	US.OXF..BHZ	34.5118	-89.4092	ambiguous first P arrival
+NA_az335	US.RSSD.00.BHZ	44.1204	-104.0360	SNR below 2.0
+NA_az335	US.WCI..BHZ	38.2290	-86.2938	SNR below 2.0
+NA_az335	XK.N24.01.BHZ	40.2097	-106.7770	SNR below 2.0
+NA_az335	XM.NM14.01.BHZ	32.9068	-104.7594	polarity reversed
+NA_az335	XM.NM17.01.BHZ	33.2566	-105.1734	SNR below 2.0
+NA_az335	XS.N01..BHZ	46.2810	-109.4110	polarity reversed
+NA_az335	XS.N02..BHZ	46.2510	-109.2050	polarity reversed
+NA_az335	XS.N04..BHZ	46.2050	-108.5400	polarity reversed
+NA_az335	XS.N05..BHZ	46.2500	-108.3000	polarity reversed
+NA_az335	XS.N06..BHZ	46.4160	-109.5190	polarity reversed
+NA_az335	XS.N07..BHZ	46.4430	-109.2360	polarity reversed
+NA_az335	XS.N09..BHZ	46.5130	-108.5910	polarity reversed
+NA_az335	XS.N10..BHZ	46.6090	-109.1930	polarity reversed
+NA_az335	XS.N11..BHZ	46.6720	-108.8850	polarity reversed
+NA_az335	XS.N12..BHZ	46.6490	-108.6500	polarity reversed
+NA_az335	XS.S01..BHZ	45.1830	-109.2190	polarity reversed
+NA_az335	XS.S02..BHZ	45.2680	-108.7690	polarity reversed
+NA_az335	XS.S03..BHZ	45.3840	-109.4340	polarity reversed
+NA_az335	XS.S04..BHZ	45.3840	-109.1820	polarity reversed
+NA_az335	XS.S05..BHZ	45.4140	-108.9400	polarity reversed
+NA_az335	XS.S06..BHZ	45.5770	-108.6080	polarity reversed
+NA_az335	XS.S07..BHZ	45.5740	-109.7440	polarity reversed
+NA_az335	XS.S09..BHZ	45.5570	-109.2010	polarity reversed
+NA_az335	XS.S10..BHZ	45.6170	-108.8700	polarity reversed
+NA_az335	XS.S11..BHZ	45.5790	-108.6070	polarity reversed
+NA_az335	XS.S13..BHZ	45.7450	-109.4340	polarity reversed
+NA_az335	XS.S14..BHZ	45.7860	-109.1850	polarity reversed
+NA_az335	XS.S15..BHZ	45.8270	-108.8180	polarity reversed
+NA_az335	XS.S16..BHZ	45.8390	-108.5760	polarity reversed
+NA_az335	XS.S17..BHZ	45.8000	-108.2500	polarity reversed
+NA_az335	XS.S18..BHZ	45.9540	-109.4980	polarity reversed
+NA_az335	XS.S19..BHZ	46.0780	-109.1500	polarity reversed
+NA_az335	XS.S20..BHZ	46.0620	-108.9400	polarity reversed
+NA_az335	XS.S21..BHZ	45.9500	-108.6000	polarity reversed
+NA_az335	XS.S22..BHZ	46.0010	-108.2900	polarity reversed
+NA_az335	XY.BANE.01.BHZ	9.9292	-84.9564	polarity reversed
+NA_az335	XY.COND.01.BHZ	10.5798	-85.6736	polarity reversed
+NA_az335	XY.GRAN.01.BHZ	10.3404	-85.8458	polarity reversed
+NA_az335	XY.GUAI.01.BHZ	10.2702	-85.5105	polarity reversed
+NA_az335	XY.HATA.01.BHZ	10.4343	-85.2848	ambiguous first P arrival
+NA_az335	XY.INDI.01.BHZ	9.8647	-85.5022	polarity reversed
+NA_az335	XY.MARB.01.BHZ	10.0630	-85.7544	polarity reversed
+NA_az335	XY.PNCB.01.BHZ	9.5895	-85.0917	polarity reversed
+NA_az335	XY.SARO.01.BHZ	10.8390	-85.6094	polarity reversed
+NA_az335	YH.G01..BHZ	-0.8940	-89.6085	low correlation with aligned P stack
+NA_az335	YH.G02B..BHZ	-1.3711	-89.7430	ambiguous first P arrival
+NA_az335	YH.G03..BHZ	-1.2782	-90.4813	low correlation with aligned P stack
+NA_az335	YH.G04B..BHZ	-0.1699	-90.8221	ambiguous first P arrival
+NA_az335	YH.G05..BHZ	0.1360	-91.3772	low correlation with aligned P stack
+NA_az335	YH.G09..BHZ	0.3195	-89.9528	low correlation with aligned P stack
+NA_az335	ZG.PPP4..HHZ	19.0528	-98.6290	polarity reversed
