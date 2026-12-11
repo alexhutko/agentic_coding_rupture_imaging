@@ -6,7 +6,7 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-11 20:40:00 UTC
+RUPTURE IMAGING   2026-12-11 20:50:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -16,13 +16,13 @@ Claude current limits used: 5-hour 11% | weekly 33% | read 2026-12-11 20:35 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1135.4926 core-h | now 25.8 busy | peak 63.2 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1138.6451 core-h | now 10.0 busy | peak 63.2 | cap 50
+CPU allocation         18 reserved (18 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      158.27 GB | cap 500 GB
-Project disk           402.44 GB | cap 600 GB
+Project disk           403.42 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   27 | within limits | reasoning floor xhigh; validation and
+Active worker groups   11 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  All catalog images are being made again (edition of December
@@ -33,7 +33,7 @@ Catalog                401 events = 9 original references + 2 additional compari
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 375/401 outcomes | 374 verified on
+BP, MUSIC and CS        Full-resolution catalog 391/401 outcomes | 385 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -68,7 +68,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,688 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,780 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
