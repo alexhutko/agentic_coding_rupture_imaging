@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us1000ha9t	72	70	21	21	18	15
-usb000sqr9	72	31	1	1	1	0
-usb000s0y3	72	28	2	2	2	0
-usb000scuj	72	27	20	19	2	2
-us20005zm3	72	34	0	0	0	0
-us1000hq7w	72	70	57	37	35	35
-us20002b2k	72	28	8	6	6	3
-us10002mhg	72	31	29	29	29	29
+us1000ha9t	100	44	14	13	12	9
+us10002mhg	100	19	17	17	17	17
+us20002b2k	100	15	5	3	3	3
+us1000hq7w	100	43	35	22	19	19
+usb000scuj	100	17	12	10	0	0
+usb000sqr9	100	17	0	0	0	0
+us20005zm3	100	20	0	0	0	0
+usb000s0y3	100	15	2	2	2	0

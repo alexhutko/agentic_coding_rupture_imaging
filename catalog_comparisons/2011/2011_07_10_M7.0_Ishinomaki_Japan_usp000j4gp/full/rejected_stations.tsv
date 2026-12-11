@@ -1,0 +1,262 @@
+array	station	latitude	longitude	reason
+AK_az000	1E.AXF..BHZ	78.8800	-75.7833	SNR below 2.0
+EU_az330	1M.D37.00.HHZ	53.4500	-7.4836	ambiguous first P arrival
+AU_az180	1P.BA03..BHZ	-41.1987	145.8411	SNR below 2.0
+AU_az180	1P.BA05..BHZ	-41.0501	147.5069	ambiguous first P arrival
+AU_az180	1P.BA06..BHZ	-40.8996	148.1761	SNR below 2.0
+AU_az180	1P.BA07..BHZ	-40.4255	148.3115	SNR below 2.0
+AU_az180	1P.BA08..BHZ	-39.7744	147.9660	SNR below 2.0
+AU_az180	1P.BA10..BHZ	-40.0570	144.0289	SNR below 2.0
+AU_az180	1P.BA12..BHZ	-37.6618	149.4118	SNR below 2.0
+AU_az180	1P.BA13..BHZ	-37.6282	148.8277	polarity reversed
+AU_az180	1P.BA16..BHZ	-38.5311	146.6427	SNR below 2.0
+AU_az180	1P.BA24..BHZ	-38.2556	142.5410	SNR below 2.0
+NA_az040	2D.OBS03..BHZ	33.0129	-118.9574	low-band CC below 0.60
+NA_az040	2D.OBS06..BHZ	32.7770	-119.8578	SNR below 2.0
+NA_az040	2D.OBS07..BHZ	32.7422	-120.7265	ambiguous first P arrival
+NA_az040	2D.OBS08..BHZ	32.6545	-121.3425	ambiguous first P arrival
+NA_az040	2D.OBS09..BHZ	33.4086	-121.5072	SNR below 2.0
+NA_az040	2D.OBS11..BHZ	32.6645	-122.3016	SNR below 2.0
+NA_az040	2D.OBS12..BHZ	32.6448	-123.0883	SNR below 2.0
+NA_az040	2D.OBS13..BHZ	32.6550	-123.8286	SNR below 2.0
+NA_az040	2D.OBS15..BHZ	33.3157	-124.6472	polarity reversed
+NA_az040	2D.OBS16..BHZ	34.0114	-124.6384	SNR below 2.0
+NA_az040	2D.OBS17..BHZ	33.9870	-123.8400	SNR below 2.0
+NA_az040	2D.OBS19..BHZ	33.3021	-123.0373	SNR below 2.0
+NA_az040	2D.OBS20..BHZ	34.0110	-123.0326	SNR below 2.0
+NA_az040	2D.OBS21..BHZ	34.0328	-122.2863	polarity reversed
+NA_az040	2D.OBS22..BHZ	34.0978	-121.6617	low-band CC below 0.60
+NA_az040	2D.OBS23..BHZ	34.1485	-121.0862	low correlation with aligned P stack
+NA_az040	2D.OBS24..BHZ	33.4427	-120.8590	low-band CC below 0.60
+NA_az040	2D.OBS25..BHZ	33.5233	-120.4597	SNR below 2.0
+EU_az330	2J.PR02.00.HHZ	43.8586	12.1569	polarity reversed
+EU_az330	4F.FLAT..BHZ	65.1828	-16.4980	ambiguous first P arrival
+EU_az330	4F.HELI..BHZ	65.1988	-16.2184	low correlation with aligned P stack
+EU_az330	4F.HRIM..BHZ	64.8963	-16.9792	ambiguous first P arrival
+EU_az330	4F.HRUR..BHZ	65.1558	-16.6755	ambiguous first P arrival
+EU_az330	4F.KOLL..BHZ	65.2902	-16.5673	ambiguous first P arrival
+EU_az330	4F.MOFO..BHZ	64.9844	-16.6512	polarity reversed
+EU_az330	4F.MYVO..BHZ	65.1555	-16.3690	ambiguous first P arrival
+EU_az330	4F.UTYR..BHZ	65.0360	-16.3187	polarity reversed
+EU_az330	4F.VADA..BHZ	64.9949	-16.5382	ambiguous first P arrival
+EU_az330	4F.VEGG..BHZ	65.3821	-16.3747	ambiguous first P arrival
+EU_az330	5T.IA001..HHZ	54.2277	-10.0068	ambiguous first P arrival
+EU_az330	5T.IA002..HHZ	54.3530	-8.5189	ambiguous first P arrival
+EU_az330	5T.IA003..HHZ	53.0942	-7.9202	ambiguous first P arrival
+EU_az330	5T.IA004..HHZ	53.1188	-8.7468	ambiguous first P arrival
+EU_az330	5T.IA005..HHZ	52.0786	-9.1912	ambiguous first P arrival
+EU_az330	5T.IA006..HHZ	52.5093	-8.5304	ambiguous first P arrival
+EU_az330	5T.IA007..HHZ	52.1690	-7.4403	ambiguous first P arrival
+EU_az330	5T.IA008..HHZ	54.0875	-6.2644	ambiguous first P arrival
+EU_az330	5T.IAD01..HHZ	52.8037	-9.3502	low correlation with aligned P stack
+EU_az330	5T.IAD18..HHZ	53.6428	-8.2613	ambiguous first P arrival
+EU_az330	5T.IAD23..HHZ	52.7260	-7.8772	ambiguous first P arrival
+EU_az330	5T.IAD38..HHZ	51.7982	-8.2501	ambiguous first P arrival
+EU_az330	5T.IAP07..HHZ	51.4965	-9.3764	ambiguous first P arrival
+EU_az330	5T.IAVAL..HHZ	51.9396	-10.2440	ambiguous first P arrival
+EU_az330	6E.ANAF..HHZ	36.3581	25.7783	SNR below 2.0
+EU_az330	6E.TIL3..HHZ	36.4240	27.3713	ambiguous first P arrival
+EU_az330	6G.KTD..HHZ	52.4917	12.8712	SNR below 2.0
+AU_az180	9G.T020..HHZ	-41.1461	175.3850	polarity reversed
+AU_az180	AU.AS31..BHZ	-23.6660	133.9040	polarity reversed
+AU_az180	AU.BBOO..BHZ	-32.8102	136.0588	ambiguous first P arrival
+AU_az180	AU.CMSA..BHZ	-31.5375	145.6916	polarity reversed
+AU_az180	AU.CNB..BHZ	-35.3150	149.3633	polarity reversed
+AU_az180	AU.HTT..BHZ	-33.4306	138.9217	polarity reversed
+AU_az180	AU.MOO..BHZ	-42.4417	147.1903	low correlation with aligned P stack
+AU_az180	AU.MUN..BHZ	-31.9783	116.2120	ambiguous first P arrival
+AU_az180	AU.NFK..BHZ	-29.0433	167.9389	SNR below 2.0
+AU_az180	AU.WB2..BHZ	-19.9428	134.3511	polarity reversed
+AU_az230	AU.XMI..BHZ	-10.4501	105.6884	ambiguous first P arrival
+NA_az040	AV.AKGG..BHZ	54.1979	-165.9936	low correlation with aligned P stack
+NA_az040	AV.AKLV..BHZ	54.1618	-165.9576	low correlation with aligned P stack
+NA_az040	AV.SSBA..BHZ	54.7718	-164.1265	SNR below 2.0
+NA_az040	BK.MOBB.00.BHZ	36.6907	-122.1660	polarity reversed
+NA_az040	CC.SWFL..BHZ	46.1887	-122.2020	polarity reversed
+NA_az040	CI.LTP..HHZ	33.8811	-118.1757	SNR below 2.0
+NA_az040	CI.PDR..HHZ	33.9627	-118.4370	SNR below 2.0
+NA_az040	CI.SMS..HHZ	34.0144	-118.4562	SNR below 2.0
+NA_az040	CN.BMBC..BHZ	56.0449	-122.1336	SNR below 2.0
+NA_az040	CN.HOPB..HHZ	49.3872	-121.4206	polarity reversed
+NA_az040	CN.YUK7..HHZ	60.5307	-138.1399	polarity reversed
+AK_az000	DK.NRS..HHZ	61.1595	-45.4188	polarity reversed
+EU_az330	DK.SCO..HHZ	70.4856	-21.9497	polarity reversed
+EU_az330	EI.DSB..BHZ	53.2452	-6.3762	ambiguous first P arrival
+EU_az330	EI.IDGL..BHZ	55.0730	-7.5100	ambiguous first P arrival
+EU_az330	EI.IGLA..BHZ	53.4195	-9.3750	low correlation with aligned P stack
+EU_az330	EI.IWEX..BHZ	52.3743	-6.7745	ambiguous first P arrival
+EU_az330	EI.VAL..BHZ	51.9394	-10.2442	ambiguous first P arrival
+AU_az230	GE.BKB..BHZ	-1.1073	116.9048	ambiguous first P arrival
+AU_az230	GE.CISI..BHZ	-7.5557	107.8153	ambiguous first P arrival
+EU_az330	GE.DSB..BHZ	53.2452	-6.3762	ambiguous first P arrival
+AU_az230	GE.JAGI..BHZ	-8.4702	114.1521	ambiguous first P arrival
+AU_az230	GE.LUWI..BHZ	-1.0418	122.7717	polarity reversed
+AU_az230	GE.MMRI..BHZ	-8.6357	122.2376	polarity reversed
+AU_az230	GE.SANI..BHZ	-2.0496	125.9881	polarity reversed
+AU_az230	GE.UGM..BHZ	-7.9125	110.5231	ambiguous first P arrival
+EU_az330	GE.VAL..BHZ	51.9394	-10.2442	ambiguous first P arrival
+EU_az330	GR.GOR1..HHZ	52.9903	11.3075	ambiguous first P arrival
+EU_az330	GR.LDAU..HHZ	49.1822	8.1268	flat trace
+EU_az330	GU.RORO..HHZ	44.1125	8.0667	polarity reversed
+EU_az330	GU.STV..HHZ	44.2451	7.3263	ambiguous first P arrival
+EU_az330	HA.AXAR..HHZ	38.7664	22.6590	SNR below 2.0
+EU_az330	HE.KEF..HHZ	62.1667	24.8670	flat trace
+EU_az330	HE.KEV..HHZ	69.7565	27.0036	SNR below 2.0
+EU_az330	HL.RDO..HHZ	41.1450	25.5355	SNR below 2.0
+EU_az330	II.ESK.00.BHZ	55.3167	-3.2050	low correlation with aligned P stack
+AU_az230	II.KAPI.00.BHZ	-5.0142	119.7517	ambiguous first P arrival
+AU_az180	II.TAU.00.BHZ	-42.9082	147.3210	polarity reversed
+AU_az180	IU.SNZO.00.BHZ	-41.3087	174.7043	ambiguous first P arrival
+EU_az330	IV.BDI..HHZ	44.0624	10.5970	ambiguous first P arrival
+EU_az330	IV.CAR1..HHZ	39.2534	16.2114	ambiguous first P arrival
+EU_az330	IV.GATE..HHZ	41.5131	14.9102	polarity reversed
+EU_az330	IV.VARE..HHZ	45.8677	8.7700	low correlation with aligned P stack
+EU_az330	KO.CTYL..BHZ	41.4760	28.2897	SNR below 2.0
+EU_az330	KO.LAP..BHZ	40.3703	26.7593	polarity reversed
+EU_az330	KZ.ABKAR..BHZ	49.2556	59.9431	response removal failed
+AS_az280	KZ.KKAR..BHZ	43.1034	70.5115	response removal failed
+AS_az280	KZ.MKAR..BHZ	46.7937	82.2904	response removal failed
+EU_az330	MN.BNI..HHZ	45.0520	6.6780	SNR below 2.0
+AU_az230	MY.KKM..BHZ	6.0443	116.2147	ambiguous first P arrival
+AU_az230	MY.KSM..BHZ	1.4733	110.3083	ambiguous first P arrival
+AU_az230	MY.LDM..BHZ	5.1777	118.4980	ambiguous first P arrival
+AU_az230	MY.SBM..BHZ	2.4529	112.2140	ambiguous first P arrival
+NA_az040	NC.KCPB..HHZ	39.6863	-123.5824	SNR below 2.0
+NA_az040	NC.KEB..HHZ	42.8722	-124.3343	flat trace
+NA_az040	NC.KMPB..HHZ	40.4172	-124.1208	SNR below 2.0
+EU_az330	NI.POLC..HHZ	46.0266	12.5005	polarity reversed
+EU_az330	NL.CHA1.00.HHZ	51.5043	4.9212	SNR below 2.0
+EU_az330	NL.CHA2.00.HHZ	51.5043	4.9212	SNR below 2.0
+EU_az330	NL.CHA3.00.HHZ	51.5043	4.9212	SNR below 2.0
+EU_az330	NL.ENM1.00.HHZ	53.4064	6.4817	polarity reversed
+EU_az330	NL.ENM2.00.HHZ	53.4064	6.4817	SNR below 2.0
+EU_az330	NL.ENM3.00.HHZ	53.4064	6.4817	SNR below 2.0
+EU_az330	NL.ENM4.00.HHZ	53.4064	6.4817	SNR below 2.0
+EU_az330	NL.ENV1.00.HHZ	52.8944	6.6337	polarity reversed
+EU_az330	NL.FDG1.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az330	NL.FDG2.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az330	NL.FDG3.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az330	NL.FDG4.00.HHZ	53.2562	5.5481	polarity reversed
+EU_az330	NL.FSW2.00.HHZ	53.2135	7.1195	ambiguous first P arrival
+EU_az330	NL.HWF1.00.HHZ	53.0710	6.3512	polarity reversed
+EU_az330	NL.HWF2.00.HHZ	53.0710	6.3512	polarity reversed
+EU_az330	NL.HWF3.00.HHZ	53.0710	6.3512	polarity reversed
+EU_az330	NL.HWF4.00.HHZ	53.0710	6.3512	polarity reversed
+EU_az330	NL.NIW1.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az330	NL.NIW2.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az330	NL.NIW3.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az330	NL.NIW4.00.HHZ	53.3548	6.0430	polarity reversed
+EU_az330	NL.OTL1.00.HHZ	52.6289	4.8227	SNR below 2.0
+EU_az330	NL.PPB1.00.HHZ	52.6526	4.6700	SNR below 2.0
+EU_az330	NL.PPB2.00.HHZ	52.6526	4.6700	SNR below 2.0
+EU_az330	NL.PPB3.00.HHZ	52.6526	4.6700	SNR below 2.0
+EU_az330	NL.PPB4.00.HHZ	52.6526	4.6700	SNR below 2.0
+EU_az330	NL.SPY2.00.HHZ	53.4098	6.7838	polarity reversed
+EU_az330	NL.SPY3.00.HHZ	53.4098	6.7838	polarity reversed
+EU_az330	NL.SUH1.00.HHZ	53.2113	6.2110	polarity reversed
+EU_az330	NL.SUH2.00.HHZ	53.2113	6.2110	polarity reversed
+EU_az330	NL.SUH4.00.HHZ	53.2113	6.2110	polarity reversed
+EU_az330	NL.VBG3.00.HHZ	52.5440	6.6693	polarity reversed
+EU_az330	NL.VBG4.00.HHZ	52.5440	6.6693	polarity reversed
+EU_az330	NL.VKB..HHZ	50.8669	5.7847	SNR below 2.0
+EU_az330	NL.WDB1.00.HHZ	53.2083	6.7355	low correlation with aligned P stack
+EU_az330	NL.WIT..BHZ	52.8135	6.6695	polarity reversed
+EU_az330	NL.WMH1.00.HHZ	52.7096	4.7498	SNR below 2.0
+EU_az330	NL.WMH2.00.HHZ	52.7096	4.7498	SNR below 2.0
+EU_az330	NL.WMH3.00.HHZ	52.7096	4.7498	SNR below 2.0
+EU_az330	NL.WMH4.00.HHZ	52.7096	4.7498	SNR below 2.0
+EU_az330	NL.WYN1.00.HHZ	53.1995	5.4578	SNR below 2.0
+EU_az330	NL.WYN2.00.HHZ	53.1995	5.4578	polarity reversed
+EU_az330	NL.WYN3.00.HHZ	53.1995	5.4578	polarity reversed
+EU_az330	NL.ZL24.00.HHZ	53.0921	6.7533	ambiguous first P arrival
+EU_az330	NL.ZLV0.00.HHZ	53.0921	6.7533	ambiguous first P arrival
+EU_az330	NL.ZWE1.00.HHZ	53.1885	5.6045	ambiguous first P arrival
+EU_az330	NL.ZWE2.00.HHZ	53.1885	5.6045	ambiguous first P arrival
+EU_az330	NR.NE001..BHZ	52.5177	4.7433	SNR below 2.0
+EU_az330	NR.NE013..BHZ	51.3854	3.4946	SNR below 2.0
+EU_az330	NS.BER.00.HHZ	60.3845	5.3295	ambiguous first P arrival
+EU_az330	NS.BJO1.00.HHZ	74.5037	19.0038	ambiguous first P arrival
+EU_az330	NS.DOMB.00.HHZ	62.0732	9.1122	ambiguous first P arrival
+EU_az330	NS.FOO.00.HHZ	61.5973	5.0427	ambiguous first P arrival
+EU_az330	NS.HOPEN.00.HHZ	76.5083	25.0108	ambiguous first P arrival
+EU_az330	NS.LOF.00.HHZ	68.1325	13.5398	ambiguous first P arrival
+EU_az330	NS.MOL.00.HHZ	62.5700	7.5468	ambiguous first P arrival
+AU_az180	NZ.HIZ.10.HHZ	-38.5129	174.8557	SNR below 2.0
+AU_az180	NZ.KHZ.10.HHZ	-42.4160	173.5390	SNR below 2.0
+AU_az180	NZ.RPZ.10.HHZ	-43.7146	171.0539	SNR below 2.0
+EU_az330	PL.HSPB..HHZ	77.0019	15.5332	ambiguous first P arrival
+AU_az230	PS.PSI..BHZ	2.6938	98.9237	ambiguous first P arrival
+EU_az330	RO.AMRR..HHZ	44.6102	27.3351	polarity reversed
+EU_az330	RO.BURAR..BHZ	47.6440	25.2002	polarity reversed
+EU_az330	RO.GHRR..HHZ	46.0605	27.4080	SNR below 2.0
+NA_az040	TA.Y22E..BHZ	34.0742	-106.9208	SNR below 2.0
+AU_az230	TM.NONG..BHZ	18.0635	103.1457	ambiguous first P arrival
+AU_az230	TM.SRDT..BHZ	14.3948	99.1212	ambiguous first P arrival
+AU_az230	TM.SRIT..BHZ	8.5955	99.6020	SNR below 2.0
+AU_az230	TM.TMDB..BHZ	13.6684	100.6068	SNR below 2.0
+EU_az330	UK.FULS..BHZ	51.3325	-0.7355	polarity reversed
+EU_az330	UK.STED..BHZ	50.7370	-1.9645	ambiguous first P arrival
+NA_az040	US.EGMT.00.BHZ	48.0240	-109.7547	SNR below 2.0
+NA_az040	US.ELK..BHZ	40.7448	-115.2388	polarity reversed
+NA_az040	UW.GRCC..BHZ	47.3124	-122.1803	polarity reversed
+NA_az040	UW.HOOD..BHZ	45.3223	-121.6509	polarity reversed
+EU_az330	VI.ISKR..BHZ	64.5600	-18.3860	polarity reversed
+NA_az040	X5.CHIN..BHZ	62.6367	-74.2360	SNR below 2.0
+NA_az040	X5.CRLN..BHZ	64.1888	-83.3478	ambiguous first P arrival
+EU_az330	X7.PY44.00.HHZ	47.0250	-1.9060	SNR below 2.0
+EU_az330	X7.PY47.00.HHZ	47.9500	-4.2210	low correlation with aligned P stack
+NA_az040	XD.A13..BHZ	32.6564	-116.1870	SNR below 2.0
+NA_az040	XF.GOAT..HHZ	60.1369	-141.4530	SNR below 2.0
+NA_az040	XF.GONR..HHZ	60.2147	-141.3958	ambiguous first P arrival
+NA_az040	XF.LUPN..HHZ	60.1592	-141.3479	SNR below 2.0
+NA_az040	XM.NL01..HHZ	55.9998	-161.2021	SNR below 2.0
+NA_az040	XM.PH01..HHZ	56.9248	-158.6587	SNR below 2.0
+NA_az040	XT.L28..BHZ	44.4546	-118.7766	ambiguous first P arrival
+NA_az040	Y5.CLA..BHZ	50.0100	-113.5200	SNR below 2.0
+NA_az040	Y5.CZA..BHZ	52.4900	-110.8600	response removal failed
+NA_az040	Y5.RW1..BHZ	58.8529	-113.1759	response removal failed
+NA_az040	Y5.RW2..BHZ	53.3497	-111.7452	response removal failed
+NA_az040	Y5.RW3..BHZ	54.4415	-113.6503	response removal failed
+NA_az040	Y5.RW4..BHZ	53.8006	-114.5507	response removal failed
+NA_az040	Y5.RW5..BHZ	54.2043	-113.5570	response removal failed
+EU_az330	YB.IF01..HHZ	62.3595	-6.5275	ambiguous first P arrival
+EU_az330	YB.IF02..HHZ	62.2255	-6.6135	ambiguous first P arrival
+EU_az330	YB.IF03..HHZ	62.1027	-6.6684	ambiguous first P arrival
+EU_az330	YB.IF04..HHZ	62.2785	-6.8547	ambiguous first P arrival
+EU_az330	YB.IF05..HHZ	62.2930	-7.0681	ambiguous first P arrival
+EU_az330	YB.IF06..HHZ	62.1693	-7.1744	ambiguous first P arrival
+EU_az330	YB.IF07..HHZ	62.0191	-6.8299	low correlation with aligned P stack
+EU_az330	YB.IF08..HHZ	62.0945	-7.4060	ambiguous first P arrival
+EU_az330	YB.IF09..HHZ	61.8808	-6.8456	ambiguous first P arrival
+EU_az330	YB.IF10..HHZ	61.7934	-6.7461	ambiguous first P arrival
+EU_az330	YB.IF12..HHZ	61.3979	-6.6905	ambiguous first P arrival
+NA_az040	YU.EMR.01.HHZ	38.0605	-121.4993	ambiguous first P arrival
+EU_az330	YY.BLAF..BHZ	65.4887	-16.7979	low correlation with aligned P stack
+EU_az330	YY.BUNG..BHZ	65.8970	-16.7748	ambiguous first P arrival
+EU_az330	YY.BURF..BHZ	65.6022	-16.6863	ambiguous first P arrival
+EU_az330	YY.DRUM..BHZ	65.6022	-16.8369	ambiguous first P arrival
+EU_az330	YY.GUDF..BHZ	65.9134	-16.9668	low correlation with aligned P stack
+EU_az330	YY.K006..BHZ	65.7873	-16.9861	polarity reversed
+EU_az330	YY.K008..BHZ	65.7972	-16.7903	polarity reversed
+EU_az330	YY.K010..BHZ	65.7419	-16.9555	low correlation with aligned P stack
+EU_az330	YY.K030..BHZ	65.7503	-16.8236	ambiguous first P arrival
+EU_az330	YY.K040..BHZ	65.7399	-16.7754	polarity reversed
+EU_az330	YY.K050..BHZ	65.7372	-16.7366	polarity reversed
+EU_az330	YY.K060..BHZ	65.7287	-16.8065	ambiguous first P arrival
+EU_az330	YY.K071..BHZ	65.7294	-16.7758	ambiguous first P arrival
+EU_az330	YY.K080..BHZ	65.7218	-16.7353	polarity reversed
+EU_az330	YY.K110..BHZ	65.7205	-16.6902	low correlation with aligned P stack
+EU_az330	YY.K120..BHZ	65.7062	-16.8267	ambiguous first P arrival
+EU_az330	YY.K160..BHZ	65.6998	-16.7005	polarity reversed
+EU_az330	YY.K170..BHZ	65.6876	-16.6715	polarity reversed
+EU_az330	YY.K200..BHZ	65.6944	-16.7654	ambiguous first P arrival
+EU_az330	YY.K219..BHZ	65.6746	-16.8743	low correlation with aligned P stack
+EU_az330	YY.K230..BHZ	65.6552	-16.8638	low correlation with aligned P stack
+EU_az330	YY.K250..BHZ	65.6591	-16.7765	low correlation with aligned P stack
+EU_az330	YY.KODA..BHZ	65.3632	-16.8438	low correlation with aligned P stack
+EU_az330	YY.SKOG..BHZ	65.5779	-16.5044	polarity reversed
+EU_az330	YY.VIKI..BHZ	66.0781	-16.8294	polarity reversed
+AU_az180	ZN.BAYA..BHZ	-9.6057	149.4745	SNR below 2.0
+AU_az180	ZN.DIOD..BHZ	-9.4385	150.1856	low correlation with aligned P stack
+AU_az180	ZN.MAYA..BHZ	-9.9483	150.8808	low correlation with aligned P stack
+EU_az330	ZW.J08S..HHZ	55.1281	9.0914	polarity reversed
