@@ -1,6 +1,6 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000907e	12	0	0	0	0	0
-usp0009se9	12	12	0	0	0	0
-usp0009sxp	12	10	0	0	0	0
-usp000898b	12	0	0	0	0	0
-usp00086wp	12	0	0	0	0	0
+usp000907e	11	0	0	0	0	0
+usp0009se9	11	10	0	0	0	0
+usp0009sxp	11	8	0	0	0	0
+usp000898b	11	0	0	0	0	0
+usp00086wp	11	0	0	0	0	0

@@ -1,7 +1,7 @@
 array_or_aftershock	assessment
-NA_az035	2 eligible nearby earthquakes
-AS_az315	2 eligible nearby earthquakes
-AU_az170	2 eligible nearby earthquakes
-PAC_az080	2 eligible nearby earthquakes
-WA_az310	2 eligible nearby earthquakes
-GLOBAL_LF	2 eligible nearby earthquakes
+Nearby earthquake search	prior 1 (Previously selected earthquakes on disk), after 1 (Previously selected earthquakes on disk)
+NA_az035	2 eligible nearby earthquakes in the available archived records
+AS_az315	2 eligible nearby earthquakes in the available archived records
+AU_az170	2 eligible nearby earthquakes in the available archived records
+WA_az310	2 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	2 eligible nearby earthquakes in the available archived records
