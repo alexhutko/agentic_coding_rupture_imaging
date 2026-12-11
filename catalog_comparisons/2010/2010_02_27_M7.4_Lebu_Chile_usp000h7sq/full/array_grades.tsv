@@ -1,0 +1,4 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	NA_az345	B	A	A	92	41.3	41.8	2.2	23	19	16	second alignment failed
+yes	ANT_az175	A	A	A	44	45.5	40.1	2.2	12	8	8	none
+no	PAC_az245	D	B	D	23	11.1	29.5	12.8	11	2	2	distance range 11°; the image of one point is larger than the map; weak signal

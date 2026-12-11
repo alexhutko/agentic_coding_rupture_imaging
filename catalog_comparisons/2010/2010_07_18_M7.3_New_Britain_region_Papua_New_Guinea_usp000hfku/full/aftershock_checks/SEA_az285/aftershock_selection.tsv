@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000hg7d	16	13	2	2	2	0
-usp000hfsj	16	11	2	2	2	0
-usp000hj4y	16	15	1	1	1	0
-usp000hfym	16	15	0	0	0	0
-usp000hgec	16	15	0	0	0	0
-usp000hjkb	16	14	0	0	0	0
-usp000hjs4	16	11	0	0	0	0
-usp000hjyb	16	14	0	0	0	0
+usp000hg7d	11	7	0	0	0	0
+usp000hfsj	11	6	0	0	0	0
+usp000hj4y	11	9	1	1	1	0
+usp000hfym	11	9	0	0	0	0
+usp000hgec	11	9	0	0	0	0
+usp000hjkb	11	8	0	0	0	0
+usp000hjs4	11	6	0	0	0	0
+usp000hjyb	11	8	0	0	0	0
