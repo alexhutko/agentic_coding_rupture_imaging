@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 351 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,614 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 355 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,627 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,614 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,627 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -174,8 +174,8 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 5 |
 | 2010-08-10 | [33 km NW of Port-Vila, Vanuatu](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md) | 7.3 | 8 |
 | 2010-08-12 | [Ecuador](2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 6 |
-| 2010-09-03 | [19 km NE of Methven, New Zealand](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) | 7.0 | 1 |
-| 2010-09-29 | [Near the south coast of Papua, Indonesia](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) | 7.0 | 8 |
+| 2010-09-03 | [19 km NE of Methven, New Zealand](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) | 7.0 | 7 |
+| 2010-09-29 | [Near the south coast of Papua, Indonesia](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) | 7.0 | 7 |
 | 2010-10-25 | [215 km SW of Sungai Penuh, Indonesia](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md) | 7.8 | 10 |
 | 2010-12-21 | [Bonin Islands, Japan region](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) | 7.4 | 12 |
 | 2010-12-25 | [141 km W of Isangel, Vanuatu](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/full/README.md) | 7.3 | 8 |
@@ -194,7 +194,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 5 |
 | 2011-08-20 | [64 km S of Port-Vila, Vanuatu](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 6 |
 | 2011-08-24 | [64 km ESE of Contamana, Peru](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) | 7.0 | 2 |
-| 2011-09-03 | [133 km SSE of Isangel, Vanuatu](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) | 7.0 | 1 |
+| 2011-09-03 | [133 km SSE of Isangel, Vanuatu](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) | 7.0 | 9 |
 | 2011-09-15 | [Fiji region](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) | 7.3 | 8 |
 | 2011-10-21 | [Kermadec Islands region](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md) | 7.4 | 7 |
 | 2011-10-23 | [27 km NNE of Van, Turkey](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 8 |
