@@ -44,7 +44,7 @@ Sorted by date, descending.
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 9 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |
-| 2024-01-22 | [128 km WNW of Aykol, China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/full/README.md) | 7.0 | 5 |
+| 2024-01-22 | [128 km WNW of Aykol, China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/full/README.md) | 7.0 | 10 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
 | 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 9 |
 | 2023-12-02 | [19 km E of Gamut, Philippines](../2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md) | 7.6 | 8 |
@@ -88,7 +88,7 @@ Sorted by date, descending.
 | 2021-08-11 | [60 km ENE of Pondaguitan, Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) | 7.1 | 4 |
 | 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 12 |
 | 2021-05-21 | [Southern Qinghai, China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 9 |
-| 2021-03-20 | [30 km E of Ishinomaki, Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 5 |
+| 2021-03-20 | [30 km E of Ishinomaki, Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 10 |
 | 2021-03-04 | [182 km NE of Gisborne, New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 10 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 13 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 8 |
