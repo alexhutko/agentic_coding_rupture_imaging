@@ -1,12 +1,22 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AZ	3	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	8	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CI	46	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
 G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
-IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+IC	4	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+IU	6	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+NC	4	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
 PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
-TW	3	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
-XE	21	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/networks/detail/XE_2003/
-XG	10	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
-XO	7	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
-YA	9	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
-YY	3	Mariana Subdction Factory Experiment		https://www.fdsn.org/networks/detail/YY_2003/
-ZX	27	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/
+TW	2	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+XE	23	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/networks/detail/XE_2003/
+XG	7	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+XO	3	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
+XP	1	A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary	10.7914/SN/XP_2000	https://www.fdsn.org/networks/detail/XP_2000/
+YA	19	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
+YY	1	Mariana Subdction Factory Experiment		https://www.fdsn.org/networks/detail/YY_2003/
+ZL	4	David Glacier 2003-2004		https://www.fdsn.org/networks/detail/ZL_2003/
+ZX	26	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/

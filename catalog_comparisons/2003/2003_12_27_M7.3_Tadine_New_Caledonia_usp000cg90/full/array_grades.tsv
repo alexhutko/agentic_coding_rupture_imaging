@@ -1,0 +1,5 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	NEC_az320	A	A	A	82	45.9	41.3	2.7	19	12	13	none
+yes	EA_az316	A	A	A	76	24.1	41.3	3.7	25	17	26	none
+no	NA_az035	D	D	D	62	3.2	11.1	59.5	0	0	0	distance range 3°; azimuth range 11°; the image of one point is larger than the map; clutter 60%; BP and MUSIC never agree; weak signal
+yes	ANT_az180	B	B	B	13	33.0	24.2	8.9	6	11	5	13 stations
