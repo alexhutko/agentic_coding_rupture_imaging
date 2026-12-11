@@ -1,0 +1,26 @@
+array	station	latitude	longitude	reason
+NA_az030	BK.WENL..BHZ	37.622108	-121.756973	array left out, grade D
+NA_az030	BK.YBH..BHZ	41.73204	-122.710388	array left out, grade D
+NA_az030	CI.CIA..BHZ	33.401898	-118.415021	array left out, grade D
+NA_az030	CI.FPC..BHZ	35.082	-117.58267	array left out, grade D
+NA_az030	CI.GR2..BHZ	34.11816	-118.30024	array left out, grade D
+NA_az030	CI.HEC..BHZ	34.8294	-116.335	array left out, grade D
+NA_az030	CI.MLS..BHZ	34.0046	-117.56162	array left out, grade D
+NA_az030	CI.MPM..BHZ	36.05799	-117.48901	array left out, grade D
+NA_az030	CI.PAS..BHZ	34.14844	-118.17117	array left out, grade D
+NA_az030	CI.VTV..BHZ	34.56065	-117.3296	array left out, grade D
+NA_az030	IU.COLA.00.BHZ	64.873599	-147.8616	array left out, grade D
+JP_az325	IU.MA2.00.BHZ	59.5756	150.7700	polarity reversed
+NA_az030	IU.POHA.00.BHZ	19.7573	-155.5326	array left out, grade D
+JP_az325	IU.WAKE.00.BHZ	19.2834	166.6520	polarity reversed
+JP_az325	IU.YSS.00.BHZ	46.9587	142.7604	polarity reversed
+NA_az030	NC.KHMB..BHZ	40.874748	-123.73259	array left out, grade D
+JP_az325	PS.PATS..BHZ	6.8367	158.3152	low correlation with aligned P stack
+JP_az325	TW.ANPB..BHZ	25.1828	121.5292	SNR below 2.0
+JP_az325	TW.LYUB..BHZ	22.0373	121.5581	SNR below 2.0
+JP_az325	TW.TWGB..BHZ	22.8177	121.0799	low correlation with aligned P stack
+JP_az325	TW.TWKB..BHZ	21.9409	120.8125	low correlation with aligned P stack
+JP_az325	TW.WFSB..BHZ	25.0715	121.7816	SNR below 2.0
+NA_az030	US.HAWA..BHZ	46.3925	-119.5327	array left out, grade D
+NA_az030	UW.GNW..BHZ	47.564129	-122.824982	array left out, grade D
+NA_az030	XE.YAN.01.BHZ	63.655891	-148.774933	array left out, grade D

@@ -1,4 +1,6 @@
 array_or_aftershock	assessment
-NA_az030	3 eligible nearby earthquakes
-JP_az325	3 eligible nearby earthquakes
-GLOBAL_LF	3 eligible nearby earthquakes
+Nearby earthquake search	prior 1 (Previously selected earthquakes on disk), after 2 (Previously selected earthquakes on disk)
+NA_az030	3 eligible nearby earthquakes in the available archived records
+JP_az325	3 eligible nearby earthquakes in the available archived records
+EA_az318	3 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	3 eligible nearby earthquakes in the available archived records

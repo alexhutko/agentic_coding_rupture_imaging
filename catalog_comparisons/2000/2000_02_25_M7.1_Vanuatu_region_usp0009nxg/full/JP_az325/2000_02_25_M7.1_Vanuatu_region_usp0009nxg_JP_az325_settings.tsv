@@ -5,14 +5,19 @@ bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
-observed_first_P_from_aligned_prediction_s	2.0
+observed_first_P_from_aligned_prediction_s	1.6400000000000001
 clock	catalog origin and full-array mean differential P time
 depth_km	33.0
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	0 9
+first_P_CCC_window_s	0 8.64
 travel_time_model	iasp91
 bounds_lon_lat	172.67289798374873 174.9631020162513 -20.60723374404173 -18.44876625595827
+calculated_bounds_lon_lat	171.12701026180952 176.5089897381905 -22.064199298498064 -16.991800701501933
+clutter_percent	1.9
+clutter_drawn_map_percent	10.4
+above_80_percent_level_percent	0.3
+above_80_percent_level_drawn_map_percent	1.6
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.238721138568338
 waveform_dt_s	0.02
@@ -31,4 +36,7 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
-calibration_assessment	3 eligible nearby earthquakes
+calibration_assessment	3 eligible nearby earthquakes in the available archived records
+deconvolution_smearing_radius_km	12.9
+deconvolution_spacing_km	5
+deconvolution_stations	20
