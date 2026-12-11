@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+usp000f2et	35		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000f2ch	36		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000f2f2	36		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000f2bj	0		Fewer than eight accepted first P arrivals
+usp000f5j8	14		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000f9eb	34		Differential P times do not resolve the weaker horizontal direction within 20 km
+usp000f2v2	0		Fewer than eight accepted first P arrivals
+usp000f2g1	2		Fewer than eight accepted first P arrivals

@@ -1,0 +1,9 @@
+event	coherent_first_P	location_error_km	result
+usp000enuy	52	10.672682961007588	Used in location test
+usp000etdw	38	8.909301660051375	Used in location test
+usp000ep2q	35	8.833019053355418	Used in location test
+usp000enyd	24	7.591971967452735	Used in location test
+usp000enta	14	34.26577027250369	Used in location test
+usp000enut	23	13.296739218382198	Used in location test
+usp000ent7	0		Fewer than eight accepted first P arrivals
+usp000envc	4		Fewer than eight accepted first P arrivals

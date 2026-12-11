@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000enuy	72	48	48	47	42	42
-usp000etdw	72	66	66	66	66	66
-usp000ep2q	72	71	50	41	9	9
-usp000enyd	72	64	51	49	46	46
-usp000enta	72	72	53	30	6	4
-usp000enut	72	71	48	46	43	43
-usp000ent7	72	66	3	1	1	0
-usp000envc	72	46	29	15	0	0
+usp000enuy	100	43	43	43	38	35
+usp000etdw	100	60	60	60	60	60
+usp000ep2q	100	65	45	38	5	5
+usp000enyd	100	59	46	44	40	39
+usp000enta	100	66	48	27	7	2
+usp000enut	100	65	43	41	39	38
+usp000ent7	100	61	3	1	1	0
+usp000envc	100	41	24	14	0	0
