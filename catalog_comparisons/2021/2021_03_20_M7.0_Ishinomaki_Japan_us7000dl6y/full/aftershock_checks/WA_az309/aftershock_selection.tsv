@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us1000770m	42	16	16	14	14	14
-us7000dk52	42	11	1	1	1	0
-us7000bm9p	42	14	0	0	0	0
-us10006fpt	42	14	11	9	0	0
-us70009jbz	42	21	16	13	12	11
-us1000e3p8	42	8	0	0	0	0
-us60006q3x	42	18	9	7	2	0
-us6000e2hq	42	15	0	0	0	0
+us1000770m	100	9	9	8	8	8
+us6000e2hq	100	8	0	0	0	0
+us60006q3x	100	10	3	1	1	0
+us10006fpt	100	8	7	5	1	0
+us1000e3p8	100	4	0	0	0	0
+us70009jbz	100	10	8	4	4	4
+us7000bm9p	100	8	0	0	0	0
+us7000dk52	100	6	0	0	0	0

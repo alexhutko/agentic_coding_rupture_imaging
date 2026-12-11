@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us7000luuy	72	69	45	40	32	28
-us70007qp2	72	43	0	0	0	0
-us6000hzg9	72	61	33	22	21	21
-us70009dda	72	39	18	18	16	15
-us7000ltth	72	72	40	32	0	0
-us7000m1fq	72	69	42	35	34	33
-us7000m18e	72	71	14	6	0	0
-us7000lt2y	72	71	14	2	2	0
+us7000luuy	100	16	12	7	5	3
+us7000m1fq	100	16	9	8	8	8
+us70009dda	100	9	4	4	0	0
+us7000lt2y	100	17	4	2	2	0
+us7000ltth	100	18	8	8	0	0
+us70007qp2	100	11	0	0	0	0
+us6000hzg9	100	15	9	3	2	0
+us7000m18e	100	17	0	0	0	0
