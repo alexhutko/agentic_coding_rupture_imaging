@@ -1,0 +1,7 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	EU_az035	B	A	A	816	58.9	44.8	3.8	18	13	16	second alignment failed
+yes	AK_az320	A	A	A	567	50.9	44.2	2.0	29	22	23	none
+yes	SA_az155	A	A	B	71	37.7	44.9	9.4	8	5	14	none
+yes	SA_az163	A	A	B	71	37.7	44.9	9.4	8	5	14	none
+no	WA_az046	D	D	D	29	3.5	7.4	84.6	0	0	0	distance range 4°; azimuth range 7°; the image of one point is larger than the map; clutter 85%; BP and MUSIC never agree
+no	AF_az085	D	D	B	12	33.9	21.0	43.7	0	9	4	12 stations; clutter 44%; BP and MUSIC never agree; second alignment failed
