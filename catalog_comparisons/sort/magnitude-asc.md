@@ -24,7 +24,7 @@ Sorted by mag, ascending.
 | 2007-09-13 | [153 km SSW of Padang, Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 6 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 7 |
 | 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 9 |
-| 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 9 |
+| 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 7 |
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) | 7.0 | 9 |
 | 2009-09-02 | [66 km SSW of Banjar, Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md) | 7.0 | 9 |
 | 2010-01-12 | [10 km SE of Léogâne, Haiti](../2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 4 |
@@ -45,14 +45,14 @@ Sorted by mag, ascending.
 | 2013-08-30 | [101 km SW of Atka, Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 4 |
 | 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) | 7.0 | 5 |
 | 2014-10-09 | [southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md) | 7.0 | 5 |
-| 2015-02-27 | [150 km NNE of Maumere, Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 7 |
-| 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 2 |
+| 2015-02-27 | [150 km NNE of Maumere, Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 10 |
+| 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 3 |
 | 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 4 |
-| 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 7 |
+| 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 6 |
 | 2015-09-16 | [25 km WNW of Illapel, Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md) | 7.0 | 1 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
 | 2016-04-28 | [3 km NW of Norsup, Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 3 |
-| 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 0 |
+| 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 7 |
 | 2017-11-19 | [85 km ENE of Tadine, New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 6 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 7 |

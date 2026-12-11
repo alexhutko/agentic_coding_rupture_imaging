@@ -142,7 +142,7 @@ Sorted by date, descending.
 | 2016-12-17 | [140 km E of Kokopo, Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) | 7.9 | 10 |
 | 2016-12-08 | [69 km WSW of Kirakira, Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) | 7.8 | 11 |
 | 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md) | 7.8 | 9 |
-| 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 0 |
+| 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 7 |
 | 2016-08-29 | [north of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) | 7.1 | 8 |
 | 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) | 7.4 | 8 |
 | 2016-08-12 | [southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) | 7.2 | 7 |
@@ -162,16 +162,16 @@ Sorted by date, descending.
 | 2015-10-20 | [31 km NE of Port-Olry, Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) | 7.1 | 10 |
 | 2015-09-16 | [Illapel, Chile](../2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md) | 8.3 | 7 |
 | 2015-09-16 | [25 km WNW of Illapel, Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md) | 7.0 | 1 |
-| 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 7 |
+| 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 6 |
 | 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 4 |
-| 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 2 |
+| 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 3 |
 | 2015-05-30 | [Bonin Islands, Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) | 7.8 | 12 |
 | 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) | 7.3 | 11 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 10 |
 | 2015-05-05 | [131 km SSW of Kokopo, Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md) | 7.5 | 7 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 13 |
 | 2015-03-29 | [53 km SE of Kokopo, Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/full/README.md) | 7.5 | 7 |
-| 2015-02-27 | [150 km NNE of Maumere, Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 7 |
+| 2015-02-27 | [150 km NNE of Maumere, Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 10 |
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 10 |
 | 2014-11-15 | [155 km NW of Ternate, Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/full/README.md) | 7.1 | 12 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 10 |
@@ -283,7 +283,7 @@ Sorted by date, descending.
 | 2009-01-03 | [86 km WNW of Manokwari, Indonesia](../2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/full/README.md) | 7.4 | 6 |
 | 2008-11-24 | [284 km WSW of Mil’kovo, Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) | 7.3 | 12 |
 | 2008-11-16 | [135 km NW of Gorontalo, Indonesia](../2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) | 7.4 | 8 |
-| 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 9 |
+| 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 7 |
 | 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 9 |
 | 2008-07-05 | [Sea of Okhotsk](../2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.md) | 7.7 | 11 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 7 |

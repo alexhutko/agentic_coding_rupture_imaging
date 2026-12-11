@@ -7,7 +7,6 @@ Sorted by arrays, ascending.
 | [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Arrays](arrays-desc.md) |
 |---|---|---:|---:|
 | 2011-03-11 | [47 km E of ?arai, Japan](../2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) | 7.9 | 0 |
-| 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 0 |
 | 2021-08-12 | [South Sandwich Islands](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 0 |
 | 2000-05-12 | [75 km N of San Antonio de los Cobres, Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md) | 7.2 | 1 |
@@ -33,7 +32,6 @@ Sorted by arrays, ascending.
 | 2010-02-27 | [124 km W of Lebu, Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) | 7.4 | 2 |
 | 2011-03-11 | [272 km ESE of Kamaishi, Japan](../2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) | 7.7 | 2 |
 | 2011-08-24 | [64 km ESE of Contamana, Peru](../2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) | 7.0 | 2 |
-| 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 2 |
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2022-11-22 | [18 km SW of Malango, Solomon Islands](../2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.md) | 7.0 | 2 |
 | 2023-01-08 | [23 km WNW of Port-Olry, Vanuatu](../2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/full/README.md) | 7.0 | 2 |
@@ -72,6 +70,7 @@ Sorted by arrays, ascending.
 | 2012-04-12 | [69 km ENE of San Luis, Mexico](../2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md) | 7.0 | 3 |
 | 2012-08-27 | [126 km S of Puerto El Triunfo, El Salvador](../2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md) | 7.3 | 3 |
 | 2012-09-05 | [11 km ENE of Hojancha, Costa Rica](../2012/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/full/README.md) | 7.6 | 3 |
+| 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 3 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
 | 2016-04-28 | [3 km NW of Norsup, Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 3 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
@@ -189,6 +188,7 @@ Sorted by arrays, ascending.
 | 2013-09-25 | [16 km WSW of Atiquipa, Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 6 |
 | 2014-04-03 | [53 km SW of Iquique, Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md) | 7.7 | 6 |
 | 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
+| 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 6 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 6 |
 | 2017-09-08 | [Tehuantepec, Mexico](../2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 6 |
 | 2017-11-19 | [85 km ENE of Tadine, New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) | 7.0 | 6 |
@@ -214,6 +214,7 @@ Sorted by arrays, ascending.
 | 2007-09-12 | [87 km SW of Sungai Penuh, Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/full/README.md) | 7.9 | 7 |
 | 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) | 7.0 | 7 |
+| 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 7 |
 | 2009-10-07 | [148 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/full/README.md) | 7.7 | 7 |
 | 2009-10-07 | [196 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/full/README.md) | 7.8 | 7 |
 | 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 7 |
@@ -227,13 +228,12 @@ Sorted by arrays, ascending.
 | 2013-02-06 | [Santa Cruz Islands](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 7 |
 | 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.md) | 7.7 | 7 |
 | 2014-04-19 | [70 km SW of Panguna, Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/full/README.md) | 7.5 | 7 |
-| 2015-02-27 | [150 km NNE of Maumere, Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 7 |
 | 2015-03-29 | [53 km SE of Kokopo, Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/full/README.md) | 7.5 | 7 |
 | 2015-05-05 | [131 km SSW of Kokopo, Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md) | 7.5 | 7 |
-| 2015-07-27 | [234 km W of Abepura, Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) | 7.0 | 7 |
 | 2015-09-16 | [Illapel, Chile](../2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md) | 8.3 | 7 |
 | 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) | 7.2 | 7 |
 | 2016-08-12 | [southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) | 7.2 | 7 |
+| 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 7 |
 | 2018-01-10 | [203 km NNE of Barra Patuca, Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) | 7.5 | 7 |
 | 2018-01-14 | [37 km W of Atiquipa, Peru](../2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) | 7.1 | 7 |
 | 2018-02-25 | [32 km SW of Tari, Papua New Guinea](../2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/full/README.md) | 7.5 | 7 |
@@ -298,7 +298,6 @@ Sorted by arrays, ascending.
 | 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 9 |
 | 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](../2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 9 |
 | 2008-07-19 | [107 km E of Namie, Japan](../2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) | 7.0 | 9 |
-| 2008-09-29 | [Kermadec Islands, New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) | 7.0 | 9 |
 | 2009-02-11 | [196 km SSE of Sarangani, Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) | 7.2 | 9 |
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) | 7.0 | 9 |
 | 2009-08-09 | [161 km S of ?yama, Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.md) | 7.1 | 9 |
@@ -348,6 +347,7 @@ Sorted by arrays, ascending.
 | 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 10 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 10 |
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 10 |
+| 2015-02-27 | [150 km NNE of Maumere, Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 10 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 10 |
 | 2015-10-20 | [31 km NE of Port-Olry, Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) | 7.1 | 10 |
 | 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 10 |
