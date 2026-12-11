@@ -5,23 +5,23 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-11 20:30:01 UTC
+RUPTURE IMAGING   2026-12-11 20:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $262.07 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.08 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 7% | weekly 32% | read 2026-12-11 20:29 UTC
+Claude, at API prices  $263.24 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.10 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 11% | weekly 33% | read 2026-12-11 20:35 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1130.4738 core-h | now 36.7 busy | peak 63.2 | cap 50
-CPU allocation         45 reserved (45 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1135.4926 core-h | now 25.8 busy | peak 63.2 | cap 50
+CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      158.27 GB | cap 500 GB
-Project disk           401.29 GB | cap 600 GB
+Project disk           402.44 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   38 | within limits | reasoning floor xhigh; validation and
+Active worker groups   27 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  All catalog images are being made again (edition of December
@@ -32,7 +32,7 @@ Catalog                401 events = 9 original references + 2 additional compari
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 364/401 outcomes | 363 verified on
+BP, MUSIC and CS        Full-resolution catalog 375/401 outcomes | 374 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -67,7 +67,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,645 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,688 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
@@ -78,17 +78,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 20:29 UTC
-Active time            7.21 h, of which 1.94 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 20:35 UTC
+Active time            7.23 h, of which 1.94 h thinking (running commands not
             included)
-Cost at API prices     $262.07 for the tokens used, at published prices
-Commands run           1,945
-5-hour limit           7% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           32% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $263.24 for the tokens used, at published prices
+Commands run           1,950
+5-hour limit           11% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           33% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.08            0.77             $120.04      714
+opus-5-5 / xhigh              3.10            0.78             $121.21      720
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -163,23 +163,23 @@ What Claude did
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-11 20:30:01 UTC
+RUPTURE IMAGING   2026-12-11 20:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $262.07 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.08 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 7% | weekly 32% | read 2026-12-11 20:29 UTC
+Claude, at API prices  $263.24 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.10 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 11% | weekly 33% | read 2026-12-11 20:35 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1130.4738 core-h | now 36.7 busy | peak 63.2 | cap 50
-CPU allocation         45 reserved (45 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1135.4926 core-h | now 25.8 busy | peak 63.2 | cap 50
+CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      158.27 GB | cap 500 GB
-Project disk           401.29 GB | cap 600 GB
+Project disk           402.44 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   38 | within limits | reasoning floor xhigh; validation and
+Active worker groups   27 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  All catalog images are being made again (edition of December
@@ -190,7 +190,7 @@ Catalog                401 events = 9 original references + 2 additional compari
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 364/401 outcomes | 363 verified on
+BP, MUSIC and CS        Full-resolution catalog 375/401 outcomes | 374 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -225,7 +225,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,645 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,688 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
@@ -236,17 +236,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 20:29 UTC
-Active time            7.21 h, of which 1.94 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 20:35 UTC
+Active time            7.23 h, of which 1.94 h thinking (running commands not
             included)
-Cost at API prices     $262.07 for the tokens used, at published prices
-Commands run           1,945
-5-hour limit           7% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           32% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $263.24 for the tokens used, at published prices
+Commands run           1,950
+5-hour limit           11% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           33% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.08            0.77             $120.04      714
+opus-5-5 / xhigh              3.10            0.78             $121.21      720
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -334,23 +334,23 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-11 20:30:01 UTC
+RUPTURE IMAGING   2026-12-11 20:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $262.07 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.08 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 7% | weekly 32% | read 2026-12-11 20:29 UTC
+Claude, at API prices  $263.24 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.10 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 11% | weekly 33% | read 2026-12-11 20:35 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1130.4738 core-h | now 36.7 busy | peak 63.2 | cap 50
-CPU allocation         45 reserved (45 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1135.4926 core-h | now 25.8 busy | peak 63.2 | cap 50
+CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      158.27 GB | cap 500 GB
-Project disk           401.29 GB | cap 600 GB
+Project disk           402.44 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   38 | within limits | reasoning floor xhigh; validation and
+Active worker groups   27 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  All catalog images are being made again (edition of December
@@ -361,7 +361,7 @@ Catalog                401 events = 9 original references + 2 additional compari
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 364/401 outcomes | 363 verified on
+BP, MUSIC and CS        Full-resolution catalog 375/401 outcomes | 374 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -396,7 +396,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,645 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,688 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
@@ -407,17 +407,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 20:29 UTC
-Active time            7.21 h, of which 1.94 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 20:35 UTC
+Active time            7.23 h, of which 1.94 h thinking (running commands not
             included)
-Cost at API prices     $262.07 for the tokens used, at published prices
-Commands run           1,945
-5-hour limit           7% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           32% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $263.24 for the tokens used, at published prices
+Commands run           1,950
+5-hour limit           11% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           33% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.08            0.77             $120.04      714
+opus-5-5 / xhigh              3.10            0.78             $121.21      720
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -512,23 +512,23 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-11 20:30:01 UTC
+RUPTURE IMAGING   2026-12-11 20:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $262.07 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.08 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 7% | weekly 32% | read 2026-12-11 20:29 UTC
+Claude, at API prices  $263.24 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.10 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 11% | weekly 33% | read 2026-12-11 20:35 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
-Local CPU              1130.4738 core-h | now 36.7 busy | peak 63.2 | cap 50
-CPU allocation         45 reserved (45 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1135.4926 core-h | now 25.8 busy | peak 63.2 | cap 50
+CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      158.27 GB | cap 500 GB
-Project disk           401.29 GB | cap 600 GB
+Project disk           402.44 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   38 | within limits | reasoning floor xhigh; validation and
+Active worker groups   27 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  All catalog images are being made again (edition of December
@@ -539,7 +539,7 @@ Catalog                401 events = 9 original references + 2 additional compari
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 364/401 outcomes | 363 verified on
+BP, MUSIC and CS        Full-resolution catalog 375/401 outcomes | 374 verified on
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
@@ -574,7 +574,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
                        with one hour of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,840/2,645 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/2,688 arrays compared at N=1, 2 and 3.
 
 WORK BY CODEX (Astra 6.2, OpenAI)
 
@@ -585,17 +585,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 20:29 UTC
-Active time            7.21 h, of which 1.94 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 20:35 UTC
+Active time            7.23 h, of which 1.94 h thinking (running commands not
             included)
-Cost at API prices     $262.07 for the tokens used, at published prices
-Commands run           1,945
-5-hour limit           7% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           32% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $263.24 for the tokens used, at published prices
+Commands run           1,950
+5-hour limit           11% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           33% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.08            0.77             $120.04      714
+opus-5-5 / xhigh              3.10            0.78             $121.21      720
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
