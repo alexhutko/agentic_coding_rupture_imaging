@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 318 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,536 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 324 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,553 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,536 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,553 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -37,7 +37,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2001-06-23 | [Arequipa, Peru](2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
 | 2001-07-07 | [51 km SW of Punta de Bombón, Peru](2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
 | 2001-08-21 | [295 km NE of Gisborne, New Zealand](2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) | 7.1 | 1 |
-| 2001-10-12 | [69 km SSE of Inarajan Village, Guam](2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 5 |
+| 2001-10-12 | [69 km SSE of Inarajan Village, Guam](2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 3 |
 | 2001-10-19 | [155 km E of Kendari, Indonesia](2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md) | 7.5 | 3 |
 | 2001-10-31 | [40 km S of Kimbe, Papua New Guinea](2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) | 7.0 | 2 |
 | 2001-11-14 | [Southern Qinghai, China](2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) | 7.8 | 2 |
@@ -59,7 +59,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2003-01-22 | [16 km SSW of Cuyutlán, Mexico](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md) | 7.6 | 3 |
 | 2003-03-17 | [Rat Islands, Aleutian Islands, Alaska](2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md) | 7.1 | 3 |
 | 2003-05-26 | [27 km SSW of ?funato, Japan](2003/2003_05_26_M7.0_Funato_Japan_usp000by66/full/README.md) | 7.0 | 5 |
-| 2003-05-26 | [116 km NE of Tobelo, Indonesia](2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 5 |
+| 2003-05-26 | [116 km NE of Tobelo, Indonesia](2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 6 |
 | 2003-06-20 | [105 km E of Cruzeiro do Sul, Brazil](2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/full/README.md) | 7.1 | 3 |
 | 2003-07-15 | [Carlsberg Ridge](2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md) | 7.6 | 5 |
 | 2003-08-04 | [Scotia Sea](2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) | 7.6 | 3 |
@@ -265,7 +265,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2015-11-24 | [185 km WNW of Iñapari, Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md) | 7.6 | 5 |
 | 2015-12-04 | [southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) | 7.1 | 13 |
 | 2015-12-07 | [104 km W of Murghob, Tajikistan](2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) | 7.2 | 11 |
-| 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 3 |
+| 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 10 |
 | 2016-01-30 | [80 km S of Mil’kovo, Russia](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md) | 7.2 | 13 |
 | 2016-03-02 | [southwest of Sumatra, Indonesia](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.md) | 7.8 | 8 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
@@ -312,9 +312,9 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2019-05-26 | [Northern Peru](2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
 | 2019-06-15 | [Kermadec Islands, New Zealand](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md) | 7.3 | 10 |
 | 2019-06-24 | [Banda Sea](2019/2019_06_24_M7.3_Banda_Sea_us600044zz/full/README.md) | 7.3 | 12 |
-| 2019-07-06 | [Ridgecrest Earthquake Sequence](2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 4 |
+| 2019-07-06 | [Ridgecrest Earthquake Sequence](2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 6 |
 | 2019-07-14 | [155 km SSE of Sofifi, Indonesia](2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 9 |
-| 2019-11-14 | [141 km NW of Ternate, Indonesia](2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 8 |
+| 2019-11-14 | [141 km NW of Ternate, Indonesia](2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 12 |
 | 2020-01-28 | [123 km NNW of Lucea, Jamaica](2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md) | 7.7 | 4 |
 | 2020-02-13 | [95 km ENE of Kuril’sk, Russia](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
 | 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 12 |
@@ -372,7 +372,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2023-08-28 | [180 km NNE of Gili Air, Indonesia](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 8 |
 | 2023-11-08 | [Banda Sea](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) | 7.1 | 1 |
 | 2023-12-02 | [19 km E of Gamut, Philippines](2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md) | 7.6 | 8 |
-| 2023-12-07 | [118 km S of Isangel, Vanuatu](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 4 |
+| 2023-12-07 | [118 km S of Isangel, Vanuatu](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 9 |
 | 2024-01-01 | [Noto Peninsula, Japan](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
 | 2024-01-22 | [128 km WNW of Aykol, China](2024/2024_01_22_M7.0_Aykol_China_us7000lsze/full/README.md) | 7.0 | 5 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |

@@ -35,11 +35,11 @@ Sorted by earthquake, ascending.
 | 2013-09-24 | [113 km NW of Bela, Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 9 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
 | 2019-02-22 | [115 km ESE of Palora, Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md) | 7.5 | 8 |
-| 2003-05-26 | [116 km NE of Tobelo, Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 5 |
+| 2003-05-26 | [116 km NE of Tobelo, Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 6 |
 | 2000-01-08 | [117 km SSW of Hihifo, Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) | 7.2 | 4 |
 | 2004-09-05 | [118 km ESE of Shing?, Japan](../2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/full/README.md) | 7.4 | 5 |
 | 2011-01-13 | [118 km NNE of Tadine, New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md) | 7.0 | 1 |
-| 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 4 |
+| 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 9 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
 | 2003-09-25 | [119 km ESE of Shizunai-furukawach?, Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) | 7.4 | 4 |
 | 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 5 |
@@ -69,7 +69,7 @@ Sorted by earthquake, ascending.
 | 2016-12-17 | [140 km E of Kokopo, Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) | 7.9 | 10 |
 | 2025-09-18 | [140 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/full/README.md) | 7.8 | 10 |
 | 2009-01-03 | [140 km WNW of Manokwari, Indonesia](../2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/full/README.md) | 7.7 | 6 |
-| 2019-11-14 | [141 km NW of Ternate, Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 8 |
+| 2019-11-14 | [141 km NW of Ternate, Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 12 |
 | 2010-12-25 | [141 km W of Isangel, Vanuatu](../2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/full/README.md) | 7.3 | 8 |
 | 2009-10-07 | [143 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) | 7.4 | 2 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 10 |
@@ -203,7 +203,7 @@ Sorted by earthquake, ascending.
 | 2009-05-28 | [46 km NW of Guanaja, Honduras](../2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/full/README.md) | 7.3 | 5 |
 | 2011-01-18 | [46 km WSW of Dalbandin, Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) | 7.2 | 11 |
 | 2011-03-11 | [47 km E of ?arai, Japan](../2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) | 7.9 | 0 |
-| 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 3 |
+| 2016-01-24 | [47 km ESE of Pedro Bay, Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) | 7.1 | 10 |
 | 2019-05-14 | [48 km NE of Kokopo, Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md) | 7.6 | 7 |
 | 2002-11-02 | [50 km NW of Sinabang, Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/full/README.md) | 7.4 | 5 |
 | 2002-06-28 | [50 km SW of Dongning, China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/full/README.md) | 7.3 | 4 |
@@ -237,7 +237,7 @@ Sorted by earthquake, ascending.
 | 2002-09-08 | [68 km ESE of Aitape, Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) | 7.6 | 2 |
 | 2010-07-23 | [68 km W of Gadung, Philippines](../2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) | 7.3 | 8 |
 | 2012-04-12 | [69 km ENE of San Luis, Mexico](../2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md) | 7.0 | 2 |
-| 2001-10-12 | [69 km SSE of Inarajan Village, Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 5 |
+| 2001-10-12 | [69 km SSE of Inarajan Village, Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 3 |
 | 2016-12-08 | [69 km WSW of Kirakira, Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) | 7.8 | 11 |
 | 2022-09-10 | [70 km E of Kainantu, Papua New Guinea](../2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md) | 7.6 | 10 |
 | 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
@@ -357,7 +357,7 @@ Sorted by earthquake, ascending.
 | 2003-03-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md) | 7.1 | 3 |
 | 2003-11-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) | 7.8 | 8 |
 | 2014-06-23 | [Rat Islands, Aleutian Islands, Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/full/README.md) | 7.9 | 13 |
-| 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 4 |
+| 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 6 |
 | 2009-09-29 | [Samoa](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 10 |
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 10 |
 | 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
