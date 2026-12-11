@@ -90,7 +90,7 @@ Sorted by earthquake, descending.
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 9 |
 | 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 11 |
 | 2017-07-17 | [Komandorskiye Ostrova, Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/full/README.md) | 7.7 | 9 |
-| 2023-04-24 | [Kermadec Islands, New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 3 |
+| 2023-04-24 | [Kermadec Islands, New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 11 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 13 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 8 |
 | 2019-06-15 | [Kermadec Islands, New Zealand](../2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md) | 7.3 | 10 |
@@ -168,7 +168,7 @@ Sorted by earthquake, descending.
 | 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 9 |
 | 2010-07-23 | [72 km S of Panubigan, Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) | 7.5 | 6 |
-| 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 6 |
+| 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 5 |
 | 2008-04-09 | [71 km SW of Isangel, Vanuatu](../2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) | 7.3 | 7 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 5 |
 | 2014-04-19 | [70 km SW of Panguna, Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/full/README.md) | 7.5 | 7 |
@@ -247,7 +247,7 @@ Sorted by earthquake, descending.
 | 2016-04-28 | [3 km NW of Norsup, Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) | 7.0 | 3 |
 | 2001-08-21 | [295 km NE of Gisborne, New Zealand](../2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) | 7.1 | 1 |
 | 2026-11-30 | [295 km ESE of Attu Station, Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) | 7.4 | 14 |
-| 2005-11-14 | [293 km ESE of Kamaishi, Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md) | 7.0 | 8 |
+| 2005-11-14 | [293 km ESE of Kamaishi, Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md) | 7.0 | 7 |
 | 2013-05-23 | [292 km SW of Vaini, Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md) | 7.4 | 8 |
 | 2000-10-04 | [29 km WNW of Luganville, Vanuatu](../2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/full/README.md) | 7.0 | 3 |
 | 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 3 |

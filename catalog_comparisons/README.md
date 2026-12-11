@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 336 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,587 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 341 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,593 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,587 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,593 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -96,7 +96,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2005-09-09 | [135 km E of Kokopo, Papua New Guinea](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/full/README.md) | 7.6 | 5 |
 | 2005-09-26 | [39 km NW of Yurimaguas, Peru](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md) | 7.5 | 4 |
 | 2005-10-08 | [21 km NNE of Muzaffar?b?d, Pakistan](2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md) | 7.6 | 7 |
-| 2005-11-14 | [293 km ESE of Kamaishi, Japan](2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md) | 7.0 | 8 |
+| 2005-11-14 | [293 km ESE of Kamaishi, Japan](2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md) | 7.0 | 7 |
 | 2006-01-02 | [east of the South Sandwich Islands](2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/full/README.md) | 7.4 | 3 |
 | 2006-01-02 | [Fiji region](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/full/README.md) | 7.2 | 8 |
 | 2006-01-27 | [196 km S of Ambon, Indonesia](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/full/README.md) | 7.6 | 5 |
@@ -171,7 +171,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2010-07-23 | [68 km W of Gadung, Philippines](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) | 7.3 | 8 |
 | 2010-07-23 | [61 km W of Bantogon, Philippines](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) | 7.6 | 7 |
 | 2010-07-23 | [72 km S of Panubigan, Philippines](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) | 7.5 | 6 |
-| 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 6 |
+| 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 5 |
 | 2010-08-10 | [33 km NW of Port-Vila, Vanuatu](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md) | 7.3 | 8 |
 | 2010-08-12 | [Ecuador](2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 6 |
 | 2010-09-03 | [19 km NE of Methven, New Zealand](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) | 7.0 | 1 |
@@ -362,7 +362,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2023-03-16 | [Kermadec Islands region](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 3 |
 | 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 1 |
 | 2023-04-14 | [Java, Indonesia](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 3 |
-| 2023-04-24 | [Kermadec Islands, New Zealand](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 3 |
+| 2023-04-24 | [Kermadec Islands, New Zealand](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 11 |
 | 2023-04-24 | [171 km SSE of Teluk Dalam, Indonesia](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md) | 7.1 | 8 |
 | 2023-05-10 | [82 km WNW of Hihifo, Tonga](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) | 7.6 | 11 |
 | 2023-05-19 | [southeast of the Loyalty Islands](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.md) | 7.7 | 8 |
