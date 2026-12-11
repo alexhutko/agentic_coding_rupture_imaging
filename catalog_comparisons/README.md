@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 251 of 401 earthquakes. The other pages still show the images of December 6. 396 produced images on 2,378 arrays. 5 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 258 of 401 earthquakes. The other pages still show the images of December 6. 396 produced images on 2,391 arrays. 5 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,378 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,391 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -70,7 +70,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2003-10-31 | [133 km ESE of Ishinomaki, Japan](2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 5 |
 | 2003-11-17 | [Rat Islands, Aleutian Islands, Alaska](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) | 7.8 | 8 |
 | 2003-12-27 | [201 km ESE of Tadine, New Caledonia](2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/full/README.md) | 7.3 | 3 |
-| 2004-01-03 | [202 km ESE of Tadine, New Caledonia](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 4 |
+| 2004-01-03 | [202 km ESE of Tadine, New Caledonia](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 3 |
 | 2004-02-05 | [28 km S of Nabire, Indonesia](2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/full/README.md) | 7.0 | 4 |
 | 2004-02-07 | [Near the south coast of Papua, Indonesia](2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/full/README.md) | 7.3 | 3 |
 | 2004-07-15 | [208 km ENE of Levuka, Fiji](2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) | 7.1 | 5 |
@@ -125,7 +125,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2007-11-14 | [36 km ESE of Tocopilla, Chile](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/full/README.md) | 7.7 | 5 |
 | 2007-11-29 | [18 km WNW of Basse-Pointe, Martinique](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/full/README.md) | 7.4 | 6 |
 | 2007-12-09 | [south of the Fiji Islands](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md) | 7.8 | 8 |
-| 2007-12-19 | [207 km WSW of Adak, Alaska](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 10 |
+| 2007-12-19 | [207 km WSW of Adak, Alaska](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 9 |
 | 2008-02-20 | [56 km NW of Sinabang, Indonesia](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) | 7.4 | 8 |
 | 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 9 |
 | 2008-03-20 | [226 km SE of Hotan, China](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
@@ -155,7 +155,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2009-10-07 | [196 km NW of Sola, Vanuatu](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/full/README.md) | 7.8 | 7 |
 | 2009-10-07 | [143 km NW of Sola, Vanuatu](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) | 7.4 | 2 |
 | 2009-11-09 | [77 km ENE of Ba, Fiji](2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/full/README.md) | 7.3 | 10 |
-| 2010-01-03 | [94 km SE of Gizo, Solomon Islands](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 2 |
+| 2010-01-03 | [94 km SE of Gizo, Solomon Islands](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 1 |
 | 2010-01-12 | [10 km SE of Léogâne, Haiti](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 5 |
 | 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
 | 2010-02-27 | [Maule, Chile](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md) | 8.8 | 4 |
@@ -343,9 +343,9 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2021-11-28 | [43 km NNW of Barranca, Peru](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
 | 2021-12-14 | [Flores Sea](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 8 |
 | 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 10 |
-| 2022-03-16 | [57 km ENE of Namie, Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 4 |
+| 2022-03-16 | [57 km ENE of Namie, Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 10 |
 | 2022-03-31 | [southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 3 |
-| 2022-05-26 | [10 km W of Azángaro, Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 2 |
+| 2022-05-26 | [10 km W of Azángaro, Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
 | 2022-09-10 | [70 km E of Kainantu, Papua New Guinea](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md) | 7.6 | 10 |
 | 2022-09-14 | [209 km SSE of Isangel, Vanuatu](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
@@ -388,7 +388,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 7 |
 | 2025-03-30 | [61 km SSE of Pangai, Tonga](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 7.0 | 2 |
 | 2025-05-02 | [Drake Passage](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 8 |
-| 2025-07-16 | [Sand Point, Alaska](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 4 |
+| 2025-07-16 | [Sand Point, Alaska](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 12 |
 | 2025-07-20 | [Eastern Kamchatka, Russia](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 9 |
 | 2025-07-28 | [Macquarie Island region](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 4 |
 | 2025-07-29 | [Kamchatka Peninsula, Russia](2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md) | 8.8 | 9 |

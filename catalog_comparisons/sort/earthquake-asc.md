@@ -9,7 +9,7 @@ Sorted by earthquake, ascending.
 | 2017-09-19 | [1 km S of Matzaco, Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 4 |
 | 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 10 |
 | 2010-01-12 | [10 km SE of Léogâne, Haiti](../2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 5 |
-| 2022-05-26 | [10 km W of Azángaro, Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 2 |
+| 2022-05-26 | [10 km W of Azángaro, Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2026-10-09 | [10 km WSW of Pitaloza Arriba, Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md) | 7.7 | 7 |
 | 2004-07-25 | [100 km SSE of Jambi City, Indonesia](../2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/full/README.md) | 7.3 | 5 |
@@ -117,11 +117,11 @@ Sorted by earthquake, ascending.
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 0 |
 | 2003-12-27 | [201 km ESE of Tadine, New Caledonia](../2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/full/README.md) | 7.3 | 3 |
 | 2012-04-11 | [2012 Wharton Basin Aftershock](../2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/full/README.md) | 8.2 | 7 |
-| 2004-01-03 | [202 km ESE of Tadine, New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 4 |
+| 2004-01-03 | [202 km ESE of Tadine, New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 3 |
 | 2018-01-10 | [203 km NNE of Barra Patuca, Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) | 7.5 | 7 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
 | 2012-10-28 | [206 km SW of Prince Rupert, Canada](../2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/full/README.md) | 7.8 | 9 |
-| 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 10 |
+| 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 9 |
 | 2004-07-15 | [208 km ENE of Levuka, Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) | 7.1 | 5 |
 | 2022-09-14 | [209 km SSE of Isangel, Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/full/README.md) | 7.0 | 1 |
 | 2005-10-08 | [21 km NNE of Muzaffar?b?d, Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md) | 7.6 | 7 |
@@ -219,7 +219,7 @@ Sorted by earthquake, ascending.
 | 2008-02-20 | [56 km NW of Sinabang, Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) | 7.4 | 8 |
 | 2003-08-21 | [56 km NW of Te Anau, New Zealand](../2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) | 7.2 | 1 |
 | 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 5 |
-| 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 4 |
+| 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 10 |
 | 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 5 |
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](../2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
 | 2016-04-15 | [6 km ESE of Kumamoto, Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) | 7.0 | 3 |
@@ -264,7 +264,7 @@ Sorted by earthquake, ascending.
 | 2014-04-18 | [9 km ENE of Coyuquilla Norte, Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) | 7.2 | 5 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
 | 2014-04-12 | [93 km SSE of Kirakira, Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.md) | 7.6 | 9 |
-| 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 2 |
+| 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 1 |
 | 2004-09-05 | [94 km SE of Shing?, Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) | 7.2 | 7 |
 | 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
 | 2018-12-29 | [96 km ESE of Pondaguitan, Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) | 7.0 | 7 |
@@ -361,7 +361,7 @@ Sorted by earthquake, ascending.
 | 2009-09-29 | [Samoa](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 10 |
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 10 |
 | 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
-| 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 4 |
+| 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 12 |
 | 2013-02-06 | [Santa Cruz Islands](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 7 |
 | 2003-08-04 | [Scotia Sea](../2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) | 7.6 | 3 |
 | 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 2 |

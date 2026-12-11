@@ -90,7 +90,7 @@ Sorted by mag, ascending.
 | 2002-04-26 | [20 km SSW of Merizo Village, Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) | 7.1 | 4 |
 | 2003-03-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md) | 7.1 | 5 |
 | 2003-06-20 | [105 km E of Cruzeiro do Sul, Brazil](../2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/full/README.md) | 7.1 | 3 |
-| 2004-01-03 | [202 km ESE of Tadine, New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 4 |
+| 2004-01-03 | [202 km ESE of Tadine, New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) | 7.1 | 3 |
 | 2004-07-15 | [208 km ENE of Levuka, Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) | 7.1 | 5 |
 | 2004-11-22 | [255 km W of Riverton, New Zealand](../2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/full/README.md) | 7.1 | 4 |
 | 2004-11-26 | [29 km SSW of Nabire, Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) | 7.1 | 4 |
@@ -100,7 +100,7 @@ Sorted by mag, ascending.
 | 2007-03-25 | [119 km S of Isangel, Vanuatu](../2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) | 7.1 | 2 |
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) | 7.1 | 7 |
 | 2009-08-09 | [161 km S of ?yama, Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.md) | 7.1 | 2 |
-| 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 2 |
+| 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 1 |
 | 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 3 |
 | 2011-04-07 | [29 km ESE of Ishinomaki, Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) | 7.1 | 3 |
 | 2011-08-20 | [64 km S of Port-Vila, Vanuatu](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 0 |
@@ -160,7 +160,7 @@ Sorted by mag, ascending.
 | 2007-08-01 | [56 km E of Luganville, Vanuatu](../2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 4 |
 | 2007-09-02 | [97 km S of Lata, Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 5 |
 | 2007-10-31 | [Pagan region, Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/full/README.md) | 7.2 | 5 |
-| 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 10 |
+| 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 9 |
 | 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](../2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 9 |
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
 | 2009-02-11 | [196 km SSE of Sarangani, Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) | 7.2 | 9 |
@@ -180,7 +180,7 @@ Sorted by mag, ascending.
 | 2018-02-16 | [4 km S of Pinotepa de Don Luis, Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) | 7.2 | 4 |
 | 2019-07-14 | [155 km SSE of Sofifi, Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) | 7.2 | 6 |
 | 2021-08-14 | [Nippes, Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
-| 2022-05-26 | [10 km W of Azángaro, Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 2 |
+| 2022-05-26 | [10 km W of Azángaro, Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) | 7.2 | 4 |
 | 2023-06-15 | [274 km SW of Houma, Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/full/README.md) | 7.2 | 5 |
 | 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
@@ -221,10 +221,10 @@ Sorted by mag, ascending.
 | 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 8 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 8 |
 | 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 10 |
-| 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 4 |
+| 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 10 |
 | 2022-11-11 | [205 km ESE of Neiafu, Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md) | 7.3 | 13 |
 | 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
-| 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 4 |
+| 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 12 |
 | 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 9 |
 | 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 4 |
 | 2000-08-06 | [Bonin Islands, Japan region](../2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) | 7.4 | 3 |
