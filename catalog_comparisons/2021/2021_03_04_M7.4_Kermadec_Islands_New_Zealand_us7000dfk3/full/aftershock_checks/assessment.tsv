@@ -1,9 +1,16 @@
 array_or_aftershock	assessment
-AK_az025	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+Nearby earthquake search	prior 7 (Previously selected earthquakes on disk), after 1 (Previously selected earthquakes on disk)
+NA_az025	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az265	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+Antarctica_az145	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 SA_az145	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-AU_az295	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-JP_az335	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+JP_az315	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+NA_az075	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 ANT_az195	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-AU_az245	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 JK_az323	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+TW_az306	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+SEA_az287	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+SA_az130	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+EA_az315	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az260	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 GLOBAL_LF	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.

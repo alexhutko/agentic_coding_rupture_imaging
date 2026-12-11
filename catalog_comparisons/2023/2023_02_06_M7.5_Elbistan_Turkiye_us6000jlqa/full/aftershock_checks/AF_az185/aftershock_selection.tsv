@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000jlnn	16	16	0	0	0	0
-us6000jngk	16	16	0	0	0	0
-us1000dr1j	16	12	0	0	0	0
-us7000jm54	16	15	0	0	0	0
-us6000jls6	16	14	0	0	0	0
-us6000jrw4	16	16	0	0	0	0
-us6000isrr	16	15	0	0	0	0
-us6000jlmh	16	16	0	0	0	0
+us6000jlnn	19	1	0	0	0	0
+us6000jlmh	19	1	0	0	0	0
+us7000jm54	19	1	0	0	0	0
+us1000dr1j	19	1	0	0	0	0
+us6000jrw4	19	1	0	0	0	0
+us6000isrr	19	1	0	0	0	0
+us6000jls6	19	1	0	0	0	0
+us6000jngk	19	1	0	0	0	0

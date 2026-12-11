@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us20003h3x	17	10	6	6	6	5
-us7000aevw	17	17	0	0	0	0
-us1000jbwr	17	14	7	7	7	7
-us2000aw90	17	10	3	3	0	0
-us2000j7ns	17	13	0	0	0	0
-us20002y3c	17	9	1	1	1	0
-us6000aeei	17	17	1	1	1	0
-us1000jbxf	17	14	7	6	6	6
+us20003h3x	49	6	0	0	0	0
+us1000jbxf	49	11	7	6	6	6
+us1000jbwr	49	11	7	7	7	7
+us20002y3c	49	5	0	0	0	0
+us6000aeei	49	13	1	1	1	0
+us2000aw90	49	6	0	0	0	0
+us2000j7ns	49	9	0	0	0	0
+us7000aevw	49	13	0	0	0	0
