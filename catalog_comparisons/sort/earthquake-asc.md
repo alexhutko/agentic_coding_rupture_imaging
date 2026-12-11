@@ -13,7 +13,7 @@ Sorted by earthquake, ascending.
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2026-10-09 | [10 km WSW of Pitaloza Arriba, Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md) | 7.7 | 7 |
 | 2004-07-25 | [100 km SSE of Jambi City, Indonesia](../2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/full/README.md) | 7.3 | 5 |
-| 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 6 |
+| 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 7 |
 | 2013-08-30 | [101 km SW of Atka, Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) | 7.0 | 4 |
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2005-06-13 | [102 km ENE of Iquique, Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) | 7.8 | 3 |
@@ -190,12 +190,12 @@ Sorted by earthquake, ascending.
 | 2018-02-16 | [4 km S of Pinotepa de Don Luis, Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) | 7.2 | 4 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 3 |
 | 2026-08-10 | [4 km SSW of San José del Palmar, Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/full/README.md) | 7.4 | 8 |
-| 2018-08-21 | [40 km ENE of Carúpano, Venezuela](../2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/full/README.md) | 7.3 | 6 |
+| 2018-08-21 | [40 km ENE of Carúpano, Venezuela](../2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/full/README.md) | 7.3 | 8 |
 | 2023-04-02 | [40 km ESE of Ambunti, Papua New Guinea](../2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) | 7.0 | 1 |
 | 2001-10-31 | [40 km S of Kimbe, Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) | 7.0 | 2 |
 | 2024-07-19 | [41 km ESE of San Pedro de Atacama, Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) | 7.4 | 4 |
 | 2016-12-25 | [41 km SW of Quellón, Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/full/README.md) | 7.6 | 9 |
-| 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 3 |
+| 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 7 |
 | 2021-11-28 | [43 km NNW of Barranca, Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
 | 2004-10-09 | [43 km SSW of Masachapa, Nicaragua](../2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md) | 7.0 | 4 |
 | 2018-09-06 | [45 km S of Levuka, Fiji](../2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.md) | 7.9 | 10 |
@@ -208,7 +208,7 @@ Sorted by earthquake, ascending.
 | 2002-11-02 | [50 km NW of Sinabang, Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/full/README.md) | 7.4 | 5 |
 | 2002-06-28 | [50 km SW of Dongning, China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/full/README.md) | 7.3 | 4 |
 | 2002-01-02 | [50 km WNW of Port-Vila, Vanuatu](../2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md) | 7.2 | 3 |
-| 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 2 |
+| 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 9 |
 | 2002-03-03 | [51 km SW of Jurm, Afghanistan](../2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md) | 7.4 | 6 |
 | 2004-11-28 | [51 km SW of Nemuro, Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) | 7.0 | 7 |
 | 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
@@ -368,7 +368,7 @@ Sorted by earthquake, ascending.
 | 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.md) | 7.7 | 7 |
 | 2008-07-05 | [Sea of Okhotsk](../2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.md) | 7.7 | 11 |
 | 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) | 8.3 | 11 |
-| 2010-04-04 | [Sierra El Mayor, B.C., Mexico](../2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) | 7.2 | 6 |
+| 2010-04-04 | [Sierra El Mayor, B.C., Mexico](../2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) | 7.2 | 5 |
 | 2007-04-01 | [Solomon Islands](../2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) | 8.1 | 9 |
 | 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) | 7.4 | 8 |
 | 2000-06-18 | [South Indian Ocean](../2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/full/README.md) | 7.9 | 5 |
