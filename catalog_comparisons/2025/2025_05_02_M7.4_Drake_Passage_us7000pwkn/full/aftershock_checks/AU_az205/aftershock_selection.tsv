@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us7000qamr	17	14	2	2	2	0
-us6000kdex	17	10	0	0	0	0
-us7000px0y	17	17	0	0	0	0
-us7000q18v	17	17	0	0	0	0
-us7000pwr3	17	17	0	0	0	0
-us7000pwp8	17	17	2	2	2	0
-us7000q0gl	17	17	1	1	1	0
-us7000pwvb	17	17	0	0	0	0
+us7000qamr	78	7	0	0	0	0
+us7000pwp8	78	9	2	2	2	0
+us7000px0y	78	9	0	0	0	0
+us7000q0gl	78	9	1	1	1	0
+us6000kdex	78	4	0	0	0	0
+us7000pwr3	78	9	0	0	0	0
+us7000pwvb	78	9	0	0	0	0
+us7000q18v	78	9	0	0	0	0

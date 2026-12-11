@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000rgge	13	11	0	0	0	0
-us6000rglt	13	11	0	0	0	0
-us6000rgga	13	11	1	1	1	0
-us6000r2z8	13	11	0	0	0	0
-us7000qwyb	13	10	1	1	1	0
-us6000piqu	13	8	0	0	0	0
-us6000rkzk	13	9	0	0	0	0
-us6000rhfx	13	11	1	1	1	0
+us6000rgge	21	11	0	0	0	0
+us6000piqu	21	8	0	0	0	0
+us6000r2z8	21	11	0	0	0	0
+us6000rhfx	21	11	1	1	1	0
+us6000rgga	21	11	1	1	1	0
+us6000rglt	21	11	0	0	0	0
+us6000rkzk	21	9	0	0	0	0
+us7000qwyb	21	10	1	1	1	0
