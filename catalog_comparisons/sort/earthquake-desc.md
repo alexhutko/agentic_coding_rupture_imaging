@@ -52,7 +52,7 @@ Sorted by earthquake, descending.
 | 2003-08-04 | [Scotia Sea](../2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) | 7.6 | 3 |
 | 2013-02-06 | [Santa Cruz Islands](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 7 |
 | 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 12 |
-| 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
+| 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 12 |
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 10 |
 | 2009-09-29 | [Samoa](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 10 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 6 |
@@ -72,7 +72,7 @@ Sorted by earthquake, descending.
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
 | 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 6 |
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 10 |
-| 2016-08-29 | [north of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) | 7.1 | 3 |
+| 2016-08-29 | [north of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) | 7.1 | 8 |
 | 2021-08-14 | [Nippes, Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
 | 2010-06-12 | [Nicobar Islands, India region](../2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md) | 7.5 | 10 |
 | 2005-07-24 | [Nicobar Islands, India region](../2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/full/README.md) | 7.2 | 7 |
@@ -215,7 +215,7 @@ Sorted by earthquake, descending.
 | 2009-05-28 | [46 km NW of Guanaja, Honduras](../2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/full/README.md) | 7.3 | 5 |
 | 2010-05-09 | [45 km SSW of Meulaboh, Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) | 7.2 | 8 |
 | 2018-09-06 | [45 km S of Levuka, Fiji](../2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.md) | 7.9 | 10 |
-| 2004-10-09 | [43 km SSW of Masachapa, Nicaragua](../2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md) | 7.0 | 4 |
+| 2004-10-09 | [43 km SSW of Masachapa, Nicaragua](../2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md) | 7.0 | 2 |
 | 2021-11-28 | [43 km NNW of Barranca, Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
 | 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 7 |
 | 2016-12-25 | [41 km SW of Quellón, Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/full/README.md) | 7.6 | 9 |
@@ -260,7 +260,7 @@ Sorted by earthquake, descending.
 | 2004-02-05 | [28 km S of Nabire, Indonesia](../2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/full/README.md) | 7.0 | 4 |
 | 2023-06-15 | [274 km SW of Houma, Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/full/README.md) | 7.2 | 11 |
 | 2011-03-11 | [272 km ESE of Kamaishi, Japan](../2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) | 7.7 | 2 |
-| 2003-05-26 | [27 km SSW of ?funato, Japan](../2003/2003_05_26_M7.0_Funato_Japan_usp000by66/full/README.md) | 7.0 | 5 |
+| 2003-05-26 | [27 km SSW of ?funato, Japan](../2003/2003_05_26_M7.0_Funato_Japan_usp000by66/full/README.md) | 7.0 | 7 |
 | 2016-04-16 | [27 km SSE of Muisne, Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md) | 7.8 | 8 |
 | 2011-10-23 | [27 km NNE of Van, Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 8 |
 | 2009-08-10 | [266 km N of Bamboo Flat, India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md) | 7.5 | 8 |
