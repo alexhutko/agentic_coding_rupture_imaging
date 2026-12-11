@@ -1,6 +1,6 @@
 array_or_aftershock	assessment
 Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 8 (Previously selected earthquakes on disk)
 AS_az325	Withheld locations do not establish an improvement
-AU_az125	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
-AK_az005	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+AK_az005	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+EA_az331	Withheld locations do not establish an improvement
 GLOBAL_LF	Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.

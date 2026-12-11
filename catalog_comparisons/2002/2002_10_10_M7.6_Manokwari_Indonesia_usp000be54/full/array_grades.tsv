@@ -1,0 +1,6 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	AS_az325	A	A	B	93	53.3	43.3	1.2	17	6	19	none
+yes	EA_az339	A	A	A	47	33.4	48.4	3.8	29	15	23	none
+yes	GLOBAL_LF	A	A	A	22	51.6	106.6	8.0	28	16	14	none
+yes	JP_az015	B	B	B	17	49.8	40.7	3.2	26	21	29	17 stations
+no	AU_az160	D	D	D	12	28.3	44.4	44.9	0	0	0	12 stations; clutter 45%; BP and MUSIC never agree
