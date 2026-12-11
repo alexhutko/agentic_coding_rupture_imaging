@@ -2,7 +2,7 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 227 of 401 earthquakes. The other pages still show the images of December 6. 396 produced images on 2,331 arrays. 5 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 228 of 401 earthquakes. The other pages still show the images of December 6. 396 produced images on 2,331 arrays. 5 earthquakes had too few accepted stations.
 
 Nearby-earthquake tests supported slowness corrections on 9 of 2,331 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
