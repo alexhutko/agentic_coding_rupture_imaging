@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 277 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,424 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 280 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,431 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,424 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,431 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -198,7 +198,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2011-09-15 | [Fiji region](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) | 7.3 | 8 |
 | 2011-10-21 | [Kermadec Islands region](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md) | 7.4 | 7 |
 | 2011-10-23 | [27 km NNE of Van, Turkey](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 6 |
-| 2011-12-14 | [25 km SSE of Wau, Papua New Guinea](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) | 7.1 | 4 |
+| 2011-12-14 | [25 km SSE of Wau, Papua New Guinea](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) | 7.1 | 8 |
 | 2012-01-10 | [off the west coast of northern Sumatra](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) | 7.2 | 7 |
 | 2012-02-02 | [125 km W of Port-Vila, Vanuatu](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) | 7.1 | 6 |
 | 2012-03-20 | [6 km E of Santiago Llano Grande, Mexico](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) | 7.4 | 3 |
@@ -219,7 +219,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2013-02-06 | [Santa Cruz Islands](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 7 |
 | 2013-02-06 | [112 km WSW of Lata, Solomon Islands](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) | 7.1 | 4 |
 | 2013-02-06 | [33 km NW of Lata, Solomon Islands](2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/full/README.md) | 7.0 | 1 |
-| 2013-02-08 | [32 km SE of Lata, Solomon Islands](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/full/README.md) | 7.1 | 2 |
+| 2013-02-08 | [32 km SE of Lata, Solomon Islands](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/full/README.md) | 7.1 | 5 |
 | 2013-04-06 | [260 km WSW of Abepura, Indonesia](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/full/README.md) | 7.0 | 7 |
 | 2013-04-16 | [79 km ESE of Kh?sh, Iran](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.md) | 7.7 | 11 |
 | 2013-04-19 | [252 km ENE of Kuril’sk, Russia](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.md) | 7.2 | 5 |
