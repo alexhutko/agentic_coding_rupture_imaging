@@ -48,13 +48,13 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 21:10:00 UTC
+RUPTURE IMAGING   2026-12-11 21:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $264.41 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.12 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 12% | weekly 33% | read 2026-12-11 20:59 UTC
+Claude, at API prices  $264.98 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.13 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 14% | weekly 33% | read 2026-12-11 21:19 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
 Phase                  All catalog images are being made again (edition of December
                        11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
@@ -62,7 +62,7 @@ Phase                  All catalog images are being made again (edition of Decem
                        the smearing out of BP images is in development.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 399/401 outcomes | 399 verified on
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
                        GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
                        includes earlier pages
