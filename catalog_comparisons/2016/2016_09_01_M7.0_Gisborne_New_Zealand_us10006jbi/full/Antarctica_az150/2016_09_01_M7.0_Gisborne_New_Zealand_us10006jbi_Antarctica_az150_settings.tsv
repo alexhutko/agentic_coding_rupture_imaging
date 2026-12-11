@@ -1,0 +1,42 @@
+quantity	value
+event	2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	6.04
+clock	catalog origin and full-array mean differential P time
+depth_km	19.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	0 13.04
+travel_time_model	iasp91
+bounds_lon_lat	177.94673005130838 180.3454699486916 -38.3119231405702 -36.405276859429804
+calculated_bounds_lon_lat	175.9553233440468 182.33687665595318 -39.89479929849807 -34.822400701501934
+clutter_percent	5.8
+clutter_drawn_map_percent	40.3
+above_80_percent_level_percent	0.7
+above_80_percent_level_drawn_map_percent	4.9
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
+point_source_triangle_width_s	1.9952623149688788
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
+source_start_s	-10.0
+accepted_stations	31
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+deconvolution_smearing_radius_km	24.1
+deconvolution_spacing_km	10
+deconvolution_stations	31

@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000gn2j	19	17	17	15	5	5
+usp000gn2j	19	16	16	15	6	5
 usp000gpd2	19	15	15	10	10	9
-usp000gjz6	19	18	18	8	4	3
-usp000gjah	19	18	16	5	0	0
-usp000gj98	19	18	0	0	0	0
-usp000ghz4	19	18	1	1	1	0
-usp000ghz9	19	18	0	0	0	0
-usp000gj23	19	19	0	0	0	0
+usp000gjz6	19	16	16	9	8	7
+usp000gjah	19	16	15	6	3	1
+usp000gj98	19	16	0	0	0	0
+usp000ghz4	19	16	1	1	1	0
+usp000ghz9	19	16	0	0	0	0
+usp000gj23	19	17	0	0	0	0

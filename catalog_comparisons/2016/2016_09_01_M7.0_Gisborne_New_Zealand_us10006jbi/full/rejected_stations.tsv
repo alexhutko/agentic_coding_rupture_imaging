@@ -1,0 +1,80 @@
+array	station	latitude	longitude	reason
+Antarctica_az150	1D.KEAL..HHZ	-76.5204	-85.6996	polarity reversed
+Antarctica_az150	1D.KIBB..HHZ	-75.2761	-65.6049	ambiguous first P arrival
+Antarctica_az150	1D.PIG1..HHZ	-73.9783	-97.5750	polarity reversed
+Antarctica_az150	1D.PIG2..HHZ	-74.4557	-97.6830	low correlation with aligned P stack
+Antarctica_az150	1D.PIG3..HHZ	-75.0841	-97.4744	ambiguous first P arrival
+AU_az285	1Q.AQTG6..HHZ	-25.3251	144.0592	SNR below 2.0
+AU_az285	7G.SP04..HHZ	1.0614	127.4666	polarity reversed
+SEA_az291	7G.SP21..HHZ	0.9751	127.5148	ambiguous first P arrival
+AU_az285	7G.SP23..HHZ	1.0414	127.4134	polarity reversed
+AU_az285	7G.SP26..HHZ	0.7721	127.3668	low correlation with aligned P stack
+AU_az285	7M.CCJN..HHZ	-22.5752	118.7677	SNR below 2.0
+AU_az285	7M.CCL3..HHZ	-25.2758	117.0371	polarity reversed
+AU_az285	7M.CCMH..HHZ	-26.1632	117.6032	SNR below 2.0
+AU_az285	7M.CCVC..HHZ	-24.1792	118.0239	polarity reversed
+AU_az285	7M.CEKI..HHZ	-26.1813	118.7397	polarity reversed
+AU_az285	7M.CLDD..HHZ	-24.0320	117.1598	low correlation with aligned P stack
+AU_az285	7M.CLMM..HHZ	-26.1500	116.5360	polarity reversed
+AU_az285	7M.CWLY..HHZ	-23.6247	115.2240	polarity reversed
+AU_az285	7M.CWR1..HHZ	-22.6375	117.6121	polarity reversed
+Antarctica_az150	AI.ESPZ.04.BHZ	-63.3981	-56.9964	ambiguous first P arrival
+Antarctica_az150	AI.JUBA.02.HHZ	-62.2373	-58.6627	low correlation with aligned P stack
+Antarctica_az150	AI.ORCD.02.HHZ	-60.7381	-44.7361	polarity reversed
+AU_az285	AU.AS31..BHZ	-23.6660	133.9040	ambiguous first P arrival
+AU_az285	AU.COEN..BHZ	-13.9574	143.1749	low correlation with aligned P stack
+AU_az274	AU.KMBL..BHZ	-31.3669	121.8821	SNR below 2.0
+AU_az285	AU.PSA00.00.BHZ	-21.5725	119.8458	ambiguous first P arrival
+AU_az285	AU.PSAA2.00.BHZ	-21.5628	119.8467	ambiguous first P arrival
+AU_az285	AU.PSAA3.00.BHZ	-21.5781	119.8549	ambiguous first P arrival
+AU_az285	AU.PSAB1.00.BHZ	-21.5689	119.8218	ambiguous first P arrival
+AU_az285	AU.PSAB2.00.BHZ	-21.5548	119.8611	ambiguous first P arrival
+AU_az285	AU.PSAB3.00.BHZ	-21.5933	119.8547	ambiguous first P arrival
+AU_az285	AU.PSAC1.00.BHZ	-21.5336	119.8092	low correlation with aligned P stack
+AU_az285	AU.PSAC2.00.BHZ	-21.5625	119.9006	low correlation with aligned P stack
+AU_az285	AU.PSAC3.00.BHZ	-21.6214	119.8277	low correlation with aligned P stack
+AU_az285	AU.PSAD3.00.BHZ	-21.6432	119.7797	low correlation with aligned P stack
+AU_az285	AU.XMI..BHZ	-10.4501	105.6884	low correlation with aligned P stack
+ANT_az200	AW.VNA1..BHZ	-70.6720	-8.2900	polarity reversed
+AU_az285	CB.GZH.00.BHZ	23.6525	113.6525	low correlation with aligned P stack
+ANT_az200	G.CRZF.00.BHZ	-46.4300	51.8610	ambiguous first P arrival
+ANT_az200	G.PAF.00.BHZ	-49.3510	70.2107	ambiguous first P arrival
+AU_az285	GE.GENI..BHZ	-2.5927	140.1678	low correlation with aligned P stack
+AU_az285	GE.PMG.60.BHZ	-9.4047	147.1597	low correlation with aligned P stack
+AU_az285	HK.HKPS..HHZ	22.2776	114.1415	SNR below 2.0
+AU_az285	II.COCO.10.BHZ	-12.1901	96.8349	ambiguous first P arrival
+ANT_az200	IU.CASY.10.HHZ	-66.2792	110.5354	ambiguous first P arrival
+AU_az285	IU.PMG.10.HHZ	-9.4047	147.1597	low correlation with aligned P stack
+Antarctica_az150	IU.PMSA.00.BHZ	-64.7744	-64.0489	ambiguous first P arrival
+ANT_az200	IU.QSPA.85.HHZ	-89.9289	144.4382	polarity reversed
+JP_az310	JP.JCJ..BHZ	27.0957	142.1845	ambiguous first P arrival
+JP_az310	JP.JHJ2..BHZ	33.1153	139.8138	low correlation with aligned P stack
+JP_az310	JP.JKA..BHZ	44.1188	142.5930	SNR below 2.0
+JP_az310	JP.JMZ..BHZ	25.8198	131.2237	SNR below 2.0
+JP_az310	JP.JNU..BHZ	33.1250	130.8767	SNR below 2.0
+JP_az310	JP.JSG..BHZ	34.6777	138.1830	flat trace
+JP_az310	JP.JWT..BHZ	35.2857	135.3987	SNR below 2.0
+JP_az310	MI.FLX..BHZ	15.2339	145.7917	SNR below 2.0
+AU_az285	PS.PSI..BHZ	2.6938	98.9237	low correlation with aligned P stack
+AU_az285	S1.AUMBR..HHZ	-35.1340	139.2859	SNR below 2.0
+AU_az285	TM.PRAC..BHZ	12.4726	99.7929	SNR below 2.0
+AU_az285	TM.SRIT..BHZ	8.5955	99.6020	low correlation with aligned P stack
+AU_az285	TM.UBPT..BHZ	15.2773	105.4695	low correlation with aligned P stack
+AU_az285	TW.TWGB..BHZ	22.8177	121.0799	low correlation with aligned P stack
+AU_az285	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+ANT_az200	XH.DR04..HHZ	-78.2800	-178.7946	polarity reversed
+ANT_az200	XH.RS02..HHZ	-78.4929	173.3458	polarity reversed
+ANT_az200	XH.RS03..HHZ	-78.7603	176.8776	ambiguous first P arrival
+ANT_az200	XH.RS04..HHZ	-78.9816	-179.4183	polarity reversed
+Antarctica_az150	XH.RS11..HHZ	-79.1504	-151.5259	polarity reversed
+AU_az285	YS.LMBR..BHZ	-8.7922	120.6631	SNR below 2.0
+AU_az285	YS.PPLA..BHZ	-10.6113	123.3805	SNR below 2.0
+AU_az285	YS.SARA..BHZ	-8.7873	121.1043	ambiguous first P arrival
+Antarctica_az150	YT.BEAR..BHZ	-74.5476	-111.8511	polarity reversed
+Antarctica_az150	YT.CLRK..BHZ	-77.3231	-141.8485	polarity reversed
+Antarctica_az150	YT.MA01..HHZ	-76.9397	-97.5596	polarity reversed
+Antarctica_az150	YT.MA07..HHZ	-78.2496	-93.4991	low correlation with aligned P stack
+Antarctica_az150	YT.SILY..BHZ	-77.1332	-125.9660	polarity reversed
+Antarctica_az150	YT.SIPL..BHZ	-81.6405	-148.9553	polarity reversed
+Antarctica_az150	YT.UNGL..BHZ	-79.7746	-82.5240	polarity reversed
+Antarctica_az150	YT.WAIS..HHZ	-79.4181	-111.7779	low correlation with aligned P stack

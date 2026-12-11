@@ -1,0 +1,447 @@
+array	station	latitude	longitude	reason
+ANT_az180	AI.ESPZ..BHZ	-63.3981	-56.9964	polarity reversed
+ANT_az180	AI.ORCD..BHZ	-60.7381	-44.7361	SNR below 2.0
+NA_az030	AT.SDPT..BHZ	55.3493	-160.476593	array left out, grade D
+JP_az335	AT.SMY..BHZ	52.7308	174.1031	low correlation with aligned P stack
+AU_az235	AU.CMSA..BHZ	-31.5375	145.6916	SNR below 2.0
+ANT_az180	AU.MAW..BHZ	-67.6040	62.8710	ambiguous first P arrival
+AU_az235	AU.MOO..BHZ	-42.4417	147.1903	polarity reversed
+JP_az335	AV.AMKA..BHZ	51.3784	179.3018	ambiguous first P arrival
+NA_az030	AV.KABU..BHZ	58.2702	-155.2843	array left out, grade D
+NA_az030	AV.SSBA..BHZ	54.7718	-164.1265	array left out, grade D
+NA_az030	AZ.CPE..HHZ	32.888901	-117.105103	array left out, grade D
+NA_az030	AZ.FRD..HHZ	33.4947	-116.6022	array left out, grade D
+NA_az030	AZ.HWB..HHZ	33.026199	-116.959602	array left out, grade D
+NA_az030	AZ.KNW..HHZ	33.7141	-116.7119	array left out, grade D
+NA_az030	AZ.LVA2..HHZ	33.3516	-116.5615	array left out, grade D
+NA_az030	AZ.MONP2..HHZ	32.892	-116.4223	array left out, grade D
+NA_az030	AZ.RDM..HHZ	33.630001	-116.847801	array left out, grade D
+NA_az030	AZ.SCI2..HHZ	32.915	-118.4879	array left out, grade D
+NA_az030	AZ.SMER..HHZ	33.457699	-117.170799	array left out, grade D
+NA_az030	AZ.SOL..HHZ	32.841	-117.248	array left out, grade D
+NA_az030	AZ.TRO..HHZ	33.5234	-116.4257	array left out, grade D
+NA_az030	AZ.WMC..HHZ	33.5736	-116.6747	array left out, grade D
+NA_az030	BK.BDM..HHZ	37.953972	-121.86554	array left out, grade D
+NA_az030	BK.BKS..HHZ	37.876221	-122.23558	array left out, grade D
+NA_az030	BK.CMB..HHZ	38.03455	-120.386513	array left out, grade D
+NA_az030	BK.CVS..HHZ	38.345261	-122.458397	array left out, grade D
+NA_az030	BK.FARB..HHZ	37.697819	-123.001099	array left out, grade D
+NA_az030	BK.GASB..HHZ	39.654709	-122.71595	array left out, grade D
+NA_az030	BK.HAST..HHZ	36.388699	-121.551399	array left out, grade D
+NA_az030	BK.HATC..HHZ	40.816101	-121.461166	array left out, grade D
+NA_az030	BK.HELL..HHZ	36.680111	-119.02282	array left out, grade D
+NA_az030	BK.HOPS..HHZ	38.993488	-123.072342	array left out, grade D
+NA_az030	BK.HUMO..HHZ	42.607101	-122.956688	array left out, grade D
+NA_az030	BK.JCC..HHZ	40.817451	-124.029549	array left out, grade D
+NA_az030	BK.JRSC..HHZ	37.403728	-122.238678	array left out, grade D
+NA_az030	BK.MCCM..HHZ	38.144779	-122.88018	array left out, grade D
+NA_az030	BK.MHC..HHZ	37.34164	-121.64257	array left out, grade D
+NA_az030	BK.MNRC..HHZ	38.878738	-122.442772	array left out, grade D
+NA_az030	BK.ORV..HHZ	39.554508	-121.500359	array left out, grade D
+NA_az030	BK.PACP..HHZ	37.007999	-121.287003	array left out, grade D
+NA_az030	BK.PKD..HHZ	35.945171	-120.541603	array left out, grade D
+NA_az030	BK.RAMR..HHZ	35.635971	-120.869843	array left out, grade D
+NA_az030	BK.SAO..HHZ	36.76403	-121.44722	array left out, grade D
+NA_az030	BK.SUTB..HHZ	39.229099	-121.786102	array left out, grade D
+NA_az030	BK.WDC..HHZ	40.57988	-122.54113	array left out, grade D
+NA_az030	BK.WENL..HHZ	37.622108	-121.756973	array left out, grade D
+NA_az030	BK.YBH..HHZ	41.73204	-122.710388	array left out, grade D
+NA_az030	CC.TCBU..BHZ	44.24083	-121.66438	array left out, grade D
+NA_az030	CC.WIFE..BHZ	44.05966	-121.81746	array left out, grade D
+NA_az030	CI.ALP..HHZ	34.68708	-118.29946	array left out, grade D
+NA_az030	CI.ARV..HHZ	35.1269	-118.83009	array left out, grade D
+NA_az030	CI.BAK..HHZ	35.34444	-119.10445	array left out, grade D
+NA_az030	CI.BAR..HHZ	32.68005	-116.67215	array left out, grade D
+NA_az030	CI.BBR..HHZ	34.2623	-116.92075	array left out, grade D
+NA_az030	CI.BC3..HHZ	33.65515	-115.45366	array left out, grade D
+NA_az030	CI.BCW..HHZ	34.94009	-119.41313	array left out, grade D
+NA_az030	CI.BEL..HHZ	34.0006	-115.9982	array left out, grade D
+NA_az030	CI.BFS..HHZ	34.23883	-117.65853	array left out, grade D
+NA_az030	CI.BLA..HHZ	34.06948	-116.38896	array left out, grade D
+NA_az030	CI.BLY..HHZ	33.7503	-114.52375	array left out, grade D
+NA_az030	CI.BOR..HHZ	33.2682	-116.41716	array left out, grade D
+NA_az030	CI.BRE..HHZ	33.80776	-117.98116	array left out, grade D
+NA_az030	CI.BTC..HHZ	33.01213	-115.21987	array left out, grade D
+NA_az030	CI.BTP..HHZ	34.68224	-118.57398	array left out, grade D
+NA_az030	CI.CAR..HHZ	35.30819	-119.84583	array left out, grade D
+NA_az030	CI.CCC..HHZ	35.52495	-117.36453	array left out, grade D
+NA_az030	CI.CGO..HHZ	36.5504	-117.80295	array left out, grade D
+NA_az030	CI.CHF..HHZ	34.33341	-118.02585	array left out, grade D
+NA_az030	CI.CHN..HHZ	33.99879	-117.68044	array left out, grade D
+NA_az030	CI.CIA..HHZ	33.401898	-118.415021	array left out, grade D
+NA_az030	CI.CLC..HHZ	35.81574	-117.59751	array left out, grade D
+NA_az030	CI.CLT..HHZ	34.09284	-117.31687	array left out, grade D
+NA_az030	CI.CTC..HHZ	33.65516	-115.99006	array left out, grade D
+NA_az030	CI.CWC..HHZ	36.43988	-118.08016	array left out, grade D
+NA_az030	CI.DAN..HHZ	34.63745	-115.38115	array left out, grade D
+NA_az030	CI.DEV..HHZ	33.93597	-116.57794	array left out, grade D
+NA_az030	CI.DGR..HHZ	33.65001	-117.00947	array left out, grade D
+NA_az030	CI.DJJ..HHZ	34.10618	-118.45505	array left out, grade D
+NA_az030	CI.DLA..HHZ	33.84822	-118.09624	array left out, grade D
+NA_az030	CI.DRE..HHZ	32.80532	-115.44679	array left out, grade D
+NA_az030	CI.DSC..HHZ	35.14255	-116.10395	array left out, grade D
+NA_az030	CI.DVT..HHZ	32.65915	-116.10061	array left out, grade D
+NA_az030	CI.EDW2..HHZ	34.8811	-117.99388	array left out, grade D
+NA_az030	CI.EML..HHZ	32.89083	-116.84566	array left out, grade D
+NA_az030	CI.ERR..HHZ	33.11675	-115.82267	array left out, grade D
+NA_az030	CI.FIG..HHZ	34.72832	-119.98803	array left out, grade D
+NA_az030	CI.FMP..HHZ	33.71264	-118.29381	array left out, grade D
+NA_az030	CI.FUR..HHZ	36.46719	-116.86322	array left out, grade D
+NA_az030	CI.GATR..BHZ	34.55266	-120.50235	array left out, grade D
+NA_az030	CI.GLA..HHZ	33.05149	-114.82706	array left out, grade D
+NA_az030	CI.GMR..HHZ	34.78457	-115.65994	array left out, grade D
+NA_az030	CI.GRA..HHZ	36.99608	-117.36621	array left out, grade D
+NA_az030	CI.GSC..HHZ	35.30177	-116.80574	array left out, grade D
+NA_az030	CI.HEC..HHZ	34.8294	-116.335	array left out, grade D
+NA_az030	CI.HLL..HHZ	34.17643	-118.35967	array left out, grade D
+NA_az030	CI.IRM..HHZ	34.15738	-115.14513	array left out, grade D
+NA_az030	CI.ISA..HHZ	35.66278	-118.47403	array left out, grade D
+NA_az030	CI.JEM..HHZ	33.08098	-116.59755	array left out, grade D
+NA_az030	CI.JRC2..HHZ	35.98249	-117.80885	array left out, grade D
+NA_az030	CI.JVA..HHZ	34.36622	-116.61266	array left out, grade D
+NA_az030	CI.LAF..HHZ	33.86889	-118.33143	array left out, grade D
+NA_az030	CI.LCP..HHZ	34.73551	-120.27996	array left out, grade D
+NA_az030	CI.LDF..HHZ	35.13066	-115.18416	array left out, grade D
+NA_az030	CI.LDR..HHZ	34.9906	-118.34156	array left out, grade D
+NA_az030	CI.LGB..HHZ	33.9753	-118.14918	array left out, grade D
+NA_az030	CI.LLS..HHZ	33.68447	-117.94304	array left out, grade D
+NA_az030	CI.LMR2..HHZ	34.93439	-117.69629	array left out, grade D
+NA_az030	CI.LRL..HHZ	35.47954	-117.68212	array left out, grade D
+NA_az030	CI.LUG..HHZ	34.3656	-117.36683	array left out, grade D
+NA_az030	CI.MCT..HHZ	34.22645	-116.04073	array left out, grade D
+NA_az030	CI.MGE..HHZ	33.81841	-116.36874	array left out, grade D
+NA_az030	CI.MLAC..HHZ	37.63019	-118.83605	array left out, grade D
+NA_az030	CI.MLS..HHZ	34.0046	-117.56162	array left out, grade D
+NA_az030	CI.MOP..HHZ	34.28096	-118.90469	array left out, grade D
+NA_az030	CI.MPI..HHZ	34.81258	-119.1453	array left out, grade D
+NA_az030	CI.MPM..HHZ	36.05799	-117.48901	array left out, grade D
+NA_az030	CI.MPP..HHZ	34.88848	-119.81362	array left out, grade D
+NA_az030	CI.MSJ..HHZ	33.80801	-116.96789	array left out, grade D
+NA_az030	CI.MTP..HHZ	35.48434	-115.5532	array left out, grade D
+NA_az030	CI.MUR..HHZ	33.59999	-117.19543	array left out, grade D
+NA_az030	CI.MWC..HHZ	34.22362	-118.05832	array left out, grade D
+NA_az030	CI.NBS..HHZ	34.78035	-116.55798	array left out, grade D
+NA_az030	CI.NEE2..HHZ	34.76759	-114.61881	array left out, grade D
+NA_az030	CI.NJQ..HHZ	34.53412	-120.17737	array left out, grade D
+NA_az030	CI.NSS2..HHZ	33.55553	-115.94586	array left out, grade D
+NA_az030	CI.OLP..HHZ	32.60771	-116.93019	array left out, grade D
+NA_az030	CI.OSI..HHZ	34.6145	-118.7235	array left out, grade D
+NA_az030	CI.PASC.00.BHZ	34.17141	-118.18523	array left out, grade D
+NA_az030	CI.PDE..HHZ	34.44199	-118.58215	array left out, grade D
+NA_az030	CI.PDM..HHZ	34.30336	-114.14152	array left out, grade D
+NA_az030	CI.PDU..HHZ	34.1207	-117.63808	array left out, grade D
+NA_az030	CI.PER..HHZ	33.86164	-117.20529	array left out, grade D
+NA_az030	CI.PHL..HHZ	35.40773	-120.54556	array left out, grade D
+NA_az030	CI.PLM..HHZ	33.35361	-116.86265	array left out, grade D
+NA_az030	CI.PLS..HHZ	33.7953	-117.60906	array left out, grade D
+NA_az030	CI.PMD..HHZ	33.64785	-116.37769	array left out, grade D
+NA_az030	CI.PSD..HHZ	33.82393	-116.55026	array left out, grade D
+NA_az030	CI.PSR..HHZ	34.09181	-117.80709	array left out, grade D
+NA_az030	CI.RCT..HHZ	36.30523	-119.24384	array left out, grade D
+NA_az030	CI.RIN..HHZ	34.28196	-118.47925	array left out, grade D
+NA_az030	CI.RIO..HHZ	34.10473	-117.97956	array left out, grade D
+NA_az030	CI.RPV..HHZ	33.74346	-118.40412	array left out, grade D
+NA_az030	CI.RRX..HHZ	34.87499	-116.99681	array left out, grade D
+NA_az030	CI.RUS..HHZ	34.05075	-118.08078	array left out, grade D
+NA_az030	CI.RVR..HHZ	33.99351	-117.37545	array left out, grade D
+NA_az030	CI.RXH..HHZ	33.18313	-115.62257	array left out, grade D
+NA_az030	CI.SAL..HHZ	33.2801	-115.98585	array left out, grade D
+NA_az030	CI.SBB2..HHZ	34.68844	-117.82424	array left out, grade D
+NA_az030	CI.SBC..HHZ	34.44076	-119.71492	array left out, grade D
+NA_az030	CI.SBI..HHZ	33.48046	-119.02986	array left out, grade D
+NA_az030	CI.SBPX..HHZ	34.2324	-117.23484	array left out, grade D
+NA_az030	CI.SCZ2..HHZ	33.99543	-119.6351	array left out, grade D
+NA_az030	CI.SDD..HHZ	33.55259	-117.66171	array left out, grade D
+NA_az030	CI.SDG..HHZ	32.784	-117.13805	array left out, grade D
+NA_az030	CI.SDR..HHZ	32.73561	-116.94241	array left out, grade D
+NA_az030	CI.SES..HHZ	34.43692	-119.1375	array left out, grade D
+NA_az030	CI.SHO..HHZ	35.8996	-116.27515	array left out, grade D
+NA_az030	CI.SLA..HHZ	35.89095	-117.28332	array left out, grade D
+NA_az030	CI.SLR..HHZ	33.83359	-116.79737	array left out, grade D
+NA_az030	CI.SMM..HHZ	35.3142	-119.99581	array left out, grade D
+NA_az030	CI.SMS..HHZ	34.01438	-118.45617	array left out, grade D
+NA_az030	CI.SNCC..BHZ	33.24787	-119.52437	array left out, grade D
+NA_az030	CI.SPF..HHZ	34.05933	-118.64614	array left out, grade D
+NA_az030	CI.SPG2..HHZ	36.20057	-118.76624	array left out, grade D
+NA_az030	CI.SRN..HHZ	33.82854	-117.78938	array left out, grade D
+NA_az030	CI.STC..HHZ	34.30302	-119.18676	array left out, grade D
+NA_az030	CI.STG..HHZ	33.664	-117.76856	array left out, grade D
+NA_az030	CI.STS..HHZ	33.79033	-118.19878	array left out, grade D
+NA_az030	CI.SVD..HHZ	34.10647	-117.09822	array left out, grade D
+NA_az030	CI.SWS..HHZ	32.94508	-115.79988	array left out, grade D
+NA_az030	CI.SYP..HHZ	34.52775	-119.97834	array left out, grade D
+NA_az030	CI.TA2..HHZ	34.38203	-117.67822	array left out, grade D
+NA_az030	CI.TEH..HHZ	35.2913	-118.42079	array left out, grade D
+NA_az030	CI.TFT..HHZ	35.14592	-119.41946	array left out, grade D
+NA_az030	CI.TIN..HHZ	37.05422	-118.23009	array left out, grade D
+NA_az030	CI.TOR..HHZ	33.57526	-116.22584	array left out, grade D
+NA_az030	CI.TUQ..HHZ	35.43584	-115.92389	array left out, grade D
+NA_az030	CI.USC..HHZ	34.01919	-118.28631	array left out, grade D
+NA_az030	CI.VCS..HHZ	34.48372	-118.11781	array left out, grade D
+NA_az030	CI.VES..HHZ	35.84089	-119.08469	array left out, grade D
+NA_az030	CI.VTV..HHZ	34.56065	-117.3296	array left out, grade D
+NA_az030	CI.WBS..HHZ	35.53664	-118.14035	array left out, grade D
+NA_az030	CI.WES..HHZ	32.75904	-115.73161	array left out, grade D
+NA_az030	CI.WGR..HHZ	34.51085	-119.27407	array left out, grade D
+NA_az030	CI.WLT..HHZ	34.00948	-117.95077	array left out, grade D
+NA_az030	CI.WSS..HHZ	34.1717	-118.64971	array left out, grade D
+ANT_az180	G.DRV.00.BHZ	-66.6649	140.0021	ambiguous first P arrival
+AU_az235	G.PAF.00.BHZ	-49.3510	70.2107	ambiguous first P arrival
+SA_az128	G.PEL..BHZ	-33.143607	-70.67494	array left out, grade D
+NA_az030	G.SCZ..BHZ	36.598	-121.403	array left out, grade D
+SA_az128	GT.PLCA.00.BHZ	-40.73274	-70.5508	array left out, grade D
+AU_az285	IC.QIZ.00.BHZ	19.0291	109.8445	SNR below 2.0
+ANT_az180	II.HOPE.10.BHZ	-54.2836	-36.4879	SNR below 2.0
+AU_az235	II.TAU.00.BHZ	-42.9082	147.3210	polarity reversed
+AU_az263	IU.CTAO.00.BHZ	-20.0882	146.2545	low correlation with aligned P stack
+SA_az128	IU.LCO..BHZ	-29.011	-70.7004	array left out, grade D
+JP_az335	IU.TARA.00.BHZ	1.3549	172.9229	SNR below 2.0
+AU_az285	IU.TATO.00.BHZ	24.9735	121.4971	SNR below 2.0
+SA_az128	IU.TRQA.00.BHZ	-38.0568	-61.9787	array left out, grade D
+JK_az322	JP.ASAJ..BHZ	44.118801	142.593002	array left out, grade D
+JP_az335	JP.CBIJ..BHZ	27.0957	142.1845	ambiguous first P arrival
+JP_az335	JP.JHJ2..BHZ	33.1153	139.8138	polarity reversed
+JP_az335	JP.JOW..BHZ	26.8360	128.2725	low correlation with aligned P stack
+AU_az285	JP.YOJ..BHZ	24.4672	123.0113	SNR below 2.0
+NA_az030	NC.AFD..HHZ	38.945961	-120.968971	array left out, grade D
+NA_az030	NC.BBGB..HHZ	36.578484	-121.039566	array left out, grade D
+NA_az030	NC.GDXB..HHZ	38.807968	-122.795303	array left out, grade D
+NA_az030	NC.KBO..HHZ	42.212357	-124.225983	array left out, grade D
+NA_az030	NC.KCPB..HHZ	39.68631	-123.58242	array left out, grade D
+NA_az030	NC.KCT..HHZ	40.475567	-124.337486	array left out, grade D
+NA_az030	NC.KEB..HHZ	42.872211	-124.334251	array left out, grade D
+NA_az030	NC.KHBB..HHZ	40.659901	-123.219658	array left out, grade D
+NA_az030	NC.KHMB..HHZ	40.874748	-123.73259	array left out, grade D
+NA_az030	NC.KRMB..HHZ	41.522957	-123.907974	array left out, grade D
+NA_az030	NC.KRP..HHZ	41.157654	-124.0233	array left out, grade D
+NA_az030	NC.KSXB..HHZ	41.830379	-123.876884	array left out, grade D
+NA_az030	NC.LDH..HHZ	40.511902	-121.581596	array left out, grade D
+NA_az030	NC.MDPB..HHZ	37.632267	-119.079353	array left out, grade D
+NA_az030	NC.PAGB..HHZ	35.730652	-120.249863	array left out, grade D
+NA_az030	NN.DNY..BHZ	41.081299	-119.276604	array left out, grade D
+NA_az030	NN.PAH..HHZ	39.7106	-119.3854	array left out, grade D
+NA_az030	NN.WCN..BHZ	39.310398	-119.759003	array left out, grade D
+NA_az030	NR.NE72..BHZ	30.848431	-116.058571	array left out, grade D
+NA_az030	NR.NE73..BHZ	30.0651	-115.348473	array left out, grade D
+NA_az030	NR.NE74..BHZ	28.007509	-114.013802	array left out, grade D
+NA_az030	NR.NE75..BHZ	27.293341	-112.856491	array left out, grade D
+NA_az030	NR.NE81..BHZ	28.918341	-109.636261	array left out, grade D
+JP_az335	PS.MCSJ..BHZ	24.2900	153.9780	low-band CC below 0.60
+JP_az335	PS.PATS..BHZ	6.8367	158.3152	low correlation with aligned P stack
+JP_az335	PS.TSK..BHZ	36.2108	140.1097	polarity reversed
+NA_az030	TA.112A..BHZ	32.535599	-114.580399	array left out, grade D
+NA_az030	TA.113A..BHZ	32.768299	-113.766701	array left out, grade D
+NA_az030	TA.114A..BHZ	32.751301	-112.883003	array left out, grade D
+NA_az030	TA.115A..BHZ	32.7006	-112.227898	array left out, grade D
+NA_az030	TA.116A..BHZ	32.561798	-111.704201	array left out, grade D
+NA_az030	TA.117A..BHZ	32.571602	-110.739304	array left out, grade D
+NA_az030	TA.118A..BHZ	32.6399	-109.969704	array left out, grade D
+NA_az030	TA.119A..BHZ	32.7663	-109.302902	array left out, grade D
+NA_az030	TA.214A..BHZ	31.9559	-112.811501	array left out, grade D
+NA_az030	TA.216A..BHZ	32.002201	-111.457397	array left out, grade D
+NA_az030	TA.217A..BHZ	31.774799	-110.8162	array left out, grade D
+NA_az030	TA.218A..BHZ	31.9737	-110.046402	array left out, grade D
+NA_az030	TA.219A..BHZ	31.998899	-109.259201	array left out, grade D
+NA_az030	TA.220A..BHZ	31.9041	-108.526604	array left out, grade D
+NA_az030	TA.318A..BHZ	31.438999	-109.9907	array left out, grade D
+NA_az030	TA.319A..BHZ	31.3757	-109.280899	array left out, grade D
+NA_az030	TA.320A..BHZ	31.336901	-108.528397	array left out, grade D
+NA_az030	TA.H04A..BHZ	44.683701	-122.186203	array left out, grade D
+NA_az030	TA.K05A..BHZ	42.7258	-120.893402	array left out, grade D
+NA_az030	TA.R11A..BHZ	38.3489	-115.585403	array left out, grade D
+NA_az030	TA.S13A..BHZ	37.580799	-113.860397	array left out, grade D
+NA_az030	TA.T12A..BHZ	36.725601	-114.714699	array left out, grade D
+NA_az030	TA.T13A..BHZ	37.019501	-113.907303	array left out, grade D
+NA_az030	TA.U10A..BHZ	36.4193	-116.329697	array left out, grade D
+NA_az030	TA.U11A..BHZ	36.423	-115.383499	array left out, grade D
+NA_az030	TA.U12A..BHZ	36.432098	-114.538803	array left out, grade D
+NA_az030	TA.U13A..BHZ	36.4151	-113.965302	array left out, grade D
+NA_az030	TA.U14A..BHZ	36.418201	-113.180496	array left out, grade D
+NA_az030	TA.V11A..BHZ	35.838402	-115.430496	array left out, grade D
+NA_az030	TA.V12A..BHZ	35.726601	-114.851097	array left out, grade D
+NA_az030	TA.V13A..BHZ	35.8522	-113.984001	array left out, grade D
+NA_az030	TA.V14A..BHZ	35.6339	-113.105301	array left out, grade D
+NA_az030	TA.V15A..BHZ	35.819099	-112.173103	array left out, grade D
+NA_az030	TA.W12A..BHZ	35.300999	-114.870102	array left out, grade D
+NA_az030	TA.W13A..BHZ	35.098999	-113.885399	array left out, grade D
+NA_az030	TA.W14A..BHZ	35.2127	-113.083397	array left out, grade D
+NA_az030	TA.W15A..BHZ	35.178699	-112.266602	array left out, grade D
+NA_az030	TA.W16A..BHZ	35.0951	-111.531799	array left out, grade D
+NA_az030	TA.X13A..BHZ	34.593498	-113.8302	array left out, grade D
+NA_az030	TA.X14A..BHZ	34.4692	-112.890602	array left out, grade D
+NA_az030	TA.X15A..BHZ	34.486599	-112.236801	array left out, grade D
+NA_az030	TA.X16A..BHZ	34.417801	-111.441101	array left out, grade D
+NA_az030	TA.X17A..BHZ	34.337101	-110.805801	array left out, grade D
+NA_az030	TA.Y13A..BHZ	33.814201	-113.828697	array left out, grade D
+NA_az030	TA.Y14A..BHZ	33.938301	-113.004799	array left out, grade D
+NA_az030	TA.Y15A..BHZ	33.953499	-112.333099	array left out, grade D
+NA_az030	TA.Y16A..BHZ	33.879799	-111.478302	array left out, grade D
+NA_az030	TA.Y17A..BHZ	33.695301	-110.844398	array left out, grade D
+NA_az030	TA.Y18A..BHZ	33.777599	-110.034103	array left out, grade D
+NA_az030	TA.Z13A..BHZ	33.199902	-113.656799	array left out, grade D
+NA_az030	TA.Z14A..BHZ	33.362701	-112.945801	array left out, grade D
+NA_az030	TA.Z15A..BHZ	33.289299	-112.158096	array left out, grade D
+NA_az030	TA.Z16A..BHZ	33.341	-111.427299	array left out, grade D
+NA_az030	TA.Z17A..BHZ	33.296902	-110.472298	array left out, grade D
+NA_az030	TA.Z18A..BHZ	33.085098	-110.036201	array left out, grade D
+AU_az285	TW.TPUB..BHZ	23.3005	120.6296	SNR below 2.0
+AU_az285	TW.TWGB..BHZ	22.8177	121.0799	low correlation with aligned P stack
+AU_az285	TW.YHNB..BHZ	24.6695	121.3757	SNR below 2.0
+AU_az285	TW.YULB..BHZ	23.3925	121.2971	ambiguous first P arrival
+NA_az030	UO.DBO..BHZ	43.118721	-123.244423	array left out, grade D
+NA_az030	UO.EUO..BHZ	44.029202	-123.070099	array left out, grade D
+NA_az030	UW.HEBO..BHZ	45.2135	-123.75539	array left out, grade D
+NA_az030	XA.ALP0..HHZ	44.3377	-123.407402	array left out, grade D
+NA_az030	XA.ALS0..HHZ	44.4104	-123.5952	array left out, grade D
+NA_az030	XA.BWO0..HHZ	44.612	-123.566498	array left out, grade D
+NA_az030	XA.MAP0..HHZ	44.003502	-123.829803	array left out, grade D
+NA_az030	XA.TOL0..HHZ	44.676399	-123.999702	array left out, grade D
+NA_az030	XA.YAC1..HHZ	44.297501	-124.088402	array left out, grade D
+NA_az030	XC.NV001.00.BHZ	41.966599	-118.661102	array left out, grade D
+NA_az030	XC.NV007.00.BHZ	41.8372	-119.297699	array left out, grade D
+NA_az030	XC.NV008.00.BHZ	41.826099	-118.610497	array left out, grade D
+NA_az030	XC.NV011.00.BHZ	41.684299	-118.944	array left out, grade D
+NA_az030	XC.NV013.00.BHZ	41.618698	-118.583099	array left out, grade D
+NA_az030	XC.NV014.00.BHZ	41.5811	-118.8274	array left out, grade D
+NA_az030	XC.OR018.00.BHZ	44.148701	-121.409401	array left out, grade D
+NA_az030	XC.OR029.00.BHZ	43.991798	-121.192497	array left out, grade D
+NA_az030	XC.OR030.00.BHZ	43.905998	-121.0364	array left out, grade D
+NA_az030	XC.OR032.00.BHZ	43.855301	-120.8862	array left out, grade D
+NA_az030	XC.OR041.00.BHZ	43.733398	-121.512604	array left out, grade D
+NA_az030	XC.OR042.00.BHZ	43.682899	-120.730003	array left out, grade D
+NA_az030	XC.OR110.00.BHZ	42.5569	-119.294899	array left out, grade D
+NA_az030	XC.OR115.00.BHZ	42.323502	-119.261002	array left out, grade D
+NA_az030	XC.OR118.00.BHZ	42.4151	-119.034599	array left out, grade D
+NA_az030	XC.OR123.00.BHZ	42.250099	-118.949097	array left out, grade D
+NA_az030	XC.OR127.00.BHZ	42.105999	-119.0261	array left out, grade D
+NA_az030	XQ.ME01.01.BHZ	41.7752	-123.403397	array left out, grade D
+NA_az030	XQ.ME02.01.BHZ	41.6898	-122.337196	array left out, grade D
+NA_az030	XQ.ME03.01.BHZ	41.702	-123.880997	array left out, grade D
+NA_az030	XQ.ME05.01.BHZ	41.526001	-122.052002	array left out, grade D
+NA_az030	XQ.ME06.01.BHZ	41.341999	-121.695	array left out, grade D
+NA_az030	XQ.ME08.01.BHZ	40.222	-123.305	array left out, grade D
+NA_az030	XQ.ME09.01.BHZ	41.085999	-122.725998	array left out, grade D
+NA_az030	XQ.ME10.01.BHZ	40.959099	-122.461899	array left out, grade D
+NA_az030	XQ.ME11.01.BHZ	41.056	-121.370003	array left out, grade D
+NA_az030	XQ.ME12.01.BHZ	40.104	-122.498001	array left out, grade D
+NA_az030	XQ.ME13.01.BHZ	40.764	-122.917999	array left out, grade D
+NA_az030	XQ.ME14A.01.BHZ	41.007599	-121.896599	array left out, grade D
+NA_az030	XQ.ME15.01.BHZ	40.810001	-121.683998	array left out, grade D
+NA_az030	XQ.ME16.01.BHZ	40.577	-122.086998	array left out, grade D
+NA_az030	XQ.ME18.01.BHZ	40.729	-121.022003	array left out, grade D
+NA_az030	XQ.ME20.01.BHZ	40.477001	-120.984001	array left out, grade D
+NA_az030	XQ.ME21.01.BHZ	40.348701	-121.237602	array left out, grade D
+NA_az030	XQ.ME23.01.BHZ	40.396	-121.455002	array left out, grade D
+NA_az030	XQ.ME24.01.BHZ	40.359001	-122.046997	array left out, grade D
+NA_az030	XQ.ME25.01.BHZ	40.294998	-121.802002	array left out, grade D
+NA_az030	XQ.ME26.01.BHZ	40.157001	-122.098999	array left out, grade D
+NA_az030	XQ.ME27.01.BHZ	40.452999	-123.154999	array left out, grade D
+NA_az030	XQ.ME28.01.BHZ	40.327	-122.471001	array left out, grade D
+NA_az030	XQ.ME29.01.BHZ	41.141998	-123.1408	array left out, grade D
+NA_az030	XQ.ME30.01.BHZ	40.842999	-123.565002	array left out, grade D
+NA_az030	XQ.ME31.01.BHZ	40.722	-123.946999	array left out, grade D
+NA_az030	XQ.ME32.01.BHZ	40.590698	-123.859001	array left out, grade D
+NA_az030	XQ.ME34.01.BHZ	40.483002	-124.126999	array left out, grade D
+NA_az030	XQ.ME35.01.BHZ	40.483002	-123.748001	array left out, grade D
+NA_az030	XQ.ME36.01.BHZ	40.248199	-124.163803	array left out, grade D
+NA_az030	XQ.ME37.01.BHZ	40.285	-123.653999	array left out, grade D
+NA_az030	XQ.ME38.01.BHZ	40.101002	-123.503197	array left out, grade D
+NA_az030	XQ.ME39.01.BHZ	40.188202	-123.594299	array left out, grade D
+NA_az030	XQ.ME41.01.BHZ	39.884998	-123.361	array left out, grade D
+NA_az030	XQ.ME42.01.BHZ	39.7145	-123.273003	array left out, grade D
+NA_az030	XQ.ME43.01.BHZ	39.570301	-123.175003	array left out, grade D
+NA_az030	XQ.ME46.01.BHZ	39.195999	-122.968002	array left out, grade D
+NA_az030	XQ.ME48.01.BHZ	38.9063	-122.7603	array left out, grade D
+NA_az030	XQ.ME49.01.BHZ	39.8633	-123.719398	array left out, grade D
+NA_az030	XQ.ME50.01.BHZ	39.622002	-123.474998	array left out, grade D
+NA_az030	XQ.ME52.01.BHZ	39.3228	-123.219101	array left out, grade D
+NA_az030	XQ.ME53.01.BHZ	39.2229	-123.593399	array left out, grade D
+NA_az030	XQ.ME54.01.BHZ	39.013199	-123.377899	array left out, grade D
+NA_az030	XQ.ME55.01.BHZ	38.663898	-123.076202	array left out, grade D
+NA_az030	XQ.ME59.01.BHZ	39.830002	-121.833	array left out, grade D
+NA_az030	XQ.ME60.01.BHZ	39.949001	-121.5364	array left out, grade D
+NA_az030	XQ.ME61.01.BHZ	39.532001	-122.295998	array left out, grade D
+NA_az030	XQ.ME62.01.BHZ	39.534	-121.918999	array left out, grade D
+NA_az030	XQ.ME64.01.BHZ	39.275101	-122.155197	array left out, grade D
+NA_az030	XQ.ME65.01.BHZ	39.004902	-122.141602	array left out, grade D
+NA_az030	XQ.ME80.01.BHZ	40.345299	-120.6017	array left out, grade D
+NA_az030	XQ.ME81.01.BHZ	40.1096	-121.172302	array left out, grade D
+NA_az030	XQ.ME82.01.BHZ	39.719002	-121.527	array left out, grade D
+NA_az030	XQ.ME83.01.BHZ	40.180801	-120.397301	array left out, grade D
+NA_az030	XQ.ME84.01.BHZ	40.025002	-120.1875	array left out, grade D
+NA_az030	XQ.ME85.01.BHZ	40.0112	-120.641197	array left out, grade D
+NA_az030	XQ.ME86.01.BHZ	39.804298	-120.7136	array left out, grade D
+NA_az030	XQ.ME87.01.BHZ	39.681801	-121.091301	array left out, grade D
+NA_az030	XQ.ME91.01.BHZ	39.6502	-120.224602	array left out, grade D
+NA_az030	XQ.ME92.01.BHZ	39.4725	-120.040802	array left out, grade D
+NA_az030	XQ.ME93.01.BHZ	39.051601	-120.1548	array left out, grade D
+AU_az285	YM.01..BHZ	24.3216	122.0178	SNR below 2.0
+AU_az285	YM.02..BHZ	24.1646	122.2396	SNR below 2.0
+AU_az285	YM.04..BHZ	23.8844	122.7066	SNR below 2.0
+AU_az285	YM.09..BHZ	23.6369	121.8020	polarity reversed
+AU_az285	YM.10..BHZ	23.6177	122.1041	SNR below 2.0
+AU_az285	YM.11..BHZ	23.5065	122.4129	SNR below 2.0
+AU_az285	YM.12..BHZ	23.4059	122.6872	polarity reversed
+AU_az285	YM.18..BHZ	23.1735	122.0137	SNR below 2.0
+AU_az285	YM.19..BHZ	23.0914	122.1508	flat trace
+AU_az285	YM.25..BHZ	22.8352	121.5432	SNR below 2.0
+AU_az285	YM.27..BHZ	22.4726	122.2641	SNR below 2.0
+AU_az285	YM.28..BHZ	22.3466	122.4826	polarity reversed
+AU_az285	YM.33..BHZ	21.9698	120.1055	flat trace
+AU_az285	YM.35..BHZ	21.9230	122.1072	SNR below 2.0
+AU_az285	YM.37..BHZ	21.6698	119.4954	flat trace
+AU_az285	YM.38..BHZ	21.6095	120.1288	ambiguous first P arrival
+AU_az285	YM.39..BHZ	21.5997	121.3641	SNR below 2.0
+NA_az030	YU.BYR.01.HHZ	37.817501	-121.641296	array left out, grade D
+NA_az030	YU.PLA.01.HHZ	37.798698	-121.463097	array left out, grade D
+NA_az030	YU.SMT.01.HHZ	37.998199	-121.625198	array left out, grade D
+NA_az030	YU.STF.01.HHZ	37.9925	-121.451599	array left out, grade D
+NA_az030	YU.WHR.01.HHZ	37.898399	-121.450798	array left out, grade D
+NA_az030	YW.FAC1..BHZ	45.040401	-123.636703	array left out, grade D
+NA_az030	YW.FAC3..BHZ	44.407001	-122.461304	array left out, grade D
+NA_az030	YW.FACJ..BHZ	45.296001	-123.289299	array left out, grade D
+NA_az030	YW.FACL..BHZ	44.1399	-123.019798	array left out, grade D
+NA_az030	YW.FACM..BHZ	43.782398	-122.447304	array left out, grade D
+NA_az030	YW.FACN..BHZ	43.697102	-123.349297	array left out, grade D
+NA_az030	YW.FACO..BHZ	43.536201	-123.806801	array left out, grade D
+NA_az030	YW.FACQ..BHZ	42.909401	-124.059601	array left out, grade D
+NA_az030	YW.FACR..BHZ	43.434399	-123.121101	array left out, grade D
+NA_az030	YW.FACS..BHZ	42.7859	-123.372002	array left out, grade D
+NA_az030	YW.FACU..BHZ	42.2556	-122.827202	array left out, grade D
+NA_az030	YW.FACV..BHZ	42.155998	-123.601799	array left out, grade D
+NA_az030	YZ.NENT..HHZ	42.99447	-122.134	array left out, grade D
+NA_az030	YZ.PINR..HHZ	42.88436	-122.0437	array left out, grade D
+AU_az285	ZB.A10S..BHZ	0.9556	99.5294	ambiguous first P arrival
+AU_az285	ZB.A50S..BHZ	1.3309	99.3100	SNR below 2.0
+AU_az285	ZB.B30S..HHZ	0.5888	99.9379	low correlation with aligned P stack
+AU_az285	ZB.C10S..BHZ	-0.2634	100.4399	ambiguous first P arrival
+AU_az285	ZB.LAIS..BHZ	-3.5291	102.0347	polarity reversed
+AU_az285	ZB.N20S..HHZ	1.4654	99.4685	polarity reversed
+AU_az285	ZB.Y30S..BHZ	-0.0894	97.8609	SNR below 2.0
+JP_az335	ZC.SAIP.02.BHZ	15.2143	145.7519	ambiguous first P arrival
+SA_az128	ZL.BOZA..BHZ	-31.751101	-68.435097	array left out, grade D
+SA_az128	ZL.CASP..BHZ	-31.207001	-69.628502	array left out, grade D
+SA_az128	ZL.CATA..BHZ	-32.2742	-67.188499	array left out, grade D
+SA_az128	ZL.CHIL..BHZ	-31.9058	-68.775101	array left out, grade D
+SA_az105	ZL.CIGA..BHZ	-30.1441	-68.573898	array left out, grade D
+SA_az128	ZL.CONE..BHZ	-31.1238	-68.073997	array left out, grade D
+SA_az105	ZL.CORT..BHZ	-29.9596	-69.6399	array left out, grade D
+SA_az128	ZL.DOCA..BHZ	-30.9492	-69.082703	array left out, grade D
+SA_az128	ZL.GUAL..BHZ	-30.8309	-68.948097	array left out, grade D
+SA_az128	ZL.GUAR..BHZ	-31.8939	-70.197304	array left out, grade D
+SA_az128	ZL.LAJA..BHZ	-31.328699	-68.475601	array left out, grade D
+SA_az128	ZL.LEON..BHZ	-31.8016	-69.324097	array left out, grade D
+SA_az128	ZL.MONA..BHZ	-30.9389	-68.492798	array left out, grade D
+SA_az128	ZL.PACH..BHZ	-30.1929	-68.828201	array left out, grade D
+SA_az128	ZL.PATO..BHZ	-31.8965	-69.692299	array left out, grade D
+SA_az128	ZL.REGU..BHZ	-31.8993	-70.027702	array left out, grade D
+SA_az128	ZL.SASO..BHZ	-31.511499	-68.984299	array left out, grade D
+SA_az128	ZL.SECA..BHZ	-31.271099	-68.799103	array left out, grade D
+SA_az128	ZL.USPA..BHZ	-32.223999	-69.387802	array left out, grade D
+SA_az128	ZL.VELA..BHZ	-30.1658	-69.474899	array left out, grade D
+SA_az128	ZL.ZOND..BHZ	-31.603701	-68.721298	array left out, grade D
+ANT_az180	ZW.ETB18..BHZ	-77.5249	167.1977	SNR below 2.0
+ANT_az180	ZW.ETB2..BHZ	-77.5486	166.9720	SNR below 2.0
+ANT_az180	ZW.ETB24..BHZ	-77.5755	167.1240	SNR below 2.0
+ANT_az180	ZW.ETB7..BHZ	-77.5628	166.9777	SNR below 2.0
+ANT_az180	ZW.ETB8..BHZ	-77.5042	167.3370	SNR below 2.0
