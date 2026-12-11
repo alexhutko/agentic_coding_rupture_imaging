@@ -23,6 +23,8 @@ Three kinds of solution were compared for 386 earthquakes of M7.0 and larger, wi
 | Distance from the Global CMT position | 30 km | 33 km | 36 km |
 | Grade A or B | 70% | 15% | 78% |
 
+**These numbers are being calculated again.** For 4 of 327 earthquakes, the multi-CMT search settled half a cycle too late (December 11, 2026).
+
 More sources do not make the magnitude better. They show how the rupture was divided. [All results: position, time, share and grade of every source](multi-cmt/results.tsv)
 
 ## How it works

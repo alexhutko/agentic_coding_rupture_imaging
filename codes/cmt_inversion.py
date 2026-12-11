@@ -402,8 +402,12 @@ def seeds(order, first, duration, radius, half):
 
 def solve_order(fit, order, first, duration, radius, half, full, previous=None):
     if order == 1:
-        start = np.array([[0.0, 0.0, duration * 0.25, first, half]])
-        return optimize(fit, start, duration, radius, 32)
+        # Long waves repeat: a search from one start time can settle half a cycle
+        # late, with the mechanism reversed. Try the whole range of times first.
+        times = np.arange(half, max(duration * 0.75, half + 1), max(4.0, duration / 60))
+        starts = [np.array([[0.0, 0.0, t, first, half]]) for t in times]
+        best = sorted(starts, key=lambda s: fit.tensors(s)[1])[:3]
+        return min((optimize(fit, s, duration, radius, 32) for s in best), key=lambda s: fit.tensors(s)[1])
     candidates = list(seeds(order, first, duration, radius, half))
     # An extended rupture may start at the hypocenter and finish far on one
     # side of the single centroid. A symmetric set alone misses such paths.

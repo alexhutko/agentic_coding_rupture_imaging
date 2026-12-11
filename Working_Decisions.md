@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-11 02:35 UTC · Map size, a stricter test of the grades, and a fix for multi-CMT
+
+**Map size (investigator decision).** Figures below M7.5 keep their small maps. The calculation now covers at least 560 km, and clutter is measured there, so blur counts the same for small and large earthquakes.
+
+**The test of the grades is now the same for BP, MUSIC and CS:** two arrays must agree on time *and* place, within 50 km. For BP, the earlier page tested only the time. The test is also repeated without the first 10 seconds, because the alignment puts the start of the rupture at the hypocenter for every array. The shares are then much lower: 55% instead of 85% for BP with grade A. [Test](guides/grades.md#do-the-grades-work)
+
+**Multi-CMT.** The search for a single source began at only one time. For 4 of 327 earthquakes, the 2011 Tohoku earthquake among them, it settled half a cycle too late, with the mechanism reversed. The program now tries the whole range of times first. The comparison with the W phase is being calculated again.
+
 ## 2026-12-11 02:10 UTC · New stations repair the earthquakes without a good array
 
 Under the [new grades](guides/grades.md), 25 earthquakes would lose every regional array. All 25 were imaged again with the stations downloaded on December 9 and 10. **23 of them now have at least one array of grade A or B.** The 2009 Honduras earthquake, for example, went from 56 to 648 stations in its best array.

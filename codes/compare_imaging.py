@@ -144,6 +144,30 @@ def spectral_fields(tr, t0, dt, shifts, weight, delay, times, band, width, ref_s
     return result, freq
 
 
+def trim_for_drawing(geometry, bounds, fields, peaks, valid, footprint):
+    """Cut the calculated map to the part that is drawn.
+
+    The calculation covers at least 560 km, so that blur is judged on the same area for
+    small and large earthquakes. Figures below M7.5 keep the smaller map (investigator
+    decision, December 11, 2026). A peak outside the drawn part is not drawn.
+    """
+    glat, glon, lat, lon = geometry
+    west, east, south, north = bounds
+    rows = np.flatnonzero((lat >= south) & (lat <= north))
+    columns = np.flatnonzero((lon >= west) & (lon <= east))
+    if len(rows) == len(lat) and len(columns) == len(lon):
+        return geometry, fields, peaks, valid, footprint
+    keep = (rows[:, None] * len(lon) + columns[None, :]).ravel()
+    place = np.full(len(glat), -1)
+    place[keep] = np.arange(len(keep))
+    drawn = {}
+    for name, (index, height, isolated, edge, *rest) in peaks.items():
+        new = place[index]
+        drawn[name] = (np.maximum(new, 0), height, isolated & (new >= 0), edge, *rest)
+    return ((glat[keep], glon[keep], lat[rows], lon[columns]), [f[:, keep] for f in fields], drawn,
+            valid[keep], footprint[keep])
+
+
 def measure(fields, geometry, times, footprint, valid, floors, names=METHODS):
     """Measure peaks before display, then apply the identical compact-lobe test to all methods."""
     glat, glon, lat, lon = geometry
@@ -310,12 +334,15 @@ def run(args):
         args.step = 1.
         args.ref_step = min(args.ref_step, 1.)
     times = np.arange(getattr(args, "start", -10.), end + 1e-6, args.step)
+    fixed_bounds = args.bounds or bounds or par.get("grid_bounds_km")
+    step_deg = args.spacing_km / bp_stack.KM_PER_DEG
+    drawn_lat, drawn_lon = bp_stack.make_grid(ev["lat"], ev["lon"], par["grid_hw"], step_deg, fixed_bounds)[2:]
+    # Half a step keeps the outermost drawn points in spite of rounding.
+    drawn_bounds = (drawn_lon[0] - step_deg / 2, drawn_lon[-1] + step_deg / 2,
+                    drawn_lat[0] - step_deg / 2, drawn_lat[-1] + step_deg / 2)
     glat, glon, lat, lon = geometry = bp_stack.make_grid(
-        ev["lat"],
-        ev["lon"],
-        par["grid_hw"],
-        args.spacing_km / bp_stack.KM_PER_DEG,
-        args.bounds or bounds or par.get("grid_bounds_km"),
+        ev["lat"], ev["lon"], max(par["grid_hw"], bp_params.CALCULATED_HALF_WIDTH_KM / bp_stack.KM_PER_DEG),
+        step_deg, fixed_bounds,
     )
     tr, t0, dt, ids, slat, slon, shift, cc, pol = observations(
         project, directory, array, state, args.input_cache, event, cache_dir
@@ -429,6 +456,7 @@ def run(args):
         # The catalog calibration figure compares identical mainshock records with
         # and without the tested station travel-time correction.
         trials.append(("ordinary", standard[1], standard[2], prekeep, None))
+    clutter = None
     lobes, outlines, point_response = [], [], []
     peaks_rows = []
     counts = []
@@ -598,9 +626,27 @@ def run(args):
                 differences.extend((trial, names[ia], trial, names[ib], *r) for r in pairs)
         if trial == "common":
             base_fields, base_peaks, base_valid = fields, peaks, valid
+            if not args.spectral_only:
+                total = np.where(valid, fields[0], 0).sum(axis=0)
+                clutter = float((total[valid] > bp_params.CLUTTER_LEVEL * total.max()).mean())
+            if getattr(args, "save_fields", False):
+                # The maps summed over the rupture and the P waves, for publication figures.
+                shown = [np.where(valid, np.maximum(f - floor, 0), 0).sum(axis=0).reshape(len(lat), len(lon)).astype("f4")
+                         for f, floor in zip(fields, floors, strict=True)]
+                part = np.arange(0, trace.shape[1], max(1, int(round(0.1 / dt))))
+                np.savez_compressed(
+                    out / (prefix + "_fields.npz"), lat=lat, lon=lon, valid=valid.reshape(len(lat), len(lon)),
+                    drawn=drawn_bounds, names=list(names), point_source=arf.reshape(len(lat), len(lon)).astype("f4"),
+                    **dict(zip(names, shown, strict=True)), traces=trace[:, part].astype("f4"), t=t0 + dt * part,
+                    shift=sh, station_lat=slat[keep], station_lon=slon[keep], stations=sid, weight=weight,
+                )
             if not args.no_media:
                 from plot_paired_imaging import products
 
+                full = geometry, fields, peaks, valid, arf
+                geometry, fields, peaks, valid, arf = trim_for_drawing(
+                    geometry, drawn_bounds, fields, peaks, valid, arf
+                )
                 products(
                     out,
                     prefix,
@@ -624,6 +670,7 @@ def run(args):
                     correction,
                     cc_window=cc_window, names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"), zoom_padding=getattr(args, "movie_zoom_padding", .5),
                 )
+                geometry, fields, peaks, valid, arf = full
         else:
             for i, name in enumerate(names):
                 pairs = compare_pair(
@@ -737,7 +784,9 @@ def run(args):
             *([("record_section_CCC_window_s", " ".join(f"{value:g}" for value in cc_window))]
               if section_cc is not None else []),
             ("travel_time_model", par.get("ttmodel", "iasp91")),
-            ("bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
+            ("bounds_lon_lat", f"{drawn_lon[0]} {drawn_lon[-1]} {drawn_lat[0]} {drawn_lat[-1]}"),
+            ("calculated_bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
+            ("clutter_percent", "unused" if clutter is None else f"{100 * clutter:.1f}"),
             ("point_source_response", "time-integrated signed third-root BP (N = 3), observed station weights"),
             ("point_source_triangle_width_s", par["tri_width"]),
             ("waveform_dt_s", dt),
@@ -834,6 +883,8 @@ if __name__ == "__main__":
     p.add_argument("--start", type=float, default=-10., help="First source time relative to origin (s)")
     p.add_argument("--end", type=float, help="Last source time in seconds")
     p.add_argument("--no-media", action="store_true", help="Write numerical results only")
+    p.add_argument("--save-fields", action="store_true",
+                   help="Also save the maps summed over the rupture and the aligned P waves as NumPy arrays")
     p.add_argument("--slowness-only", action="store_true", help="Compare ordinary and tested calibrated P times with fixed station weights")
     p.add_argument("--option-media", action="store_true",
                    help="draw paired figures and movies for each station treatment and the supplied correction")

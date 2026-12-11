@@ -61,6 +61,11 @@ def shares():
     for ax, method in zip(axes, ("BP", "MUSIC", "CS")):
         q = {r["grade"]: r for r in rows if r["method"] == method}
         bars = ax.bar(range(4), [float(q[g]["share"]) for g in "ABCD"], color=list(COLOR.values()), width=0.7)
+        late = [float(q[g]["share_after_10_s"]) for g in "ABCD"]
+        ax.hlines(late, [i - 0.35 for i in range(4)], [i + 0.35 for i in range(4)], color="white", lw=2.5)
+        if method == "BP":
+            ax.annotate("only seconds after 10 s", (0.35, late[0]), (0.55, 104), fontsize=11, color=".25",
+                        arrowprops=dict(arrowstyle="-", color=".5", lw=1))
         ax.bar_label(bars, fmt="%.0f%%", fontsize=18, fontweight="bold", padding=3)
         ax.set_xticks(range(4), [f"{g}\nN={q[g]['arrays']}" for g in "ABCD"], fontsize=13)
         ax.set_title(method, fontsize=17, fontweight="bold")

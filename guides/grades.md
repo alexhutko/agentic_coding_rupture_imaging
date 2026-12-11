@@ -49,13 +49,14 @@ Clutter is not used here. A MUSIC map always has a bright background, and a CS m
 
 ## Do the grades work?
 
-**Test:** does the array see the source where the largest array, in another direction, sees it at the same time? The grade itself does not use the largest array.
+**Test:** does the array see the source where the largest array, in another direction, sees it at the same time? "The same" means within 50 km, for at least five seconds. The grade itself does not use the largest array.
 
 ![Share of arrays that see the same source as the largest array, by grade](grades/test.png)
 
-- **The clear step is between C and D.** For BP and MUSIC, grades B and C do almost as well as A.
+- **The clear step is between C and D,** for BP and MUSIC.
 - **CS is the least certain of the three,** even at grade A.
-- 39% of the BP images with a D do show the source. Most of them are cluttered.
+- **The start of the rupture is the easy part.** Every array is aligned on the first P wave, so all arrays put the start at the hypocenter. White lines: the share when only seconds later than 10 s count. It is much lower, and about the same for the three methods. Only half to two thirds of the grade A images agree there.
+- 32% of the BP images with a D do agree. Most of them are cluttered.
 
 The limits were chosen with these same images. The next images, from many more stations, will be an independent test.
 

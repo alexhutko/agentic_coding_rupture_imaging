@@ -146,7 +146,10 @@ def grade_folder(folder, event, record=None):
     azimuth = np.sort(np.asarray(azimuth) % 360)
     # The range of azimuth is the circle without its largest gap.
     azimuth_range = 360 - np.diff(np.r_[azimuth, azimuth[0] + 360]).max() if len(azimuth) > 1 else 0.0
-    clutter = float((brightness(integrated_map(folder, "BP")) > 0.2).mean())
+    with next(folder.glob("*_settings.tsv")).open() as stream:
+        recorded = {r["quantity"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}.get("clutter_percent")
+    # Images made before December 11, 2026 do not record it. Their clutter is read from the picture.
+    clutter = float(recorded) / 100 if recorded else float((brightness(integrated_map(folder, "BP")) > 0.2).mean())
     seconds = agreement(peaks)
     shape = (len(stations), float(np.ptp(distance)), float(azimuth_range))
     bp, reasons = bp_grade(*shape, clutter, seconds, other_bp_reasons(peaks, record or {}))
