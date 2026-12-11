@@ -69,7 +69,7 @@ def bp_grade(stations, distance_range, azimuth_range, clutter, seconds, other=()
     """
     lost, left_out, reasons = array_shape(stations, distance_range, azimuth_range)
     if not one_point_fits:
-        # In images with more stations, 27 of 117 such arrays agreed with the largest array.
+        # In images with more stations, 42 of 199 such arrays agreed with the largest array.
         left_out = True
         reasons.append("the image of one point is larger than the map")
     if clutter > CLUTTER:
@@ -182,6 +182,24 @@ def grade_folder(folder, event, record=None):
             "clutter_percent": round(100 * clutter, 1), "BP_MUSIC_agree_s": seconds["BP", "MUSIC"],
             "MUSIC_CS_agree_s": seconds["MUSIC", "CS"], "BP_CS_agree_s": seconds["BP", "CS"],
             "BP_reasons": "; ".join(reasons)}
+
+
+SHOWN_WHEN_ALL_FAIL = 1  # arrays that stay on the page of an earthquake without any good one
+
+
+def keep_arrays(rows):
+    """Names of the arrays that are published, from the rows of grade_folder.
+
+    An array is left out when its BP image has grade D. If that would leave nothing, the array
+    whose methods agree for the longest time stays, and the page says so.
+    """
+    good = [r["array"] for r in rows if r["BP"] != "D"]
+    if any(not name.startswith("GLOBAL") for name in good):
+        return good
+    regional = [r for r in rows if not r["array"].startswith("GLOBAL")] or rows
+    best = sorted(regional, key=lambda r: (-(r["BP_MUSIC_agree_s"] + r["MUSIC_CS_agree_s"] + r["BP_CS_agree_s"]),
+                                           r["clutter_percent"]))
+    return good + [r["array"] for r in best[:SHOWN_WHEN_ALL_FAIL]]
 
 
 def brightness(picture):

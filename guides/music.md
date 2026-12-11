@@ -2,7 +2,7 @@
 
 MUSIC (multiple signal classification) finds where P waves came from using the **phase differences between stations**. For each second, it searches the map for the point whose predicted phase differences best match the observed ones.
 
-**What it is good for.** MUSIC follows the path of a rupture and can separate sources that BP blurs together.
+**What it is good for.** MUSIC follows the path of a rupture and can separate sources that BP smears together.
 
 **What it cannot tell you.** The height of a MUSIC peak measures how well the phases agree. It does not measure slip, moment or radiated energy. At Tohoku, MUSIC is strongest for the earliest P waves, although BP power peaks much later. [Timing tests](../validation/music-timing/README.md)
 

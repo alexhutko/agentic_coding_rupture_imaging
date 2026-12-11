@@ -46,6 +46,7 @@ class CatalogQueueTests(unittest.TestCase):
                     "active_reservations",
                     return_value=[{"cpus": 4, "reserved_memory": 12e9}],
                 ),
+                patch.object(queue, "expected_cpus", return_value=4),
                 patch.object(queue.subprocess, "Popen", side_effect=launch),
             ):
                 self.assertTrue(queue.run_ready_events(rows, cache, 50, 1, False))
@@ -68,6 +69,7 @@ class CatalogQueueTests(unittest.TestCase):
                 patch.object(queue, "headroom", return_value=(12, 36e9)),
                 patch.object(queue, "caps"),
                 patch.object(queue, "active_reservations", return_value=[]),
+                patch.object(queue, "expected_cpus", return_value=0),
                 patch.object(queue.subprocess, "Popen") as launch,
             ):
                 launch.side_effect = lambda *args: Mock(poll=Mock(return_value=0))

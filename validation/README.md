@@ -17,7 +17,7 @@ Each page answers one question about the data or the settings. You do not need t
 | Question | Short answer |
 |---|---|
 | [How close together may stations be?](station-spacing/README.md) | 10 km |
-| [What could 23 stations in Japan see?](station-density/README.md) | The main pulse, twice as blurred |
+| [What could 23 stations in Japan see?](station-density/README.md) | The main pulse, twice as smeared |
 | [What if the first P is weak?](kaikoura/README.md) | Check it in two windows, and start at longer periods |
 | [How are bad matches rejected?](mandalay-selection/README.md) | The first P must correlate with the others by at least 0.55 |
 | [In which band are stations lined up?](passband-selection/README.md) | In the band of the image |

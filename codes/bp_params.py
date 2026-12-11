@@ -109,7 +109,7 @@ MAX_MANY_PEAKS = 5
 # Clutter: the share of the BP map, summed over the rupture, that is brighter than
 # CLUTTER_LEVEL of its maximum. The limit and all other grade rules are in grades.py.
 CLUTTER_LEVEL = 0.20
-# The map is calculated at least this far from the epicenter (km), so that blur fills the same
+# The map is calculated at least this far from the epicenter (km), so that smearing fills the same
 # share for small and large earthquakes. Figures of smaller earthquakes show only the center.
 CALCULATED_HALF_WIDTH_KM = 280.0
 MAG_DESIGN_MIN = 6.5  # below this the method is not expected to resolve the source

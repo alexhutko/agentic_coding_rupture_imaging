@@ -285,7 +285,7 @@ def render_event(row, preset, rebuild=False):
         # Publish the origin IDs, differential P picks, fitted tables and withheld tests.
         # MiniSEED, StationXML and request receipts stay in the local input cache.
         publish_calibration_checks(event_calibration, scratch / "aftershock_checks", choices)
-    labels = []
+    labels = {}
     usable_arrays = []
     calibrated_arrays = []
     for array, (source, a, ev) in choices.items():
@@ -346,8 +346,8 @@ def render_event(row, preset, rebuild=False):
                               (("velocity","maps & velocity"),("zoom","zoom"),("zoom_velocity","zoom & velocity"))
                               if (scratch/(base+"_comparison_"+code+".mp4")).is_file())
         if variants:variants=" · "+variants
-        labels.append(
-            f"| {label} (N={info['accepted_stations']}) | {info['accepted_stations']} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
+        labels[array] = (
+            f"| {label} (N={info['accepted_stations']}) | GRADES | {info['accepted_stations']} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
             f"[P records]({base}_stations_and_P.pdf) · [roster]({base}_stations.tsv) | "
             f"[BP]({base}_BP_fig2_summary.pdf) · [MUSIC]({base}_MUSIC_fig2_summary.pdf){summary_cs} | "
             f"[BP]({base}_BP_fig4_resolution.pdf) · [MUSIC]({base}_MUSIC_fig4_resolution.pdf){resolution_cs} | "
@@ -378,6 +378,26 @@ def render_event(row, preset, rebuild=False):
         ev["id"] = name
         event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()),
                       {array: record for array, (_, record, _) in choices.items()})
+        graded = []
+        if INCLUDE_CS:
+            with (scratch / "array_grades.tsv").open() as stream:
+                graded = list(csv.DictReader(stream, delimiter="\t"))
+            for r in graded:
+                if r["published"] == "no":  # grade D: kept on this computer, not published
+                    aside = RUN / "left-out" / name / r["array"]
+                    shutil.rmtree(aside, ignore_errors=True)
+                    aside.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.move(scratch / r["array"], aside)
+                    choices.pop(r["array"])
+            order = [r["array"] for r in graded if r["published"] == "yes"]
+            rows = [labels[r["array"]].replace("GRADES", f"{r['BP']} / {r['MUSIC']} / {r['CS']}")
+                    for r in graded if r["published"] == "yes"]
+        else:
+            order, rows = list(choices), [line.replace(" GRADES |", " – |") for line in labels.values()]
+        out_of_use = [r for r in graded if r["published"] == "no"]
+        if graded and all(r["BP"] == "D" for r in graded):
+            lines += ["**No array has a good BP image of this earthquake.** The best one is shown. "
+                      "All its images have grade D.", ""]
         lines += [
             f"![Time-integrated rupture images and isolated peaks for {title}]({name}_time_integrated.png)",
             "",
@@ -387,16 +407,22 @@ def render_event(row, preset, rebuild=False):
             "",
             f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)" + (f" · [CS]({name}_CS_fig5_arrays.pdf)" if INCLUDE_CS else ""),
             "",
-            "| Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |",
-            "|---|---:|---|---|---|---|---|---|",
-            *labels,
+            "| Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |",
+            "|---|---|---:|---|---|---|---|---|---|",
+            *rows,
         ]
+        if out_of_use:
+            lines += ["", f"**Left out, grade D ({len(out_of_use)}):** " + "; ".join(
+                f"{bp_plots.array_name(r['array'])} ({r['BP_reasons']})" for r in out_of_use)
+                + ". [All grades](array_grades.tsv) · [How an image gets its grade](../../../../guides/grades.md)"]
+        elif graded:
+            lines += ["", "[All grades](array_grades.tsv) · [How an image gets its grade](../../../../guides/grades.md)"]
         if preset == "full":
             lines += [
                 "",
                 "[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)",
             ]
-            for array in usable_arrays:
+            for array in order:
                 figure = Path(array) / f"{name}_{array}_mainshock_and_calibration.png"
                 if (scratch / figure).is_file():
                     lines.extend(["", f"![Mainshock and independent calibration earthquakes · {array}]({figure})"])
@@ -582,7 +608,7 @@ def publish_with_guard():
 
 
 def run():
-    from resource_monitoring.resources import active_reservations, headroom, reading
+    from resource_monitoring.resources import active_reservations, expected_cpus, headroom, reading
     catalog = events()
     (RUN / "logs").mkdir(parents=True, exist_ok=True)
     limit = max(1, min(50, int(caps().get("CPUS", 50))))
@@ -616,7 +642,8 @@ def run():
                 time.sleep(.25)
                 capacity, free_ram = headroom(sample, reading(), caps())
                 booked = active_reservations()
-                available = int(capacity - sum(j["cpus"] for j in booked))
+                with lock(STATE / "reference-admission.lock"):
+                    available = int(capacity - expected_cpus(booked))
                 free_ram -= sum(j["reserved_memory"] for j in booked)
                 for name in waiting:
                     if len(active) >= limit or available < 1:

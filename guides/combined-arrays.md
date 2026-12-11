@@ -1,6 +1,6 @@
 # How several arrays are combined
 
-Each array sees the rupture from one direction, with its own blur. Where several good arrays agree, the result is safer than any one of them. The catalog combines arrays in two ways.
+Each array sees the rupture from one direction, with its own smearing. Where several good arrays agree, the result is safer than any one of them. The catalog combines arrays in two ways.
 
 | | Combined positions | Combined BP map |
 |---|---|---|
@@ -56,13 +56,13 @@ The surface rupture was mapped in the field, so the answer is known.
 |---|---:|---:|---:|
 | Images of December 6 (395 earthquakes) | 53% | 64% | 42% |
 | The same, if grade B were allowed | 71% | 79% | 68% |
-| **With more stations (225 earthquakes so far)** | **88%** | **91%** | **73%** |
+| **With more stations (400 earthquakes)** | **89%** | **92%** | **73%** |
 
 The arrays also agree better: the typical scatter of BP falls from 15 to 13 km when the arrays with grade B are left out (100 earthquakes).
 
 ## Combined BP map
 
-Each array's power is divided by its own maximum, and the maps are added. Points that do not receive a direct P at every array are left blank. No array counts more than another, so one weak array can add blur. Only grade A takes part for that reason.
+Each array's power is divided by its own maximum, and the maps are added. Points that do not receive a direct P at every array are left blank. No array counts more than another, so one weak array can add smearing. Only grade A takes part for that reason.
 
 ## Cautions
 

@@ -32,6 +32,36 @@ class ReportTests(unittest.TestCase):
             self.assertTrue((repo / pdf).is_file(), pdf)
             self.assertEqual(Path(pdf).stem, Path(md).stem)
 
+    def test_a_job_counts_with_its_measured_cpus_after_its_first_minute(self):
+        import time
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from resource_monitoring import resources
+
+        with TemporaryDirectory() as tmp, patch.object(resources, "GROUP", Path(tmp)), \
+                patch.object(resources, "STATE", Path(tmp)):
+            now = time.time()
+            jobs = [dict(unit="old", cpus=26, started=now - 900), dict(unit="new", cpus=8, started=now - 5)]
+            for job in jobs:
+                (Path(tmp) / job["unit"]).mkdir()
+
+            def used(unit, seconds):
+                (Path(tmp) / unit / "cpu.stat").write_text(f"usage_usec {int(seconds * 1e6)}\n")
+
+            used("old", 1000)
+            used("new", 0)
+            # Nothing measured yet: both count with what they asked for.
+            self.assertEqual(resources.expected_cpus(jobs), 34)
+            # 40 s later the first job has used 400 CPU seconds, so it runs on 10 CPUs.
+            used("old", 1400)
+            used("new", 40)
+            with patch.object(resources.time, "time", return_value=now + 40):
+                self.assertAlmostEqual(resources.expected_cpus(jobs), 18, places=1)
+            # A job never counts for more than it asked for, and idle CPUs do not count.
+            used("old", 1400)
+            with patch.object(resources.time, "time", return_value=now + 120):
+                self.assertLess(resources.expected_cpus(jobs), 8 + 6)
+
     def test_reserved_cpus_count_once_at_the_effective_worker_priority(self):
         from tempfile import TemporaryDirectory
         from unittest.mock import patch

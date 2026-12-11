@@ -1,8 +1,13 @@
 """Run one reference job in an accounted Linux cgroup with live host headroom.
 
 Usage: python3 resource_monitoring/resources.py --cpus 1 --ram-gb 3 -- COMMAND ...
-All workers reserve resources under the same admission lock. The parent slice
-limits their combined CPU and memory, including child processes such as FFmpeg.
+
+CPU rule (investigator decision, December 11, 2026):
+- All jobs together never use more than CPUS in USAGE_CAP.txt. The Linux slice enforces
+  this on actual CPU time, including child processes such as FFmpeg. Idle CPUs do not count.
+- A new job may start when the measured use of the running jobs leaves room for it.
+  What a job asked for does not count, except in its first minute.
+Memory is still reserved in full, because it cannot be shared later.
 """
 
 import argparse
@@ -104,6 +109,41 @@ def active_reservations():
         except FileNotFoundError:
             pass
     return reservations
+
+
+SETTLED = 60  # seconds after which the measured use of a job replaces the number it asked for
+
+
+def expected_cpus(jobs):
+    """CPUs that the running jobs use now, averaged over the last minute or two.
+
+    A job that has just started, or has no measurement yet, counts with what it asked for.
+    Call this under the admission lock. It also stores the measurement for the next call.
+    """
+    path, now = STATE / "job-cpu.json", time.time()
+    try:
+        history = json.loads(path.read_text())
+    except (FileNotFoundError, ValueError):
+        history = {}
+    kept, total = {}, 0.0
+    for job in jobs:
+        unit = job["unit"]
+        samples = [s for s in history.get(unit, []) if 0 <= now - s[0] <= 150]
+        try:
+            usage = stat_value(GROUP / unit / "cpu.stat", "usage_usec")
+        except (FileNotFoundError, KeyError):
+            usage = None
+        used = job["cpus"]
+        if usage is not None:
+            old = [s for s in samples if now - s[0] >= 20]
+            if old and now - job["started"] >= SETTLED:
+                used = min(job["cpus"], (usage - old[0][1]) / 1.0e6 / (now - old[0][0]))
+            if not samples or now - samples[-1][0] >= 10:
+                samples.append([now, usage])
+        kept[unit] = samples
+        total += max(0.0, used)
+    store(path, kept)
+    return total
 
 
 def cpu_allocation_by_nice(reservations):
@@ -210,7 +250,7 @@ def run(args):
         cpu, ram = headroom(before, after, limits)
         booked = active_reservations()
         if (
-            cpu - sum(j["cpus"] for j in booked) < args.cpus
+            cpu - expected_cpus(booked) < args.cpus
             or ram - sum(j["reserved_memory"] for j in booked) < reserve
         ):
             raise CapacityUnavailable("Insufficient shared host headroom for the requested reservation")

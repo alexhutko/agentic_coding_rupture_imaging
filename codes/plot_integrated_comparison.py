@@ -24,6 +24,9 @@ import bp_plots
 import bp_stack
 
 
+GRADE_COLORS = {"A": "#0f3d4c", "B": "#1b8a5a", "C": "#b87413", "D": "#b3301c"}
+
+
 def time_colors(red):
     from source_time_colors import SOURCE_TIME
     return SOURCE_TIME if red else plt.get_cmap("viridis")
@@ -76,13 +79,16 @@ def draw_oval(ax, array_dir, grid):
                       np.linspace(lat[-1], lat[0], values.shape[0]), values)
 
 
-def event_integrals(out, event, arrays, methods):
+def event_integrals(out, event, arrays, methods, letter=None):
     """Map each array's time integral and measured peak locations on the event page.
 
     Figure 2 stores the integral as a color raster. Overplot the archived
     geographic coordinates on its original cell edges. Station waveforms and
     three-dimensional power grids need not be stored a second time.
+    letter: grade for each (array, method). It is printed on the map. MUSIC and CS maps
+    with grade D are left out.
     """
+    letter = letter or {}
     from plot_paired_imaging import footer, save
     from source_time_colors import DOT_AREA, DOT_EDGE, SOURCE_TIME
     from bp_plots import array_name
@@ -152,40 +158,6 @@ def event_integrals(out, event, arrays, methods):
     for row, (name, folder, info, grid, dots, az) in enumerate(measurements):
         for col, (method, short) in enumerate(columns):
             ax = axes[row, col]
-            ax.imshow(
-                integrated_map(folder, short),
-                origin="upper",
-                extent=bp_plots.map_extent(grid),
-                interpolation="nearest",
-                zorder=1,
-            )
-            bp_plots.draw_base(ax, grid, event, scale=col == len(columns) - 1)
-            if short == "BP":
-                draw_oval(ax, folder, grid)
-            if np.isfinite(az):
-                bp_plots.array_arrow(ax, az, "")
-            positions = [r for r in dots if r["method"] == method]
-            ax.scatter(
-                [float(r["longitude"]) for r in positions],
-                [float(r["latitude"]) for r in positions],
-                c=[float(r["source_time_s"]) for r in positions],
-                norm=norm,
-                cmap=SOURCE_TIME,
-                s=DOT_AREA * 10,
-                **DOT_EDGE,
-                zorder=9,
-            )
-            ax.set(xlabel="", ylabel="")
-            if col == 0:
-                ax.set_title(
-                    f"{array_name(name)} (N={info['accepted_stations']})",
-                    fontsize=8,
-                    loc="left",
-                    pad=3,
-                )
-            ax.xaxis.set_major_locator(MaxNLocator(3))
-            ax.yaxis.set_major_locator(MaxNLocator(3))
-            ax.tick_params(labelsize=7, pad=1)
             if row == 0:
                 root = info.get("bp_stacking_root", "2")
                 label = (
@@ -203,6 +175,50 @@ def event_integrals(out, event, arrays, methods):
                     ha="center",
                     fontsize=10,
                 )
+            grade = letter.get((name, method))
+            if grade == "D" and short != "BP":
+                ax.set_axis_off()
+                ax.text(0.5, 0.5, f"{short}: grade D,\nleft out", transform=ax.transAxes, ha="center", va="center",
+                        fontsize=9, color="0.35")
+                continue
+            ax.imshow(
+                integrated_map(folder, short),
+                origin="upper",
+                extent=bp_plots.map_extent(grid),
+                interpolation="nearest",
+                zorder=1,
+            )
+            bp_plots.draw_base(ax, grid, event, scale=col == 0)
+            if short == "BP":
+                draw_oval(ax, folder, grid)
+            if np.isfinite(az):
+                bp_plots.array_arrow(ax, az, "")
+            positions = [r for r in dots if r["method"] == method]
+            ax.scatter(
+                [float(r["longitude"]) for r in positions],
+                [float(r["latitude"]) for r in positions],
+                c=[float(r["source_time_s"]) for r in positions],
+                norm=norm,
+                cmap=SOURCE_TIME,
+                s=DOT_AREA * 10,
+                **DOT_EDGE,
+                zorder=9,
+            )
+            ax.set(xlabel="", ylabel="")
+            if grade:
+                ax.text(0.03, 0.965, grade, transform=ax.transAxes, ha="left", va="top", fontsize=10,
+                        fontweight="bold", color="white", zorder=20,
+                        bbox=dict(boxstyle="square,pad=0.22", fc=GRADE_COLORS[grade], ec="none"))
+            if col == 0:
+                ax.set_title(
+                    f"{array_name(name)} (N={info['accepted_stations']})",
+                    fontsize=8,
+                    loc="left",
+                    pad=3,
+                )
+            ax.xaxis.set_major_locator(MaxNLocator(3))
+            ax.yaxis.set_major_locator(MaxNLocator(3))
+            ax.tick_params(labelsize=7, pad=1)
     for x, cmap, limits, label in (
         (0.12, bp_plots.POWER_CMAP, Normalize(0, 1), "Relative time integral"),
         (0.59, SOURCE_TIME, norm, "Time after origin (s)"),
@@ -221,7 +237,8 @@ def event_integrals(out, event, arrays, methods):
     )
     footer(
         fig,
-        "Each map is scaled to its own maximum time integral. Circles mark isolated interior peaks after origin above 5% of the event maximum for that method and array. Red oval: 25% of the peak of the array response function (ARF), the BP image of a synthetic point source at the star.",
+        "Each map is scaled to its own maximum time integral. Circles mark isolated interior peaks after origin above 5% of the event maximum for that method and array. Red oval: 25% of the peak of the array response function (ARF), the BP image of a synthetic point source at the star."
+        + (" Letters: grade of each map, from A to D." if letter else ""),
     )
     save(fig, Path(out), event["id"] + "_time_integrated")
 

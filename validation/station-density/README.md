@@ -1,6 +1,6 @@
 # What could 23 stations in Japan see?
 
-**The main pulse, at the right time, but about twice as blurred.** In June 2025, the public data centers had data from 25 broadband stations in Japan, at 23 separate places. Their layout was imitated with European stations that recorded the 2008 Wenchuan earthquake.
+**The main pulse, at the right time, but about twice as smeared.** In June 2025, the public data centers had data from 25 broadband stations in Japan, at 23 separate places. Their layout was imitated with European stations that recorded the 2008 Wenchuan earthquake.
 
 | Stations | Strongest pulse | Width of a single point | Typical shift from the full array |
 |---|---:|---:|---:|

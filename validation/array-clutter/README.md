@@ -8,6 +8,6 @@
 
 **The rule of December 10, 2026:** above 20%, the image is left out, unless BP, MUSIC and CS agree. It is one of the [rules for the grades](../../guides/grades.md).
 
-**Small earthquakes have smaller maps,** so the same blur fills a larger share. Typical clutter is 19% for M7.0 to 7.2, and 4% for M8.3 and larger.
+**Small earthquakes have smaller maps,** so the same smearing fills a larger share. Typical clutter is 19% for M7.0 to 7.2, and 4% for M8.3 and larger.
 
 The images now in the catalog were made on December 6, before this rule.

@@ -10,6 +10,7 @@ import argparse
 from copy import copy
 import csv
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -147,7 +148,7 @@ def spectral_fields(tr, t0, dt, shifts, weight, delay, times, band, width, ref_s
 def trim_for_drawing(geometry, bounds, fields, peaks, valid, footprint):
     """Cut the calculated map to the part that is drawn.
 
-    The calculation covers at least 560 km, so that blur is judged on the same area for
+    The calculation covers at least 560 km, so that smearing is judged on the same area for
     small and large earthquakes. Figures below M7.5 keep the smaller map (investigator
     decision, December 11, 2026). A peak outside the drawn part is not drawn.
     """
@@ -456,7 +457,7 @@ def run(args):
         # The catalog calibration figure compares identical mainshock records with
         # and without the tested station travel-time correction.
         trials.append(("ordinary", standard[1], standard[2], prekeep, None))
-    clutter = None
+    clutter, shares = None, {}
     lobes, outlines, point_response = [], [], []
     peaks_rows = []
     counts = []
@@ -629,6 +630,23 @@ def run(args):
             if not args.spectral_only:
                 total = np.where(valid, fields[0], 0).sum(axis=0)
                 clutter = float((total[valid] > bp_params.CLUTTER_LEVEL * total.max()).mean())
+                # The same on the part of the map that is drawn, and the share near the maximum.
+                inside = (valid & (glat >= drawn_bounds[2]) & (glat <= drawn_bounds[3])
+                          & (glon >= drawn_bounds[0]) & (glon <= drawn_bounds[1]))
+                small = total[inside]
+                shares = {
+                    "clutter_drawn_map_percent": (small > bp_params.CLUTTER_LEVEL * small.max()).mean(),
+                    "above_80_percent_level_percent": (total[valid] > 0.8 * total.max()).mean(),
+                    "above_80_percent_level_drawn_map_percent": (small > 0.8 * small.max()).mean(),
+                }
+                if os.environ.get("RUPTURE_KEEP_MAPS"):
+                    # A private copy for reviews of the map size. It is not part of the results.
+                    store = Path(os.environ["RUPTURE_KEEP_MAPS"])
+                    store.mkdir(parents=True, exist_ok=True)
+                    np.savez_compressed(
+                        store / (prefix + ".npz"), lat=lat, lon=lon, drawn=drawn_bounds,
+                        bp=(total / total.max()).reshape(len(lat), len(lon)).astype("f2"),
+                        arf=(arf / arf.max()).reshape(len(lat), len(lon)).astype("f2"))
             if getattr(args, "save_fields", False):
                 # The maps summed over the rupture and the P waves, for publication figures.
                 shown = [np.where(valid, np.maximum(f - floor, 0), 0).sum(axis=0).reshape(len(lat), len(lon)).astype("f4")
@@ -787,6 +805,7 @@ def run(args):
             ("bounds_lon_lat", f"{drawn_lon[0]} {drawn_lon[-1]} {drawn_lat[0]} {drawn_lat[-1]}"),
             ("calculated_bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
             ("clutter_percent", "unused" if clutter is None else f"{100 * clutter:.1f}"),
+            *((key, f"{100 * float(value):.1f}") for key, value in shares.items()),
             ("point_source_response", "time-integrated signed third-root BP (N = 3), observed station weights"),
             ("point_source_triangle_width_s", par["tri_width"]),
             ("waveform_dt_s", dt),

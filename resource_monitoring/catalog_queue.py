@@ -6,7 +6,7 @@ import sys
 import time
 
 from resource_monitoring.common import REPO, caps
-from resource_monitoring.resources import active_reservations, headroom, reading
+from resource_monitoring.resources import active_reservations, expected_cpus, headroom, reading
 
 
 def ram_gb(row, cpus):
@@ -47,7 +47,7 @@ def run_ready_events(rows, cache, workers, cpus, wait_for_data, adaptive=False):
             time.sleep(0.3)
             available_cpus, ram = headroom(before, reading(), caps())
             booked = active_reservations()
-            available_cpus -= sum(j["cpus"] for j in booked)
+            available_cpus -= expected_cpus(booked)
             ram -= sum(j["reserved_memory"] for j in booked)
             for index, row in enumerate(ready):
                 if len(running) >= workers or available_cpus < cpus:

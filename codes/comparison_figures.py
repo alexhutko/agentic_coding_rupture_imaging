@@ -514,18 +514,23 @@ def event_figures(out, event, arrays, methods, records=None):
     out=Path(out)
     arrays=by_station_count(arrays)
     name=bp_params.event_place(event["time"],event.get("place",event["id"]))
-    event_integrals(out, dict(event, place=name), arrays, methods)
+    from assess_array_quality import combination
+    grades, letter = None, {}
+    if len(methods) == 3:
+        from grades import grade_folder, keep_arrays
+        grades = [grade_folder(folder, event, (records or {}).get(array)) for array, folder in arrays]
+        kept = keep_arrays(grades)
+        # The table also lists the arrays that are left out, and why.
+        with (out / "array_grades.tsv").open("w") as stream:
+            writer = csv.DictWriter(stream, fieldnames=["published", *grades[0]], delimiter="\t", lineterminator="\n")
+            writer.writeheader()
+            writer.writerows({"published": "yes" if r["array"] in kept else "no", **r} for r in grades)
+        arrays = [a for a in arrays if a[0] in kept]
+        grades = [r for r in grades if r["array"] in kept]
+        letter = {(r["array"], m): r[SHORT[m]] for r in grades for m in methods}
+    event_integrals(out, dict(event, place=name), arrays, methods, letter)
     rosters=event_station_figure(out,event,arrays)
     event_velocity(out,event,arrays)
-    from assess_array_quality import combination
-    grades = None
-    if len(methods) == 3:
-        from grades import grade_folder
-        grades = [grade_folder(folder, event, (records or {}).get(array)) for array, folder in arrays]
-        with (out / "array_grades.tsv").open("w") as stream:
-            writer = csv.DictWriter(stream, fieldnames=grades[0], delimiter="\t", lineterminator="\n")
-            writer.writeheader()
-            writer.writerows(grades)
     combination(out, event, arrays, grades=grades)
     for method in methods:
         fig, (ax, bx) = plt.subplots(
@@ -534,6 +539,8 @@ def event_figures(out, event, arrays, methods, records=None):
         fig.subplots_adjust(left=0.09, right=0.97, top=0.82, bottom=0.32, wspace=0.31)
         recorded = []
         for i, (array, folder) in enumerate(arrays):
+            if letter.get((array, method)) == "D" and len(arrays) > 1:
+                continue
             file = next(Path(folder).glob("*_lobes.tsv"))
             with file.open() as f:
                 rows = [
@@ -574,7 +581,7 @@ def event_figures(out, event, arrays, methods, records=None):
             handles=recorded,
             loc="lower center",
             bbox_to_anchor=(0.5, 0.135),
-            ncol=min(5, len(recorded)),
+            ncol=max(1, min(5, len(recorded))),
             fontsize=8,
         )
         footer(

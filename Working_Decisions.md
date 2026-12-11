@@ -1,5 +1,15 @@
 # Working decisions
 
+## 2026-12-11 10:00 UTC · Grade D is left out, a new CPU rule, and the word smearing
+
+**Arrays with BP grade D are left out of the catalog (investigator decision).** If no array of an earthquake is better, the one whose methods agree longest stays, with a note. The rule that an array gets a D when the ARF, at 50% of its peak, is larger than the map is confirmed. [Grades](guides/grades.md#bp)
+
+**The catalog images will be made again with the new stations (investigator decision).** The older images are then removed from the current version of the repository.
+
+**CPU rule (investigator decision):** all jobs together use at most 50 CPUs (5,000% in top), and only actual use counts. A new job starts when the measured use of the others leaves room. Before, a job counted with all the CPUs it had asked for, also while it waited.
+
+**The word is "smearing", not "blur",** for the way an array turns one point into a patch.
+
 ## 2026-12-11 08:00 UTC · Red oval at 25% of the peak
 
 **The red oval on all BP maps is the contour at 25% of the peak of the array response function (ARF), the image of a synthetic point source (investigator decision).** It was 50%. At 25% it also shows the sidelobes. The maps of all arrays on the 395 earthquake pages now have it. They were drawn again from the published images, with the brighter time colors and larger circles. No position changed. The figures of BP alone keep the old oval until the catalog images are made again. [Definition](guides/backprojection.md#image-sampling-and-beam-power) · [Example: Maule](catalog_comparisons/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md)
@@ -32,7 +42,7 @@ The figures with all four methods for six earthquakes use the new solutions. [Fo
 
 ## 2026-12-11 02:35 UTC · Map size, a stricter test of the grades, and a fix for multi-CMT
 
-**Map size (investigator decision).** Figures below M7.5 keep their small maps. The calculation now covers at least 560 km, and clutter is measured there, so blur counts the same for small and large earthquakes.
+**Map size (investigator decision).** Figures below M7.5 keep their small maps. The calculation now covers at least 560 km, and clutter is measured there, so smearing counts the same for small and large earthquakes.
 
 **The test of the grades is now the same for BP, MUSIC and CS:** two arrays must agree on time *and* place, within 50 km. For BP, the earlier page tested only the time. The test is also repeated without the first 10 seconds, because the alignment puts the start of the rupture at the hypocenter for every array. The shares are then much lower: 55% instead of 85% for BP with grade A. [Test](guides/grades.md#do-the-grades-work)
 
@@ -42,7 +52,7 @@ The figures with all four methods for six earthquakes use the new solutions. [Fo
 
 Under the [new grades](guides/grades.md), 25 earthquakes would lose every regional array. All 25 were imaged again with the stations downloaded on December 9 and 10. **23 of them now have at least one array of grade A or B.** The 2009 Honduras earthquake, for example, went from 56 to 648 stations in its best array.
 
-**Small earthquakes have maps that are too small.** A map is about 240 km wide at M7.0 and 720 km at M8, so the same blur counts as more clutter. On maps twice as wide, 13 of 15 arrays went from grade D to A or B.
+**Small earthquakes have maps that are too small.** A map is about 240 km wide at M7.0 and 720 km at M8, so the same smearing counts as more clutter. On maps twice as wide, 13 of 15 arrays went from grade D to A or B.
 
 **For the investigator:** use wider maps below M7.5, and then make all catalog images again?
 

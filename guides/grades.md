@@ -30,9 +30,9 @@ Three lost letters make a D.
 
 ### Why these limits?
 
-- **Distance matters more than azimuth.** When all stations are at nearly the same distance, the array cannot tell a change of position from a change of time, and the image smears into a stripe. A narrow azimuth range blurs the image, but the source usually stays in the right place. So azimuth alone never removes an array.
-- **One point fills the map:** if the ARF, the image of a single synthetic point source, runs off the map at 50% of its peak, the array cannot show where the source is. In the images with more stations (225 earthquakes so far), 27 of 117 such arrays agreed with the largest array (23%), against 65% for grade C.
-- **Clutter is measured on a map at least 560 km wide,** also where the figure shows a smaller one. Otherwise the same blur would count more for small earthquakes.
+- **Distance matters more than azimuth.** When all stations are at nearly the same distance, the array cannot tell a change of position from a change of time, and the image smears into a stripe. A narrow azimuth range smears the image, but the source usually stays in the right place. So azimuth alone never removes an array.
+- **One point fills the map:** if the ARF, the image of a single synthetic point source, runs off the map at 50% of its peak, the array cannot show where the source is. In the images with more stations (400 earthquakes), 42 of 199 such arrays agreed with the largest array (21%), against 64% for grade C.
+- **Clutter is measured on a map at least 560 km wide,** also where the figure shows a smaller one. Otherwise the same smearing would count more for small earthquakes.
 - **Agreement is the best sign of a good image.** It needs no other array.
 
 ## MUSIC and CS
