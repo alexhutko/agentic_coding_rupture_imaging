@@ -48,28 +48,25 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 21:50:00 UTC
+RUPTURE IMAGING   2026-12-11 22:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $267.55 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.17 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 20% | weekly 34% | read 2026-12-11 21:44 UTC
+Claude, at API prices  $270.96 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.22 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 28% | weekly 35% | read 2026-12-11 21:58 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
-Phase                  All catalog images are being made again (edition of December
-                       11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
-                       Only arrays of grade A are combined. A deconvolution that takes
-                       the smearing out of BP images is in development.
+Phase                  Whole-catalog test of the agreement test and the new dot rule
+                       for BP and CS (investigator decision of December 11).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
                        GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
-                       includes earlier pages
-Current constraint     The catalog images are being made again with the stations
-                       gained on December 9-10, the new matching rule and the grades.
-                       Finished earthquakes are uploaded as they come. Others still
-                       show the images of December 6.
+                       rebuilt edition
+Current constraint     Rule changes wait for the investigator's decisions
+                       (Current_sticking_points.md, 11 December). Each is prepared on
+                       its own branch and worktree.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)

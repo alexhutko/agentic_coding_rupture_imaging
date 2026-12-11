@@ -1,12 +1,12 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-11 21:50:00 UTC
+RUPTURE IMAGING   2026-12-11 22:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $267.55 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.17 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 20% | weekly 34% | read 2026-12-11 21:44 UTC
+Claude, at API prices  $270.96 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.22 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 28% | weekly 35% | read 2026-12-11 21:58 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
@@ -14,15 +14,13 @@ Local CPU              1144.0378 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      169.57 GB | cap 500 GB
-Project disk           404.49 GB | cap 600 GB
+Project disk           405.34 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  All catalog images are being made again (edition of December
-                       11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
-                       Only arrays of grade A are combined. A deconvolution that takes
-                       the smearing out of BP images is in development.
+Phase                  Whole-catalog test of the agreement test and the new dot rule
+                       for BP and CS (investigator decision of December 11).
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -31,32 +29,31 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
-                       includes earlier pages
+                       rebuilt edition
 W-phase windows        401/401 earthquakes checked | 393 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
                        event-wide searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog images are being made again with the stations
-                       gained on December 9-10, the new matching rule and the grades.
-                       Finished earthquakes are uploaded as they come. Others still
-                       show the images of December 6.
-Questions for operator  1) Is the deconvolution good enough to become a standard
-                       result? 2) Wider maps below M7.5? 3) Which rupture-speed rule?
-                       4) The new event-page layout (28 examples)? 5) Let the W-phase
-                       source move at every magnitude, for the magnitude only? |
+Current constraint     Rule changes wait for the investigator's decisions
+                       (Current_sticking_points.md, 11 December). Each is prepared on
+                       its own branch and worktree.
+Questions for operator  1) Clutter below M7.5 on the drawn map? 2) Stricter limits for
+                       a short distance range? 3) The deconvolution as a standard
+                       result? 4) The W-phase source free below M7.5? 5) The
+                       rupture-speed rule and the new event-page layout? |
                        Current_sticking_points.md
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+                       stations, the core matching rule and the grades.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         Standing order (December 11): finish the deconvolution, assess
-                       every result of the new edition, improve what is weak, test it,
-                       and make all images again, without waiting. Plan:
-                       .status/PLAN_2026-12-11.md. Running: paired_catalog.py
-                       run-with-cs (edition full-2026-12-11), decon/whole.py,
-                       band-test/run.sh.
+Next milestone         Read .status/HANDOFF.md. Then: score and publish the
+                       whole-catalog test of the agreement test and the new dot rule
+                       (.status/cattest), prepare the pending rule changes on their
+                       branches, and make the catalog images again after the
+                       investigator's decisions.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
@@ -73,17 +70,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 21:44 UTC
-Active time            7.29 h, of which 1.97 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 21:58 UTC
+Active time            7.35 h, of which 1.98 h thinking (running commands not
             included)
-Cost at API prices     $267.55 for the tokens used, at published prices
-Commands run           1,969
-5-hour limit           20% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           34% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $270.96 for the tokens used, at published prices
+Commands run           1,985
+5-hour limit           28% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           35% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.17            0.80             $125.53      743
+opus-5-5 / xhigh              3.22            0.82             $128.94      760
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -154,17 +151,27 @@ What Claude did
             to the program.
 2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
             and the memory limit that restarted some earthquakes.
+2026-12-11  Finished the catalog images of December 11 for all 401 earthquakes, with
+            rejected stations on the station maps and the deconvolution as a result in
+            development.
+2026-12-11  Compared CS and the deconvolution on identical input, tested aftershocks
+            instead of the ARF on 326 pairs, and three frequency bands on 40
+            earthquakes.
+2026-12-11  Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379
+            arrays: CS gets almost twice as many confirmed dots.
+2026-12-11  Measured the clutter rule and the distance limits on the whole catalog,
+            and prepared branches for the rule changes that wait for decisions.
 
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-11 21:50:00 UTC
+RUPTURE IMAGING   2026-12-11 22:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $267.55 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.17 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 20% | weekly 34% | read 2026-12-11 21:44 UTC
+Claude, at API prices  $270.96 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.22 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 28% | weekly 35% | read 2026-12-11 21:58 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
@@ -172,15 +179,13 @@ Local CPU              1144.0378 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      169.57 GB | cap 500 GB
-Project disk           404.49 GB | cap 600 GB
+Project disk           405.34 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  All catalog images are being made again (edition of December
-                       11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
-                       Only arrays of grade A are combined. A deconvolution that takes
-                       the smearing out of BP images is in development.
+Phase                  Whole-catalog test of the agreement test and the new dot rule
+                       for BP and CS (investigator decision of December 11).
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -189,32 +194,31 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
-                       includes earlier pages
+                       rebuilt edition
 W-phase windows        401/401 earthquakes checked | 393 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
                        event-wide searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog images are being made again with the stations
-                       gained on December 9-10, the new matching rule and the grades.
-                       Finished earthquakes are uploaded as they come. Others still
-                       show the images of December 6.
-Questions for operator  1) Is the deconvolution good enough to become a standard
-                       result? 2) Wider maps below M7.5? 3) Which rupture-speed rule?
-                       4) The new event-page layout (28 examples)? 5) Let the W-phase
-                       source move at every magnitude, for the magnitude only? |
+Current constraint     Rule changes wait for the investigator's decisions
+                       (Current_sticking_points.md, 11 December). Each is prepared on
+                       its own branch and worktree.
+Questions for operator  1) Clutter below M7.5 on the drawn map? 2) Stricter limits for
+                       a short distance range? 3) The deconvolution as a standard
+                       result? 4) The W-phase source free below M7.5? 5) The
+                       rupture-speed rule and the new event-page layout? |
                        Current_sticking_points.md
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+                       stations, the core matching rule and the grades.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         Standing order (December 11): finish the deconvolution, assess
-                       every result of the new edition, improve what is weak, test it,
-                       and make all images again, without waiting. Plan:
-                       .status/PLAN_2026-12-11.md. Running: paired_catalog.py
-                       run-with-cs (edition full-2026-12-11), decon/whole.py,
-                       band-test/run.sh.
+Next milestone         Read .status/HANDOFF.md. Then: score and publish the
+                       whole-catalog test of the agreement test and the new dot rule
+                       (.status/cattest), prepare the pending rule changes on their
+                       branches, and make the catalog images again after the
+                       investigator's decisions.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
@@ -231,17 +235,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 21:44 UTC
-Active time            7.29 h, of which 1.97 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 21:58 UTC
+Active time            7.35 h, of which 1.98 h thinking (running commands not
             included)
-Cost at API prices     $267.55 for the tokens used, at published prices
-Commands run           1,969
-5-hour limit           20% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           34% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $270.96 for the tokens used, at published prices
+Commands run           1,985
+5-hour limit           28% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           35% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.17            0.80             $125.53      743
+opus-5-5 / xhigh              3.22            0.82             $128.94      760
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -312,13 +316,24 @@ What Claude did
             to the program.
 2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
             and the memory limit that restarted some earthquakes.
+2026-12-11  Finished the catalog images of December 11 for all 401 earthquakes, with
+            rejected stations on the station maps and the deconvolution as a result in
+            development.
+2026-12-11  Compared CS and the deconvolution on identical input, tested aftershocks
+            instead of the ARF on 326 pairs, and three frequency bands on 40
+            earthquakes.
+2026-12-11  Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379
+            arrays: CS gets almost twice as many confirmed dots.
+2026-12-11  Measured the clutter rule and the distance limits on the whole catalog,
+            and prepared branches for the rule changes that wait for decisions.
 
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+stations, the core matching rule and the grades.
 
-Standing order (December 11): finish the deconvolution, assess every result of the new
-edition, improve what is weak, test it, and make all images again, without waiting.
-Plan: .status/PLAN_2026-12-11.md. Running: paired_catalog.py run-with-cs (edition
-full-2026-12-11), decon/whole.py, band-test/run.sh.
+Read .status/HANDOFF.md. Then: score and publish the whole-catalog test of the
+agreement test and the new dot rule (.status/cattest), prepare the pending rule
+changes on their branches, and make the catalog images again after the investigator's
+decisions.
 
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
 stations with standard, double and triple limits. The limits in use are long enough.
@@ -329,13 +344,13 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-11 21:50:00 UTC
+RUPTURE IMAGING   2026-12-11 22:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $267.55 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.17 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 20% | weekly 34% | read 2026-12-11 21:44 UTC
+Claude, at API prices  $270.96 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.22 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 28% | weekly 35% | read 2026-12-11 21:58 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
@@ -343,15 +358,13 @@ Local CPU              1144.0378 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      169.57 GB | cap 500 GB
-Project disk           404.49 GB | cap 600 GB
+Project disk           405.34 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  All catalog images are being made again (edition of December
-                       11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
-                       Only arrays of grade A are combined. A deconvolution that takes
-                       the smearing out of BP images is in development.
+Phase                  Whole-catalog test of the agreement test and the new dot rule
+                       for BP and CS (investigator decision of December 11).
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -360,32 +373,31 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
-                       includes earlier pages
+                       rebuilt edition
 W-phase windows        401/401 earthquakes checked | 393 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
                        event-wide searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog images are being made again with the stations
-                       gained on December 9-10, the new matching rule and the grades.
-                       Finished earthquakes are uploaded as they come. Others still
-                       show the images of December 6.
-Questions for operator  1) Is the deconvolution good enough to become a standard
-                       result? 2) Wider maps below M7.5? 3) Which rupture-speed rule?
-                       4) The new event-page layout (28 examples)? 5) Let the W-phase
-                       source move at every magnitude, for the magnitude only? |
+Current constraint     Rule changes wait for the investigator's decisions
+                       (Current_sticking_points.md, 11 December). Each is prepared on
+                       its own branch and worktree.
+Questions for operator  1) Clutter below M7.5 on the drawn map? 2) Stricter limits for
+                       a short distance range? 3) The deconvolution as a standard
+                       result? 4) The W-phase source free below M7.5? 5) The
+                       rupture-speed rule and the new event-page layout? |
                        Current_sticking_points.md
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+                       stations, the core matching rule and the grades.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         Standing order (December 11): finish the deconvolution, assess
-                       every result of the new edition, improve what is weak, test it,
-                       and make all images again, without waiting. Plan:
-                       .status/PLAN_2026-12-11.md. Running: paired_catalog.py
-                       run-with-cs (edition full-2026-12-11), decon/whole.py,
-                       band-test/run.sh.
+Next milestone         Read .status/HANDOFF.md. Then: score and publish the
+                       whole-catalog test of the agreement test and the new dot rule
+                       (.status/cattest), prepare the pending rule changes on their
+                       branches, and make the catalog images again after the
+                       investigator's decisions.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
@@ -402,17 +414,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 21:44 UTC
-Active time            7.29 h, of which 1.97 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 21:58 UTC
+Active time            7.35 h, of which 1.98 h thinking (running commands not
             included)
-Cost at API prices     $267.55 for the tokens used, at published prices
-Commands run           1,969
-5-hour limit           20% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           34% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $270.96 for the tokens used, at published prices
+Commands run           1,985
+5-hour limit           28% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           35% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.17            0.80             $125.53      743
+opus-5-5 / xhigh              3.22            0.82             $128.94      760
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -483,13 +495,24 @@ What Claude did
             to the program.
 2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
             and the memory limit that restarted some earthquakes.
+2026-12-11  Finished the catalog images of December 11 for all 401 earthquakes, with
+            rejected stations on the station maps and the deconvolution as a result in
+            development.
+2026-12-11  Compared CS and the deconvolution on identical input, tested aftershocks
+            instead of the ARF on 326 pairs, and three frequency bands on 40
+            earthquakes.
+2026-12-11  Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379
+            arrays: CS gets almost twice as many confirmed dots.
+2026-12-11  Measured the clutter rule and the distance limits on the whole catalog,
+            and prepared branches for the rule changes that wait for decisions.
 
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+stations, the core matching rule and the grades.
 
-Standing order (December 11): finish the deconvolution, assess every result of the new
-edition, improve what is weak, test it, and make all images again, without waiting.
-Plan: .status/PLAN_2026-12-11.md. Running: paired_catalog.py run-with-cs (edition
-full-2026-12-11), decon/whole.py, band-test/run.sh.
+Read .status/HANDOFF.md. Then: score and publish the whole-catalog test of the
+agreement test and the new dot rule (.status/cattest), prepare the pending rule
+changes on their branches, and make the catalog images again after the investigator's
+decisions.
 
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
 stations with standard, double and triple limits. The limits in use are long enough.
@@ -507,13 +530,13 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-11 21:50:00 UTC
+RUPTURE IMAGING   2026-12-11 22:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $267.55 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 4.05 h | xhigh 3.17 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 20% | weekly 34% | read 2026-12-11 21:44 UTC
+Claude, at API prices  $270.96 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 4.05 h | xhigh 3.22 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 28% | weekly 35% | read 2026-12-11 21:58 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.74 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
@@ -521,15 +544,13 @@ Local CPU              1144.0378 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      169.57 GB | cap 500 GB
-Project disk           404.49 GB | cap 600 GB
+Project disk           405.34 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  All catalog images are being made again (edition of December
-                       11). Grades for BP, MUSIC, CS and multi-CMT are in the program.
-                       Only arrays of grade A are combined. A deconvolution that takes
-                       the smearing out of BP images is in development.
+Phase                  Whole-catalog test of the agreement test and the new dot rule
+                       for BP and CS (investigator decision of December 11).
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -538,32 +559,31 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
                        GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
-                       includes earlier pages
+                       rebuilt edition
 W-phase windows        401/401 earthquakes checked | 393 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
                        event-wide searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog images are being made again with the stations
-                       gained on December 9-10, the new matching rule and the grades.
-                       Finished earthquakes are uploaded as they come. Others still
-                       show the images of December 6.
-Questions for operator  1) Is the deconvolution good enough to become a standard
-                       result? 2) Wider maps below M7.5? 3) Which rupture-speed rule?
-                       4) The new event-page layout (28 examples)? 5) Let the W-phase
-                       source move at every magnitude, for the magnitude only? |
+Current constraint     Rule changes wait for the investigator's decisions
+                       (Current_sticking_points.md, 11 December). Each is prepared on
+                       its own branch and worktree.
+Questions for operator  1) Clutter below M7.5 on the drawn map? 2) Stricter limits for
+                       a short distance range? 3) The deconvolution as a standard
+                       result? 4) The W-phase source free below M7.5? 5) The
+                       rupture-speed rule and the new event-page layout? |
                        Current_sticking_points.md
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+                       stations, the core matching rule and the grades.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
                        stations with standard, double and triple limits. The limits in
                        use are long enough.
-Next milestone         Standing order (December 11): finish the deconvolution, assess
-                       every result of the new edition, improve what is weak, test it,
-                       and make all images again, without waiting. Plan:
-                       .status/PLAN_2026-12-11.md. Running: paired_catalog.py
-                       run-with-cs (edition full-2026-12-11), decon/whole.py,
-                       band-test/run.sh.
+Next milestone         Read .status/HANDOFF.md. Then: score and publish the
+                       whole-catalog test of the agreement test and the new dot rule
+                       (.status/cattest), prepare the pending rule changes on their
+                       branches, and make the catalog images again after the
+                       investigator's decisions.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
                        15/20 s for BP, 13/17 s for MUSIC and 31/39 s for all three P
                        methods (fast/full). On one CPU Sumatra multi-CMT took 10/33 s
@@ -580,17 +600,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-11 21:44 UTC
-Active time            7.29 h, of which 1.97 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-11 21:58 UTC
+Active time            7.35 h, of which 1.98 h thinking (running commands not
             included)
-Cost at API prices     $267.55 for the tokens used, at published prices
-Commands run           1,969
-5-hour limit           20% used now | highest 100% | 2.1 h above 80% since 2026-12-10
-Weekly limit           34% used now | highest 52% | 0.4 h above 50% since 2026-12-10
+Cost at API prices     $270.96 for the tokens used, at published prices
+Commands run           1,985
+5-hour limit           28% used now | highest 100% | 2.1 h above 80% since 2026-12-10
+Weekly limit           35% used now | highest 52% | 0.4 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-5 / xhigh              3.17            0.80             $125.53      743
+opus-5-5 / xhigh              3.22            0.82             $128.94      760
 haiku-5-5 / medium            0.08            0.03            no price       33
 
 What Claude did
@@ -661,13 +681,24 @@ What Claude did
             to the program.
 2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
             and the memory limit that restarted some earthquakes.
+2026-12-11  Finished the catalog images of December 11 for all 401 earthquakes, with
+            rejected stations on the station maps and the deconvolution as a result in
+            development.
+2026-12-11  Compared CS and the deconvolution on identical input, tested aftershocks
+            instead of the ARF on 326 pairs, and three frequency bands on 40
+            earthquakes.
+2026-12-11  Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379
+            arrays: CS gets almost twice as many confirmed dots.
+2026-12-11  Measured the clutter rule and the distance limits on the whole catalog,
+            and prepared branches for the rule changes that wait for decisions.
 
-Full catalog and validation published.
+Catalog images of December 11 published for all 401 earthquakes, with the new
+stations, the core matching rule and the grades.
 
-Standing order (December 11): finish the deconvolution, assess every result of the new
-edition, improve what is weak, test it, and make all images again, without waiting.
-Plan: .status/PLAN_2026-12-11.md. Running: paired_catalog.py run-with-cs (edition
-full-2026-12-11), decon/whole.py, band-test/run.sh.
+Read .status/HANDOFF.md. Then: score and publish the whole-catalog test of the
+agreement test and the new dot rule (.status/cattest), prepare the pending rule
+changes on their branches, and make the catalog images again after the investigator's
+decisions.
 
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
 stations with standard, double and triple limits. The limits in use are long enough.
