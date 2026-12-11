@@ -31,7 +31,6 @@ Sorted by arrays, ascending.
 | 2001-11-14 | [Southern Qinghai, China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) | 7.8 | 2 |
 | 2002-08-19 | [south of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) | 7.7 | 2 |
 | 2002-09-08 | [68 km ESE of Aitape, Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) | 7.6 | 2 |
-| 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 2 |
 | 2009-10-07 | [143 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) | 7.4 | 2 |
 | 2010-02-27 | [124 km W of Lebu, Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) | 7.4 | 2 |
 | 2011-01-01 | [26 km NNE of El Hoyo, Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md) | 7.0 | 2 |
@@ -106,6 +105,7 @@ Sorted by arrays, ascending.
 | 2005-02-05 | [138 km SW of Palimbang, Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 4 |
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/full/README.md) | 7.1 | 4 |
 | 2005-09-26 | [39 km NW of Yurimaguas, Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md) | 7.5 | 4 |
+| 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 4 |
 | 2007-08-01 | [56 km E of Luganville, Vanuatu](../2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) | 7.2 | 4 |
 | 2007-08-15 | [Pisco, Peru](../2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md) | 8.0 | 4 |
 | 2007-09-30 | [Auckland Islands, New Zealand region](../2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md) | 7.4 | 4 |
@@ -203,7 +203,6 @@ Sorted by arrays, ascending.
 | 2013-01-05 | [110 km SW of Edna Bay, Alaska](../2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) | 7.5 | 6 |
 | 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) | 7.3 | 6 |
 | 2013-09-25 | [16 km WSW of Atiquipa, Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 6 |
-| 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 6 |
 | 2014-04-03 | [53 km SW of Iquique, Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md) | 7.7 | 6 |
 | 2014-10-14 | [74 km S of Intipucá, El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md) | 7.3 | 6 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 6 |
@@ -215,7 +214,6 @@ Sorted by arrays, ascending.
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 6 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 6 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 6 |
-| 2023-08-28 | [180 km NNE of Gili Air, Indonesia](../2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 6 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 6 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
@@ -300,6 +298,7 @@ Sorted by arrays, ascending.
 | 2023-01-09 | [Pulau Pulau Tanimbar, Indonesia](../2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.md) | 7.6 | 8 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 8 |
 | 2023-05-19 | [southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.md) | 7.7 | 8 |
+| 2023-08-28 | [180 km NNE of Gili Air, Indonesia](../2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 8 |
 | 2023-12-02 | [19 km E of Gamut, Philippines](../2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md) | 7.6 | 8 |
 | 2024-12-17 | [24 km WNW of Port-Vila, Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 7.3 | 8 |
 | 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 8 |
@@ -351,6 +350,7 @@ Sorted by arrays, ascending.
 | 2010-10-25 | [215 km SW of Sungai Penuh, Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md) | 7.8 | 10 |
 | 2011-07-06 | [Kermadec Islands region](../2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) | 7.6 | 10 |
 | 2012-12-10 | [Banda Sea](../2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) | 7.1 | 10 |
+| 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 10 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 10 |
 | 2015-02-13 | [northern Mid-Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 10 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 10 |

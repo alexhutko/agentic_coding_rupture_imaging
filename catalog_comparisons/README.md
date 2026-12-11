@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Arrays whose BP image has grade D are left out. [Grades](../guides/grades.md). [Multi-CMT solutions](../guides/multi-cmt/events/README.md) of 130 earthquakes of M7.5 and larger. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The edition of December 11, 2026 covers 314 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,528 arrays. 4 earthquakes had too few accepted stations.
+The edition of December 11, 2026 covers 318 of 401 earthquakes. The other pages still show the images of December 6. 397 produced images on 2,536 arrays. 4 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 9 of 2,528 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 9 of 2,536 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -105,7 +105,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2006-05-03 | [Tonga](2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) | 8.0 | 8 |
 | 2006-05-16 | [Kermadec Islands region](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/full/README.md) | 7.4 | 8 |
 | 2006-07-17 | [226 km SSW of Singaparna, Indonesia](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/full/README.md) | 7.7 | 6 |
-| 2006-08-20 | [Scotia Sea](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 2 |
+| 2006-08-20 | [Scotia Sea](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) | 7.0 | 4 |
 | 2006-11-15 | [Kuril Islands](2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 11 |
 | 2006-12-26 | [30 km SW of Hengchun, Taiwan](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) | 7.1 | 8 |
 | 2007-01-13 | [Kuril Islands](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 9 |
@@ -231,7 +231,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2013-09-24 | [113 km NW of Bela, Pakistan](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 9 |
 | 2013-09-25 | [16 km WSW of Atiquipa, Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 6 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 9 |
-| 2013-10-25 | [off the east coast of Honshu, Japan](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 6 |
+| 2013-10-25 | [off the east coast of Honshu, Japan](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 10 |
 | 2013-11-17 | [Scotia Sea](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.md) | 7.7 | 7 |
 | 2013-11-25 | [Falkland Islands region](2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) | 7.0 | 2 |
 | 2014-04-01 | [Iquique, Chile](2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.md) | 8.2 | 4 |
@@ -369,7 +369,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2023-05-20 | [southeast of the Loyalty Islands](2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md) | 7.1 | 4 |
 | 2023-06-15 | [274 km SW of Houma, Tonga](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/full/README.md) | 7.2 | 11 |
 | 2023-07-16 | [Sand Point, Alaska](2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
-| 2023-08-28 | [180 km NNE of Gili Air, Indonesia](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 6 |
+| 2023-08-28 | [180 km NNE of Gili Air, Indonesia](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 8 |
 | 2023-11-08 | [Banda Sea](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) | 7.1 | 1 |
 | 2023-12-02 | [19 km E of Gamut, Philippines](2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md) | 7.6 | 8 |
 | 2023-12-07 | [118 km S of Isangel, Vanuatu](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 4 |
