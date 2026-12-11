@@ -1,0 +1,11 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	EU_az320	A	A	A	276	51.5	32.0	7.7	31	18	29	none
+yes	NEC_az020	A	A	A	177	54.5	44.3	4.3	49	34	32	none
+yes	EA_az020	A	A	A	175	39.1	44.3	5.5	53	36	36	none
+yes	WA_az312	B	B	B	101	29.9	14.9	9.5	31	20	23	azimuth range 15°
+yes	AU_az115	A	A	A	89	57.3	43.3	3.8	20	13	22	none
+yes	AF_az265	A	A	A	58	42.3	48.5	3.3	31	13	26	none
+yes	AU_aperture2_az115	A	A	A	57	24.8	36.2	6.8	31	15	22	none
+yes	GLOBAL_LF	A	A	B	50	54.6	286.2	2.6	15	5	46	none
+yes	JK_az030	A	A	A	25	20.2	17.8	10.0	13	10	16	none
+yes	ANT_az165	B	B	C	18	58.5	35.4	11.1	5	3	3	18 stations

@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000heey	19	18	16	16	16	16
-usp000hdxb	19	18	4	4	4	0
-usp000hdxd	19	18	4	0	0	0
-usp000hf5w	19	18	0	0	0	0
-usp000hdx5	19	18	1	1	1	0
-usp000he2x	19	18	0	0	0	0
-usp000hece	19	18	1	1	1	0
-usp000hefx	19	18	0	0	0	0
+usp000heey	40	18	16	16	16	16
+usp000hdxb	40	18	4	4	4	0
+usp000hdxd	40	18	4	0	0	0
+usp000hf5w	40	18	0	0	0	0
+usp000hdx5	40	18	1	1	1	0
+usp000he2x	40	18	0	0	0	0
+usp000hece	40	18	1	1	1	0
+usp000hefx	40	18	0	0	0	0
