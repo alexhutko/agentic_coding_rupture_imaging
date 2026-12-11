@@ -46,13 +46,13 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-11 10:00:01 UTC
+RUPTURE IMAGING   2026-12-11 10:10:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $213.07 cumulative | since 2026-12-08 | Opus 5.5
+Claude, at API prices  $213.12 cumulative | since 2026-12-08 | Opus 5.5
 Claude time, est.      high 4.05 h | xhigh 2.17 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 71% | weekly 17% | read 2026-12-11 09:55 UTC
+Claude current limits used: 5-hour 71% | weekly 17% | read 2026-12-11 10:05 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.27 h | recorded since
 Phase                  Full catalog published (December 6 images). Grades for BP,
                        MUSIC, CS and multi-CMT are in the program since December 11.
