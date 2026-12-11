@@ -40,6 +40,7 @@ Sorted by arrays, ascending.
 | 2000-04-23 | [22 km NW of Añatuya, Argentina](../2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) | 7.0 | 2 |
 | 2000-11-16 | [New Ireland](../2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md) | 8.0 | 2 |
 | 2000-11-16 | [135 km SE of Kokopo, Papua New Guinea](../2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.md) | 7.8 | 2 |
+| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
 | 2001-10-31 | [40 km S of Kimbe, Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) | 7.0 | 2 |
 | 2002-08-19 | [south of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) | 7.7 | 2 |
 | 2003-08-04 | [Scotia Sea](../2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) | 7.6 | 2 |
@@ -87,7 +88,6 @@ Sorted by arrays, ascending.
 | 2001-01-13 | [28 km SSW of Puerto El Triunfo, El Salvador](../2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) | 7.7 | 3 |
 | 2001-06-03 | [Kermadec Islands, New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) | 7.2 | 3 |
 | 2001-06-23 | [Arequipa, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
-| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 3 |
 | 2001-10-19 | [155 km E of Kendari, Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md) | 7.5 | 3 |
 | 2001-11-14 | [Southern Qinghai, China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) | 7.8 | 3 |
 | 2001-12-12 | [south of Australia](../2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/full/README.md) | 7.1 | 3 |

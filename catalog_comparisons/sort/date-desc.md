@@ -383,7 +383,7 @@ Sorted by date, descending.
 | 2001-10-19 | [155 km E of Kendari, Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md) | 7.5 | 3 |
 | 2001-10-12 | [69 km SSE of Inarajan Village, Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) | 7.0 | 5 |
 | 2001-08-21 | [295 km NE of Gisborne, New Zealand](../2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) | 7.1 | 1 |
-| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 3 |
+| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
 | 2001-06-23 | [Arequipa, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
 | 2001-06-03 | [Kermadec Islands, New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) | 7.2 | 3 |
 | 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 6 |

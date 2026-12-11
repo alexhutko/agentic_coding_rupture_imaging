@@ -201,7 +201,7 @@ Sorted by earthquake, descending.
 | 2014-04-03 | [53 km SW of Iquique, Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md) | 7.7 | 4 |
 | 2015-03-29 | [53 km SE of Kokopo, Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/full/README.md) | 7.5 | 5 |
 | 2010-03-11 | [52 km NW of Santa Cruz, Chile](../2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md) | 7.0 | 4 |
-| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 3 |
+| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
 | 2004-11-28 | [51 km SW of Nemuro, Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) | 7.0 | 7 |
 | 2002-03-03 | [51 km SW of Jurm, Afghanistan](../2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md) | 7.4 | 5 |
 | 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 2 |

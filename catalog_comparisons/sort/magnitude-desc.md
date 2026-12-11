@@ -118,7 +118,7 @@ Sorted by mag, descending.
 | 2003-01-22 | [16 km SSW of Cuyutlán, Mexico](../2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md) | 7.6 | 3 |
 | 2002-10-10 | [102 km SSE of Manokwari, Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/full/README.md) | 7.6 | 4 |
 | 2002-09-08 | [68 km ESE of Aitape, Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) | 7.6 | 4 |
-| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 3 |
+| 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
 | 2000-05-04 | [89 km E of Luwuk, Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) | 7.6 | 5 |
 | 2000-03-28 | [Volcano Islands, Japan region](../2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md) | 7.6 | 6 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 1 |
