@@ -1,0 +1,6 @@
+published	array	BP	MUSIC	CS	stations	distance_range_deg	azimuth_range_deg	clutter_percent	BP_MUSIC_agree_s	MUSIC_CS_agree_s	BP_CS_agree_s	BP_reasons
+yes	AK_az350	A	A	A	64	54.6	49.0	1.6	11	8	15	none
+yes	SA_az115	B	A	A	57	45.8	41.9	1.4	17	8	11	second alignment failed
+yes	SA_az131	B	A	A	47	45.8	27.4	2.5	14	8	11	second alignment failed
+no	GLOBAL_LF	D	D	D	15	45.4	238.2	8.3	0	0	0	15 stations; BP and MUSIC never agree
+no	CAR_az099	D	D	D	10	16.4	8.9	17.3	18	15	9	10 stations; azimuth range 9°; second alignment failed

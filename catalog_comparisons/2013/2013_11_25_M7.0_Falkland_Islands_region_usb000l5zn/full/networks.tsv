@@ -1,10 +1,42 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-C	2	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
-CU	4	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+3E	3	Mauritius Seismic Land Station	10.14470/8R7567391163	https://www.fdsn.org/networks/detail/3E_2012/
+7F	1	Brazilian Temporary Seismographic Experiments		https://www.fdsn.org/networks/detail/7F_2013/
+8G	17	MEJIPE	10.7914/SN/8G_2013	https://www.fdsn.org/networks/detail/8G_2013/
+AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+BL	8	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BR	6	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+C	1	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+CU	7	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+CX	10	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+CY	2	Cayman Islands		https://www.fdsn.org/networks/detail/CY/
 DR	1	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
 EC	1	Ecuador Seismic Network		https://www.fdsn.org/networks/detail/EC/
-ES	3	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-GH	5	Ghana Digital Seismic Network	10.7914/SN/GH	https://www.fdsn.org/networks/detail/GH/
-GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
-II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	5	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IQ	3	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=IQ
+IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 JM	1	Jamaica Seismograph Network		https://www.fdsn.org/networks/detail/JM/
+MQ	1	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
+NR	3	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+NU	7	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+PA	1	ChiriNet	10.7914/SN/PA	https://www.fdsn.org/networks/detail/PA/
+PF	2	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+PR	1	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
+SV	4	Servicio Nacional de Estudios Territoriales (SNET), El Salvador		https://www.fdsn.org/networks/detail/SV/
+TA	2	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+WI	1	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+XJ	25	Magadi-Natron Magmatic Rifting Studies	10.7914/SN/XJ_2013	https://www.fdsn.org/networks/detail/XJ_2013/
+XK	38	Seismic Arrays for African Rift Initation	10.7914/SN/XK_2012	https://www.fdsn.org/networks/detail/XK_2012/
+YQ	15	Study of Extension and maGmatism in Malawi aNd Tanzania	10.7914/SN/YQ_2013	https://www.fdsn.org/networks/detail/YQ_2013/
+YT	12	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+YV	6	RUM-RHUM	10.15778/RESIF.YV2011	https://www.fdsn.org/networks/detail/YV_2011/
+YZ	2	Nicoya Seismogenic Zone	10.7914/SN/YZ_2009	https://www.fdsn.org/networks/detail/YZ_2009/
+Z9	4	Southeastern Suture of the Appalachian Margin Experiment	10.7914/SN/Z9_2010	https://www.fdsn.org/networks/detail/Z9_2010/
+ZC	1	Greater Antilles Seismic Program	10.7914/SN/ZC_2013	https://www.fdsn.org/networks/detail/ZC_2013/
+ZE	35	SELASOMA Project,  Madagascar 2012-2014	10.14470/MR7567431421	https://www.fdsn.org/networks/detail/ZE_2012/
+ZJ	15	Transantarctic Mountains Northern Network	10.7914/SN/ZJ_2012	https://www.fdsn.org/networks/detail/ZJ_2012/
+ZU	7	Trans-Haiti		https://www.fdsn.org/networks/detail/ZU_2013/
