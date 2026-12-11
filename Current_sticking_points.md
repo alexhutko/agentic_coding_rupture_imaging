@@ -10,7 +10,17 @@ One test is to split an array into two halves and see whether CS puts the source
 
 ## 10 December 2026 · New images for the catalog?
 
-**Two open questions for the investigator.** Should stations that do not match their array form a second array, if at least 50 of them agree with each other? And should the catalog images be made again with the stations gained on December 9 and 10? Only Chignik uses them so far. [Test of second arrays](validation/second-arrays/README.md)
+**Answered on December 11:** the catalog images were made again with the new stations, for all 401 earthquakes. Still open: should stations that do not match their array form a second array, if at least 50 of them agree with each other? And should the catalog images be made again with the stations gained on December 9 and 10? Only Chignik uses them so far. [Test of second arrays](validation/second-arrays/README.md)
+
+## 11 December 2026 · Rules to decide before the images are made again
+
+Each was measured on the whole catalog of December 11. The figures are on the investigator's review pages.
+
+1. **Clutter below M7.5: the drawn map or the wide map?** On the wide map (at least 560 km) the limit of 20% is much milder for small earthquakes. 182 arrays below M7.5 rise from D to A or B there, but their dots are confirmed only 62% of the time, against 82% for A. Measured on the drawn map, the grades separate the arrays better. Recommendation: the drawn map.
+2. **A short distance range: more letters?** Arrays with a range of 10 to 15° are confirmed 45% of the time, less than a typical C (63%). Recommendation: one letter below 20°, two below 15°. It would change the grade of 360 of 2,909 arrays.
+3. **The deconvolution as a standard result?** It is on the new event pages as "in development". On 932 arrays of 159 earthquakes it gave about 25% more dots that other arrays confirm, with the same share confirmed.
+4. **The agreement test and the new dot rule for BP and CS** (decided: test on the whole catalog first). The test is done and being scored.
+5. **Earlier questions still open:** the W-phase source free below M7.5 (recommended for the magnitude only), the rupture-speed rule, the new event-page layout.
 
 ## Where interpretation remains uncertain
 

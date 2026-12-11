@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-11 22:00 UTC · Test on the whole catalog first, and branches for rule changes
+
+**The agreement test and the new dot rule are tested on the whole catalog before they are used for BP and CS (investigator decision).** The agreement test keeps a dot only if the stations agree on its waveform. The new dot rule allows several dots in one second. A variant lets each station move by up to 1 s far from the hypocenter instead of 0.4 s, because the agreement falls with distance along long ruptures.
+
+**Changes that alter results are prepared on branches (investigator decision).** Each one is tested from its own working copy (git worktree), so the catalog keeps running from main. It is merged after the investigator's decision. Urgent fixes go to main directly, as before, and the catalog images are published on main only.
+
 ## 2026-12-11 18:20 UTC · Bright time colors everywhere, and rejected stations on the map
 
 **All circles and time scales use the bright colors (investigator decision).** The catalog images get them with the recalculation. In the older figures of the guides, tests and reference earthquakes the colors were exchanged in the vector files. Nothing else in these figures changed. Older test movies keep the colors they were made with.
