@@ -43,7 +43,7 @@ Sorted by date, descending.
 | 2024-07-19 | [41 km ESE of San Pedro de Atacama, Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) | 7.4 | 4 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 6 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
-| 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 4 |
+| 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |
 | 2024-01-22 | [128 km WNW of Aykol, China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/full/README.md) | 7.0 | 5 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 9 |
 | 2023-12-07 | [118 km S of Isangel, Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) | 7.1 | 4 |
@@ -78,8 +78,8 @@ Sorted by date, descending.
 | 2022-03-16 | [57 km ENE of Namie, Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md) | 7.3 | 4 |
 | 2021-12-29 | [125 km NNE of Lospalos, Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/full/README.md) | 7.3 | 7 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 6 |
-| 2021-11-28 | [43 km NNW of Barranca, Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 3 |
-| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 2 |
+| 2021-11-28 | [43 km NNW of Barranca, Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 5 |
+| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) | 7.3 | 8 |
 | 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 4 |
 | 2021-08-14 | [Nippes, Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
@@ -101,7 +101,7 @@ Sorted by date, descending.
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 6 |
 | 2020-06-18 | [south of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) | 7.4 | 10 |
-| 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 5 |
+| 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 12 |
 | 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
 | 2020-01-28 | [123 km NNW of Lucea, Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md) | 7.7 | 4 |
 | 2019-11-14 | [141 km NW of Ternate, Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 8 |
@@ -166,7 +166,7 @@ Sorted by date, descending.
 | 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 4 |
 | 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 2 |
 | 2015-05-30 | [Bonin Islands, Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) | 7.8 | 12 |
-| 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) | 7.3 | 7 |
+| 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) | 7.3 | 11 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 2 |
 | 2015-05-05 | [131 km SSW of Kokopo, Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md) | 7.5 | 7 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 13 |
@@ -376,7 +376,7 @@ Sorted by date, descending.
 | 2002-03-31 | [67 km ENE of Hualien City, Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) | 7.1 | 5 |
 | 2002-03-05 | [Mindanao, Philippines](../2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md) | 7.5 | 5 |
 | 2002-03-03 | [51 km SW of Jurm, Afghanistan](../2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md) | 7.4 | 6 |
-| 2002-01-02 | [50 km WNW of Port-Vila, Vanuatu](../2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md) | 7.2 | 4 |
+| 2002-01-02 | [50 km WNW of Port-Vila, Vanuatu](../2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md) | 7.2 | 3 |
 | 2001-12-12 | [south of Australia](../2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/full/README.md) | 7.1 | 3 |
 | 2001-11-14 | [Southern Qinghai, China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) | 7.8 | 2 |
 | 2001-10-31 | [40 km S of Kimbe, Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) | 7.0 | 2 |
@@ -385,7 +385,7 @@ Sorted by date, descending.
 | 2001-08-21 | [295 km NE of Gisborne, New Zealand](../2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) | 7.1 | 1 |
 | 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 2 |
 | 2001-06-23 | [Arequipa, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
-| 2001-06-03 | [Kermadec Islands, New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) | 7.2 | 3 |
+| 2001-06-03 | [Kermadec Islands, New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) | 7.2 | 6 |
 | 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 6 |
 | 2001-02-13 | [102 km SSE of Bengkulu, Indonesia](../2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md) | 7.4 | 5 |
 | 2001-01-26 | [17 km NW of Bhach?u, India](../2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) | 7.7 | 8 |
