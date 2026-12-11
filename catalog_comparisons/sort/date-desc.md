@@ -19,7 +19,7 @@ Sorted by date, descending.
 | 2026-04-01 | [129 km ESE of Bitung, Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) | 7.4 | 9 |
 | 2026-03-30 | [51 km ENE of Luganville, Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) | 7.3 | 9 |
 | 2026-03-24 | [158 km W of Neiafu, Tonga](../2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) | 7.5 | 11 |
-| 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 5 |
+| 2026-02-22 | [57 km NNW of Kota Belud, Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) | 7.1 | 11 |
 | 2025-12-08 | [Aomori Prefecture, Japan](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md) | 7.6 | 10 |
 | 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
 | 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 8 |
@@ -41,7 +41,7 @@ Sorted by date, descending.
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
 | 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
 | 2024-07-19 | [41 km ESE of San Pedro de Atacama, Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) | 7.4 | 4 |
-| 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 6 |
+| 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 9 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 6 |
 | 2024-01-22 | [128 km WNW of Aykol, China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/full/README.md) | 7.0 | 5 |
@@ -185,7 +185,7 @@ Sorted by date, descending.
 | 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 9 |
 | 2014-04-03 | [53 km SW of Iquique, Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md) | 7.7 | 6 |
 | 2014-04-01 | [Iquique, Chile](../2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.md) | 8.2 | 4 |
-| 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) | 7.0 | 2 |
+| 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) | 7.0 | 5 |
 | 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.md) | 7.7 | 7 |
 | 2013-10-25 | [off the east coast of Honshu, Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) | 7.1 | 10 |
 | 2013-10-15 | [4 km SE of Sagbayan, Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) | 7.1 | 9 |
@@ -213,7 +213,7 @@ Sorted by date, descending.
 | 2012-08-31 | [89 km E of Sulangan, Philippines](../2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/full/README.md) | 7.6 | 11 |
 | 2012-08-27 | [126 km S of Puerto El Triunfo, El Salvador](../2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md) | 7.3 | 3 |
 | 2012-08-14 | [156 km ENE of Poronaysk, Russia](../2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/full/README.md) | 7.7 | 11 |
-| 2012-04-12 | [69 km ENE of San Luis, Mexico](../2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md) | 7.0 | 2 |
+| 2012-04-12 | [69 km ENE of San Luis, Mexico](../2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md) | 7.0 | 3 |
 | 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md) | 8.6 | 8 |
 | 2012-04-11 | [2012 Wharton Basin Aftershock](../2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/full/README.md) | 8.2 | 7 |
 | 2012-03-25 | [23 km NE of Constitución, Chile](../2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md) | 7.1 | 3 |
@@ -237,9 +237,9 @@ Sorted by date, descending.
 | 2011-03-11 | [272 km ESE of Kamaishi, Japan](../2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) | 7.7 | 2 |
 | 2011-03-09 | [120 km SE of ?funato, Japan](../2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) | 7.3 | 9 |
 | 2011-01-18 | [46 km WSW of Dalbandin, Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) | 7.2 | 11 |
-| 2011-01-13 | [118 km NNE of Tadine, New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md) | 7.0 | 1 |
+| 2011-01-13 | [118 km NNE of Tadine, New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md) | 7.0 | 8 |
 | 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 7 |
-| 2011-01-01 | [26 km NNE of El Hoyo, Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md) | 7.0 | 2 |
+| 2011-01-01 | [26 km NNE of El Hoyo, Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md) | 7.0 | 6 |
 | 2010-12-25 | [141 km W of Isangel, Vanuatu](../2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/full/README.md) | 7.3 | 8 |
 | 2010-12-21 | [Bonin Islands, Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) | 7.4 | 12 |
 | 2010-10-25 | [215 km SW of Sungai Penuh, Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md) | 7.8 | 10 |
@@ -262,7 +262,7 @@ Sorted by date, descending.
 | 2010-02-27 | [Maule, Chile](../2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md) | 8.8 | 4 |
 | 2010-02-27 | [124 km W of Lebu, Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) | 7.4 | 2 |
 | 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
-| 2010-01-12 | [10 km SE of Léogâne, Haiti](../2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 5 |
+| 2010-01-12 | [10 km SE of Léogâne, Haiti](../2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 4 |
 | 2010-01-03 | [94 km SE of Gizo, Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) | 7.1 | 1 |
 | 2009-11-09 | [77 km ENE of Ba, Fiji](../2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/full/README.md) | 7.3 | 10 |
 | 2009-10-07 | [148 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/full/README.md) | 7.7 | 7 |
@@ -300,7 +300,7 @@ Sorted by date, descending.
 | 2007-10-31 | [Pagan region, Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/full/README.md) | 7.2 | 5 |
 | 2007-09-30 | [Auckland Islands, New Zealand region](../2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md) | 7.4 | 4 |
 | 2007-09-28 | [Volcano Islands, Japan region](../2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/full/README.md) | 7.5 | 6 |
-| 2007-09-13 | [153 km SSW of Padang, Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 8 |
+| 2007-09-13 | [153 km SSW of Padang, Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 6 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) | 8.4 | 6 |
 | 2007-09-12 | [87 km SW of Sungai Penuh, Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/full/README.md) | 7.9 | 7 |
 | 2007-09-02 | [97 km S of Lata, Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) | 7.2 | 5 |
