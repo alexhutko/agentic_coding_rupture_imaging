@@ -1,0 +1,9 @@
+aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
+usp000fsas	100	49	31	31	31	31
+usp000fm8n	100	55	25	21	18	18
+usp000fm8r	100	55	33	26	24	24
+usp000fm9f	100	55	21	12	8	8
+usp000fm9q	100	54	17	10	0	0
+usp000fmap	100	55	37	28	25	25
+usp000fpz9	100	54	28	20	0	0
+usp000fp0t	100	53	8	5	3	3

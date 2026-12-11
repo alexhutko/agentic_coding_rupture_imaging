@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-us6000tgau	72	72	1	1	1	0
-us7000ghac	72	54	1	1	1	0
-us7000t1q3	72	68	4	4	0	0
-us6000h3ms	72	56	0	0	0	0
-us7000thrz	72	61	2	2	2	0
-us6000tlkl	72	51	27	27	27	25
-us6000th8n	72	58	0	0	0	0
-us7000t1tp	72	68	25	25	25	25
+us6000tgau	100	0	0	0	0	0
+us6000tlkl	100	0	0	0	0	0
+us7000t1tp	100	0	0	0	0	0
+us7000t1q3	100	0	0	0	0	0
+us6000th8n	100	0	0	0	0	0
+us6000h3ms	100	0	0	0	0	0
+us7000ghac	100	0	0	0	0	0
+us7000thrz	100	0	0	0	0	0
