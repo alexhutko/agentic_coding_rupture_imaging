@@ -1,4 +1,4 @@
 timeout_multiplier	stations_returning_waveforms	change_in_station_count	percent_change_from_standard
-1	5243	0	0.0
-2	5385	142	2.71
-3	5055	-188	-3.59
+1	5559	0	0.0
+2	5556	-3	-0.05
+3	5547	-12	-0.22
