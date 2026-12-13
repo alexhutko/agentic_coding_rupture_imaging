@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-13 01:48 UTC · Waveform download limits
+
+<!-- matched-timeouts 2026-12-06 -->
+For the test week ending 2026-12-06, **5,583, 5,583 and 5,583** of 5,667 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. For individual minutes, doubling returned over 1% more stations in 2 of 6. Changes ranged from 0.0% to 5.0%. The two longer settings returned exactly the same station list. [Six minutes and station counts](validation/download-timeouts/README.md)
+
 ## 2026-12-11 22:00 UTC · Test on the whole catalog first, and branches for rule changes
 
 **The agreement test and the new dot rule are tested on the whole catalog before they are used for BP and CS (investigator decision).** The agreement test keeps a dot only if the stations agree on its waveform. The new dot rule allows several dots in one second. A variant lets each station move by up to 1 s far from the hypocenter instead of 0.4 s, because the agreement falls with distance along long ruptures.

@@ -2,15 +2,15 @@
 
 Data centers can be slow. If the program gives up too early, stations are lost. If it waits too long, one slow center holds up everything else. Each week one download is therefore repeated with the normal time limits, with all of them doubled, and with all of them tripled.
 
-**Result for 2026-12-04 to 2026-12-06:** doubling every limit returned 3 more stations than the standard limits (+0.05%). Tripling every limit returned 3 more stations than the standard limits (+0.05%).
+**Result for 2026-12-04 to 2026-12-06:** doubling every limit returned the same number of stations as the standard limits. Tripling every limit returned the same number of stations as the standard limits.
 
-Each search asked the same 5,664 broadband stations for the same six minutes, at 00:00 and 12:00 UTC. A station counts once, even if it returned several of the minutes.
+Each search asked the same 5,667 broadband stations for the same six minutes, at 00:00 and 12:00 UTC. A station counts once, even if it returned several of the minutes.
 
 | Time limits | To make contact | Longest silence, up to 80 stations | Downloading time for the whole search | Stations that returned data | Share of expected stations |
 |---|---:|---:|---:|---:|---:|
-| Standard | 20 s | 40 s | 280 s | 5,545 of 5,664 | 97.9% |
-| Double | 40 s | 80 s | 560 s | 5,548 of 5,664 | 98.0% |
-| Triple | 60 s | 120 s | 840 s | 5,548 of 5,664 | 98.0% |
+| Standard | 20 s | 40 s | 280 s | 5,583 of 5,667 | 98.5% |
+| Double | 40 s | 80 s | 560 s | 5,583 of 5,667 | 98.5% |
+| Triple | 60 s | 120 s | 840 s | 5,583 of 5,667 | 98.5% |
 
 **Longest silence:** a request is abandoned if nothing arrives for this long. For more than 80 stations the limit grows by 0.5 s per station, so it is 100 s for 200 stations with the normal limits. A request that keeps receiving data is never stopped for being slow.
 
@@ -26,28 +26,28 @@ Each search asked the same 5,664 broadband stations for the same six minutes, at
 
 | UTC minute | Standard | Double | Triple |
 |---|---:|---:|---:|
-| 2026-12-04 00:00 | 4,973 | 5,302 | 5,302 |
-| 2026-12-04 12:00 | 5,116 | 5,272 | 5,272 |
-| 2026-12-05 00:00 | 4,868 | 5,288 | 5,288 |
-| 2026-12-05 12:00 | 5,474 | 5,474 | 5,474 |
-| 2026-12-06 00:00 | 5,127 | 5,288 | 5,288 |
-| 2026-12-06 12:00 | 5,308 | 5,468 | 5,468 |
+| 2026-12-04 00:00 | 5,332 | 5,332 | 5,332 |
+| 2026-12-04 12:00 | 5,144 | 5,306 | 5,306 |
+| 2026-12-05 00:00 | 5,326 | 5,326 | 5,326 |
+| 2026-12-05 12:00 | 5,499 | 5,499 | 5,499 |
+| 2026-12-06 00:00 | 5,064 | 5,315 | 5,315 |
+| 2026-12-06 12:00 | 5,457 | 5,495 | 5,495 |
 
-Doubling the limits returned more than 1% additional stations in 5 of 6 minutes, and tripling them in 5 of 6. Standard limits returned more stations than double limits in 0 of 6 minutes.
+Doubling the limits returned more than 1% additional stations in 2 of 6 minutes, and tripling them in 2 of 6. Standard limits returned more stations than double limits in 0 of 6 minutes.
 
-All 5,545 stations that returned with standard limits also returned with double limits, which added 3 stations. Double and triple limits returned exactly the same stations.
+All 5,583 stations that returned with standard limits also returned with double limits, which added 0 stations. Double and triple limits returned exactly the same stations.
 
-With the normal limits, 5 of 6 searches ran out of downloading time, with 1,440 station requests not sent or still arriving, all at webservices.ingv.it. A slow center can need two minutes or more for one request. This test has only one round per minute. An earthquake would ask for those stations again in its next round. [Several earthquakes downloading at once](../concurrent-downloads/README.md)
+With the normal limits, 2 of 6 searches ran out of downloading time, with 490 station requests not sent or still arriving, all at webservices.ingv.it. A slow center can need two minutes or more for one request. This test has only one round per minute. An earthquake would ask for those stations again in its next round. [Several earthquakes downloading at once](../concurrent-downloads/README.md)
 
 ## Which stations were expected?
 
-A station list alone does not show which stations really have data. So every day the program asks for four minutes, chosen at random from two and three weeks earlier, and waits ten times longer than normal (200 s to make contact, 400 s of silence and 2,800 s of downloading time). A station is *expected* if it returned a vertical seismogram (HHZ or BHZ) for any of the four minutes. The list from 2026-12-09 has **5,664 stations**.
+A station list alone does not show which stations really have data. So every day the program asks for four minutes, chosen at random from two and three weeks earlier, and waits ten times longer than normal (200 s to make contact, 400 s of silence and 2,800 s of downloading time). A station is *expected* if it returned a vertical seismogram (HHZ or BHZ) for any of the four minutes. The list from 2026-12-13 has **5,667 stations**.
 
-The four minutes were 2026-11-18 05:20 UTC, 2026-11-18 10:34 UTC, 2026-11-25 06:53 UTC, 2026-11-25 13:50 UTC. The same requests record which data center returned each station and how quickly each center answered. Earthquake downloads use that [station directory](station_directory.tsv) and the [center speeds](center_speed.tsv) to choose the order of data centers.
+The four minutes were 2026-11-22 09:52 UTC, 2026-11-22 17:14 UTC, 2026-11-29 00:59 UTC, 2026-11-29 07:02 UTC. The same requests record which data center returned each station and how quickly each center answered. Earthquake downloads use that [station directory](station_directory.tsv) and the [center speeds](center_speed.tsv) to choose the order of data centers.
 
 Every setting asked for the same stations and minutes, and each setting went first twice. EarthScope was asked first, then the other data centers for stations still missing. A station counts as returned when waveform samples fall inside the requested minute.
 
-EarthScope was working before 18 of 18 searches, as shown by a known test minute. The data centers answered "too many requests" 0 times. The six searches sent 509 waveform requests with standard limits, 515 with double and 515 with triple. 5 of 18 searches ran out of downloading time.
+EarthScope was working before 18 of 18 searches, as shown by a known test minute. The data centers answered "too many requests" 0 times. The six searches sent 518 waveform requests with standard limits, 519 with double and 519 with triple. 2 of 18 searches ran out of downloading time.
 
 [How earthquakes are downloaded](../../guides/data-acquisition.md)
 
