@@ -1,5 +1,19 @@
 # Working decisions
 
+## 2026-12-14 · W phase below M7.5, clutter, distance limits and figure order
+
+**Below M7.5 the W-phase source may move to fit the magnitude, but the published location stays the catalog location (investigator decision).** Large magnitude errors against the Global CMT fell from 22 to 9 earthquakes in the test.
+
+**Below M7.5, clutter is measured on the drawn map again (investigator decision).** On the wide map, 182 arrays rose from D to A or B, but other arrays confirmed their dots only 62% of the time, against 82% for A.
+
+**The proposed distance limits are accepted for BP (investigator decision):** one letter below 20° of distance range, two below 15°, left out below 8°. MUSIC and CS show the same pattern (arrays with 10 to 15° are confirmed like a D), so the same limits are proposed for them.
+
+**Figures with several arrays show them by grade, then by the number of stations (investigator decision).**
+
+**Every dot map has an arrow toward its array; maps that combine arrays have one arrow per array (investigator decision).** Grades are colored letters on each BP, MUSIC and CS map and on the rupture-migration panels: green A, orange B, red C. Maps show the USGS moment tensor instead of a star at the epicenter, or the calculated W-phase tensor where USGS has none.
+
+These rule changes are prepared on branches and applied when the catalog images are made again.
+
 ## 2026-12-13 01:48 UTC · Waveform download limits
 
 <!-- matched-timeouts 2026-12-06 -->
