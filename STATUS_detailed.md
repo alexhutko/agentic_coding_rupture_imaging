@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-14 20:40:01 UTC
+RUPTURE IMAGING   2026-12-14 20:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -16,9 +16,9 @@ Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.76 h | recorded 
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
 Local CPU              1148.6292 core-h | now 0.0 busy | peak 63.2 | cap 40
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 2.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 5.8 available incl. reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           408.70 GB | cap 600 GB
+Project disk           408.71 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -169,7 +169,7 @@ What Claude did
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-14 20:40:01 UTC
+RUPTURE IMAGING   2026-12-14 20:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -180,9 +180,9 @@ Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.76 h | recorded 
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
 Local CPU              1148.6292 core-h | now 0.0 busy | peak 63.2 | cap 40
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 2.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 5.8 available incl. reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           408.70 GB | cap 600 GB
+Project disk           408.71 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -347,7 +347,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-14 20:40:01 UTC
+RUPTURE IMAGING   2026-12-14 20:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -358,9 +358,9 @@ Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.76 h | recorded 
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
 Local CPU              1148.6292 core-h | now 0.0 busy | peak 63.2 | cap 40
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 2.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 5.8 available incl. reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           408.70 GB | cap 600 GB
+Project disk           408.71 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -532,7 +532,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-14 20:40:01 UTC
+RUPTURE IMAGING   2026-12-14 20:50:01 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -543,9 +543,9 @@ Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.76 h | recorded 
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.40 h | recorded since 2026-12-10
 Local CPU              1148.6292 core-h | now 0.0 busy | peak 63.2 | cap 40
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 2.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 5.8 available incl. reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           408.70 GB | cap 600 GB
+Project disk           408.71 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
