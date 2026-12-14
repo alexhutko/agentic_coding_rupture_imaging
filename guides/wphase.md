@@ -16,6 +16,10 @@ The W phase is a long-period wave that arrives soon after P. It gives a quick an
 
 The stations are always the same 100, called GSN+ here. They were chosen once for good long-period records and even spacing. [Why the source may move, and the largest earthquakes](#why-the-source-may-move)
 
+![The 100 GSN+ stations by network, and the other candidates](wphase/GSN_plus_stations.png)
+
+**GSN+.** Colored triangles are the 100 stations, by network; gray triangles are the other candidates that passed the tests for uptime and noise. All 100 are archived at EarthScope, also the GEOSCOPE (G) and China (IC) stations, and come in one request. If EarthScope returns no record for a station, the program does not yet ask another data center.
+
 **One source is enough for the magnitude.** Two sources give no better magnitude, and they move when the stations change. To see the parts of a long rupture, use [multi-CMT](multi-cmt.md#one-source-two-or-several).
 
 ## Results
@@ -122,5 +126,9 @@ From Mw 8.5, two sources are tried. The second is kept only if it predicts stati
 | 200 | 21 |
 
 This test used the more difficult earthquakes on purpose.
+
+![Maps of the station lists with 50, 100, 150 and 200 stations](wphase/GSN_plus_station_counts.png)
+
+**The four lists.** 50 and 100 are the first stations of GSN+. The lists of 150 and 200 add the next stations of the same ranking, allowing 1° between stations instead of 4°. Most of them are in the United States, so they add little new direction.
 
 [Multiple-centroid inversion](multi-cmt.md) · [Settings and examples](README.md) · [Print guide](../pdfs/guides/wphase.pdf)
