@@ -12,6 +12,8 @@
 
 **Every dot map has an arrow toward its array; maps that combine arrays have one arrow per array (investigator decision).** Grades are colored letters on each BP, MUSIC and CS map and on the rupture-migration panels: green A, orange B, red C. Maps show the USGS moment tensor instead of a star at the epicenter, or the calculated W-phase tensor where USGS has none.
 
+**Map details (investigator decision).** Coastlines are 70% transparent on every map, and global maps use the coarse coastline. Where dots are drawn, the epicenter star is the top layer and half transparent. Station maps are centered on the longitude of the earthquake. The deconvolution is called "BP sources without smearing".
+
 These rule changes are prepared on branches and applied when the catalog images are made again.
 
 ## 2026-12-13 01:48 UTC · Waveform download limits
