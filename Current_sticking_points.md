@@ -22,6 +22,15 @@ Each was measured on the whole catalog of December 11. The figures are on the in
 4. **The agreement test and the new dot rule for BP and CS** (decided: test on the whole catalog first). The test is done and being scored.
 5. **Earlier questions still open:** the W-phase source free below M7.5 (recommended for the magnitude only), the rupture-speed rule, the new event-page layout.
 
+## 14 December 2026 · After the investigator's answers
+
+Decided on December 14: the W-phase source may move below M7.5 for the magnitude only; clutter below M7.5 on the drawn map; the stricter distance limits; arrays ordered by grade, then stations; an arrow toward the array on every dot map. Each is prepared on its own branch ([Working decisions](Working_Decisions.md)).
+
+1. **The new dot rule and the agreement test.** Side by side on 51 earthquakes (321 arrays), the new rule helps CS on every measure (on the fault 65% → 79%), but for BP it triples the dots and fewer lie on the fault (75% → 65%). Recommendation: CS gets the new rule and the test; BP and MUSIC keep one dot per second, with the test added.
+2. **The third draft of the event pages** is ready for review, with every change requested on December 14.
+3. **Doublets.** The 2026-06-24 M7.5 Catia La Mar earthquake began 32 s after the M7.2 San Felipe earthquake, about 150 km away. No station has a clear first P of its own, so the M7.5 has no array, and the late part of the M7.2 images may belong to the M7.5. Should such pairs be imaged together, from the first origin?
+4. **The deconvolution** is in the December 11 images of 199 of the 401 earthquakes; the others were imaged before the option existed. The next edition will have it for all.
+
 ## Where interpretation remains uncertain
 
 | Earthquake and observations | What the data support |
