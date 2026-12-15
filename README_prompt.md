@@ -6,13 +6,13 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-15 10:50:00 UTC
+RUPTURE IMAGING   2026-12-15 11:00:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $326.64 cumulative | since 2026-12-08 | Opus 5.5
 Claude time, est.      xhigh 4.31 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 13% | weekly 53% | read 2026-12-15 08:05 UTC
+Claude current limits used: 5-hour 13% | weekly 53% | read 2026-12-15 11:00 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.56 h | recorded since 2026-12-10
