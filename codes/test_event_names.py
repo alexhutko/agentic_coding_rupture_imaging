@@ -15,4 +15,5 @@ def test_established_name_and_restored_letters():
 def test_place_without_distance():
     assert plain_place("27 km SSW of Iquique, Chile") == "Iquique, Chile"
     assert plain_place("2009 Samoa Earthquake") == "Samoa"
+    assert plain_place("120 km SE of southeast of the Loyalty Islands") == "Southeast of the Loyalty Islands"
     assert event_place("2099-01-01T00:00:00", "12 km NE of Somewhere, Peru") == "Somewhere, Peru"

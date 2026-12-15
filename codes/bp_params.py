@@ -45,7 +45,8 @@ def plain_place(text):
 
     text = re.sub(r"^\d+(\.\d+)? ?km [NESW]{1,3} of ", "", str(text).strip())
     text = re.sub(r"^(The )?(19|20)\d\d ", "", text)
-    return re.sub(r" Earthquake$", "", text).strip()
+    text = re.sub(r" Earthquake$", "", text).strip()
+    return text[:1].upper() + text[1:]
 
 
 def event_place(origin, default):
