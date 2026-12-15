@@ -21,7 +21,7 @@ packages = ["rupture_imaging_wphase", "resource_monitoring", "map_data", "ruptur
 [tool.setuptools.package-data]
 rupture_imaging_wphase = ["catalog.tsv", "usgs_wphase.tsv"]
 map_data = ["*.txt"]
-rupture_imaging_catalog = ["array_alignment.tsv", "events.csv", "preferred_event_names.tsv"]
+rupture_imaging_catalog = ["array_alignment.tsv", "earthquake_names.tsv", "events.csv", "preferred_event_names.tsv"]
 rupture_imaging_examples = ["Vanuatu_routes.tsv"]
 rupture_imaging_calibrations = ["*_Europe_transfer_SEBP.tsv", "*_Europe_withheld.tsv"]
 rupture_imaging_multicmt = ["global_cmt.tsv", "reference_record_files.tsv"]

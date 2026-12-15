@@ -21,25 +21,45 @@ def usgs_event_names():
         }
 
 
+@lru_cache(maxsize=1)
+def other_event_names():
+    """Established names that USGS does not give, and town names whose letters the catalog title lost."""
+    import csv
+
+    with catalog_file("earthquake_names.tsv").open() as f:
+        return {row["UTC_minute"]: row["name"] for row in csv.DictReader(f, delimiter="\t")}
+
+
+@lru_cache(maxsize=1)
+def catalog_places():
+    """The place in each catalog title, keyed by origin time on the UTC clock."""
+    import csv
+
+    with catalog_file("events.csv").open() as f:
+        return {row["utc"][:16]: row["title"].partition(" - ")[2] or row["title"] for row in csv.DictReader(f)}
+
+
+def plain_place(text):
+    """'27 km SSW of Iquique, Chile' -> 'Iquique, Chile'; '2009 Samoa Earthquake' -> 'Samoa'."""
+    import re
+
+    text = re.sub(r"^\d+(\.\d+)? ?km [NESW]{1,3} of ", "", str(text).strip())
+    text = re.sub(r"^(The )?(19|20)\d\d ", "", text)
+    return re.sub(r" Earthquake$", "", text).strip()
+
+
 def event_place(origin, default):
-    """Use the established earthquake name when the catalog gives the nearest town."""
-    official = usgs_event_names().get(str(origin)[:16])
-    if official:return official
-    return {
-        "2016-11-13T11:02": "Kaikōura, New Zealand",
-        "2011-03-11T05:46": "Tohoku, Japan",
-        "2010-02-27T06:34": "Maule, Chile",
-        "2008-05-12T06:28": "Wenchuan, China",
-        "2002-11-03T22:12": "Denali, Alaska",
-        "2018-09-28T10:02": "Palu, Indonesia",
-        "2015-04-25T06:11": "Gorkha, Nepal",
-        "2005-03-28T16:09": "Nias–Simeulue, Indonesia",
-        "2004-12-26T00:58": "Sumatra–Andaman",
-        "2015-09-16T22:54": "Illapel, Chile",
-        "2012-04-11T08:38": "Wharton Basin",
-        "2025-03-28T06:20": "Mandalay, Myanmar",
-        "2023-02-06T10:24": "Elbistan, Türkiye",
-    }.get(str(origin)[:16], default)
+    """The earthquake name for titles and captions (investigator rule of 2026-12-14).
+
+    In order: the USGS name of a named earthquake, an established name from
+    catalog/earthquake_names.tsv, the place in the catalog title without the
+    distance ('Iquique, Chile', not '27 km SSW of Iquique, Chile'), the default.
+    """
+    key = str(origin)[:16]
+    for names in (usgs_event_names(), other_event_names()):
+        if names.get(key):
+            return names[key]
+    return plain_place(catalog_places().get(key) or default)
 
 # ----------------------------------------------------------------------
 # Fixed constants
