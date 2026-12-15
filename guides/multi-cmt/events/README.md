@@ -41,7 +41,7 @@ Largest first. The shares of the moment are in parentheses. [Method and grades](
 | [2000-11-17   M7.8 Kokopo, Papua New Guinea](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/README.md) | B | 7.45 | 18 s |
 | [2001-11-14   M7.8 Kunlun, China](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) | B | 7.85 | 28 s (38%), 70 s (62%) |
 | [2003-11-17   M7.8 Rat Islands, Aleutian Islands, Alaska](2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) | B | 7.70 | 16 s |
-| [2007-12-09   M7.8 south of the Fiji Islands](2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | B | 7.81 | 12 s (78%), 40 s (22%) |
+| [2007-12-09   M7.8 South of the Fiji Islands](2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | B | 7.81 | 12 s (78%), 40 s (22%) |
 | [2009-07-15   M7.8 Fiordland, New Zealand](2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) | B | 7.77 | 16 s |
 | [2009-10-07   M7.8 Sola, Vanuatu](2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | A | 7.78 | 17 s |
 | [2010-04-06   M7.8 Sinabang, Indonesia](2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | B | 7.65 | 16 s |
@@ -49,7 +49,7 @@ Largest first. The shares of the moment are in parentheses. [Method and grades](
 | [2012-10-28   M7.8 Haida Gwaii, Canada](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | B | 7.70 | 25 s |
 | [2015-04-25   M7.8 Gorkha, Nepal](2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | A | 7.72 | 25 s |
 | [2015-05-30   M7.8 Bonin Islands, Japan region](2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | A | 7.78 | 16 s |
-| [2016-03-02   M7.8 southwest of Sumatra, Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | B | 7.80 | 12 s (77%), 30 s (23%) |
+| [2016-03-02   M7.8 Southwest of Sumatra, Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | B | 7.80 | 12 s (77%), 30 s (23%) |
 | [2016-04-16   M7.8 Pedernales, Ecuador](2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | A | 7.72 | 18 s |
 | [2016-11-13   M7.8 Kaikōura, New Zealand](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | B | 7.87 | 23 s (31%), 67 s (52%), 94 s (17%) |
 | [2016-12-08   M7.8 Kirakira, Solomon Islands](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | C | 7.77 | 12 s (58%), 24 s (20%), 44 s (23%) |
@@ -74,8 +74,8 @@ Largest first. The shares of the moment are in parentheses. [Method and grades](
 | [2016-07-29   M7.7 Pagan region, Northern Mariana Islands](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | A | 7.70 | 16 s |
 | [2017-07-17   M7.7 Komandorskiye Ostrova, Russia region](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | A | 7.83 | 12 s (62%), 63 s (38%) |
 | [2020-01-28   M7.7 Lucea, Jamaica](2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | C | 7.68 | 18 s |
-| [2021-02-10   M7.7 southeast of the Loyalty Islands](2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | B | 7.71 | 15 s (44%), 38 s (46%), 65 s (9%) |
-| [2023-05-19   M7.7 southeast of the Loyalty Islands](2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | A | 7.67 | 12 s |
+| [2021-02-10   M7.7 Southeast of the Loyalty Islands](2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | B | 7.71 | 15 s (44%), 38 s (46%), 65 s (9%) |
+| [2023-05-19   M7.7 Southeast of the Loyalty Islands](2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | A | 7.67 | 12 s |
 | [2025-03-28   M7.7 Mandalay, Burma (Myanmar)](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | B | 7.88 | 14 s (61%), 46 s (39%) |
 | [2026-10-09   M7.7 Pitaloza Arriba, Panama](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) | A | 7.71 | 16 s |
 | [2000-03-28   M7.6 Volcano Islands, Japan region](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) | B | 7.54 | 12 s |

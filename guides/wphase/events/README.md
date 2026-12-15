@@ -48,7 +48,7 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.8 | [2001-11-14 Kunlun, China](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) | +45 min | 7.75 |
 | 7.8 | [2003-11-17 Rat Islands, Aleutian Islands, Alaska](2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) | +45 min | 7.72 |
 | 7.8 | [2005-06-13 Iquique, Chile](2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md) | +45 min | 7.80 |
-| 7.8 | [2007-12-09 south of the Fiji Islands](2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | +45 min | 7.83 |
+| 7.8 | [2007-12-09 South of the Fiji Islands](2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | +45 min | 7.83 |
 | 7.8 | [2009-07-15 Fiordland, New Zealand](2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) | +45 min | 7.78 |
 | 7.8 | [2009-10-07 Sola, Vanuatu](2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | +45 min | 7.86 |
 | 7.8 | [2010-04-06 Sinabang, Indonesia](2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | +45 min | 7.68 |
@@ -56,7 +56,7 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.8 | [2012-10-28 Haida Gwaii, Canada](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | +45 min | 7.78 |
 | 7.8 | [2015-04-25 Gorkha, Nepal](2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | +45 min | 7.82 |
 | 7.8 | [2015-05-30 Bonin Islands, Japan region](2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | +45 min | 7.85 |
-| 7.8 | [2016-03-02 southwest of Sumatra, Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | +45 min | 7.81 |
+| 7.8 | [2016-03-02 Southwest of Sumatra, Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | +45 min | 7.81 |
 | 7.8 | [2016-04-16 Pedernales, Ecuador](2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | +45 min | 7.78 |
 | 7.8 | [2016-11-13 Kaikōura, New Zealand](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | +45 min | 7.83 |
 | 7.8 | [2016-12-08 Kirakira, Solomon Islands](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | +45 min | 7.78 |
@@ -68,7 +68,7 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.7 | [2001-01-13 Puerto El Triunfo El Salvador](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/README.md) | +45 min | 7.63 |
 | 7.7 | [2001-01-26 Bhuj, India](2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) | +45 min | 7.59 |
 | 7.7 | [2002-08-19 Fiji region](2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | +45 min | 7.64 |
-| 7.7 | [2002-08-19 south of the Fiji Islands](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | +45 min | 7.76 |
+| 7.7 | [2002-08-19 South of the Fiji Islands](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | +45 min | 7.76 |
 | 7.7 | [2006-07-17 Pangandaran, Indonesia](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | +45 min | 7.73 |
 | 7.7 | [2007-11-14 Tocopilla, Chile](2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | +45 min | 7.83 |
 | 7.7 | [2008-07-05 Sea of Okhotsk](2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | +45 min | 7.67 |
@@ -83,8 +83,8 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.7 | [2016-07-29 Pagan region, Northern Mariana Islands](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | +45 min | 7.71 |
 | 7.7 | [2017-07-17 Komandorskiye Ostrova, Russia region](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | +45 min | 7.74 |
 | 7.7 | [2020-01-28 Lucea, Jamaica](2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | +45 min | 7.71 |
-| 7.7 | [2021-02-10 southeast of the Loyalty Islands](2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | +45 min | 7.71 |
-| 7.7 | [2023-05-19 southeast of the Loyalty Islands](2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | +45 min | 7.69 |
+| 7.7 | [2021-02-10 Southeast of the Loyalty Islands](2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | +45 min | 7.71 |
+| 7.7 | [2023-05-19 Southeast of the Loyalty Islands](2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | +45 min | 7.69 |
 | 7.7 | [2025-03-28 Mandalay, Burma (Myanmar)](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | +45 min | 7.86 |
 | 7.7 | [2026-10-09 Pitaloza Arriba, Panama](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) | +45 min | 7.64 |
 | 7.6 | [2000-03-28 Volcano Islands, Japan region](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) | +45 min | 7.57 |
@@ -154,14 +154,14 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.4 | [2002-11-02 Sinabang, Indonesia](2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | +45 min | 7.27 |
 | 7.4 | [2003-09-25 Shizunai-furukawachō, Japan](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/README.md) | +45 min | 7.36 |
 | 7.4 | [2004-09-05 Kii Peninsula, Japan](2004_09_05_M7.4_Shing_Japan_usp000d3mb/README.md) | +45 min | 7.50 |
-| 7.4 | [2006-01-02 east of the South Sandwich Islands](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | +45 min | 7.51 |
+| 7.4 | [2006-01-02 East of the South Sandwich Islands](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | +45 min | 7.51 |
 | 7.4 | [2006-05-16 Kermadec Islands region](2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | +45 min | 7.37 |
 | 7.4 | [2007-09-30 Auckland Islands, New Zealand region](2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) | +45 min | 7.44 |
 | 7.4 | [2007-11-29 Basse-Pointe, Martinique](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | +45 min | 7.41 |
 | 7.4 | [2008-02-20 Sinabang, Indonesia](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | +45 min | 7.32 |
 | 7.4 | [2008-11-16 Gorontalo, Indonesia](2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) | +45 min | 7.29 |
 | 7.4 | [2009-01-03 Manokwari, Indonesia](2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | +45 min | 7.32 |
-| 7.4 | [2009-01-15 east of the Kuril Islands](2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | +45 min | 7.35 |
+| 7.4 | [2009-01-15 East of the Kuril Islands](2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | +45 min | 7.35 |
 | 7.4 | [2009-10-07 Sola, Vanuatu](2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/README.md) | +45 min | 7.39 |
 | 7.4 | [2010-02-27 Lebu, Chile](2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) | +45 min | 8.89 |
 | 7.4 | [2010-12-21 Bonin Islands, Japan region](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/README.md) | +45 min | 7.37 |
@@ -171,7 +171,7 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.4 | [2013-05-23 Vaini, Tonga](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | +45 min | 7.40 |
 | 7.4 | [2014-04-13 Kirakira, Solomon Islands](2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | +45 min | 7.47 |
 | 7.4 | [2016-08-19 South Georgia Island region](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | +45 min | 7.46 |
-| 7.4 | [2020-06-18 south of the Kermadec Islands](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | +45 min | 7.44 |
+| 7.4 | [2020-06-18 South of the Kermadec Islands](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | +45 min | 7.44 |
 | 7.4 | [2020-06-23 Santa María Xadani, Mexico](2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | +45 min | 7.31 |
 | 7.4 | [2021-03-04 Kermadec Islands, New Zealand](2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | +45 min | 7.53 |
 | 7.4 | [2024-04-02 Hualien, Taiwan](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | +45 min | 7.37 |
@@ -251,13 +251,13 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.2 | [2011-01-02 Carahue, Chile](2011_01_02_M7.2_Carahue_Chile_usp000hsfq/README.md) | +45 min | 7.14 |
 | 7.2 | [2011-01-18 Dalbandin, Pakistan](2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) | +45 min | 7.21 |
 | 7.2 | [2011-08-20 Port-Vila, Vanuatu](2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/README.md) | +45 min | 7.21 |
-| 7.2 | [2012-01-10 off the west coast of northern Sumatra](2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | +45 min | 7.28 |
+| 7.2 | [2012-01-10 Off the west coast of northern Sumatra](2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | +45 min | 7.28 |
 | 7.2 | [2013-04-19 Kuril’sk, Russia](2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | +45 min | 7.15 |
 | 7.2 | [2014-04-18 Coyuquilla Norte, Mexico](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/README.md) | +45 min | 7.16 |
 | 7.2 | [2015-12-07 Murghob, Tajikistan](2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | +45 min | 7.36 |
 | 7.2 | [2016-01-30 Mil’kovo, Russia](2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | +45 min | 7.21 |
 | 7.2 | [2016-05-28 South Sandwich Islands region](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | +45 min | 7.14 |
-| 7.2 | [2016-08-12 southeast of the Loyalty Islands](2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | +45 min | 7.25 |
+| 7.2 | [2016-08-12 Southeast of the Loyalty Islands](2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | +45 min | 7.25 |
 | 7.2 | [2018-02-16 Pinotepa de Don Luis, Mexico](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | +45 min | 7.07 |
 | 7.2 | [2019-07-14 Sofifi, Indonesia](2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | +45 min | 7.32 |
 | 7.2 | [2021-08-14 Nippes, Haiti](2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | +45 min | 7.23 |
@@ -270,7 +270,7 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.1 | [2001-01-09 Port-Olry, Vanuatu](2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/README.md) | +45 min | 7.02 |
 | 7.1 | [2001-02-24 Ternate, Indonesia](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/README.md) | +45 min | 7.05 |
 | 7.1 | [2001-08-21 Gisborne, New Zealand](2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/README.md) | +45 min | 7.34 |
-| 7.1 | [2001-12-12 south of Australia](2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) | +45 min | 7.19 |
+| 7.1 | [2001-12-12 South of Australia](2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) | +45 min | 7.19 |
 | 7.1 | [2002-03-31 Hualien City, Taiwan](2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/README.md) | +45 min | 7.03 |
 | 7.1 | [2002-04-26 Merizo Village, Guam](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) | +45 min | 6.86 |
 | 7.1 | [2003-03-17 Rat Islands, Aleutian Islands, Alaska](2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/README.md) | +45 min | 7.01 |
@@ -298,16 +298,16 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.1 | [2013-02-08 Lata, Solomon Islands](2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) | +45 min | 7.09 |
 | 7.1 | [2013-09-25 Atiquipa, Peru](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | +45 min | 7.13 |
 | 7.1 | [2013-10-15 Sagbayan, Philippines](2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) | +45 min | 7.13 |
-| 7.1 | [2013-10-25 off the east coast of Honshu, Japan](2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | +45 min | 7.14 |
+| 7.1 | [2013-10-25 Off the east coast of Honshu, Japan](2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | +45 min | 7.14 |
 | 7.1 | [2014-04-11 Panguna, Papua New Guinea](2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | +45 min | 7.07 |
 | 7.1 | [2014-11-01 Fiji region](2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | +45 min | 7.10 |
 | 7.1 | [2014-11-15 Ternate, Indonesia](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | +45 min | 7.03 |
-| 7.1 | [2015-02-13 northern Mid-Atlantic Ridge](2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | +45 min | 7.43 |
+| 7.1 | [2015-02-13 Northern Mid-Atlantic Ridge](2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | +45 min | 7.43 |
 | 7.1 | [2015-05-07 Panguna, Papua New Guinea](2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | +45 min | 7.07 |
 | 7.1 | [2015-10-20 Port-Olry, Vanuatu](2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | +45 min | 7.11 |
-| 7.1 | [2015-12-04 southeast Indian Ridge](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | +45 min | 7.23 |
+| 7.1 | [2015-12-04 Southeast Indian Ridge](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | +45 min | 7.23 |
 | 7.1 | [2016-01-24 Pedro Bay, Alaska](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | +45 min | 7.09 |
-| 7.1 | [2016-08-29 north of Ascension Island](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | +45 min | 7.14 |
+| 7.1 | [2016-08-29 North of Ascension Island](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | +45 min | 7.14 |
 | 7.1 | [2017-09-19 Matzaco, Mexico](2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | +45 min | 7.13 |
 | 7.1 | [2018-01-14 Atiquipa, Peru](2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md) | +45 min | 7.23 |
 | 7.1 | [2018-08-24 Iñapari, Peru](2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | +45 min | 7.08 |
@@ -322,7 +322,7 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.1 | [2021-08-22 South Sandwich Islands region](2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) | +45 min | 7.02 |
 | 7.1 | [2023-04-24 Kermadec Islands, New Zealand](2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/README.md) | +45 min | 7.14 |
 | 7.1 | [2023-04-24 Teluk Dalam, Indonesia](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/README.md) | +45 min | 6.96 |
-| 7.1 | [2023-05-20 southeast of the Loyalty Islands](2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | +45 min | 7.18 |
+| 7.1 | [2023-05-20 Southeast of the Loyalty Islands](2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | +45 min | 7.18 |
 | 7.1 | [2023-08-28 Gili Air, Indonesia](2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/README.md) | +45 min | 7.09 |
 | 7.1 | [2023-11-08 Banda Sea](2023_11_08_M7.1_Banda_Sea_us7000l9h4/README.md) | +45 min | 7.19 |
 | 7.1 | [2023-12-07 Isangel, Vanuatu](2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | +45 min | 7.07 |
@@ -368,9 +368,9 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.0 | [2013-04-06 Abepura, Indonesia](2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | +45 min | 6.92 |
 | 7.0 | [2013-08-30 Atka, Alaska](2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | +45 min | 6.83 |
 | 7.0 | [2013-11-25 Falkland Islands region](2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) | +45 min | 7.05 |
-| 7.0 | [2014-10-09 southern East Pacific Rise](2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | +45 min | 7.08 |
+| 7.0 | [2014-10-09 Southern East Pacific Rise](2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | +45 min | 7.08 |
 | 7.0 | [2015-02-27 Maumere, Indonesia](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | +45 min | 6.96 |
-| 7.0 | [2015-06-17 southern Mid-Atlantic Ridge](2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | +45 min | 7.20 |
+| 7.0 | [2015-06-17 Southern Mid-Atlantic Ridge](2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | +45 min | 7.20 |
 | 7.0 | [2015-07-18 Lata, Solomon Islands](2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | +45 min | 6.91 |
 | 7.0 | [2015-07-27 Abepura, Indonesia](2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | +45 min | 6.98 |
 | 7.0 | [2015-09-16 Illapel, Chile](2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | +45 min | — |
@@ -387,10 +387,10 @@ Each page shows the station geometry at the latest qualifying cutoff, together w
 | 7.0 | [2021-01-21 Pondaguitan, Philippines](2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/README.md) | +45 min | 7.02 |
 | 7.0 | [2021-03-20 Ishinomaki, Japan](2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | +45 min | 7.13 |
 | 7.0 | [2021-09-08 Acapulco, Mexico](2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | +45 min | 6.95 |
-| 7.0 | [2022-03-31 southeast of the Loyalty Islands](2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | +45 min | 6.89 |
+| 7.0 | [2022-03-31 Southeast of the Loyalty Islands](2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | +45 min | 6.89 |
 | 7.0 | [2022-07-27 Bantay, Philippines](2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | +45 min | 6.97 |
 | 7.0 | [2022-09-14 Isangel, Vanuatu](2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/README.md) | +45 min | 7.01 |
-| 7.0 | [2022-11-09 south of the Fiji Islands](2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | +45 min | 6.90 |
+| 7.0 | [2022-11-09 South of the Fiji Islands](2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | +45 min | 6.90 |
 | 7.0 | [2022-11-12 Fiji region](2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) | +45 min | 6.94 |
 | 7.0 | [2022-11-22 Malango, Solomon Islands](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/README.md) | +45 min | 7.09 |
 | 7.0 | [2023-01-08 Port-Olry, Vanuatu](2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/README.md) | +45 min | 7.08 |

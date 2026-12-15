@@ -37,7 +37,7 @@ Select any column heading to sort the table.
 | 2001-10-19 | [Kendari, Indonesia](2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) | 7.5 | 18 | 4 |
 | 2001-10-31 | [Kimbe, Papua New Guinea](2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/README.md) | 7.0 | 14 | 3 |
 | 2001-11-14 | [Kunlun, China](2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) | 7.8 | 14 | 3 |
-| 2001-12-12 | [south of Australia](2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) | 7.1 | 18 | 4 |
+| 2001-12-12 | [South of Australia](2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) | 7.1 | 18 | 4 |
 | 2002-01-02 | [Port-Vila, Vanuatu](2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md) | 7.2 | 22 | 5 |
 | 2002-03-03 | [Jurm, Afghanistan](2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/README.md) | 7.4 | 26 | 6 |
 | 2002-03-05 | [Mindanao, Philippines](2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md) | 7.5 | 30 | 7 |
@@ -45,7 +45,7 @@ Select any column heading to sort the table.
 | 2002-04-26 | [Merizo Village, Guam](2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) | 7.1 | 22 | 5 |
 | 2002-06-28 | [Dongning, China](2002/2002_06_28_M7.3_Dongning_China_usp000b73z/README.md) | 7.3 | 22 | 5 |
 | 2002-08-19 | [Fiji region](2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 22 | 5 |
-| 2002-08-19 | [south of the Fiji Islands](2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | 7.7 | 14 | 3 |
+| 2002-08-19 | [South of the Fiji Islands](2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | 7.7 | 14 | 3 |
 | 2002-09-08 | [Aitape, Papua New Guinea](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 22 | 5 |
 | 2002-10-10 | [Manokwari, Indonesia](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 7.6 | 22 | 5 |
 | 2002-11-02 | [Sinabang, Indonesia](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 22 | 5 |
@@ -93,7 +93,7 @@ Select any column heading to sort the table.
 | 2005-09-26 | [Yurimaguas, Peru](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 26 | 6 |
 | 2005-10-08 | [Kashmir, Pakistan](2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 46 | 11 |
 | 2005-11-14 | [Kamaishi, Japan](2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 38 | 9 |
-| 2006-01-02 | [east of the South Sandwich Islands](2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | 7.4 | 22 | 5 |
+| 2006-01-02 | [East of the South Sandwich Islands](2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | 7.4 | 22 | 5 |
 | 2006-01-02 | [Fiji region](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 46 | 11 |
 | 2006-01-27 | [Ambon, Indonesia](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
 | 2006-02-22 | [Chipinge, Zimbabwe](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) | 7.0 | 30 | 7 |
@@ -120,7 +120,7 @@ Select any column heading to sort the table.
 | 2007-10-31 | [Pagan region, Northern Mariana Islands](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 30 | 7 |
 | 2007-11-14 | [Tocopilla, Chile](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | 7.7 | 22 | 5 |
 | 2007-11-29 | [Basse-Pointe, Martinique](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 34 | 8 |
-| 2007-12-09 | [south of the Fiji Islands](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
+| 2007-12-09 | [South of the Fiji Islands](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
 | 2007-12-19 | [Adak, Alaska](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/README.md) | 7.2 | 46 | 11 |
 | 2008-02-20 | [Sinabang, Indonesia](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
 | 2008-02-25 | [Sungai Penuh, Indonesia](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/README.md) | 7.2 | 42 | 10 |
@@ -136,7 +136,7 @@ Select any column heading to sort the table.
 | 2008-11-24 | [Mil’kovo, Russia](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 46 | 11 |
 | 2009-01-03 | [Manokwari, Indonesia](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) | 7.7 | 42 | 10 |
 | 2009-01-03 | [Manokwari, Indonesia](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | 7.4 | 42 | 10 |
-| 2009-01-15 | [east of the Kuril Islands](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 42 | 10 |
+| 2009-01-15 | [East of the Kuril Islands](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 42 | 10 |
 | 2009-02-11 | [Sarangani, Philippines](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/README.md) | 7.2 | 38 | 9 |
 | 2009-02-18 | [Kermadec Islands region](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 50 | 12 |
 | 2009-03-19 | [‘Ohonua, Tonga](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
@@ -195,7 +195,7 @@ Select any column heading to sort the table.
 | 2011-10-21 | [Kermadec Islands region](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/README.md) | 7.4 | 14 | 3 |
 | 2011-10-23 | [Van, Turkey](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) | 7.1 | 30 | 7 |
 | 2011-12-14 | [Wau, Papua New Guinea](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) | 7.1 | 22 | 5 |
-| 2012-01-10 | [off the west coast of northern Sumatra](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
+| 2012-01-10 | [Off the west coast of northern Sumatra](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
 | 2012-02-02 | [Port-Vila, Vanuatu](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/README.md) | 7.1 | 18 | 4 |
 | 2012-03-20 | [Santiago Llano Grande, Mexico](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/README.md) | 7.4 | 14 | 3 |
 | 2012-03-25 | [Constitución, Chile](2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) | 7.1 | 14 | 3 |
@@ -227,7 +227,7 @@ Select any column heading to sort the table.
 | 2013-09-24 | [Balochistan, Pakistan](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 26 | 6 |
 | 2013-09-25 | [Atiquipa, Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | 7.1 | 10 | 2 |
 | 2013-10-15 | [Sagbayan, Philippines](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) | 7.1 | 14 | 3 |
-| 2013-10-25 | [off the east coast of Honshu, Japan](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 30 | 7 |
+| 2013-10-25 | [Off the east coast of Honshu, Japan](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 30 | 7 |
 | 2013-11-17 | [Scotia Sea](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | 7.7 | 18 | 4 |
 | 2013-11-25 | [Falkland Islands region](2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) | 7.0 | 10 | 2 |
 | 2014-04-01 | [Iquique, Chile](2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md) | 8.2 | 10 | 2 |
@@ -238,11 +238,11 @@ Select any column heading to sort the table.
 | 2014-04-18 | [Coyuquilla Norte, Mexico](2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/README.md) | 7.2 | 18 | 4 |
 | 2014-04-19 | [Panguna, Papua New Guinea](2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 18 | 4 |
 | 2014-06-23 | [Rat Islands, Aleutian Islands, Alaska](2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 26 | 6 |
-| 2014-10-09 | [southern East Pacific Rise](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 7.0 | 22 | 5 |
+| 2014-10-09 | [Southern East Pacific Rise](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 7.0 | 22 | 5 |
 | 2014-10-14 | [Intipucá, El Salvador](2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 22 | 5 |
 | 2014-11-01 | [Fiji region](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | 26 | 6 |
 | 2014-11-15 | [Ternate, Indonesia](2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
-| 2015-02-13 | [northern Mid-Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
+| 2015-02-13 | [Northern Mid-Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
 | 2015-02-27 | [Maumere, Indonesia](2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
 | 2015-03-29 | [Kokopo, Papua New Guinea](2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 26 | 6 |
 | 2015-04-25 | [Gorkha, Nepal](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 22 | 5 |
@@ -250,7 +250,7 @@ Select any column heading to sort the table.
 | 2015-05-07 | [Panguna, Papua New Guinea](2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 14 | 3 |
 | 2015-05-12 | [Nepal](2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 38 | 9 |
 | 2015-05-30 | [Bonin Islands, Japan region](2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
-| 2015-06-17 | [southern Mid-Atlantic Ridge](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7.0 | 10 | 2 |
+| 2015-06-17 | [Southern Mid-Atlantic Ridge](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7.0 | 10 | 2 |
 | 2015-07-18 | [Lata, Solomon Islands](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 7.0 | 26 | 6 |
 | 2015-07-27 | [Abepura, Indonesia](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 34 | 8 |
 | 2015-09-16 | [Illapel, Chile](2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 8.3 | 34 | 8 |
@@ -259,19 +259,19 @@ Select any column heading to sort the table.
 | 2015-10-26 | [Hindu Kush region, Afghanistan](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) | 7.5 | 10 | 2 |
 | 2015-11-24 | [Iñapari, Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 22 | 5 |
 | 2015-11-24 | [Iñapari, Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 7.6 | 18 | 4 |
-| 2015-12-04 | [southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |
+| 2015-12-04 | [Southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |
 | 2015-12-07 | [Murghob, Tajikistan](2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
 | 2016-01-24 | [Pedro Bay, Alaska](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | 7.1 | 14 | 3 |
 | 2016-01-30 | [Mil’kovo, Russia](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 50 | 12 |
-| 2016-03-02 | [southwest of Sumatra, Indonesia](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | 22 | 5 |
+| 2016-03-02 | [Southwest of Sumatra, Indonesia](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | 22 | 5 |
 | 2016-04-15 | [Kumamoto, Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
 | 2016-04-16 | [Pedernales, Ecuador](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 22 | 5 |
 | 2016-04-28 | [Norsup, Vanuatu](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
 | 2016-05-28 | [South Sandwich Islands region](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 18 | 4 |
 | 2016-07-29 | [Pagan region, Northern Mariana Islands](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
-| 2016-08-12 | [southeast of the Loyalty Islands](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
+| 2016-08-12 | [Southeast of the Loyalty Islands](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
 | 2016-08-19 | [South Georgia Island region](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 22 | 5 |
-| 2016-08-29 | [north of Ascension Island](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
+| 2016-08-29 | [North of Ascension Island](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-09-01 | [Gisborne, New Zealand](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) | 7.0 | 0 | 0 |
 | 2016-11-13 | [Kaikōura, New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 50 | 12 |
 | 2016-12-08 | [Kirakira, Solomon Islands](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | 5 | 1 |
@@ -314,14 +314,14 @@ Select any column heading to sort the table.
 | 2020-01-28 | [Lucea, Jamaica](2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | 7.7 | 14 | 3 |
 | 2020-02-13 | [Kuril’sk, Russia](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) | 7.0 | 18 | 4 |
 | 2020-03-25 | [Severo-Kuril’sk, Russia](2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) | 7.5 | 26 | 6 |
-| 2020-06-18 | [south of the Kermadec Islands](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 26 | 6 |
+| 2020-06-18 | [South of the Kermadec Islands](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 26 | 6 |
 | 2020-06-23 | [Santa María Xadani, Mexico](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 18 | 4 |
 | 2020-07-17 | [Popondetta, Papua New Guinea](2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/README.md) | 7.0 | 14 | 3 |
 | 2020-07-22 | [Perryville, Alaska](2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) | 7.8 | 18 | 4 |
 | 2020-10-19 | [Sand Point, Alaska](2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) | 7.6 | 22 | 5 |
 | 2020-10-30 | [Néon Karlovásion, Greece](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/README.md) | 7.0 | 14 | 3 |
 | 2021-01-21 | [Pondaguitan, Philippines](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/README.md) | 7.0 | 22 | 5 |
-| 2021-02-10 | [southeast of the Loyalty Islands](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | 5 | 1 |
+| 2021-02-10 | [Southeast of the Loyalty Islands](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | 5 | 1 |
 | 2021-02-13 | [Fukushima, Japan](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) | 7.1 | 18 | 4 |
 | 2021-03-04 | [Gisborne, New Zealand](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) | 7.3 | 50 | 12 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 46 | 11 |
@@ -340,13 +340,13 @@ Select any column heading to sort the table.
 | 2021-12-14 | [Flores Sea](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 30 | 7 |
 | 2021-12-29 | [Lospalos, Timor Leste](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/README.md) | 7.3 | 34 | 8 |
 | 2022-03-16 | [Fukushima, Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 7.3 | 18 | 4 |
-| 2022-03-31 | [southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |
+| 2022-03-31 | [Southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |
 | 2022-05-26 | [Azángaro, Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) | 7.2 | 10 | 2 |
 | 2022-07-27 | [Bantay, Philippines](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | 7.0 | 14 | 3 |
 | 2022-09-10 | [Kainantu, Papua New Guinea](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) | 7.6 | 5 | 1 |
 | 2022-09-14 | [Isangel, Vanuatu](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/README.md) | 7.0 | 5 | 1 |
 | 2022-09-19 | [Michoacán, Mexico](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md) | 7.6 | 14 | 3 |
-| 2022-11-09 | [south of the Fiji Islands](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | 7.0 | 5 | 1 |
+| 2022-11-09 | [South of the Fiji Islands](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | 7.0 | 5 | 1 |
 | 2022-11-11 | [Neiafu, Tonga](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) | 7.3 | 10 | 2 |
 | 2022-11-12 | [Fiji region](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) | 7.0 | 10 | 2 |
 | 2022-11-22 | [Malango, Solomon Islands](2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/README.md) | 7.0 | 14 | 3 |
@@ -361,8 +361,8 @@ Select any column heading to sort the table.
 | 2023-04-24 | [Kermadec Islands, New Zealand](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/README.md) | 7.1 | 14 | 3 |
 | 2023-04-24 | [Teluk Dalam, Indonesia](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/README.md) | 7.1 | 10 | 2 |
 | 2023-05-10 | [Hihifo, Tonga](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/README.md) | 7.6 | 5 | 1 |
-| 2023-05-19 | [southeast of the Loyalty Islands](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 30 | 7 |
-| 2023-05-20 | [southeast of the Loyalty Islands](2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | 7.1 | 26 | 6 |
+| 2023-05-19 | [Southeast of the Loyalty Islands](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 30 | 7 |
+| 2023-05-20 | [Southeast of the Loyalty Islands](2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | 7.1 | 26 | 6 |
 | 2023-06-15 | [Houma, Tonga](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 30 | 7 |
 | 2023-07-16 | [Sand Point, Alaska](2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.md) | 7.2 | 14 | 3 |
 | 2023-08-28 | [Gili Air, Indonesia](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/README.md) | 7.1 | 30 | 7 |
