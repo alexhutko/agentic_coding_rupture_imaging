@@ -5,13 +5,13 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-15 07:00:00 UTC
+RUPTURE IMAGING   2026-12-15 07:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $326.64 cumulative | since 2026-12-08 | Opus 5.5
 Claude time, est.      xhigh 4.31 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 10% | weekly 53% | read 2026-12-15 06:10 UTC
+Claude current limits used: 5-hour 13% | weekly 53% | read 2026-12-15 07:06 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.56 h | recorded since 2026-12-10
@@ -80,7 +80,7 @@ Active time            8.44 h, of which 2.34 h thinking (running commands not
             included)
 Cost at API prices     $326.64 for the tokens used, at published prices
 Commands run           2,462
-5-hour limit           10% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+5-hour limit           13% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           53% used now | highest 53% | 0.6 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
@@ -170,13 +170,13 @@ What Claude did
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-15 07:00:00 UTC
+RUPTURE IMAGING   2026-12-15 07:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $326.64 cumulative | since 2026-12-08 | Opus 5.5
 Claude time, est.      xhigh 4.31 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 10% | weekly 53% | read 2026-12-15 06:10 UTC
+Claude current limits used: 5-hour 13% | weekly 53% | read 2026-12-15 07:06 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.56 h | recorded since 2026-12-10
@@ -245,7 +245,7 @@ Active time            8.44 h, of which 2.34 h thinking (running commands not
             included)
 Cost at API prices     $326.64 for the tokens used, at published prices
 Commands run           2,462
-5-hour limit           10% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+5-hour limit           13% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           53% used now | highest 53% | 0.6 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
@@ -349,13 +349,13 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-15 07:00:00 UTC
+RUPTURE IMAGING   2026-12-15 07:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $326.64 cumulative | since 2026-12-08 | Opus 5.5
 Claude time, est.      xhigh 4.31 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 10% | weekly 53% | read 2026-12-15 06:10 UTC
+Claude current limits used: 5-hour 13% | weekly 53% | read 2026-12-15 07:06 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.56 h | recorded since 2026-12-10
@@ -424,7 +424,7 @@ Active time            8.44 h, of which 2.34 h thinking (running commands not
             included)
 Cost at API prices     $326.64 for the tokens used, at published prices
 Commands run           2,462
-5-hour limit           10% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+5-hour limit           13% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           53% used now | highest 53% | 0.6 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
@@ -535,13 +535,13 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-15 07:00:00 UTC
+RUPTURE IMAGING   2026-12-15 07:10:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $326.64 cumulative | since 2026-12-08 | Opus 5.5
 Claude time, est.      xhigh 4.31 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 10% | weekly 53% | read 2026-12-15 06:10 UTC
+Claude current limits used: 5-hour 13% | weekly 53% | read 2026-12-15 07:06 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.56 h | recorded since 2026-12-10
@@ -610,7 +610,7 @@ Active time            8.44 h, of which 2.34 h thinking (running commands not
             included)
 Cost at API prices     $326.64 for the tokens used, at published prices
 Commands run           2,462
-5-hour limit           10% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+5-hour limit           13% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           53% used now | highest 53% | 0.6 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
