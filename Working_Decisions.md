@@ -14,6 +14,8 @@
 
 **Map details (investigator decision).** Coastlines are 70% transparent on every map, and global maps use the coarse coastline. Where dots are drawn, the epicenter star is the top layer and half transparent. Station maps are centered on the longitude of the earthquake. The deconvolution is called "BP sources without smearing".
 
+**Earthquakes are called by their name, not by the nearest town (investigator decision).** Titles, captions and indexes use the USGS name of a named earthquake (Nias–Simeulue, not Singkil), else an established name (Haiti 2010, Kashmir 2005, Bhuj 2001 and others; [list](catalog/earthquake_names.tsv)), else the place in the catalog title without the distance (Iquique, Chile, not 27 km SSW of Iquique, Chile). The catalog indexes use the names now; page headings and figure titles change with the next catalog images. Folder and file names of the catalog stay as they are, because links point to them.
+
 These rule changes are prepared on branches and applied when the catalog images are made again.
 
 ## 2026-12-13 01:48 UTC · Waveform download limits
