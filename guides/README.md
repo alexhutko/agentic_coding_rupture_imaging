@@ -5,6 +5,7 @@ These programs make images of where and when a large earthquake radiated P waves
 | Method | What it shows | Guide |
 |---|---|---|
 | **Backprojection (BP)** | Where P waves that are coherent across an array came from, second by second | [BP guide](backprojection.md) |
+| **BP sources without smearing** (new) | The BP sources, with the smearing of the array taken out by a deconvolution | [Guide](deconvolution.md) · [Compared with the others](../validation/bp-without-smearing/README.md) |
 | **MUSIC** | The same, from the phase differences between stations. Often sharper, but its peak height says nothing about slip or moment. | [MUSIC guide](music.md) |
 | **Compressive sensing (CS)** | A few compact sources that together explain the P-wave spectra | [CS guide](compressive-sensing.md) |
 | **Multiple centroid moment tensors (multi-CMT)** | When and where seismic moment was released, and with what mechanism, from long-period waves | [Multi-CMT guide](multi-cmt.md) |
@@ -16,7 +17,6 @@ These programs make images of where and when a large earthquake radiated P waves
 |---|---|
 | Can the image be trusted? | [Grades A to D](grades.md) |
 | How are several arrays combined? | [Combined arrays](combined-arrays.md) |
-| Can the smearing be taken out of a BP image? | [Deconvolution, in development](deconvolution.md) |
 | W phase or multi-CMT? | [One source, two, or several](multi-cmt.md#one-source-two-or-several) |
 | How soon after an earthquake? | [Timing of results](../validation/timing/after-origin.md) |
 

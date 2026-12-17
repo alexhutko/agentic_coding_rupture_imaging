@@ -1,10 +1,12 @@
-# Taking the smearing out of a back-projection image
+# BP sources without smearing
 
-**In development.** One source does not make a point in a BP image. The array and the 10 s time window smear it into a stripe that moves across the map for many seconds. A strong source can also hide a weaker one that radiates at the same time. This step removes the smearing and keeps the sources.
+**In development.** This deconvolution takes the smearing out of a backprojection (BP) image. One source does not make a point in a BP image. The array and the 10 s time window smear it into a stripe that moves across the map for many seconds. A strong source can also hide a weaker one that radiates at the same time. This step removes the smearing and keeps the sources.
 
 ![Known ruptures, and what each method makes of them](deconvolution/known-ruptures.png)
 
 *Synthetic ruptures with the real stations, realistic noise, scattered waves and P-time errors. Circles are sources, colored by time. **Right:** share of the dots that are at a true source at the right time. **Found:** share of the true sources that have a dot.*
+
+**On real earthquakes:** [compared with BP, MUSIC and CS on 2,379 arrays, with examples](../validation/bp-without-smearing/README.md)
 
 ## How it works
 

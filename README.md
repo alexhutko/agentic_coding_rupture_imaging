@@ -1,8 +1,21 @@
 # Earthquake rupture imaging
 
-> **In development.** The methods, images and grades are still being tested and can change. Since December 11, 2026, all images are being made again, so some pages are newer than others.
+## Six methods, the same 401 earthquakes, tested against each other
 
-Images of how 401 large earthquakes ruptured, made from teleseismic P waves. Three methods use the same seismograms: backprojection (BP), MUSIC and compressive sensing (CS). They show the path, length and apparent speed of each rupture. Long-period waves give the magnitude (W phase), and for some earthquakes when and where moment was released (multi-CMT).
+| Method | What it shows | Earthquakes | Guide |
+|---|---|---:|---|
+| **Backprojection (BP)** | Where coherent P waves came from, second by second | 395 | **[BP guide](guides/backprojection.md)** |
+| **BP sources without smearing** (new) | The BP sources, with the smearing of the array taken out | 195 so far | **[Guide](guides/deconvolution.md)** · **[Compared with the others](validation/bp-without-smearing/README.md)** |
+| **MUSIC** | The same from the phase differences between stations, often sharper | 395 | **[MUSIC guide](guides/music.md)** |
+| **Compressive sensing (CS)** | A few compact sources that explain the P-wave spectra | 395 | **[CS guide](guides/compressive-sensing.md)** |
+| **W-phase magnitude** | Mw and one moment tensor, from long-period waves | 401 | **[W-phase guide](guides/wphase.md)** |
+| **Multi-CMT** | When and where moment was released, from long-period waves | 130 of M7.5 and larger | **[Multi-CMT guide](guides/multi-cmt.md)** |
+
+**How the methods are tested.** Every array gets a [grade from A to D](guides/grades.md). [Arrays in other directions](guides/combined-arrays.md) confirm or reject each source. [BP sources without smearing, BP, MUSIC and CS on 2,379 arrays](validation/bp-without-smearing/README.md), [synthetic ruptures](guides/deconvolution.md) and [six well-studied earthquakes](paper/comparisons/README.md) show what each method finds and misses. [All tests](validation/README.md) · [Which method to use](guides/README.md)
+
+The four P-wave methods use the same seismograms, and show the path, length and apparent speed of each rupture. Six earthquakes had too few recordings for an image.
+
+> **In development.** The methods, images and grades are still being tested and can change. Since December 11, 2026, all images are being made again, so some pages are newer than others.
 
 AI wrote the programs and these pages, directed by the investigator. All seismograms are public.
 
@@ -48,14 +61,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-17 16:40:00 UTC
-Codex dollars, est.    $922.92 cumulative for 1379.0 M tokens | cap $1000 | Astra 6.2
+RUPTURE IMAGING   2026-12-17 16:50:00 UTC
+Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $327.28 cumulative for 934.5 M tokens | since 2026-12-08 | Opus
+Claude, at API prices  $329.66 cumulative for 938.3 M tokens | since 2026-12-08 | Opus
                        5.5
-Claude time, est.      xhigh 4.32 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 3% | weekly 67% | read 2026-12-16 23:50 UTC
+Claude time, est.      xhigh 4.39 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 43% | weekly 83% | read 2026-12-17 16:49 UTC
 Phase                  Whole-catalog test of the agreement test and the new dot rule
                        for BP and CS (investigator decision of December 11).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -83,7 +96,9 @@ AI budget **$1,000** · CPUs **40** · RAM **500 GB** · Project disk **600 GB**
 
 **New here?** Read [how to choose a method](guides/README.md). It explains the terms, and shows how to install the programs and make a first image.
 
-**Guides:** [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md) · [W-phase magnitude](guides/wphase.md) · [Choosing and aligning stations](guides/station-selection.md) · [Grades A to D](guides/grades.md) · [Combining arrays](guides/combined-arrays.md) · [Downloading seismograms](guides/data-acquisition.md)
+**Guides to the methods:** [BP](guides/backprojection.md) · [BP sources without smearing](guides/deconvolution.md) · [MUSIC](guides/music.md) · [CS](guides/compressive-sensing.md) · [W phase](guides/wphase.md) · [Multi-CMT](guides/multi-cmt.md)
+
+**Other guides:** [Choosing and aligning stations](guides/station-selection.md) · [Grades A to D](guides/grades.md) · [Combining arrays](guides/combined-arrays.md) · [Comparing methods and station choices](guides/comparing-methods.md) · [Downloading seismograms](guides/data-acquisition.md)
 
 **What changed recently, and why:** [Working decisions](Working_Decisions.md)
 
