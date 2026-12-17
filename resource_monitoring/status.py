@@ -63,6 +63,7 @@ def ai_usage(info):
     dollars_by_level = defaultdict(float)
     by_day = {}
     responses = Counter()
+    tok = Counter()                     # tokens of the priced responses: input, cache read, cache write, output
     total = 0.0
     latest = 0.0
     missing = 0
@@ -168,6 +169,10 @@ def ai_usage(info):
                                 / 1e6
                             )
                             total += price
+                            tok["input"] += plain
+                            tok["cache read"] += read
+                            tok["cache write"] += write_cache
+                            tok["output"] += tokens["output_tokens"]
                             group = effort + "." + tier
                             dollars_by_level[group] += price
                             responses[group] += 1
@@ -182,7 +187,7 @@ def ai_usage(info):
     if not latest:
         raise ValueError("No priced local API usage records")
     return dict(
-        dollars=total, hours=dict(hours), dollars_by_level=dict(dollars_by_level),
+        dollars=total, tokens=dict(tok), hours=dict(hours), dollars_by_level=dict(dollars_by_level),
         priced_responses=dict(responses), daily=by_day, last=latest, unpriced_or_unavailable=missing
     )
 
@@ -486,7 +491,7 @@ def refresh():
     claude_top = claude_usage.top_lines()
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
-        f"Codex dollars, est.    ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",
+        f"Codex dollars, est.    ${usage['dollars']:.2f} cumulative for {sum(usage['tokens'].values()) / 1e6:.1f} M tokens | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",
         f"Codex time, est.       {split}",
         *claude_top,
         f"Local CPU              {local['cpu_usec'] / 3.6e9:.4f} core-h | now {busy:.1f} busy | peak {local['peak_cpus']:.1f} | cap {limits.get('CPUS', 0):g}",

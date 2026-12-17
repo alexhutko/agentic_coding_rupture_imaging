@@ -103,6 +103,7 @@ def usage(logs=LOGS, project=PROJECT):
     if not replies:
         return None
     groups = defaultdict(lambda: dict(active_h=0.0, thinking_h=0.0, dollars=0.0, replies=0, unpriced=0))
+    tokens = Counter()                  # input, output, cache read, cache write, all replies
     for key, r in replies.items():
         g = groups[r["model"], r["effort"]]
         g["active_h"] += max(0.0, r["end"] - r["start"]) / 3600
@@ -111,10 +112,15 @@ def usage(logs=LOGS, project=PROJECT):
         cost = price(r["model"], r["use"])
         g["unpriced"] += cost is None
         g["dollars"] += cost or 0.0
+        u = r["use"]
+        tokens["input"] += u.get("input_tokens", 0)
+        tokens["output"] += u.get("output_tokens", 0)
+        tokens["cache read"] += u.get("cache_read_input_tokens", 0)
+        tokens["cache write"] += u.get("cache_creation_input_tokens", 0)
     return dict(groups=dict(groups), commands=commands,
                 first=min(r["start"] for r in replies.values()),
                 last=max(r["end"] for r in replies.values()),
-                dollars=sum(g["dollars"] for g in groups.values()))
+                dollars=sum(g["dollars"] for g in groups.values()), tokens=dict(tokens))
 
 
 def label(model):
@@ -157,7 +163,7 @@ def top_lines(logs=LOGS, readings=READINGS):
     main = label(MAIN_MODEL)
     parts = [f"{effort}{'' if model == MAIN_MODEL else ' (' + label(model) + ')'} {g['active_h']:.2f} h"
              for (model, effort), g in groups]
-    out = [f"Claude, at API prices  ${total['dollars']:.2f} cumulative | since {day(total['first'])} | {main}",
+    out = [f"Claude, at API prices  ${total['dollars']:.2f} cumulative for {sum(total['tokens'].values()) / 1e6:.1f} M tokens | since {day(total['first'])} | {main}",
            "Claude time, est.      " + " | ".join(parts)]
     limits = limit_summary(readings) or {}
     now = [f"{words} {limits[name]['latest']:.0f}%" for name, words in (("five_hour", "5-hour"), ("seven_day", "weekly"))
@@ -194,7 +200,7 @@ def lines(logs=LOGS, readings=READINGS, work=WORK):
         "",
         f"Period                 {day(total['first'])} to {day(total['last'])}",
         f"Active time            {active:.2f} h, of which {think:.2f} h thinking (running commands not included)",
-        f"Cost at API prices     ${total['dollars']:.2f} for the tokens used, at published prices",
+        f"Cost at API prices     ${total['dollars']:.2f} for {sum(total['tokens'].values()) / 1e6:.1f} million tokens (" + ", ".join(f"{k} {v / 1e6:.2f} M" for k, v in total['tokens'].items()) + "), at published prices",
     ]
     out.append(f"Commands run           {total['commands']:,}")
     limits = limit_summary(readings)
