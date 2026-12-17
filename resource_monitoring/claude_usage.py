@@ -134,17 +134,16 @@ def limit_summary(path=READINGS, model=MAIN_MODEL):
     if not Path(path).is_file():
         return None
     with Path(path).open() as stream:
-        every = list(csv.DictReader(stream, delimiter="\t"))
-    rows = [r for r in every if r["this_project"] == "1"]
+        rows = [r for r in csv.DictReader(stream, delimiter="\t") if r["this_project"] == "1"]
     result = {}
     for name, mark in HIGH.items():
         mine = [(float(r["time"]), float(r["used_percent"]), r["model"], r["effort"])
                 for r in rows if r["limit"] == name]
         if not mine:
             continue
-        # The limits belong to the whole account, so the newest reading from any Claude session on this
-        # computer is the current value. The hours above the mark count only this project's sessions.
-        newest = max(((float(r["time"]), float(r["used_percent"])) for r in every if r["limit"] == name))
+        # Only this project's sessions are used. A session in another folder reported 64% for the week on
+        # 17 December while this project's sessions reported 88% at the same minute.
+        newest = mine[-1][:2]
         above = Counter()
         for a, b in zip(mine, mine[1:]):
             if a[2] == model and a[1] > mark and b[0] - a[0] <= GAP:
@@ -221,10 +220,12 @@ def lines(logs=LOGS, readings=READINGS, work=WORK):
         out.append(f"{model.removeprefix('claude-') + ' / ' + effort:<22}{g['active_h']:>12.2f}"
                    f"{g['thinking_h']:>16.2f}{cost:>20}{g['replies']:>9,}")
     if Path(work).is_file():
-        out += ["", "What Claude did"]
+        out += ["", "What Claude did (newest first)"]
         with Path(work).open() as stream:
-            for r in csv.DictReader(stream, delimiter="\t"):
-                out.append(f"{r['date']:<12}{r['work']}")
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        # The file keeps the order in which the work was done; the page shows the newest first.
+        for r in reversed(rows):
+            out.append(f"{r['date']:<12}{r['work']}")
     return out
 
 

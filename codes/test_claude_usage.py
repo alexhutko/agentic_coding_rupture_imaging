@@ -57,12 +57,12 @@ def test_limits_are_recorded_and_summed_by_effort(tmp_path):
     # 9000 s, the other model and the other project are not counted.
     assert {k: round(v * 3600) for k, v in used["above"].items()} == {"high": 1200, "xhigh": 300}
     assert used["highest"] == 95 and used["latest"] == 5
-    # The limits belong to the account: a newer reading from another project is the current value,
-    # but its time does not count toward this project's hours above the mark.
+    # A newer reading from a session in another folder is not used: on 17 December one said 64% for
+    # the week while this project's sessions said 88%.
     with path.open("a") as stream:
         stream.write("9900\tfive_hour\t7\t\tclaude-opus-5-5\thigh\t0\n")
     used = c.limit_summary(path)["five_hour"]
-    assert used["latest"] == 7 and used["read"] == 9900 and used["highest"] == 95
+    assert used["latest"] == 5 and used["read"] == 9600 and used["highest"] == 95
 
 
 def test_top_lines_give_reasoning_levels(tmp_path):

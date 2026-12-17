@@ -41,3 +41,9 @@ date	work
 2026-12-11	Compared CS and the deconvolution on identical input, tested aftershocks instead of the ARF on 326 pairs, and three frequency bands on 40 earthquakes.
 2026-12-11	Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379 arrays: CS gets almost twice as many confirmed dots.
 2026-12-11	Measured the clutter rule and the distance limits on the whole catalog, and prepared branches for the rule changes that wait for decisions.
+2026-12-14	Drew review pages for the dot rules on 321 arrays of 51 earthquakes, and compared CS and the deconvolution on 29 more arrays.
+2026-12-14	Called the earthquakes by their established names, and drew faint coastlines and the epicenter on top on every map.
+2026-12-14	Changed the BP dot rule one step at a time on 321 arrays: only the agreement test helps.
+2026-12-17	Opened the project page with the six methods, and compared BP smearing removed with BP, MUSIC and CS on 2,379 arrays.
+2026-12-17	Renamed the deconvolution "BP smearing removed", and added it to the figures of the latest earthquakes.
+2026-12-17	The status now gives UTC and local time, also for the reading of the Claude limits.
