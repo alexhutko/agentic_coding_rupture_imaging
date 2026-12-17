@@ -57,6 +57,12 @@ def test_limits_are_recorded_and_summed_by_effort(tmp_path):
     # 9000 s, the other model and the other project are not counted.
     assert {k: round(v * 3600) for k, v in used["above"].items()} == {"high": 1200, "xhigh": 300}
     assert used["highest"] == 95 and used["latest"] == 5
+    # The limits belong to the account: a newer reading from another project is the current value,
+    # but its time does not count toward this project's hours above the mark.
+    with path.open("a") as stream:
+        stream.write("9900\tfive_hour\t7\t\tclaude-opus-5-5\thigh\t0\n")
+    used = c.limit_summary(path)["five_hour"]
+    assert used["latest"] == 7 and used["read"] == 9900 and used["highest"] == 95
 
 
 def test_top_lines_give_reasoning_levels(tmp_path):
@@ -65,14 +71,14 @@ def test_top_lines_give_reasoning_levels(tmp_path):
     (logs / "s.jsonl").write_text(entry("user", "00:00", c.PROJECT) + reply("36:00", c.PROJECT, "m", 1))
     top = c.top_lines(tmp_path / "logs", tmp_path / "none.tsv")
     assert top[1] == "Claude time, est.      high 0.60 h"
-    assert top[2] == "Claude current limits used: not recorded yet"
+    assert top[2] == "Claude current limits: not recorded yet"
     assert top[3] == "Opus 5.5, time above 80% of 5-hour limit: not recorded yet"
     assert top[4] == "Opus 5.5, time above 50% of weekly limit: not recorded yet"
     readings = tmp_path / "limits.tsv"
     readings.write_text("time\tlimit\tused_percent\tresets_at\tmodel\teffort\tthis_project\n"
                         "0\tfive_hour\t29.6\t\tclaude-opus-5-5\thigh\t1\n60\tseven_day\t25\t\tclaude-opus-5-5\thigh\t1\n")
     top = c.top_lines(tmp_path / "logs", readings)
-    assert top[2] == "Claude current limits used: 5-hour 30% | weekly 25% | read 1970-01-01 00:01 UTC"
+    assert top[2].startswith("Claude current limits: 5-hour 30% | weekly 25% | read 1970-01-01 00:01 UTC (")
 
 
 def test_install_keeps_other_settings(tmp_path):
