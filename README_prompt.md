@@ -6,18 +6,18 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-17 17:40:00 UTC | 2026-12-17 17:40:00 UTC
+RUPTURE IMAGING   2026-12-17 17:40:52 UTC | 2026-12-17 09:40:52 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $337.39 cumulative for 963.9 M tokens | since 2026-12-08 | Opus
+Claude, at API prices  $337.61 cumulative for 964.8 M tokens | since 2026-12-08 | Opus
                        5.5
 Claude time, est.      xhigh 4.59 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits: 5-hour 75% | weekly 64% | read 2026-12-17 17:38 UTC (17:38 UTC)
+Claude current limits: 5-hour 76% | weekly 88% | read 2026-12-17 17:40 UTC (09:40 PST)
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
-Opus 5.5, time above 50% of weekly limit: xhigh 1.56 h | recorded since 2026-12-10
-Local CPU              1158.0017 core-h | now 4.0 busy | peak 63.2 | cap 40
+Opus 5.5, time above 50% of weekly limit: xhigh 1.65 h | recorded since 2026-12-10
+Local CPU              1158.0419 core-h | now 2.0 busy | peak 63.2 | cap 40
 CPU allocation         20 reserved (20 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -77,98 +77,98 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-17 17:35 UTC
+Period                 2026-12-08 18:11 UTC to 2026-12-17 17:40 UTC
 Active time            8.72 h, of which 2.46 h thinking (running commands not
             included)
-Cost at API prices     $337.39 for 963.9 million tokens (input 0.01 M, output 2.88 M,
-            cache read 949.02 M, cache write 11.97 M), at published prices
-Commands run           2,583
-5-hour limit           75% used now | highest 100% | 2.3 h above 80% since 2026-12-10
-Weekly limit           64% used now | highest 88% | 1.6 h above 50% since 2026-12-10
+Cost at API prices     $337.61 for 964.8 million tokens (input 0.01 M, output 2.88 M,
+            cache read 949.94 M, cache write 11.97 M), at published prices
+Commands run           2,585
+5-hour limit           76% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+Weekly limit           88% used now | highest 88% | 1.6 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / xhigh              4.59            1.30             $195.36    1,406
+opus-5-5 / xhigh              4.59            1.30             $195.58    1,409
 opus-5-5 / high               4.05            1.13             $142.03    1,071
 haiku-5-5 / medium            0.08            0.04            no price       36
 
-What Claude did
-2026-12-08  Found why 4,046 of 5,726 stations were never requested for the 2021
-            Chignik earthquake.
-2026-12-09  Rewrote the download rules and tested them on eight earthquakes: 13,064
-            stations received instead of 2,730.
-2026-12-09  Downloaded 202 earthquakes again that had run out of time.
-2026-12-09  Repeated the weekly test of time limits and added a count of missing
-            stations for every imaged array.
-2026-12-09  Added a table of download statistics to all 401 earthquake pages.
-2026-12-10  Fixed the slow instrument responses at the California data centers and the
-            empty replies from AusPass.
-2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search.
-            Usable station records rose from 489,259 to 581,570.
-2026-12-10  Published new images of the 2021 Chignik earthquake, with 13 arrays
-            instead of 4.
-2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
-            download program.
-2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
-2026-12-10  Removed the first person from every page and bare links to tables from the
-            guides.
-2026-12-10  Drafted a new layout for the event pages, with 13 earthquakes to review.
-2026-12-10  Wrote guides for Claude and Codex, and a starter guide with slides for a
-            talk.
-2026-12-10  Tested 100 selected stations for the W phase. Magnitudes off by more than
-            0.15 fell from 56 to 23 earthquakes.
-2026-12-10  Added a limit for cluttered BP maps, and drew 66 arrays to judge it.
-2026-12-10  Tested 50, 100, 150 and 200 stations, longer periods and several sources
-            for the W phase.
-2026-12-10  Put the two-pass W-phase method into the program and calculated all 401
-            earthquakes again. Magnitudes off by more than 0.15 fell from 56 to 26.
-2026-12-10  Reduced the project on this computer from 481 to 223 GB.
-2026-12-10  Graded MUSIC and CS, rebuilt the multi-CMT method, and solved the
-            station-spacing question on 16 earthquakes. All for review.
-2026-12-10  Started a fresh download of all 401 earthquakes to test the time limits.
-2026-12-11  Measured how soon each result is ready after an earthquake: first images
-            after about 30 minutes for M7.
-2026-12-11  Compared one and two W-phase sources with multi-CMT for 386 earthquakes.
-2026-12-11  Put the grades for BP, MUSIC and CS into the program, with brighter time
-            colors, and wrote pages on grades, combined arrays and timing.
-2026-12-11  Rewrote 21 older test pages in plain language: one question, one answer,
-            one figure and one table each.
-2026-12-11  Imaged the 25 earthquakes without a good array again with the new
-            stations. 23 of them now have one.
-2026-12-11  Added a rule that leaves out arrays whose image of one point is larger
-            than the map, and corrected the multi-CMT results.
-2026-12-11  Wrote three new paper drafts for review, and found and corrected three
-            errors in the published tests of the grades while checking every number.
-2026-12-11  Changed the combined results to arrays of grade A only, and explained the
-            red oval (ARF) in the same way on every page.
-2026-12-11  Drew 630 arrays again with two ARF contours, 50% and 25%, for review.
-2026-12-11  Replaced the multi-CMT method in the program, calculated the 144
-            earthquakes of M7.5 and larger, and published 130 solutions with grades.
-2026-12-11  Drew the red oval (ARF at 25% of its peak) on the maps of all 395
-            earthquakes, and changed the program, guides and review pages to match.
-2026-12-11  Compared the W-phase magnitude with a fixed and a free source for all 401
-            earthquakes, against the USGS W phase and the Global CMT.
-2026-12-11  Finished the images of all 401 earthquakes with the new stations for the
-            paper statistics: 3,150 arrays instead of 1,640.
-2026-12-11  Changed the CPU rule so that jobs are started by measured use.
-2026-12-11  Tested seven ways to match the P waves on 40 earthquakes, and put the
-            investigator's proposal into the program.
-2026-12-11  Started the recalculation of all catalog images with the new stations,
-            matching rule and grades.
-2026-12-11  Developed a deconvolution that takes the smearing of the array out of BP
-            images, tested it on 156 known ruptures and 122 real arrays, and added it
-            to the program.
-2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
-            and the memory limit that restarted some earthquakes.
-2026-12-11  Finished the catalog images of December 11 for all 401 earthquakes, with
-            rejected stations on the station maps and the deconvolution as a result in
-            development.
+What Claude did (newest first)
+2026-12-11  Measured the clutter rule and the distance limits on the whole catalog,
+            and prepared branches for the rule changes that wait for decisions.
+2026-12-11  Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379
+            arrays: CS gets almost twice as many confirmed dots.
 2026-12-11  Compared CS and the deconvolution on identical input, tested aftershocks
             instead of the ARF on 326 pairs, and three frequency bands on 40
             earthquakes.
-2026-12-11  Tested the agreement test and a new dot rule for BP, MUSIC and CS on 2,379
-            arrays: CS gets almost twice as many confirmed dots.
-2026-12-11  Measured the clutter rule and the distance limits on the whole catalog,
-            and prepared branches for the rule changes that wait for decisions.
+2026-12-11  Finished the catalog images of December 11 for all 401 earthquakes, with
+            rejected stations on the station maps and the deconvolution as a result in
+            development.
+2026-12-11  Repaired the upload of the new catalog images, which had stopped at 07:30,
+            and the memory limit that restarted some earthquakes.
+2026-12-11  Developed a deconvolution that takes the smearing of the array out of BP
+            images, tested it on 156 known ruptures and 122 real arrays, and added it
+            to the program.
+2026-12-11  Started the recalculation of all catalog images with the new stations,
+            matching rule and grades.
+2026-12-11  Tested seven ways to match the P waves on 40 earthquakes, and put the
+            investigator's proposal into the program.
+2026-12-11  Changed the CPU rule so that jobs are started by measured use.
+2026-12-11  Finished the images of all 401 earthquakes with the new stations for the
+            paper statistics: 3,150 arrays instead of 1,640.
+2026-12-11  Compared the W-phase magnitude with a fixed and a free source for all 401
+            earthquakes, against the USGS W phase and the Global CMT.
+2026-12-11  Drew the red oval (ARF at 25% of its peak) on the maps of all 395
+            earthquakes, and changed the program, guides and review pages to match.
+2026-12-11  Replaced the multi-CMT method in the program, calculated the 144
+            earthquakes of M7.5 and larger, and published 130 solutions with grades.
+2026-12-11  Drew 630 arrays again with two ARF contours, 50% and 25%, for review.
+2026-12-11  Changed the combined results to arrays of grade A only, and explained the
+            red oval (ARF) in the same way on every page.
+2026-12-11  Wrote three new paper drafts for review, and found and corrected three
+            errors in the published tests of the grades while checking every number.
+2026-12-11  Added a rule that leaves out arrays whose image of one point is larger
+            than the map, and corrected the multi-CMT results.
+2026-12-11  Imaged the 25 earthquakes without a good array again with the new
+            stations. 23 of them now have one.
+2026-12-11  Rewrote 21 older test pages in plain language: one question, one answer,
+            one figure and one table each.
+2026-12-11  Put the grades for BP, MUSIC and CS into the program, with brighter time
+            colors, and wrote pages on grades, combined arrays and timing.
+2026-12-11  Compared one and two W-phase sources with multi-CMT for 386 earthquakes.
+2026-12-11  Measured how soon each result is ready after an earthquake: first images
+            after about 30 minutes for M7.
+2026-12-10  Started a fresh download of all 401 earthquakes to test the time limits.
+2026-12-10  Graded MUSIC and CS, rebuilt the multi-CMT method, and solved the
+            station-spacing question on 16 earthquakes. All for review.
+2026-12-10  Reduced the project on this computer from 481 to 223 GB.
+2026-12-10  Put the two-pass W-phase method into the program and calculated all 401
+            earthquakes again. Magnitudes off by more than 0.15 fell from 56 to 26.
+2026-12-10  Tested 50, 100, 150 and 200 stations, longer periods and several sources
+            for the W phase.
+2026-12-10  Added a limit for cluttered BP maps, and drew 66 arrays to judge it.
+2026-12-10  Tested 100 selected stations for the W phase. Magnitudes off by more than
+            0.15 fell from 56 to 23 earthquakes.
+2026-12-10  Wrote guides for Claude and Codex, and a starter guide with slides for a
+            talk.
+2026-12-10  Drafted a new layout for the event pages, with 13 earthquakes to review.
+2026-12-10  Removed the first person from every page and bare links to tables from the
+            guides.
+2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
+2026-12-10  Rewrote the guides in plain language and added EarthScope sign-in to the
+            download program.
+2026-12-10  Published new images of the 2021 Chignik earthquake, with 13 arrays
+            instead of 4.
+2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search.
+            Usable station records rose from 489,259 to 581,570.
+2026-12-10  Fixed the slow instrument responses at the California data centers and the
+            empty replies from AusPass.
+2026-12-09  Added a table of download statistics to all 401 earthquake pages.
+2026-12-09  Repeated the weekly test of time limits and added a count of missing
+            stations for every imaged array.
+2026-12-09  Downloaded 202 earthquakes again that had run out of time.
+2026-12-09  Rewrote the download rules and tested them on eight earthquakes: 13,064
+            stations received instead of 2,730.
+2026-12-08  Found why 4,046 of 5,726 stations were never requested for the 2021
+            Chignik earthquake.
 
 
 Resume here
