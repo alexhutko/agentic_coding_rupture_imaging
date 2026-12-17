@@ -6,18 +6,18 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-17 17:41:36 UTC | 2026-12-17 09:41:36 PST
+RUPTURE IMAGING   2026-12-17 17:42:10 UTC | 2026-12-17 09:42:10 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $337.99 cumulative for 966.3 M tokens | since 2026-12-08 | Opus
+Claude, at API prices  $338.26 cumulative for 967.3 M tokens | since 2026-12-08 | Opus
                        5.5
-Claude time, est.      xhigh 4.59 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits: 5-hour 76% | weekly 88% | read 2026-12-17 17:40 UTC (09:40 PST)
+Claude time, est.      xhigh 4.60 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
+Claude current limits: 5-hour 77% | weekly 88% | read 2026-12-17 17:41 UTC (09:41 PST)
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
-Opus 5.5, time above 50% of weekly limit: xhigh 1.65 h | recorded since 2026-12-10
-Local CPU              1158.0660 core-h | now 2.0 busy | peak 63.2 | cap 40
+Opus 5.5, time above 50% of weekly limit: xhigh 1.67 h | recorded since 2026-12-10
+Local CPU              1158.0848 core-h | now 2.0 busy | peak 63.2 | cap 40
 CPU allocation         20 reserved (20 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -77,22 +77,22 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-17 17:41 UTC
+Period                 2026-12-08 18:11 UTC to 2026-12-17 17:42 UTC
 Active time            8.73 h, of which 2.47 h thinking (running commands not
             included)
-Cost at API prices     $337.99 for 966.3 million tokens (input 0.01 M, output 2.89 M,
-            cache read 951.48 M, cache write 11.98 M), at published prices
-Commands run           2,589
-5-hour limit           76% used now | highest 100% | 2.3 h above 80% since 2026-12-10
-Weekly limit           88% used now | highest 88% | 1.6 h above 50% since 2026-12-10
+Cost at API prices     $338.26 for 967.3 million tokens (input 0.01 M, output 2.89 M,
+            cache read 952.42 M, cache write 11.98 M), at published prices
+Commands run           2,591
+5-hour limit           77% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+Weekly limit           88% used now | highest 88% | 1.7 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / xhigh              4.59            1.30             $195.96    1,414
+opus-5-5 / xhigh              4.60            1.30             $196.23    1,417
 opus-5-5 / high               4.05            1.13             $142.03    1,071
 haiku-5-5 / medium            0.08            0.04            no price       36
 
 What Claude did (newest first)
-2026-12-17  The status now gives UTC and local time, and the newest reading of the
+2026-12-17  The status now gives UTC and local time, also for the reading of the
             Claude limits.
 2026-12-17  Renamed the deconvolution "BP smearing removed", and added it to the
             figures of the latest earthquakes.
