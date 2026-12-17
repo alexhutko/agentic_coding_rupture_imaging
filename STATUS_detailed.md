@@ -5,11 +5,12 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-17 16:30:00 UTC
-Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
+RUPTURE IMAGING   2026-12-17 16:40:00 UTC
+Codex dollars, est.    $922.92 cumulative for 1379.0 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $327.28 cumulative | since 2026-12-08 | Opus 5.5
+Claude, at API prices  $327.28 cumulative for 934.5 M tokens | since 2026-12-08 | Opus
+                       5.5
 Claude time, est.      xhigh 4.32 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
 Claude current limits used: 5-hour 3% | weekly 67% | read 2026-12-16 23:50 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
@@ -78,7 +79,8 @@ WORK BY CLAUDE (Claude Code, Anthropic)
 Period                 2026-12-08 18:11 UTC to 2026-12-16 19:08 UTC
 Active time            8.45 h, of which 2.35 h thinking (running commands not
             included)
-Cost at API prices     $327.28 for the tokens used, at published prices
+Cost at API prices     $327.28 for 934.5 million tokens (input 0.01 M, output 2.78 M,
+            cache read 920.00 M, cache write 11.69 M), at published prices
 Commands run           2,467
 5-hour limit           3% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           67% used now | highest 67% | 0.7 h above 50% since 2026-12-10
@@ -170,11 +172,12 @@ What Claude did
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-17 16:30:00 UTC
-Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
+RUPTURE IMAGING   2026-12-17 16:40:00 UTC
+Codex dollars, est.    $922.92 cumulative for 1379.0 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $327.28 cumulative | since 2026-12-08 | Opus 5.5
+Claude, at API prices  $327.28 cumulative for 934.5 M tokens | since 2026-12-08 | Opus
+                       5.5
 Claude time, est.      xhigh 4.32 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
 Claude current limits used: 5-hour 3% | weekly 67% | read 2026-12-16 23:50 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
@@ -243,7 +246,8 @@ WORK BY CLAUDE (Claude Code, Anthropic)
 Period                 2026-12-08 18:11 UTC to 2026-12-16 19:08 UTC
 Active time            8.45 h, of which 2.35 h thinking (running commands not
             included)
-Cost at API prices     $327.28 for the tokens used, at published prices
+Cost at API prices     $327.28 for 934.5 million tokens (input 0.01 M, output 2.78 M,
+            cache read 920.00 M, cache write 11.69 M), at published prices
 Commands run           2,467
 5-hour limit           3% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           67% used now | highest 67% | 0.7 h above 50% since 2026-12-10
@@ -349,11 +353,12 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-17 16:30:00 UTC
-Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
+RUPTURE IMAGING   2026-12-17 16:40:00 UTC
+Codex dollars, est.    $922.92 cumulative for 1379.0 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $327.28 cumulative | since 2026-12-08 | Opus 5.5
+Claude, at API prices  $327.28 cumulative for 934.5 M tokens | since 2026-12-08 | Opus
+                       5.5
 Claude time, est.      xhigh 4.32 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
 Claude current limits used: 5-hour 3% | weekly 67% | read 2026-12-16 23:50 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
@@ -422,7 +427,8 @@ WORK BY CLAUDE (Claude Code, Anthropic)
 Period                 2026-12-08 18:11 UTC to 2026-12-16 19:08 UTC
 Active time            8.45 h, of which 2.35 h thinking (running commands not
             included)
-Cost at API prices     $327.28 for the tokens used, at published prices
+Cost at API prices     $327.28 for 934.5 million tokens (input 0.01 M, output 2.78 M,
+            cache read 920.00 M, cache write 11.69 M), at published prices
 Commands run           2,467
 5-hour limit           3% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           67% used now | highest 67% | 0.7 h above 50% since 2026-12-10
@@ -535,11 +541,12 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-17 16:30:00 UTC
-Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
+RUPTURE IMAGING   2026-12-17 16:40:00 UTC
+Codex dollars, est.    $922.92 cumulative for 1379.0 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $327.28 cumulative | since 2026-12-08 | Opus 5.5
+Claude, at API prices  $327.28 cumulative for 934.5 M tokens | since 2026-12-08 | Opus
+                       5.5
 Claude time, est.      xhigh 4.32 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
 Claude current limits used: 5-hour 3% | weekly 67% | read 2026-12-16 23:50 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
@@ -608,7 +615,8 @@ WORK BY CLAUDE (Claude Code, Anthropic)
 Period                 2026-12-08 18:11 UTC to 2026-12-16 19:08 UTC
 Active time            8.45 h, of which 2.35 h thinking (running commands not
             included)
-Cost at API prices     $327.28 for the tokens used, at published prices
+Cost at API prices     $327.28 for 934.5 million tokens (input 0.01 M, output 2.78 M,
+            cache read 920.00 M, cache write 11.69 M), at published prices
 Commands run           2,467
 5-hour limit           3% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           67% used now | highest 67% | 0.7 h above 50% since 2026-12-10
