@@ -12,6 +12,10 @@
 
 ![Station arrays for Edna Bay Alaska](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_station_arrays.png)
 
+![BP smearing removed, beside BP](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_deconvolved.pdf)
+
 Rupture migration by array · [BP](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_BP_fig5_arrays.pdf) · [MUSIC](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_MUSIC_fig5_arrays.pdf) · [CS](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

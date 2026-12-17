@@ -5,7 +5,7 @@
 | Method | What it shows | Earthquakes | Guide |
 |---|---|---:|---|
 | **Backprojection (BP)** | Where coherent P waves came from, second by second | 395 | **[BP guide](guides/backprojection.md)** |
-| **BP smearing removed** (new) | The BP sources, with the smearing of the array taken out | 195 so far | **[Guide](guides/deconvolution.md)** · **[Compared with the others](validation/bp-smearing-removed/README.md)** |
+| **BP smearing removed** (new) | The BP sources, with the smearing of the array taken out | 394 | **[Guide](guides/deconvolution.md)** · **[Compared with the others](validation/bp-smearing-removed/README.md)** |
 | **MUSIC** | The same from the phase differences between stations, often sharper | 395 | **[MUSIC guide](guides/music.md)** |
 | **Compressive sensing (CS)** | A few compact sources that explain the P-wave spectra | 395 | **[CS guide](guides/compressive-sensing.md)** |
 | **W-phase magnitude** | Mw and one moment tensor, from long-period waves | 401 | **[W-phase guide](guides/wphase.md)** |

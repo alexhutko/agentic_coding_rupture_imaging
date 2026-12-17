@@ -18,7 +18,7 @@ def test_pages_have_no_first_person():
     found = []
     for name in listed.stdout.split():
         page = ROOT / name
-        if name == "AGENTS.md" or not page.is_file():  # AGENTS.md names the words to avoid
+        if name in ("AGENTS.md", "CLAUDE.md") or not page.is_file():  # both name the words to avoid
             continue
         text = re.sub(r"https?://\S+|`[^`]*`", "", page.read_text())
         found += [f"{name}: {text[max(0, m.start() - 40):m.end() + 40]!r}" for m in WORDS.finditer(text)]

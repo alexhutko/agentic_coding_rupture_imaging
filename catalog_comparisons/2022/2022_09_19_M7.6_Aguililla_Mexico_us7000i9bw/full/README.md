@@ -12,6 +12,10 @@
 
 ![Station arrays for Aguililla Mexico](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_station_arrays.png)
 
+![BP smearing removed, beside BP](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_deconvolved.pdf)
+
 Rupture migration by array · [BP](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_BP_fig5_arrays.pdf) · [MUSIC](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_MUSIC_fig5_arrays.pdf) · [CS](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

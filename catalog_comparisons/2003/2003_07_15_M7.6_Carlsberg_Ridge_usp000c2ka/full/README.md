@@ -12,6 +12,10 @@
 
 ![Station arrays for Carlsberg Ridge](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_station_arrays.png)
 
+![BP smearing removed, beside BP](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_deconvolved.pdf)
+
 Rupture migration by array · [BP](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_BP_fig5_arrays.pdf) · [MUSIC](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_MUSIC_fig5_arrays.pdf) · [CS](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

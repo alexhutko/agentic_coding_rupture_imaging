@@ -12,6 +12,10 @@
 
 ![Station arrays for South of the Kermadec Islands](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_station_arrays.png)
 
+![BP smearing removed, beside BP](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_deconvolved.pdf)
+
 Rupture migration by array · [BP](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_BP_fig5_arrays.pdf) · [MUSIC](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_MUSIC_fig5_arrays.pdf) · [CS](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

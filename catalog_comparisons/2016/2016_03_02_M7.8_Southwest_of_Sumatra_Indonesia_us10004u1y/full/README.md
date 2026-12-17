@@ -12,6 +12,10 @@
 
 ![Station arrays for Southwest of Sumatra Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_station_arrays.png)
 
+![BP smearing removed, beside BP](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_deconvolved.pdf)
+
 Rupture migration by array · [BP](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_BP_fig5_arrays.pdf) · [MUSIC](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_MUSIC_fig5_arrays.pdf) · [CS](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

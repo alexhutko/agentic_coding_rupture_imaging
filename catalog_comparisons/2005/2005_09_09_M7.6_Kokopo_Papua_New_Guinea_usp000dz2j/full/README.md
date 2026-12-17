@@ -12,6 +12,10 @@
 
 ![Station arrays for Kokopo Papua New Guinea](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j_station_arrays.png)
 
+![BP smearing removed, beside BP](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j_deconvolved.pdf)
+
 Rupture migration by array · [BP](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j_BP_fig5_arrays.pdf) · [MUSIC](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j_MUSIC_fig5_arrays.pdf) · [CS](2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

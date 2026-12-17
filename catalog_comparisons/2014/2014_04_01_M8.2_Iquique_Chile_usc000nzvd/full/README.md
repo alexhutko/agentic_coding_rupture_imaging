@@ -12,6 +12,10 @@
 
 ![Station arrays for Iquique, Chile](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_station_arrays.png)
 
+![BP smearing removed, beside BP](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_deconvolved.pdf)
+
 Rupture migration by array · [BP](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_BP_fig5_arrays.pdf) · [MUSIC](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_MUSIC_fig5_arrays.pdf) · [CS](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

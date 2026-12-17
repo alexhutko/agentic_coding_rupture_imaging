@@ -12,6 +12,10 @@
 
 ![Station arrays for Kh sh Iran](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_station_arrays.png)
 
+![BP smearing removed, beside BP](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_deconvolved.pdf)
+
 Rupture migration by array · [BP](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_BP_fig5_arrays.pdf) · [MUSIC](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_MUSIC_fig5_arrays.pdf) · [CS](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

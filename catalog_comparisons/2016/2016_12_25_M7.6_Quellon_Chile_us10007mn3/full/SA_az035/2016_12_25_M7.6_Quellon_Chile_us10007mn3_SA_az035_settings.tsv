@@ -37,3 +37,6 @@ skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
 calibration_assessment	2 eligible nearby earthquakes in the available archived records
+deconvolution_smearing_radius_km	10.2
+deconvolution_spacing_km	4
+deconvolution_stations	46

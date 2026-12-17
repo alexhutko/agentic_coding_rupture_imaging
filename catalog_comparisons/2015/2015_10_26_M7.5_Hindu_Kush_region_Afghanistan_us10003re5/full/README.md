@@ -12,6 +12,10 @@
 
 ![Station arrays for Hindu Kush region Afghanistan](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_station_arrays.png)
 
+![BP smearing removed, beside BP](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_deconvolved.pdf)
+
 Rupture migration by array · [BP](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_BP_fig5_arrays.pdf) · [MUSIC](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_MUSIC_fig5_arrays.pdf) · [CS](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

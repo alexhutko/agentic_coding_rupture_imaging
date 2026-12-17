@@ -12,6 +12,10 @@
 
 ![Station arrays for Sola Vanuatu](2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_station_arrays.png)
 
+![BP smearing removed, beside BP](2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_deconvolved.pdf)
+
 Rupture migration by array · [BP](2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_BP_fig5_arrays.pdf) · [MUSIC](2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_MUSIC_fig5_arrays.pdf) · [CS](2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

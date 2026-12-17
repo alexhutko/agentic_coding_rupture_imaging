@@ -12,6 +12,10 @@
 
 ![Station arrays for Nias–Simeulue, Indonesia](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_station_arrays.png)
 
+![BP smearing removed, beside BP](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_deconvolved.pdf)
+
 Rupture migration by array · [BP](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_BP_fig5_arrays.pdf) · [MUSIC](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_MUSIC_fig5_arrays.pdf) · [CS](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

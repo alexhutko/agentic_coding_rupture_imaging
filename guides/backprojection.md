@@ -22,7 +22,7 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 
 *M7.4 Attu Station, Alaska, 2026, seen from North America and Europe. **Left:** BP, the brightest point of each second. **Middle:** BP smearing removed, from the same seismograms. **Right:** strength of the sources, by seconds after the origin. Red oval: 25% of the peak of the array response function. The two arrays now agree on two groups of sources, near the epicenter and about 50 km to the northeast.*
 
-On 2,379 real arrays it gave 27 dots per array that arrays in other directions confirm, against 21 for BP, 20 for MUSIC and 16 for CS, and 85% of its dots were confirmed, as for BP. [Compared with BP, MUSIC and CS, with examples](../validation/bp-smearing-removed/README.md) On synthetic ruptures recorded by real arrays, it found 69–92% of the true sources, where BP found 24–71%. The catalog pages of 195 earthquakes already show it. Add `--deconvolve` to `codes/compare_imaging.py`. [How it works, the test and the settings](deconvolution.md)
+On 2,379 real arrays it gave 27 dots per array that arrays in other directions confirm, against 21 for BP, 20 for MUSIC and 16 for CS, and 85% of its dots were confirmed, as for BP. [Compared with BP, MUSIC and CS, with examples](../validation/bp-smearing-removed/README.md) On synthetic ruptures recorded by real arrays, it found 69–92% of the true sources, where BP found 24–71%. The catalog pages of 394 earthquakes show it. Add `--deconvolve` to `codes/compare_imaging.py`. [How it works, the test and the settings](deconvolution.md)
 
 ## How the image is made
 

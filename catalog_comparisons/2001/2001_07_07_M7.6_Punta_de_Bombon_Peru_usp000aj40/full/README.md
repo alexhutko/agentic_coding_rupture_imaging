@@ -12,6 +12,10 @@
 
 ![Station arrays for Punta de Bombon Peru](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_station_arrays.png)
 
+![BP smearing removed, beside BP](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_deconvolved.pdf)
+
 Rupture migration by array · [BP](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_BP_fig5_arrays.pdf) · [MUSIC](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_MUSIC_fig5_arrays.pdf) · [CS](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

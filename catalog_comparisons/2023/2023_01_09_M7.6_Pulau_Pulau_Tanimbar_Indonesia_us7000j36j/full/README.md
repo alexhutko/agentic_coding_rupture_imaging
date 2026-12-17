@@ -12,6 +12,10 @@
 
 ![Station arrays for Pulau Pulau Tanimbar Indonesia](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_station_arrays.png)
 
+![BP smearing removed, beside BP](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_deconvolved.pdf)
+
 Rupture migration by array · [BP](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_BP_fig5_arrays.pdf) · [MUSIC](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_MUSIC_fig5_arrays.pdf) · [CS](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

@@ -12,6 +12,10 @@
 
 ![Station arrays for San Agustin Colombia](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_station_arrays.png)
 
+![BP smearing removed, beside BP](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_deconvolved.pdf)
+
 Rupture migration by array · [BP](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_BP_fig5_arrays.pdf) · [MUSIC](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_MUSIC_fig5_arrays.pdf) · [CS](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

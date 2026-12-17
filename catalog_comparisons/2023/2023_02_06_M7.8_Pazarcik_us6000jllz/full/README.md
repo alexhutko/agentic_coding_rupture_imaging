@@ -12,6 +12,10 @@
 
 ![Station arrays for Pazarcik, Kahramanmaras earthquake sequence](2023_02_06_M7.8_Pazarcik_us6000jllz_station_arrays.png)
 
+![BP smearing removed, beside BP](2023_02_06_M7.8_Pazarcik_us6000jllz_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2023_02_06_M7.8_Pazarcik_us6000jllz_deconvolved.pdf)
+
 Rupture migration by array · [BP](2023_02_06_M7.8_Pazarcik_us6000jllz_BP_fig5_arrays.pdf) · [MUSIC](2023_02_06_M7.8_Pazarcik_us6000jllz_MUSIC_fig5_arrays.pdf) · [CS](2023_02_06_M7.8_Pazarcik_us6000jllz_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

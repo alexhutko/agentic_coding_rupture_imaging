@@ -1,0 +1,5 @@
+source_time_s	latitude	longitude	east_km	north_km	relative_strength	station_agreement	kept
+260	-40.754	-76.683	-340	-515	0.135	0.36	0
+261	-40.754	-76.683	-340	-515	0.411	0.36	0
+262	-40.754	-76.683	-340	-515	0.801	0.36	0
+263	-40.754	-76.683	-340	-515	1.000	0.36	0

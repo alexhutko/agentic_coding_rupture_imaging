@@ -12,6 +12,10 @@
 
 ![Station arrays for Volcano Islands Japan region](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_station_arrays.png)
 
+![BP smearing removed, beside BP](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_deconvolved.pdf)
+
 Rupture migration by array · [BP](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_BP_fig5_arrays.pdf) · [MUSIC](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_MUSIC_fig5_arrays.pdf) · [CS](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

@@ -12,6 +12,10 @@
 
 ![Station arrays for Illapel, Chile](2015_09_16_M8.3_Illapel_us20003k7a_station_arrays.png)
 
+![BP smearing removed, beside BP](2015_09_16_M8.3_Illapel_us20003k7a_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2015_09_16_M8.3_Illapel_us20003k7a_deconvolved.pdf)
+
 Rupture migration by array · [BP](2015_09_16_M8.3_Illapel_us20003k7a_BP_fig5_arrays.pdf) · [MUSIC](2015_09_16_M8.3_Illapel_us20003k7a_MUSIC_fig5_arrays.pdf) · [CS](2015_09_16_M8.3_Illapel_us20003k7a_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

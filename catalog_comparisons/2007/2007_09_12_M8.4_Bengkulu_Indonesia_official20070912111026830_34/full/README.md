@@ -12,6 +12,10 @@
 
 ![Station arrays for Bengkulu](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_station_arrays.png)
 
+![BP smearing removed, beside BP](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_deconvolved.pdf)
+
 Rupture migration by array · [BP](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_BP_fig5_arrays.pdf) · [MUSIC](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_MUSIC_fig5_arrays.pdf) · [CS](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

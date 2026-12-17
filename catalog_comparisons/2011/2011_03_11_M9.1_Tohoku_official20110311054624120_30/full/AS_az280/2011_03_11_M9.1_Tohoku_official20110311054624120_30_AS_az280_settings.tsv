@@ -37,3 +37,6 @@ skipped_trials	none
 sebp_input	sebp.tsv
 primary_travel_times	Aftershock-calibrated
 calibration_assessment	Calibration earthquakes, 5 withheld locations, median error 42.7 to 20.4 km
+deconvolution_smearing_radius_km	14.1
+deconvolution_spacing_km	6
+deconvolution_stations	42

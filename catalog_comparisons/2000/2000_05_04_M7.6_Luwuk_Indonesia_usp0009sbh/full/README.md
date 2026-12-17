@@ -12,6 +12,10 @@
 
 ![Station arrays for Luwuk Indonesia](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_station_arrays.png)
 
+![BP smearing removed, beside BP](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_deconvolved.pdf)
+
 Rupture migration by array · [BP](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_BP_fig5_arrays.pdf) · [MUSIC](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_MUSIC_fig5_arrays.pdf) · [CS](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

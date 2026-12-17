@@ -12,6 +12,10 @@
 
 ![Station arrays for Bonin Islands Japan region](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_station_arrays.png)
 
+![BP smearing removed, beside BP](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_deconvolved.pdf)
+
 Rupture migration by array · [BP](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_BP_fig5_arrays.pdf) · [MUSIC](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_MUSIC_fig5_arrays.pdf) · [CS](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

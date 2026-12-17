@@ -12,6 +12,10 @@
 
 ![Station arrays for George Town Cayman Islands](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_station_arrays.png)
 
+![BP smearing removed, beside BP](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_deconvolved.pdf)
+
 Rupture migration by array · [BP](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_BP_fig5_arrays.pdf) · [MUSIC](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_MUSIC_fig5_arrays.pdf) · [CS](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

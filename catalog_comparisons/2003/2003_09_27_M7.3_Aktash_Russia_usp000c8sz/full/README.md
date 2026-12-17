@@ -12,6 +12,10 @@
 
 ![Station arrays for Aktash Russia](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_station_arrays.png)
 
+![BP smearing removed, beside BP](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_deconvolved.pdf)
+
 Rupture migration by array · [BP](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_BP_fig5_arrays.pdf) · [MUSIC](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_MUSIC_fig5_arrays.pdf) · [CS](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

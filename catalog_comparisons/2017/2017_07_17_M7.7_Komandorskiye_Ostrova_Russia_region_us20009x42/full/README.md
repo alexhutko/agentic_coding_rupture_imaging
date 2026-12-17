@@ -12,6 +12,10 @@
 
 ![Station arrays for Komandorskiye Ostrova Russia region](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_station_arrays.png)
 
+![BP smearing removed, beside BP](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_deconvolved.pdf)
+
 Rupture migration by array · [BP](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_BP_fig5_arrays.pdf) · [MUSIC](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_MUSIC_fig5_arrays.pdf) · [CS](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

@@ -12,6 +12,10 @@
 
 ![Station arrays for Solomon Islands](2007_04_01_M8.1_Solomon_Islands_usp000f83m_station_arrays.png)
 
+![BP smearing removed, beside BP](2007_04_01_M8.1_Solomon_Islands_usp000f83m_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2007_04_01_M8.1_Solomon_Islands_usp000f83m_deconvolved.pdf)
+
 Rupture migration by array · [BP](2007_04_01_M8.1_Solomon_Islands_usp000f83m_BP_fig5_arrays.pdf) · [MUSIC](2007_04_01_M8.1_Solomon_Islands_usp000f83m_MUSIC_fig5_arrays.pdf) · [CS](2007_04_01_M8.1_Solomon_Islands_usp000f83m_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

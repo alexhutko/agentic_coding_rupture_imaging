@@ -12,6 +12,10 @@
 
 ![Station arrays for South Georgia Island region](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_station_arrays.png)
 
+![BP smearing removed, beside BP](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_deconvolved.pdf)
+
 Rupture migration by array · [BP](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_BP_fig5_arrays.pdf) · [MUSIC](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_MUSIC_fig5_arrays.pdf) · [CS](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

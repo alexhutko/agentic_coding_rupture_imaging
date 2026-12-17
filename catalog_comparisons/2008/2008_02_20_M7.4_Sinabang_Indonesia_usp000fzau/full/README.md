@@ -12,6 +12,10 @@
 
 ![Station arrays for Sinabang Indonesia](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_station_arrays.png)
 
+![BP smearing removed, beside BP](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_deconvolved.pdf)
+
 Rupture migration by array · [BP](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_BP_fig5_arrays.pdf) · [MUSIC](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_MUSIC_fig5_arrays.pdf) · [CS](2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

@@ -12,6 +12,10 @@
 
 ![Station arrays for Singaparna Indonesia](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_station_arrays.png)
 
+![BP smearing removed, beside BP](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_deconvolved.pdf)
+
 Rupture migration by array · [BP](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_BP_fig5_arrays.pdf) · [MUSIC](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_MUSIC_fig5_arrays.pdf) · [CS](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

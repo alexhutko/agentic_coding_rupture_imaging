@@ -12,6 +12,10 @@
 
 ![Station arrays for Hualien City Taiwan](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_station_arrays.png)
 
+![BP smearing removed, beside BP](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_deconvolved.pdf)
+
 Rupture migration by array · [BP](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_BP_fig5_arrays.pdf) · [MUSIC](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_MUSIC_fig5_arrays.pdf) · [CS](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

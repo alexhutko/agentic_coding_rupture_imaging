@@ -12,6 +12,10 @@
 
 ![Station arrays for Santiago Llano Grande Mexico](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_station_arrays.png)
 
+![BP smearing removed, beside BP](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_deconvolved.pdf)
+
 Rupture migration by array · [BP](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_BP_fig5_arrays.pdf) · [MUSIC](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_MUSIC_fig5_arrays.pdf) · [CS](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

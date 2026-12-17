@@ -12,6 +12,10 @@
 
 ![Station arrays for South of the Fiji Islands](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_station_arrays.png)
 
+![BP smearing removed, beside BP](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_deconvolved.pdf)
+
 Rupture migration by array · [BP](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_BP_fig5_arrays.pdf) · [MUSIC](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_MUSIC_fig5_arrays.pdf) · [CS](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

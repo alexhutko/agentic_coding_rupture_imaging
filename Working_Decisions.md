@@ -1,5 +1,17 @@
 # Working decisions
 
+## 2026-12-17 · BP smearing removed, the methods first, and the status times
+
+**The deconvolution is called "BP smearing removed" (investigator decision).** The name is used in the guides, the figures and the catalog pages. [Guide](guides/deconvolution.md)
+
+**The latest-earthquake figures on the project page get a fourth panel, BP smearing removed (investigator decision).** [Project page](README.md#latest-earthquakes)
+
+**BP smearing removed for every earthquake that has an array of grade A or B (investigator decision, with 20 more CPUs for this step).** The 199 earthquakes imaged before the option existed were computed from the same aligned seismograms; six published arrays recomputed this way gave identical tables. It is now on the pages of 394 of the 401 earthquakes. [Compared with BP, MUSIC and CS on 2,379 arrays](validation/bp-smearing-removed/README.md)
+
+**The project page opens with the six methods, their guides and how they are tested (investigator decision).** [Project page](README.md)
+
+**The status gives the time in UTC and in local time, and lists the newest work first (investigator decisions).** [Status](STATUS.md)
+
 ## 2026-12-14 · W phase below M7.5, clutter, distance limits and figure order
 
 **Below M7.5 the W-phase source may move to fit the magnitude, but the published location stays the catalog location (investigator decision).** Large magnitude errors against the Global CMT fell from 22 to 9 earthquakes in the test.

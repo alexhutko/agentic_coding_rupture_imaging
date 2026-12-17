@@ -12,6 +12,10 @@
 
 ![Station arrays for Mandalay, Burma (Myanmar)](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_station_arrays.png)
 
+![BP smearing removed, beside BP](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_deconvolved.pdf)
+
 Rupture migration by array · [BP](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_BP_fig5_arrays.pdf) · [MUSIC](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_MUSIC_fig5_arrays.pdf) · [CS](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

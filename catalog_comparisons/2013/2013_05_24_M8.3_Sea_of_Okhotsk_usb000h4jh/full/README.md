@@ -12,6 +12,10 @@
 
 ![Station arrays for Sea of Okhotsk](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_station_arrays.png)
 
+![BP smearing removed, beside BP](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_deconvolved.pdf)
+
 Rupture migration by array · [BP](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_BP_fig5_arrays.pdf) · [MUSIC](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_MUSIC_fig5_arrays.pdf) · [CS](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |

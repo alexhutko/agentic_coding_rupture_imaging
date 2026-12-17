@@ -12,6 +12,10 @@
 
 ![Station arrays for Tabiauan Philippines](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_station_arrays.png)
 
+![BP smearing removed, beside BP](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_deconvolved.png)
+
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_deconvolved.pdf)
+
 Rupture migration by array · [BP](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_BP_fig5_arrays.pdf) · [MUSIC](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_MUSIC_fig5_arrays.pdf) · [CS](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_CS_fig5_arrays.pdf)
 
 | Array | Grades: BP / MUSIC / CS | Stations | Hz | Travel times | Data | Summary | Array response and snapshots | Movies |
