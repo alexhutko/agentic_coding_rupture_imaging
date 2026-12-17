@@ -6,7 +6,7 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-17 00:40:00 UTC
+RUPTURE IMAGING   2026-12-17 00:50:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -16,13 +16,13 @@ Claude current limits used: 5-hour 3% | weekly 67% | read 2026-12-16 23:50 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.87 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 0.68 h | recorded since 2026-12-10
-Local CPU              1149.0207 core-h | now 0.0 busy | peak 63.2 | cap 40
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 40.0 available incl.
+Local CPU              1149.0239 core-h | now 0.0 busy | peak 63.2 | cap 40
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           409.39 GB | cap 600 GB
+Project disk           409.38 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
 Phase                  Whole-catalog test of the agreement test and the new dot rule
