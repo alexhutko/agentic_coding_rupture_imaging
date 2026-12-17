@@ -5,13 +5,13 @@
 | Method | What it shows | Earthquakes | Guide |
 |---|---|---:|---|
 | **Backprojection (BP)** | Where coherent P waves came from, second by second | 395 | **[BP guide](guides/backprojection.md)** |
-| **BP sources without smearing** (new) | The BP sources, with the smearing of the array taken out | 195 so far | **[Guide](guides/deconvolution.md)** · **[Compared with the others](validation/bp-without-smearing/README.md)** |
+| **BP smearing removed** (new) | The BP sources, with the smearing of the array taken out | 195 so far | **[Guide](guides/deconvolution.md)** · **[Compared with the others](validation/bp-smearing-removed/README.md)** |
 | **MUSIC** | The same from the phase differences between stations, often sharper | 395 | **[MUSIC guide](guides/music.md)** |
 | **Compressive sensing (CS)** | A few compact sources that explain the P-wave spectra | 395 | **[CS guide](guides/compressive-sensing.md)** |
 | **W-phase magnitude** | Mw and one moment tensor, from long-period waves | 401 | **[W-phase guide](guides/wphase.md)** |
 | **Multi-CMT** | When and where moment was released, from long-period waves | 130 of M7.5 and larger | **[Multi-CMT guide](guides/multi-cmt.md)** |
 
-**How the methods are tested.** Every array gets a [grade from A to D](guides/grades.md). [Arrays in other directions](guides/combined-arrays.md) confirm or reject each source. [BP sources without smearing, BP, MUSIC and CS on 2,379 arrays](validation/bp-without-smearing/README.md), [synthetic ruptures](guides/deconvolution.md) and [six well-studied earthquakes](paper/comparisons/README.md) show what each method finds and misses. [All tests](validation/README.md) · [Which method to use](guides/README.md)
+**How the methods are tested.** Every array gets a [grade from A to D](guides/grades.md). [Arrays in other directions](guides/combined-arrays.md) confirm or reject each source. [BP smearing removed, BP, MUSIC and CS on 2,379 arrays](validation/bp-smearing-removed/README.md), [synthetic ruptures](guides/deconvolution.md) and [six well-studied earthquakes](paper/comparisons/README.md) show what each method finds and misses. [All tests](validation/README.md) · [Which method to use](guides/README.md)
 
 The four P-wave methods use the same seismograms, and show the path, length and apparent speed of each rupture. Six earthquakes had too few recordings for an image.
 
@@ -25,13 +25,13 @@ AI wrote the programs and these pages, directed by the investigator. All seismog
 
 **[M7.4 Attu Station, Alaska](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md)** · 2026-11-30 03:07 UTC · [All maps and movies](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) · [W phase: Mw 7.4](guides/wphase/events/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) · [USGS](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5)
 
-[![Attu Station, Alaska: maps from BP, MUSIC and CS](latest/us6000uee5.png)](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md)
+[![Attu Station, Alaska: maps from BP, MUSIC, CS and BP smearing removed](latest/us6000uee5.png)](catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md)
 
 **[M7.0 Nagqu, China](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md)** · 2026-10-22 14:33 UTC · [All maps and movies](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md) · [W phase: Mw 7.0](guides/wphase/events/2026_10_22_M7.0_Nagqu_China_us6000u43g/README.md) · [USGS](https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g)
 
-[![Nagqu, China: maps from BP, MUSIC and CS](latest/us6000u43g.png)](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md)
+[![Nagqu, China: maps from BP, MUSIC, CS and BP smearing removed](latest/us6000u43g.png)](catalog_comparisons/2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md)
 
-*The two newest earthquakes of M7.0 and larger in the catalog. Circles show where each method finds the source, second by second. Red oval: 25% of the peak of the array response function, the image of a synthetic point source.* [When is each result ready?](#timing-of-results-after-the-origin-time)
+*The two newest earthquakes of M7.0 and larger in the catalog. Circles show where each method finds the source, second by second. Red oval: 25% of the peak of the array response function, the image of a synthetic point source. BP smearing removed: the BP sources after the deconvolution, sized by strength, in development.* [When is each result ready?](#timing-of-results-after-the-origin-time) · [BP smearing removed, compared with the other methods](validation/bp-smearing-removed/README.md)
 
 <!-- /latest -->
 
@@ -61,14 +61,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-17 16:50:00 UTC
+RUPTURE IMAGING   2026-12-17 17:00:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $329.66 cumulative for 938.3 M tokens | since 2026-12-08 | Opus
+Claude, at API prices  $332.43 cumulative for 946.5 M tokens | since 2026-12-08 | Opus
                        5.5
-Claude time, est.      xhigh 4.39 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
-Claude current limits used: 5-hour 43% | weekly 83% | read 2026-12-17 16:49 UTC
+Claude time, est.      xhigh 4.47 h | high 4.05 h | medium (Haiku 5.5) 0.08 h
+Claude current limits used: 5-hour 56% | weekly 85% | read 2026-12-17 16:59 UTC
 Phase                  Whole-catalog test of the agreement test and the new dot rule
                        for BP and CS (investigator decision of December 11).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -96,7 +96,7 @@ AI budget **$1,000** · CPUs **40** · RAM **500 GB** · Project disk **600 GB**
 
 **New here?** Read [how to choose a method](guides/README.md). It explains the terms, and shows how to install the programs and make a first image.
 
-**Guides to the methods:** [BP](guides/backprojection.md) · [BP sources without smearing](guides/deconvolution.md) · [MUSIC](guides/music.md) · [CS](guides/compressive-sensing.md) · [W phase](guides/wphase.md) · [Multi-CMT](guides/multi-cmt.md)
+**Guides to the methods:** [BP](guides/backprojection.md) · [BP smearing removed](guides/deconvolution.md) · [MUSIC](guides/music.md) · [CS](guides/compressive-sensing.md) · [W phase](guides/wphase.md) · [Multi-CMT](guides/multi-cmt.md)
 
 **Other guides:** [Choosing and aligning stations](guides/station-selection.md) · [Grades A to D](guides/grades.md) · [Combining arrays](guides/combined-arrays.md) · [Comparing methods and station choices](guides/comparing-methods.md) · [Downloading seismograms](guides/data-acquisition.md)
 

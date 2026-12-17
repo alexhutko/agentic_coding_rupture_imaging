@@ -10,7 +10,7 @@ Each page answers one question about the data or the settings. You do not need t
 | [When is a BP map cluttered?](array-clutter/README.md) | When more than 20% of it is bright |
 | [Which CS sources can be trusted?](cs-array-quality/README.md) | Those found again by each half of the stations |
 | [Do BP, MUSIC and CS agree?](compressive-sensing/README.md) | Very well for Wenchuan, less so for Illapel |
-| [BP sources without smearing, compared with BP, MUSIC and CS](bp-without-smearing/README.md) | Most confirmed sources. MUSIC is confirmed most often |
+| [BP smearing removed, compared with BP, MUSIC and CS](bp-smearing-removed/README.md) | Most confirmed sources. MUSIC is confirmed most often |
 | [Do two arrays see the same rupture?](music-arrays/README.md) | Yes in direction, less so in detail |
 
 ## Stations and alignment

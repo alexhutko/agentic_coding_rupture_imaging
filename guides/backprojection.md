@@ -6,7 +6,7 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 
 - The same rupture can radiate differently toward Europe and toward North America. Compare more than one array.
 - With some arrays, the brightest point can move as the P wave train changes, even when the source does not move.
-- A single point source already looks smeared. Figure 4 of each result shows how much. [BP sources without smearing](#bp-sources-without-smearing) takes the smearing out.
+- A single point source already looks smeared. Figure 4 of each result shows how much. [BP smearing removed](#bp-smearing-removed) takes the smearing out.
 
 **Is the image good enough?** Each array gets a [grade from A to D](grades.md), from its stations, its size, how clean the map is, and whether MUSIC agrees. [How several arrays are combined](combined-arrays.md)
 
@@ -14,15 +14,15 @@ Backprojection (BP) finds where the P waves recorded across an array came from, 
 
 **Time needed.** The Vanuatu example has 46 stations. It takes about 15 s with the fast settings and 20 s with the full settings on two processor cores, from seismograms on disk to finished figures and movie. The waves themselves take about 15 minutes to arrive after an earthquake. Downloading an older earthquake adds about 5 minutes. [How the times were measured](../validation/timing/README.md) · [How to install and run](README.md)
 
-## BP sources without smearing
+## BP smearing removed
 
 **New, in development.** The array and the 10 s time window smear every source into a stripe that moves across the map for many seconds, and a strong source can hide a weaker one. The deconvolution removes the waveform of the strongest source from the seismograms, one source after another. What is left is a list of sources: where, when and how strong.
 
-![The 2026 Attu Station earthquake from two arrays, with BP and without the smearing](deconvolution/attu-station.png)
+![The 2026 Attu Station earthquake from two arrays: BP, and BP smearing removed](deconvolution/attu-station.png)
 
-*M7.4 Attu Station, Alaska, 2026, seen from North America and Europe. **Left:** BP, the brightest point of each second. **Middle:** the same seismograms without the smearing. **Right:** strength of the sources, by seconds after the origin. Red oval: 25% of the peak of the array response function. The two arrays now agree on two groups of sources, near the epicenter and about 50 km to the northeast.*
+*M7.4 Attu Station, Alaska, 2026, seen from North America and Europe. **Left:** BP, the brightest point of each second. **Middle:** BP smearing removed, from the same seismograms. **Right:** strength of the sources, by seconds after the origin. Red oval: 25% of the peak of the array response function. The two arrays now agree on two groups of sources, near the epicenter and about 50 km to the northeast.*
 
-On 2,379 real arrays it gave 27 dots per array that arrays in other directions confirm, against 21 for BP, 20 for MUSIC and 16 for CS, and 85% of its dots were confirmed, as for BP. [Compared with BP, MUSIC and CS, with examples](../validation/bp-without-smearing/README.md) On synthetic ruptures recorded by real arrays, it found 69–92% of the true sources, where BP found 24–71%. The catalog pages of 195 earthquakes already show it. Add `--deconvolve` to `codes/compare_imaging.py`. [How it works, the test and the settings](deconvolution.md)
+On 2,379 real arrays it gave 27 dots per array that arrays in other directions confirm, against 21 for BP, 20 for MUSIC and 16 for CS, and 85% of its dots were confirmed, as for BP. [Compared with BP, MUSIC and CS, with examples](../validation/bp-smearing-removed/README.md) On synthetic ruptures recorded by real arrays, it found 69–92% of the true sources, where BP found 24–71%. The catalog pages of 195 earthquakes already show it. Add `--deconvolve` to `codes/compare_imaging.py`. [How it works, the test and the settings](deconvolution.md)
 
 ## How the image is made
 

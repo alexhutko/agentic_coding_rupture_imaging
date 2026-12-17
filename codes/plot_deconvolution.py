@@ -1,4 +1,4 @@
-"""One figure for an earthquake: BP, the sources after the deconvolution, and their strength through time."""
+"""One figure for an earthquake: BP, BP smearing removed (the sources after the deconvolution), and their strength through time."""
 
 from pathlib import Path
 
@@ -62,7 +62,7 @@ def event_deconvolution(out, event, arrays, letter=None):
     window = rupture_window(event, [q for r in rows for q in r[4:6]])
     fig, axes = plt.subplots(len(rows), 3, figsize=(8.4, height), squeeze=False)
     fig.subplots_adjust(left=0.105, right=0.965, bottom=1.06 / height, top=1 - 0.58 / height, wspace=0.25, hspace=0.32)
-    for k, title in enumerate(("BP (N=3)", "After the deconvolution", "Strength of the sources")):
+    for k, title in enumerate(("BP (N=3)", bp_params.SMEARING_REMOVED, "Strength of the sources")):
         box = axes[0, k].get_position(original=True)
         fig.text((box.x0 + box.x1) / 2, 1 - 0.41 / height, title, ha="center", fontsize=10)
     for row, (name, folder, info, grid, now, sources, grade) in enumerate(rows):
@@ -102,7 +102,7 @@ def event_deconvolution(out, event, arrays, letter=None):
     footer(fig, "Circles: sources, sized by strength after the deconvolution. Red oval: image of one point (ARF) at "
                 f"{100 * bp_params.ARF_CONTOUR:.0f}% of its peak. A source is kept if the stations agree on its waveform "
                 f"(mean correlation of at least {deconvolution.DOT_AGREEMENT:g}). In development.")
-    figure_heading(fig, f"{str(event['time'])[:10]}   M{event['mag']:.1f} {event['place']}   ·   Sources without the smearing",
+    figure_heading(fig, f"{str(event['time'])[:10]}   M{event['mag']:.1f} {event['place']}   ·   {bp_params.SMEARING_REMOVED}",
                    y=1 - 0.075 / height, fontsize=13)
     name = event["id"] + "_deconvolved"
     save(fig, Path(out), name)

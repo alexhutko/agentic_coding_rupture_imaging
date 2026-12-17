@@ -48,6 +48,11 @@ def iso(t):
     return datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
 
+def utc_and_local(t):
+    """The time in UTC and in the host's local time zone (investigator request, 17 December 2026)."""
+    return f"{iso(t)} | {datetime.fromtimestamp(t).astimezone().strftime('%Y-%m-%d %H:%M:%S %Z')}"
+
+
 def ai_usage(info):
     """Price project responses once by response ID. Estimate active model time excluding tool waits."""
     home = Path.home()
@@ -490,7 +495,7 @@ def refresh():
         phase, constraint = info["phase"], info["hold_reason"]
     claude_top = claude_usage.top_lines()
     lines = [
-        f"RUPTURE IMAGING   {iso(now)}",
+        f"RUPTURE IMAGING   {utc_and_local(now)}",
         f"Codex dollars, est.    ${usage['dollars']:.2f} cumulative for {sum(usage['tokens'].values()) / 1e6:.1f} M tokens | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",
         f"Codex time, est.       {split}",
         *claude_top,

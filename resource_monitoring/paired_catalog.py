@@ -427,8 +427,8 @@ def render_event(row, preset, rebuild=False):
             "",
             *(["Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)", ""]
               if (scratch / "rejected_stations.tsv").is_file() else []),
-            *([f"![Sources after the smearing is taken out of the BP images]({name}_deconvolved.png)", "",
-               f"In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF]({name}_deconvolved.pdf)", ""]
+            *([f"![BP smearing removed, beside BP]({name}_deconvolved.png)", "",
+               f"In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF]({name}_deconvolved.pdf)", ""]
               if (scratch / f"{name}_deconvolved.png").is_file() else []),
             f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)" + (f" · [CS]({name}_CS_fig5_arrays.pdf)" if INCLUDE_CS else ""),
             "",

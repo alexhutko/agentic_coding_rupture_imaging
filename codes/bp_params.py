@@ -155,6 +155,8 @@ COLOR_ARF = "#d62728"  # array response curves and contours
 # Red oval on BP maps: contour of the array response function (ARF), the image of a synthetic
 # point source, as a share of its peak power. Investigator decision, December 10, 2026.
 ARF_CONTOUR = 0.25
+# Name of the BP sources after the deconvolution (investigator decision, 17 December 2026).
+SMEARING_REMOVED = "BP smearing removed"
 COLOR_ARF_OVAL = "#e8001c"
 COLOR_SPEED_LINES = ["#7f7f7f", "#7f7f7f", "#7f7f7f"]  # 2, 3, 4 km/s reference lines
 SPEED_LINES = [2.0, 3.0, 4.0]
