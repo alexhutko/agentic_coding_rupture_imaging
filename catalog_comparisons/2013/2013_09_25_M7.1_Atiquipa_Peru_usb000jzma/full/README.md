@@ -14,9 +14,9 @@
 
 Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)
 
-![Sources after the smearing is taken out of the BP images](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_deconvolved.png)
+![BP smearing removed, beside BP](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_deconvolved.png)
 
-In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_deconvolved.pdf)
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_deconvolved.pdf)
 
 Rupture migration by array · [BP](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_BP_fig5_arrays.pdf) · [MUSIC](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_MUSIC_fig5_arrays.pdf) · [CS](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_CS_fig5_arrays.pdf)
 

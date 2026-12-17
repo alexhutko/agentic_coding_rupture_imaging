@@ -14,9 +14,9 @@
 
 Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)
 
-![Sources after the smearing is taken out of the BP images](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_deconvolved.png)
+![BP smearing removed, beside BP](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_deconvolved.png)
 
-In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_deconvolved.pdf)
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_deconvolved.pdf)
 
 Rupture migration by array · [BP](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_BP_fig5_arrays.pdf) · [MUSIC](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_MUSIC_fig5_arrays.pdf) · [CS](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_CS_fig5_arrays.pdf)
 

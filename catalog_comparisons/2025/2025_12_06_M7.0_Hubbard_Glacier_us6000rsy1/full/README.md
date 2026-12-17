@@ -14,9 +14,9 @@
 
 Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)
 
-![Sources after the smearing is taken out of the BP images](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_deconvolved.png)
+![BP smearing removed, beside BP](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_deconvolved.png)
 
-In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_deconvolved.pdf)
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_deconvolved.pdf)
 
 Rupture migration by array · [BP](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_BP_fig5_arrays.pdf) · [MUSIC](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_MUSIC_fig5_arrays.pdf) · [CS](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_CS_fig5_arrays.pdf)
 

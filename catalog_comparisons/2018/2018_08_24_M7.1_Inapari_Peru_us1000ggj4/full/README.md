@@ -14,9 +14,9 @@
 
 Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)
 
-![Sources after the smearing is taken out of the BP images](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_deconvolved.png)
+![BP smearing removed, beside BP](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_deconvolved.png)
 
-In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_deconvolved.pdf)
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_deconvolved.pdf)
 
 Rupture migration by array · [BP](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_BP_fig5_arrays.pdf) · [MUSIC](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_MUSIC_fig5_arrays.pdf) · [CS](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_CS_fig5_arrays.pdf)
 

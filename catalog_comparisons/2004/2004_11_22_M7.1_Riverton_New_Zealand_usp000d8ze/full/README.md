@@ -14,9 +14,9 @@
 
 Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)
 
-![Sources after the smearing is taken out of the BP images](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_deconvolved.png)
+![BP smearing removed, beside BP](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_deconvolved.png)
 
-In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_deconvolved.pdf)
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_deconvolved.pdf)
 
 Rupture migration by array · [BP](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_BP_fig5_arrays.pdf) · [MUSIC](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_MUSIC_fig5_arrays.pdf) · [CS](2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze_CS_fig5_arrays.pdf)
 

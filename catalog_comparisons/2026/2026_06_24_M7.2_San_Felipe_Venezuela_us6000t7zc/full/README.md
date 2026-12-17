@@ -14,9 +14,9 @@
 
 Gray: stations with records that were processed and rejected. [List with the reasons](rejected_stations.tsv)
 
-![Sources after the smearing is taken out of the BP images](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_deconvolved.png)
+![BP smearing removed, beside BP](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_deconvolved.png)
 
-In development: [taking the smearing out of a BP image](../../../../guides/deconvolution.md) · [PDF](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_deconvolved.pdf)
+In development: [BP smearing removed](../../../../guides/deconvolution.md) · [Compared with BP, MUSIC and CS](../../../../validation/bp-smearing-removed/README.md) · [PDF](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_deconvolved.pdf)
 
 Rupture migration by array · [BP](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_BP_fig5_arrays.pdf) · [MUSIC](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_MUSIC_fig5_arrays.pdf) · [CS](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_CS_fig5_arrays.pdf)
 
