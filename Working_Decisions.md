@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-20 03:16 UTC · Waveform download limits
+
+<!-- matched-timeouts 2026-12-13 -->
+For the test week ending 2026-12-13, **5,102, 5,536 and 5,537** of 5,685 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. For individual minutes, doubling returned over 1% more stations in 6 of 6. Changes ranged from 5.2% to 24.6%. [Six minutes and station counts](validation/download-timeouts/README.md)
+
 ## 2026-12-17 · BP smearing removed, the methods first, and the status times
 
 **The deconvolution is called "BP smearing removed" (investigator decision).** The name is used in the guides, the figures and the catalog pages. [Guide](guides/deconvolution.md)
