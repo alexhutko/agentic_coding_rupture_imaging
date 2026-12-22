@@ -328,9 +328,11 @@ def landing_status(summary, limits):
                         break
                     selected.append(continuation)
                 break
-    return ("## Status\n\n```text\n" + "\n".join(selected) + "\n```\n\n"
+    # Investigator decision of 22 December 2026: this project's page opens with the methods; the status follows,
+    # under "Resources & Status". A status at the very top is for projects that are just starting.
+    return ("## Resources & Status\n\n```text\n" + "\n".join(selected) + "\n```\n\n"
             "[Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)\n\n"
-            "## Usage/resource caps\n\n" + amounts + "\n\n"
+            "### Usage caps\n\n" + amounts + "\n\n"
             "**[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. "
             "CPU and RAM allocations account for other users and leave at least 20% of the host free. "
             "The monitor reads edits every minute. [Formatted limits](USAGE_CAP.md) · [PDF](pdfs/USAGE_CAP.pdf)")

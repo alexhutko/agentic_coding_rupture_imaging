@@ -76,7 +76,7 @@ DOCS = (
     "README_prompt",
 )
 # Public study trees may acquire a new page after this module was imported.
-PUBLIC_STUDIES = ("reference_results", "validation", "guides", "paper")
+PUBLIC_STUDIES = ("reference_results", "validation", "guides", "paper", "science")
 
 
 def public_study_document(path):

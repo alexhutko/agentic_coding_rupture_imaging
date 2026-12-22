@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-22 · Scientific questions, and the status below the methods
+
+**The project page opens with the methods, then the scientific questions; the status follows, as "Resources & Status" (investigator decision).** A status at the very top is for projects that are just starting. [Project page](README.md)
+
+**Two questions from the literature, answered with the catalog (investigator request).**
+- Supershear: the rupture speed of 73 strike-slip earthquakes, tested on synthetic ruptures of known speed, and compared with Bao and others (2022). [Supershear](science/supershear/README.md)
+- Megathrust depth and frequency: 104 earthquakes on Slab2, each array imaged in two bands with the same stations, with and without an aftershock calibration, and compared with Yin and Denolle (2021). [Megathrust depth](science/megathrust-depth/README.md)
+
 ## 2026-12-20 03:16 UTC · Waveform download limits
 
 <!-- matched-timeouts 2026-12-13 -->

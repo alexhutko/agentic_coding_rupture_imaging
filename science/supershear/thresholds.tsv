@@ -1,0 +1,4 @@
+measure	threshold_km_s	called at 3.0	called at 3.5	called at 4.0	called at 4.5	called at 5.5
+BP brightest point	3.96	0.0	0.05	0.51	0.82	0.97
+BP front, whole branch	4.63	0.04	0.05	0.11	0.33	0.94
+BP front, later part	6.37	0.03	0.05	0.09	0.15	0.26

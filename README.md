@@ -19,6 +19,13 @@ The four P-wave methods use the same seismograms, and show the path, length and 
 
 AI wrote the programs and these pages, directed by the investigator. All seismograms are public.
 
+## Scientific questions
+
+| Question | Short answer | Compared with |
+|---|---|---|
+| **[Do all large strike-slip earthquakes rupture faster than the S wave?](science/supershear/README.md)** | Not in these images. 3 of 73 strike-slip earthquakes of M7 and larger are clearly faster (Romanche 2016, New Ireland 2019, Mandalay 2025), and 12 may be. BP misses ruptures that are supershear for only part of their length. | Wang, Mori and Koketsu (2016); Bao and others (2022) |
+| **[Do megathrust earthquakes radiate low frequencies shallower, and does it depend on the array?](science/megathrust-depth/README.md)** | Partly, and yes. With the same stations in both bands, the result depends on the array's direction, and arrays along the strike see the high band only 4 km farther down the dip. The 104 earthquakes are on Slab2, with and without an aftershock calibration. | Yin and Denolle (2021) |
+
 <!-- latest -->
 
 ## Latest earthquakes

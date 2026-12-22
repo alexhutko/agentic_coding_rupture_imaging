@@ -162,6 +162,8 @@ This section applies to everything that appears on the investigator's screen: me
 
 These rules belong to this project and come first where they differ from the sections above.
 
+**Landing page.** This project's page opens with the methods and their guides, then the scientific questions. The Status follows under "Resources & Status" (investigator decision, 22 December 2026). A Status at the very top of the page (section 5) is for projects that are just starting.
+
 ### Working on the restart
 
 Use **xhigh as the minimum reasoning effort for every project task**. Use max reasoning effort for validation and iteration. The project default is max so those steps keep the requested setting. Check the effective setting in the active turn at handoff. A client setting can override the repository default. If the turn is below xhigh, stop project development until the requested setting is in effect. Record actual model usage separately from forecasts.

@@ -1,0 +1,74 @@
+event	M	front arrays	front median	front low	front high	dot arrays	late arrays	class	Bao et al. 2022	late median	late low	late high	dot median	dot low	dot high	verdict	name
+2000_02_25_M7.1_Vanuatu_region_usp0009nxg	7.1	2	2.16	1.97	2.34	0	1	below the S-wave speed								not shown	Vanuatu region
+2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	7.6	2	2.64	1.83	3.45	0	2	below the S-wave speed		4.3	1.38	7.22				not shown	89 km E of Luwuk, Indonesia
+2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0	7.9	4	3.7	3.22	4.26	2	2	uncertain		2.1	1.92	2.28	4.09	3.53	4.66	possibly supershear	South Indian Ocean
+2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	7.5	2	2.25	1.91	2.6	1	0	below the S-wave speed								not shown	155 km E of Kendari, Indonesia
+2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm	7.8	2	3.24	2.72	3.75	2	2	below the S-wave speed	Kunlun	3.79	3.12	4.45	2.95	2.79	3.1	not shown	Southern Qinghai, China
+2001_12_12_M7.1_South_of_Australia_usp000aufx	7.1	3	2.83	2.04	6.11	2	2	uncertain		4.73	2.34	7.13	2.34	1.68	3.0	not shown	south of Australia
+2002_10_10_M7.6_Manokwari_Indonesia_usp000be54	7.6	3	2.84	2.02	3.04	3	2	below the S-wave speed		3.66	3.15	4.17	2.78	2.05	4.91	not shown	102 km SSE of Manokwari, Indonesia
+2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj	7.9	5	3.75	2.27	3.8	5	3	uncertain	Denali	4.43	3.4	4.87	2.38	1.96	2.63	not shown	Denali, Alaska
+2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	7.6	5	3.52	3.32	4.1	5	5	uncertain		2.96	2.73	3.82	3.58	3.32	3.84	not shown	Carlsberg Ridge
+2003_08_04_M7.6_Scotia_Sea_usp000c41f	7.6	2	2.27	1.51	3.03	2	1	below the S-wave speed					2.51	2.5	2.51	not shown	Scotia Sea
+2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks	7.3	3	1.95	1.79	3.45	0	3	below the S-wave speed		1.97	1.52	4.86				not shown	Near the south coast of Papua, Indonesia
+2004_12_23_M8.1_Tasman_Sea_usp000db93	8.1	2	4.45	3.8	5.1	2	2	supershear		6.53	4.61	8.45	2.91	0.57	5.25	not shown	2004 Tasman Sea Earthquake
+2005_06_15_M7.2_Big_Lagoon_California_usp000dt25	7.2	4	1.05	0.79	1.44	1	0	below the S-wave speed								not shown	153 km W of Big Lagoon, California
+2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc	7.2	5	2.87	2.07	3.14	2	4	below the S-wave speed		6.0	4.04	9.58	3.66	2.29	5.03	not shown	Nicobar Islands, India region
+2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd	7.4	3	3.1	1.53	4.25	1	3	uncertain		1.49	1.3	6.05				not shown	east of the South Sandwich Islands
+2006_08_20_M7.0_Scotia_Sea_usp000erc2	7.0	4	3.08	2.47	3.73	1	2	below the S-wave speed		3.47	2.3	4.64				not shown	Scotia Sea
+2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv	7.0	5	4.35	3.83	5.14	2	4	supershear		5.24	3.92	6.1	4.9	4.57	5.24	possibly supershear	South Sandwich Islands region
+2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x	7.0	6	3.42	1.26	5.57	2	3	uncertain		5.6	1.15	9.08	5.47	1.36	9.57	possibly supershear	Kermadec Islands region
+2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	7.3	4	4.04	3.19	4.98	4	4	uncertain	Swan Islands 2009	4.96	3.58	5.73	1.9	1.65	2.84	not shown	46 km NW of Guanaja, Honduras
+2010_01_12_M7.0_Leogane_Haiti_usp000h60h	7.0	3	3.37	1.64	3.55	1	2	uncertain		3.35	3.23	3.47				not shown	10 km SE of Léogâne, Haiti
+2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu	7.0	7	2.43	2.24	3.36	4	6	below the S-wave speed		2.46	2.04	3.49	3.1	1.75	6.91	not shown	70 km SE of Katsuren-haebaru, Japan
+2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652	7.2	2	3.24	0.71	5.78	0	0	uncertain								not shown	The 2010 Sierra El Mayor, B.C., Mexico Earthquake
+2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb	7.5	7	2.36	1.48	2.72	4	3	below the S-wave speed		8.21	5.49	13.18	6.16	3.78	9.33	possibly supershear	Nicobar Islands, India region
+2010_06_16_M7.0_Biak_Indonesia_usp000he3f	7.0	2	5.45	3.12	7.79	1	1	uncertain	Papua 2010							possibly supershear	121 km SSE of Biak, Indonesia
+2010_09_03_M7.0_Methven_New_Zealand_usp000hk46	7.0	5	2.7	2.7	3.32	2	4	below the S-wave speed		4.14	2.77	10.27	3.81	2.6	5.03	not shown	19 km NE of Methven, New Zealand
+2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp	7.0	5	2.98	1.07	7.29	3	3	uncertain		6.82	0.89	8.98	0.88	0.67	9.63	not shown	177 km ESE of Ishinomaki, Japan
+2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar	7.2	4	2.0	1.45	2.84	2	2	below the S-wave speed		3.29	1.58	5.0	2.6	1.9	3.3	not shown	off the west coast of northern Sumatra
+2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag	7.1	5	4.03	2.79	4.68	4	2	uncertain		4.85	2.94	6.77	1.54	1.17	4.37	not shown	125 km W of Port-Vila, Vanuatu
+2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb	8.2	6	1.82	1.56	2.01	5	4	below the S-wave speed		1.79	1.22	2.48	1.76	1.75	1.85	not shown	2012 Wharton Basin Aftershock
+2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	8.6	7	2.55	2.04	2.64	4	7	below the S-wave speed		2.91	2.7	3.0	2.58	2.02	2.89	not shown	Wharton Basin
+2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6	7.0	3	2.87	2.4	3.39	3	3	below the S-wave speed		1.92	1.71	1.94	2.5	1.29	4.97	not shown	69 km ENE of San Luis, Mexico
+2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr	7.5	5	3.92	3.48	4.0	4	3	supershear	Craig	3.92	3.1	5.87	3.41	3.26	3.8	not shown	110 km SW of Edna Bay, Alaska
+2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j	7.1	5	2.79	2.77	3.98	2	3	uncertain		3.16	2.56	3.48	3.2	2.29	4.1	not shown	32 km SE of Lata, Solomon Islands
+2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9	7.3	4	3.49	3.03	4.25	2	4	uncertain	South Sandwich 2013	2.93	2.16	3.69	2.06	1.97	2.14	not shown	South Sandwich Islands region
+2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	7.7	8	3.27	3.04	3.77	8	5	uncertain		2.66	2.05	3.95	2.73	2.62	3.5	not shown	113 km NW of Bela, Pakistan
+2013_11_17_M7.7_Scotia_Sea_usb000l0gq	7.7	6	2.61	2.49	2.75	5	6	below the S-wave speed		2.99	2.38	3.58	2.64	2.25	2.78	not shown	Scotia Sea
+2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn	7.0	4	2.32	2.02	2.88	2	3	below the S-wave speed		4.58	1.44	11.6	2.33	2.12	2.54	not shown	Falkland Islands region
+2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	7.6	6	1.85	1.26	2.21	4	3	below the S-wave speed		0.72	0.69	2.76	3.61	0.69	8.45	not shown	93 km SSE of Kirakira, Solomon Islands
+2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q	7.1	9	3.27	3.13	3.39	7	7	below the S-wave speed		3.59	3.39	4.99	3.13	2.88	3.3	not shown	northern Mid-Atlantic Ridge
+2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7	7.0	3	5.39	2.68	9.14	1	1	uncertain								possibly supershear	southern Mid-Atlantic Ridge
+2015_12_07_M7.2_Murghob_Tajikistan_us100044k6	7.2	9	2.62	2.53	3.07	8	8	below the S-wave speed		3.05	2.82	3.35	2.93	2.54	3.11	not shown	104 km W of Murghob, Tajikistan
+2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y	7.8	7	3.0	2.55	3.33	4	4	below the S-wave speed		2.96	2.49	3.69	2.82	2.34	3.75	not shown	southwest of Sumatra, Indonesia
+2016_04_15_M7.0_Kumamoto_Japan_us20005iis	7.0	8	2.61	2.19	3.12	6	5	below the S-wave speed		2.68	1.98	3.05	2.34	2.23	2.77	not shown	6 km ESE of Kumamoto, Japan
+2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h	7.2	6	1.98	1.73	2.67	3	4	below the S-wave speed		2.17	1.43	3.27	1.5	1.18	1.67	not shown	southeast of the Loyalty Islands
+2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6	7.1	5	5.31	4.46	6.17	1	1	supershear	Romanche 2016							supershear	north of Ascension Island
+2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	7.7	8	2.87	2.77	2.95	8	8	below the S-wave speed	Komandorski 2017	2.81	2.63	3.21	2.54	2.14	2.69	not shown	Komandorskiye Ostrova, Russia region
+2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy	7.5	6	3.69	3.45	3.9	5	3	uncertain	Swan Islands 2018	3.84	2.97	4.3	3.21	2.18	4.04	not shown	203 km NNE of Barra Patuca, Honduras
+2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3	7.9	11	1.97	1.12	2.68	7	6	below the S-wave speed		0.96	0.89	3.15	1.2	1.08	1.3	not shown	261 km SE of Chiniak, Alaska
+2018_09_28_M7.5_Palu_us1000h3p4	7.5	7	3.61	3.1	4.74	6	4	uncertain	Palu	1.63	1.6	3.19	3.22	2.96	3.96	not shown	Palu, Indonesia
+2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw	7.3	10	4.64	3.07	5.41	2	5	uncertain		4.82	4.71	6.61	5.37	4.35	6.39	possibly supershear	187 km SE of Ust’-Kamchatsk Staryy, Russia
+2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	7.6	5	3.9	3.73	4.57	5	5	supershear		4.97	3.4	4.98	3.97	3.6	4.66	supershear	48 km NE of Kokopo, Papua New Guinea
+2019_07_06_M7.1_Ridgecrest_ci38457511	7.1	2	5.34	2.47	8.21	0	1	uncertain								possibly supershear	Ridgecrest Earthquake Sequence
+2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv	7.2	6	3.92	3.26	4.43	2	3	uncertain		4.95	2.35	7.46	8.3	7.5	9.09	possibly supershear	155 km SSE of Sofifi, Indonesia
+2020_01_28_M7.7_Lucea_Jamaica_us60007idc	7.7	4	2.59	2.25	2.73	4	4	below the S-wave speed	Caribbean 2020	2.44	2.12	3.14	3.22	1.53	4.75	not shown	123 km NNW of Lucea, Jamaica
+2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n	7.4	8	4.37	3.13	5.22	5	5	uncertain		4.36	1.8	4.36	2.05	1.57	5.47	not shown	south of the Kermadec Islands
+2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	7.6	7	1.66	1.51	2.7	4	4	below the S-wave speed		3.15	1.69	6.8	1.73	1.27	2.19	not shown	2020 Sand Point, Alaska Earthquake
+2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl	7.3	6	3.03	1.62	4.17	5	6	uncertain		3.07	1.97	3.61	1.07	0.96	3.17	not shown	182 km NE of Gisborne, New Zealand
+2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r	7.3	8	3.3	2.85	3.43	5	5	below the S-wave speed		2.58	2.36	6.6	3.02	2.98	3.55	not shown	Southern Qinghai, China
+2021_08_14_M7.2_Nippes_Haiti_us6000f65h	7.2	4	2.32	1.77	2.73	2	1	below the S-wave speed					1.77	1.22	2.31	not shown	Nippes, Haiti
+2021_12_14_M7.3_Flores_Sea_us6000gc2a	7.3	6	3.39	2.61	3.84	3	6	uncertain		2.83	2.28	3.52	4.28	1.72	6.01	possibly supershear	Flores Sea
+2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	7.0	6	3.83	3.31	4.48	1	2	uncertain		5.63	4.76	6.5				not shown	156 km NW of Tobelo, Indonesia
+2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa	7.5	6	3.86	2.73	5.13	4	3	uncertain		1.71	1.63	5.47	2.98	2.18	4.02	not shown	Elbistan, Türkiye
+2023_02_06_M7.8_Pazarcik_us6000jllz	7.8	7	2.56	2.47	2.98	6	6	below the S-wave speed		2.88	2.74	3.34	3.12	2.86	3.22	not shown	Pazarcik earthquake, Kahramanmaras earthquake sequence
+2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	7.0	4	4.1	2.6	6.01	2	3	uncertain		6.09	2.19	8.2	2.96	2.17	3.75	not shown	2024 Offshore Cape Mendocino, California Earthquake
+2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl	7.6	4	2.55	2.3	3.15	4	4	below the S-wave speed		2.28	1.8	3.92	1.58	1.4	1.88	not shown	210 km SSW of George Town, Cayman Islands
+2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s	7.7	6	4.55	4.1	5.15	6	6	supershear		6.04	5.42	7.01	5.13	3.98	5.91	supershear	Mandalay, Myanmar
+2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y	7.3	10	2.83	1.74	3.92	2	3	uncertain		4.6	1.66	19.74	9.5	5.3	13.7	possibly supershear	2025 Sand Point, Alaska Earthquake
+2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq	7.5	6	4.22	2.22	5.78	3	4	uncertain		4.86	1.7	11.53	2.44	2.15	9.95	not shown	2025 Southern Drake Passage Earthquake
+2025_10_10_M7.6_Drake_Passage_us6000rgf4	7.6	6	2.34	2.17	2.74	5	4	below the S-wave speed		2.67	1.72	3.65	1.58	1.27	2.63	not shown	Drake Passage
+2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	7.0	9	2.84	2.78	2.93	4	5	below the S-wave speed		2.83	2.18	5.67	3.41	2.23	4.87	not shown	2025 Hubbard Glacier Earthquake
+2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc	7.2	3	3.37	3.17	3.39	3	2	uncertain		3.3	3.19	3.41	3.33	3.29	3.39	not shown	20 km E of San Felipe, Venezuela
+2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k	7.7	5	2.61	2.52	2.74	0	4	below the S-wave speed		1.83	1.57	2.75				not shown	10 km WSW of Pitaloza Arriba, Panama
+2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5	7.4	12	3.3	2.82	3.81	5	7	uncertain		4.05	3.81	5.64	3.99	3.92	7.46	possibly supershear	295 km ESE of Attu Station, Alaska
