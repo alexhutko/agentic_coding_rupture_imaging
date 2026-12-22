@@ -24,7 +24,7 @@ AI wrote the programs and these pages, directed by the investigator. All seismog
 | Question | Short answer | Compared with |
 |---|---|---|
 | **[Do all large strike-slip earthquakes rupture faster than the S wave?](science/supershear/README.md)** | Not in these images. 3 of 73 strike-slip earthquakes of M7 and larger are clearly faster (Romanche 2016, New Ireland 2019, Mandalay 2025), and 12 may be. BP misses ruptures that are supershear for only part of their length. | Wang, Mori and Koketsu (2016); Bao and others (2022) |
-| **[Do megathrust earthquakes radiate low frequencies shallower, and does it depend on the array?](science/megathrust-depth/README.md)** | Partly, and yes. With the same stations in both bands, the result depends on the array's direction, and arrays along the strike see the high band only 4 km farther down the dip. The 104 earthquakes are on Slab2, with and without an aftershock calibration. | Yin and Denolle (2021) |
+| **[Do megathrust earthquakes radiate low frequencies shallower, and does it depend on the array?](science/megathrust-depth/README.md)** | Yes, a little. With the same stations in both bands, BP smearing removed and CS put the high band 2–4 km deeper, as the paper found. BP smearing removed puts it 6–7 km farther down the dip from every direction; BP, MUSIC and CS depend on the array's side. 104 earthquakes on Slab2, with and without an aftershock calibration. | Yin and Denolle (2021) |
 
 <!-- latest -->
 
@@ -68,14 +68,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-22 19:00:00 UTC | 2026-12-22 19:00:00 UTC
+RUPTURE IMAGING   2026-12-22 19:10:00 UTC | 2026-12-22 19:10:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $369.21 cumulative for 1084.0 M tokens | since 2026-12-08 |
+Claude, at API prices  $370.77 cumulative for 1086.3 M tokens | since 2026-12-08 |
                        Opus 5.5
-Claude time, est.      xhigh 5.20 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 35% | weekly 15% | read 2026-12-22 18:45 UTC (18:45 UTC)
+Claude time, est.      xhigh 5.24 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
+Claude current limits: 5-hour 37% | weekly 15% | read 2026-12-22 19:09 UTC (19:09 UTC)
 Phase                  Whole-catalog test of the agreement test and the new dot rule
                        for BP and CS (investigator decision of December 11).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0

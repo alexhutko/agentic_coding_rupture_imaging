@@ -1,71 +1,62 @@
 # Do megathrust earthquakes radiate low frequencies shallower, and does it depend on the array?
 
-**Partly, and yes.** The comparison Yin and Denolle made puts the high band deeper than the low band, by about 2 km in 72% of 40 earthquakes. With the same stations in both bands, two effects of the imaging dominate, and both depend on where the array is:
+**Yes, a little, and for three of the four methods the answer depends on the array.** With the same stations in both bands, the two methods that remove smearing put the high band (0.25–1 Hz) 2–4 km deeper on the slab than the low band (0.05–0.25 Hz). That is the sign [Yin and Denolle (2021)](https://doi.org/10.1029/2021AV000413) report.
 
-- **A wider spread.** The low band spreads about 15 km more along the dip. Slabs steepen with depth, so the low band's average depth comes out deeper.
-- **A shift away from the array.** Relative to the low band, the high band lies away from the array: up the dip for arrays on the landward side, down the dip for arrays on the trench side.
+- **BP smearing removed gives the same answer from every direction.** Its high band lies 6–7 km farther down the dip than its low band, whether the array is landward, along the strike or on the trench side.
+- **BP, MUSIC and CS depend on the direction.** Their high band moves away from the array: for BP, from 5 km up the dip (arrays landward) to 11 km down the dip (arrays on the trench side).
+- **Plain BP in a 10 s window gives the opposite sign** (high band 3 km shallower). The low band spreads 15 km more along the dip, and slabs steepen with depth, so its average depth comes out deeper. With a 40 s window for the low band (the same number of cycles), the spreads match and the difference is −0.2 km.
 
-Arrays along the strike avoid both effects. There, the high band is 4 km farther down the dip than the low band (1 to 11 km). That is the sign Yin and Denolle report, but it is small: one point already smears over 10–20 km in the high band, and several times more in the low band.
-
-**The paper.** [Yin and Denolle (2021)](https://doi.org/10.1029/2021AV000413) placed the peaks of the EarthScope BP images of 245 shallow subduction earthquakes on [Slab2](https://doi.org/10.1126/science.aat4723). They compared the low band from the GSN (0.05–0.25 Hz) with the high band from three regional arrays (0.25–1 Hz), and found the high band deeper for most earthquakes. They explain this with the free surface, using rupture simulations. The two bands came from different stations.
+**The paper.** Yin and Denolle placed the peaks of the EarthScope BP images of 245 shallow subduction earthquakes on [Slab2](https://doi.org/10.1126/science.aat4723). They compared the low band from the GSN (0.05–0.25 Hz) with the high band from three regional arrays (0.25–1 Hz), and found the high band deeper for most earthquakes. They explain this with the free surface, using rupture simulations. Their two bands came from different stations.
 
 ## How it was tested
 
 1. **The earthquakes:** 104 megathrust earthquakes of M7 and larger. The rule: depth at most 70 km and within 20 km of the Slab2 interface, and a thrust plane within 45° of the slab strike and 20° of its dip. The slab model is [Slab2](https://doi.org/10.5066/F7PV6JNV), the newest USGS release found (2018).
-2. **Same stations, two bands:** every published array of grade A or B, plus the GSN array, 629 arrays in all. Each was imaged at 0.05–0.25 Hz and at 0.25–1 Hz with the published stations, P shifts, polarities and weights, the same 10 s window and the same 4 km grid. Only the band changes. The high-band reruns reproduce the published dots within 1.7 km (median).
-3. **Depth:** the dots (one per second, as in the catalog) are placed on Slab2 and averaged with their height as weight. This is the "BP centroid depth" of Yin and Denolle.
+2. **Same stations, two bands, four methods:** every published array of grade A or B, plus the GSN array: 629 arrays. Each was imaged with BP, BP smearing removed, MUSIC and CS, with the published stations, P shifts, polarities and weights and the same 4 km grid. Three runs per array: the high band in a 10 s window, and the low band in a 10 s and in a 40 s window. All 1,887 runs finished.
+3. **Depth:** the dots (one per second, as in the catalog; for BP smearing removed, its kept sources weighted by strength) are placed on Slab2 and averaged with their height as weight. This is the "BP centroid depth" of Yin and Denolle. Distance down the dip is measured the same way. Unlike depth, it does not move when the spread widens.
 4. **Calibration:** 209 arrays located at least one nearby earthquake. The mean shift from its apparent to its catalog position is applied to both bands.
 5. **Direction:** the angle between the array's direction and the slab's downdip direction at the epicenter.
 
-![High against low band, on the same stations and as Yin and Denolle compared them](depth_bands.png)
+![Four methods, high against low band](methods.png)
 
-*One point per array, left and middle; one per earthquake, right. Above the line: the high band is deeper.*
+*Median over earthquakes of high minus low band, with its 95% range from resampling the earthquakes; each earthquake counts once, as the mean of its arrays. Left: low band in the 10 s window of the high band. Right: low band in a 40 s window.*
 
 ## Results
 
-| Comparison | High minus low band, median over earthquakes | 95% range | High band deeper |
-|---|---:|---:|---:|
-| **As Yin and Denolle:** regional high band, GSN low band (40 earthquakes) | +2.1 km | 0.8 to 4.3 | 72% |
-| GSN in both bands (40) | +3.6 km | 0.6 to 6.8 | 70% |
-| Regional array in both bands, BP (103) | −3.0 km | −4.9 to −1.7 | 29% |
-| Regional array in both bands, MUSIC (103) | +0.2 km | −0.7 to 0.8 | 52% |
-| Regional arrays on the landward side (91) | −4.6 km | −7.5 to −2.8 | 26% |
-| Regional arrays along the strike (89) | +0.4 km | −0.2 to 2.1 | 56% |
-| Regional arrays on the trench side (56) | −3.5 km | −7.4 to −0.1 | 36% |
+| High minus low band, median (95% range), km | BP | BP smearing removed | MUSIC | CS |
+|---|---:|---:|---:|---:|
+| Depth, same regional array (103–104 earthquakes) | −3.0 (−4.9 to −1.7) | **+2.1** (0.6 to 3.3) | +0.2 (−0.7 to 0.8) | **+2.8** (1.6 to 5.0) |
+| Same, low band in a 40 s window | −0.2 (−2.1 to 0.8) | **+2.1** (0.6 to 3.4) | +1.0 (−0.4 to 1.9) | **+4.0** (2.5 to 5.4) |
+| Down the dip, arrays landward (91–95) | −4.9 (−11.4 to 1.7) | **+6.4** (3.5 to 10.3) | +0.4 (−2.3 to 3.6) | +6.0 (2.0 to 14.1) |
+| Down the dip, arrays along the strike (89–91) | +4.4 (1.0 to 10.6) | **+7.4** (2.9 to 12.1) | +5.0 (1.4 to 9.5) | +8.1 (3.6 to 17.7) |
+| Down the dip, arrays on the trench side (56–58) | +10.9 (4.8 to 17.7) | +5.7 (−4.6 to 12.0) | +12.4 (5.1 to 16.4) | +17.8 (5.4 to 27.5) |
+| Spread down the dip, same regional array | −15.4 | −5.6 | −14.3 | −8.0 |
+| Depth, GSN in both bands (30–40) | +3.6 (0.6 to 6.6) | not run | +0.3 (−0.9 to 2.1) | +0.2 (−1.0 to 4.7) |
+| Depth, as Yin and Denolle: regional high, GSN low (40) | +2.1 (0.9 to 4.5) | not run | +1.1 (−0.1 to 2.7) | +3.5 (0.4 to 6.1) |
 
-*Each earthquake counts once, as the mean of its arrays. 95% range: from resampling the earthquakes.*
+*Positive: the high band is deeper, or farther down the dip. Low band in the 10 s window unless stated. BP smearing removed does not use the stacking window, so its two depth rows are the same; the program does not run it for the GSN.*
 
-![The difference between the bands against the direction of the array](direction.png)
+![Distance down the dip against the direction of the array, for each method](direction_methods.png)
 
-*Left: depth on the slab. Right: distance down the dip, which a wider spread does not move. The black line is the median per 30°.*
-
-| Distance down the dip, high minus low band | Median | 95% range |
-|---|---:|---:|
-| Regional arrays on the landward side | −4.9 km | −11.4 to 1.7 |
-| Regional arrays along the strike | **+4.4 km** | 1.0 to 10.6 |
-| Regional arrays on the trench side | +10.9 km | 4.8 to 17.7 |
-| GSN | +6.6 km | 0.6 to 14.9 |
-| Spread down the dip, all regional arrays | −15.4 km | −17.5 to −12.7 |
+*One gray point per regional array; colored: median per 30° with its 95% range. Left end of each panel: the array lies landward of the epicenter; right end: on the trench side.*
 
 ![Four earthquakes in two bands](maps.png)
 
-*Each panel shows one array in both bands. Gray lines: Slab2 depth.*
+*BP only. Each panel shows one array in both bands. Gray lines: Slab2 depth.*
 
 ## Calibration
 
-| Regional arrays | Earthquakes | High minus low depth | 95% range |
-|---|---:|---:|---:|
-| With a calibration, before the shift | 64 | −0.6 km | −3.4 to 1.0 |
-| With a calibration, after the shift | 64 | −1.0 km | −3.5 to 1.8 |
-| Without a calibration | 87 | −3.4 km | −5.0 to −2.3 |
+| Depth, high minus low band, regional arrays | Earthquakes | BP | BP smearing removed | MUSIC | CS |
+|---|---:|---:|---:|---:|---:|
+| With a calibration, after the shift | 64–65 | −1.0 km | +1.7 km | −0.1 km | +3.3 km |
+| Without a calibration | 87–90 | −3.4 km | +1.8 km | +0.3 km | +2.6 km |
 
-The shift moves both bands together, so it hardly changes their difference. The arrays with a calibration show a smaller difference. They are different arrays, though (those that recorded nearby earthquakes well), so this is not a test of the calibration itself. No array of the catalog has passed the full P-time correction (SEBP), so only the shift is used.
+The shift moves both bands together, so it hardly changes their difference. For the two methods that remove smearing, the result is the same with and without a calibration. The arrays with a calibration are different arrays (those that recorded nearby earthquakes well), so this is not a test of the calibration itself. No array of the catalog has passed the full P-time correction (SEBP), so only the shift is used.
 
 ## Limits
 
-- The 10 s window is short for the low band (periods of 4 to 20 s). It is the same in both bands on purpose. Yin and Denolle used the EarthScope products, which have their own windows.
-- The high band from the GSN is sparse and aliased. The GSN result has the widest range.
-- A position is given the depth of Slab2 below it. BP itself cannot tell depth.
-- By magnitude: M7.0–7.5 −4.0 km, M7.5–8.0 −0.9 km, M8 and larger −0.6 km (16 earthquakes).
+- **The differences are small next to the resolution.** BP smearing removed smears one point over 13 km in the high band and 62 km in the low band (medians over 589 arrays). A 2 km difference in depth is an average over about 100 earthquakes, not something one image shows.
+- **CS has the widest ranges** in the direction rows, and its trench-side difference (+18 km) is larger than its along-strike one. Part of its result may still be the array effect seen in BP and MUSIC.
+- **The high band from the GSN is sparse and aliased.** The GSN rows have the fewest earthquakes and the widest ranges.
+- **Depth comes from Slab2.** A position is given the depth of Slab2 below it. BP itself cannot tell depth.
 
-[All comparisons](summary.tsv) · [Print this page](../../pdfs/science/megathrust-depth/README.pdf)
+[All comparisons, four methods and both low-band windows](summary_methods.tsv) · [Print this page](../../pdfs/science/megathrust-depth/README.pdf)

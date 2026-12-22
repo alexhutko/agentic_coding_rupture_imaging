@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-22 · Megathrust depth with all four methods
+
+**All four P-wave methods, not BP alone (investigator request).** The 629 arrays were rerun with BP, BP smearing removed, MUSIC and CS: the high band in a 10 s window, and the low band in a 10 s and a 40 s window (1,887 runs, none failed). Result: BP smearing removed and CS put the high band 2–4 km deeper, the sign Yin and Denolle report. BP smearing removed puts it 6–7 km farther down the dip from every direction; BP, MUSIC and CS depend on the array's side. BP's opposite sign in the 10 s window comes from the low band's wider spread and disappears in the 40 s window (−3.0 km becomes −0.2 km). [Megathrust depth](science/megathrust-depth/README.md)
+
+**Supershear: segments, all four methods, a single good array can suffice (investigator request).** Pending: the synthetic test of every strike-slip array with slow ruptures and ruptures that turn supershear after 50 km is running. [Supershear](science/supershear/README.md)
+
 ## 2026-12-22 · Scientific questions, and the status below the methods
 
 **The project page opens with the methods, then the scientific questions; the status follows, as "Resources & Status" (investigator decision).** A status at the very top is for projects that are just starting. [Project page](README.md)
