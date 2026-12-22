@@ -61,14 +61,14 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-22 15:40:00 UTC | 2026-12-22 15:40:00 UTC
+RUPTURE IMAGING   2026-12-22 15:50:00 UTC | 2026-12-22 15:50:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $343.23 cumulative for 984.7 M tokens | since 2026-12-08 | Opus
-                       5.5
-Claude time, est.      xhigh 4.71 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 6% | weekly 11% | read 2026-12-22 15:38 UTC (15:38 UTC)
+Claude, at API prices  $348.62 cumulative for 1004.0 M tokens | since 2026-12-08 |
+                       Opus 5.5
+Claude time, est.      xhigh 4.83 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
+Claude current limits: 5-hour 12% | weekly 12% | read 2026-12-22 15:49 UTC (15:49 UTC)
 Phase                  Whole-catalog test of the agreement test and the new dot rule
                        for BP and CS (investigator decision of December 11).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
