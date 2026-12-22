@@ -1,11 +1,11 @@
-RUPTURE IMAGING   2026-12-22 21:00:00 UTC | 2026-12-22 21:00:00 UTC
+RUPTURE IMAGING   2026-12-22 21:10:00 UTC | 2026-12-22 21:10:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $376.57 cumulative for 1103.6 M tokens | since 2026-12-08 |
                        Opus 5.5
 Claude time, est.      xhigh 5.41 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 44% | weekly 16% | read 2026-12-22 20:30 UTC (20:30 UTC)
+Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-22 21:02 UTC (21:02 UTC)
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
@@ -75,7 +75,7 @@ Active time            9.54 h, of which 2.83 h thinking (running commands not
 Cost at API prices     $376.57 for 1103.6 million tokens (input 0.01 M, output 3.21 M,
             cache read 1087.76 M, cache write 12.63 M), at published prices
 Commands run           2,857
-5-hour limit           44% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+5-hour limit           0% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           16% used now | highest 89% | 2.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
