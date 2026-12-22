@@ -6,18 +6,18 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-22 19:50:01 UTC | 2026-12-22 19:50:01 UTC
+RUPTURE IMAGING   2026-12-22 20:00:00 UTC | 2026-12-22 20:00:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $374.03 cumulative for 1095.6 M tokens | since 2026-12-08 |
+Claude, at API prices  $374.13 cumulative for 1096.0 M tokens | since 2026-12-08 |
                        Opus 5.5
 Claude time, est.      xhigh 5.34 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 41% | weekly 16% | read 2026-12-22 19:42 UTC (19:42 UTC)
+Claude current limits: 5-hour 42% | weekly 16% | read 2026-12-22 19:52 UTC (19:52 UTC)
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
-Local CPU              1254.0220 core-h | now 34.1 busy | peak 63.2 | cap 40
+Local CPU              1255.2837 core-h | now 1.0 busy | peak 63.2 | cap 40
 CPU allocation         36 reserved (36 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -77,17 +77,17 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-22 19:42 UTC
+Period                 2026-12-08 18:11 UTC to 2026-12-22 19:52 UTC
 Active time            9.48 h, of which 2.80 h thinking (running commands not
             included)
-Cost at API prices     $374.03 for 1095.6 million tokens (input 0.01 M, output 3.18 M,
-            cache read 1079.85 M, cache write 12.58 M), at published prices
-Commands run           2,832
-5-hour limit           41% used now | highest 100% | 2.3 h above 80% since 2026-12-10
+Cost at API prices     $374.13 for 1096.0 million tokens (input 0.01 M, output 3.18 M,
+            cache read 1080.26 M, cache write 12.58 M), at published prices
+Commands run           2,834
+5-hour limit           42% used now | highest 100% | 2.3 h above 80% since 2026-12-10
 Weekly limit           16% used now | highest 89% | 2.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / xhigh              5.34            1.63             $232.01    1,723
+opus-5-5 / xhigh              5.34            1.63             $232.11    1,725
 opus-5-5 / high               4.05            1.13             $142.03    1,071
 haiku-5-5 / medium            0.09            0.04            no price       38
 
