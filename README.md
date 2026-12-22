@@ -58,17 +58,17 @@ Each page starts with maps from the three methods, summed over the whole rupture
 
 <!-- live -->
 
-## Status
+## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-22 16:00:00 UTC | 2026-12-22 16:00:00 UTC
+RUPTURE IMAGING   2026-12-22 16:10:00 UTC | 2026-12-22 16:10:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $348.93 cumulative for 1005.0 M tokens | since 2026-12-08 |
+Claude, at API prices  $355.28 cumulative for 1029.0 M tokens | since 2026-12-08 |
                        Opus 5.5
-Claude time, est.      xhigh 4.84 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 13% | weekly 12% | read 2026-12-22 15:59 UTC (15:59 UTC)
+Claude time, est.      xhigh 4.96 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
+Claude current limits: 5-hour 19% | weekly 13% | read 2026-12-22 16:06 UTC (16:06 UTC)
 Phase                  Whole-catalog test of the agreement test and the new dot rule
                        for BP and CS (investigator decision of December 11).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -84,7 +84,7 @@ Current constraint     Rule changes wait for the investigator's decisions
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
 
-## Usage/resource caps
+### Usage caps
 
 AI budget **$1,000** · CPUs **40** · RAM **500 GB** · Project disk **600 GB**
 
