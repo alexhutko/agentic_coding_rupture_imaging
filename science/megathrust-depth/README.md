@@ -39,9 +39,21 @@
 
 *One gray point per regional array; colored: median per 30° with its 95% range. Left end of each panel: the array lies landward of the epicenter; right end: on the trench side.*
 
-![Four earthquakes in two bands](maps.png)
+### Maps: one earthquake seen from both sides
 
-*BP only. Each panel shows one array in both bands. Gray lines: Slab2 depth.*
+![Nepal 2015 and Mentawai 2010, each seen from a landward array and from an array on the trench side, four methods](maps_both_sides.png)
+
+*Each row: one array, the same stations in both bands. Blue: 0.05–0.25 Hz; red: 0.25–1 Hz; both in the 10 s window. Dots: the dots of the tables above (size: strength); crosses: their strength-weighted mean. Shading: the stack summed over the rupture, in the color of its band and scaled to its own peak: BP behind BP and behind BP smearing removed (the image the smearing is taken out of), the MUSIC pseudo-spectrum behind MUSIC. CS has no stack. Thin line: 50% of the peak. Gray: Slab2 depth; dashed purple: trench. Numbers: high minus low band, as in the tables. The two earthquakes are those whose smaller array has the most stations, among the earthquakes measured by all four methods from both sides.*
+
+- **The low-band BP stack stretches toward the array.** At Nepal it runs north–south for the array in Alaska and northeast–southwest for the array in Africa. BP's low-band dots follow it, so BP gives −11 km down the dip from one side and +6 km from the other.
+- **BP smearing removed draws the dots in.** At Nepal it gives +8 and +7 km from the two sides. At Mentawai it gives −13 and −18 km: the same sign from both sides, but up the dip.
+- **CS can swing on a few dots.** Its −162 km for the Mentawai trench-side array rests on only 7 low-band dots, and 3 of them, 90–108 km deep on Slab2, hold 72% of their strength.
+
+### Maps: the largest arrays
+
+![Kamchatka 2025, Chignik 2021, Iquique 2014 and Illapel 2015 from their largest arrays, four methods](maps_large.png)
+
+*Same symbols. The four earthquakes of M8.2 and larger with the largest arrays (1,048–1,535 stations). All four methods put the high band farther down the dip at Kamchatka (17–26 km), Iquique (9–46 km) and Illapel (30–63 km).*
 
 ## Calibration
 
