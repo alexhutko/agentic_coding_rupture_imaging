@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-23 00:40:00 UTC | 2026-12-23 00:40:00 UTC
+RUPTURE IMAGING   2026-12-23 00:50:00 UTC | 2026-12-23 00:50:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -16,7 +16,7 @@ Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-22 22:01 UTC (22:01
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
-Local CPU              1255.3655 core-h | now 0.1 busy | peak 63.2 | cap 40
+Local CPU              1255.3774 core-h | now 0.1 busy | peak 63.2 | cap 40
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -184,7 +184,7 @@ What Claude did (newest first)
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-23 00:40:00 UTC | 2026-12-23 00:40:00 UTC
+RUPTURE IMAGING   2026-12-23 00:50:00 UTC | 2026-12-23 00:50:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -195,7 +195,7 @@ Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-22 22:01 UTC (22:01
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
-Local CPU              1255.3655 core-h | now 0.1 busy | peak 63.2 | cap 40
+Local CPU              1255.3774 core-h | now 0.1 busy | peak 63.2 | cap 40
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -377,7 +377,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-23 00:40:00 UTC | 2026-12-23 00:40:00 UTC
+RUPTURE IMAGING   2026-12-23 00:50:00 UTC | 2026-12-23 00:50:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -388,7 +388,7 @@ Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-22 22:01 UTC (22:01
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
-Local CPU              1255.3655 core-h | now 0.1 busy | peak 63.2 | cap 40
+Local CPU              1255.3774 core-h | now 0.1 busy | peak 63.2 | cap 40
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -577,7 +577,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-23 00:40:00 UTC | 2026-12-23 00:40:00 UTC
+RUPTURE IMAGING   2026-12-23 00:50:00 UTC | 2026-12-23 00:50:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -588,7 +588,7 @@ Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-22 22:01 UTC (22:01
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
-Local CPU              1255.3655 core-h | now 0.1 busy | peak 63.2 | cap 40
+Local CPU              1255.3774 core-h | now 0.1 busy | peak 63.2 | cap 40
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
