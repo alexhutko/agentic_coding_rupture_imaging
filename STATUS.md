@@ -3,14 +3,14 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-23 01:50:00 UTC | 2026-12-23 01:50:00 UTC
+RUPTURE IMAGING   2026-12-23 02:00:00 UTC | 2026-12-23 02:00:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
 Claude, at API prices  $376.57 cumulative for 1103.6 M tokens | since 2026-12-08 |
                        Opus 5.5
 Claude time, est.      xhigh 5.41 h | high 4.05 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-22 22:01 UTC (22:01 UTC)
+Claude current limits: 5-hour 0% | weekly 16% | read 2026-12-23 02:00 UTC (02:00 UTC)
 Opus 5.5, time above 80% of 5-hour limit: high 1.41 h | xhigh 0.91 h | recorded since
                        2026-12-10
 Opus 5.5, time above 50% of weekly limit: xhigh 1.99 h | recorded since 2026-12-10
