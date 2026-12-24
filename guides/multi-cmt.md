@@ -36,6 +36,8 @@ Three kinds of solution were compared for 386 earthquakes, with the same 100 sta
 | Both halves put it in the same place | within 50 km below M8, 100 km for M8, 200 km for M9 |
 | It matters | at least 5% of the moment |
 
+The fit at left-out stations also counts for the grade below. It helped to choose the number of sources, so it is a little better than for stations that were never used.
+
 No published solution is used in the search. **29 of 139 earthquakes of M7.5 and larger need more than one source.**
 
 ![Kamchatka 2025: two sources, their moment rate, and the test of their number](multi-cmt/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60_multi_cmt.png)

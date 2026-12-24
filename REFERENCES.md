@@ -56,7 +56,6 @@ The station and source maps use Natural Earth coastlines at 1:110 million and 1:
 Koper, K. D., Hutko, A. R. and Lay, T. (2011). Along-dip variation of teleseismic short-period radiation from the 11 March 2011 Tohoku earthquake. *Geophysical Research Letters*. Their frequency-band comparison used North American P waves. The present Alaska station selections, pulse times and point-source widths are tabulated separately. [Article](https://doi.org/10.1029/2011GL049689) · [Alaska measurements](validation/tohoku-alaska/README.md)
 
 - Meng, L., Zhang, A. and Yagi, Y. (2016). Improving back projection imaging with a novel physics-based aftershock calibration approach. A case study of the 2015 Gorkha earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL067034)
-- Zhang and colleagues (2016). Multiarray rupture imaging of the devastating 2015 Gorkha, Nepal, earthquake sequence. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL066657)
 - Meng, L., Inbal, A. and Ampuero, J.-P. (2011). A window into the complexity of the dynamic rupture of the 2011 Mw 9 Tohoku-Oki earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1029/2011GL048118)
 
 ## Common-station rupture images and aftershock calibration
@@ -87,4 +86,5 @@ The six comparison pages link directly to the recording-network citations for ea
 - The Global CMT Project supplied the reference tensors, centroid times, depths and half durations. The network operators supplied the original seismograms and instrument responses. [Global CMT catalog and citation](https://www.globalcmt.org/CMTcite.html) · [Reference tensors used here](validation/multi-cmt/global_cmt.tsv) · [Network credits](validation/multi-cmt/networks.md)
 
 - Yue, H. and T. Lay (2020) used teleseismic broadband body waves for multiple-point-source inversions, including seven subevents at Wenchuan. Figure 4 and Table S1 give the Wenchuan subevents. Table 3 compares the source counts and moments across earthquakes. [Paper](https://doi.org/10.1029/2019JB018601)
+- National Research Institute for Earth Science and Disaster Resilience (2019), *NIED F-net*. Its public waveform pictures show which stations recorded an earthquake. No F-net records are used in the images: downloading them needs an account. [Dataset DOI](https://doi.org/10.17598/NIED.0005)
 - Institute of Earth Sciences, Academia Sinica (1996), *Broadband Array in Taiwan for Seismology*. Credit the TW network for its seismograms, including those served by EarthScope. [Network DOI](https://doi.org/10.7914/SN/TW) · [Operator’s data center](https://www.fdsn.org/networks/detail/TW/)

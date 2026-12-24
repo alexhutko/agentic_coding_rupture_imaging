@@ -138,8 +138,8 @@ Stronger sources count more in every average.
 
 ## How it was done
 
-1. **Earthquakes.** All 104 earthquakes of the [catalog](../../catalog_comparisons/README.md) (M7 and larger, 2000–2026) that fit the plate interface: no deeper than 70 km, within 20 km of Slab2, and a thrust plane within 45° of the slab's strike and 20° of its dip. [Slab2](https://doi.org/10.5066/F7PV6JNV) is the plate-interface model of the USGS (2018).
-2. **Arrays.** Every array with [grade A or B](../../guides/grades.md) in the catalog, plus the GSN: 629 arrays. The stations, P-time corrections and weights are those of the catalog.
+1. **Earthquakes.** All 104 earthquakes of the [catalog](../../catalog_comparisons/README.md) (M7 and larger, 2000–2026) that fit the plate interface: no deeper than 70 km, within 20 km of Slab2, and a thrust plane within 45° of the slab's strike and 20° of its dip. Two depths are known for most earthquakes, from the USGS catalog and from the USGS moment tensor, and the one closer to Slab2 is used. Two of the 104 are in the list only because of the moment-tensor depth. One more earthquake fits, the M7.0 Illapel aftershock of 2015-09-16, but none of its arrays has grade A or B. [Slab2](https://doi.org/10.5066/F7PV6JNV) is the plate-interface model of the USGS (2018).
+2. **Arrays.** Every array with [grade A or B](../../guides/grades.md) in the catalog, plus the GSN: 629 arrays. The grade is that of the BP image, also for the results of the other methods. The stations, P-time corrections and weights are those of the catalog.
 3. **Images.** Each array was imaged three times: high band, low band in 10 s windows, and low band in 40 s windows. All 1,887 runs finished. The methods: [BP](../../guides/backprojection.md), [BP smearing removed](../../guides/deconvolution.md), [MUSIC](../../guides/music.md) and [CS](../../guides/compressive-sensing.md).
 4. **Position error of the array.** For 209 arrays, nearby earthquakes with known positions show how far the array misplaces a source. Moving both bands by this shift hardly changes their difference:
 
