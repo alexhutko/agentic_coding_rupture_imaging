@@ -1,5 +1,7 @@
 # Project iteration
 
+**This is the old notebook of the project, December 1 to 6, 2026.** It is kept so that every change can be traced, and it is not needed to use the programs. Many settings in it have changed since. What holds now: [the guides](guides/README.md) and [the decisions, newest first](Working_Decisions.md).
+
 ## Station colors, catalog W-phase magnitudes and daily waveform controls
 
 The first comparison kept the whole search at 280 s while doubling or tripling the individual request limits. The investigator asked for the whole search to scale as well. At 280, 560 and 840 s, the same 5,480-station list returned 5,387, 5,391 and 5,391 distinct stations across the six minutes. Doubling improved five individual minutes by more than 1%. A routing error also cut off the Spanish archive address. Rechecking the four historical control minutes added 59 stations to the list. [Original counts](validation/download-timeouts/original_5480_test_minutes.tsv) · [Corrected timeout comparison](validation/download-timeouts/README.md)

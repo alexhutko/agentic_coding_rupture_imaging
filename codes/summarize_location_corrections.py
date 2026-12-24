@@ -425,11 +425,11 @@ def summary(source, repo):
     lines = [
         "# Correcting rupture locations with nearby earthquakes",
         "",
-        "Each of the six mainshocks was tested with two arrays. Each calibration earthquake was removed in turn before fitting the corrections or identifying unusual locations. Its catalog epicenter provides an independent check.",
+        "Six mainshocks were tested, each with two arrays. Every nearby earthquake was left out once: the correction was made from the others, and the corrected position of the one left out was compared with its catalog epicenter.",
         "",
         "![Location errors for each earthquake, array and method](withheld_location_errors.png)",
         "",
-        "Third-root BP and MUSIC image the first P from each nearby earthquake at its catalog depth. The station travel-time correction changes the predicted arrival at each station before the mainshock is imaged. A single map shift translates all ordinary source locations equally. A smoothed map lets the translation change along the rupture. A single shift preserves rupture extent and speed exactly. A spatially varying correction can change both. [Slowness-enhanced backprojection, Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)",
+        "Third-root BP and MUSIC locate each nearby earthquake from its first P wave, at its catalog depth. Three corrections were compared:\n\n- **Station times:** the predicted P time of every station is changed before the mainshock is imaged.\n- **One map shift:** all sources move by the same distance. The length and speed of the rupture stay the same.\n- **Local shifts:** the shift changes along the rupture. Length and speed can change too.\n\n [Slowness-enhanced backprojection, Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)",
         "",
         "## Locations and mainshock rupture",
         "",
@@ -440,9 +440,9 @@ def summary(source, repo):
         "![Withheld earthquake errors for two spatial smoothing lengths](calibration_earthquake_density.png)",
         "",
         " ".join(descriptive)
-        + " The plotted errors measure agreement with the catalog. A sparse array of calibration earthquakes gives little evidence about how path corrections vary along the rupture.",
+        + " Where nearby earthquakes are few, they say little about how the correction changes along the rupture.",
         "",
-        "The local map averages apparent-to-catalog displacement vectors with Gaussian weights. At least three other earthquakes must lie within the smoothing distance. The 50 or 100 km distance is chosen on the training earthquakes alone. With six or more training events, a vector is flagged if its disagreement with its three nearest neighbors exceeds both 10 km and the median disagreement plus three scaled median absolute deviations. The held-out earthquake never influences that decision. Measured offsets can include path structure, source complexity and catalog error.",
+        "**How local shifts are made.** The shift at a point is the average of the shifts of nearby earthquakes, and closer ones count more. At least three must lie within the smoothing distance of 50 or 100 km. An earthquake is set aside if its shift differs from those of its three nearest neighbors by more than 10 km and by much more than is typical (the median plus three scaled median absolute deviations). This needs six or more earthquakes. The earthquake that was left out has no part in any of these choices. A shift can come from the structure along the path, from a complex source, or from an error in the catalog.",
         "",
         "[Station travel-time correction](../sebp/README.md) · [Earthquake-by-earthquake measurements](withheld_summary.tsv) · [50 and 100 km tests](smoothing_lengths.tsv)",
     ]

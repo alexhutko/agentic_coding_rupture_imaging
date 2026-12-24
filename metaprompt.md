@@ -1,4 +1,6 @@
-# Global earthquake rupture imaging
+# Global earthquake rupture imaging: the starting plan
+
+**This is the plan given to the AI programs at the start, December 1 to 3, 2026.** It is kept as a record. Some of it was changed later: for example, BP now uses the third root, not the second. What holds now: [the guides](guides/README.md) and [the decisions, newest first](Working_Decisions.md).
 
 The December 1 restart supersedes earlier implementation choices. Use xhigh or higher for every project AI task and max for validation and iteration. Start with the upstream EarthScope backprojection program and qualify it against archived event products. Use rupture_imaging/ for the new package and pdfs/ for print copies.
 
