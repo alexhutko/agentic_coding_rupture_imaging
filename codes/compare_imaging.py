@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare signed third-root BP (N=3) and MUSIC on one array.
+"""Make the images of one array: third-root BP (N=3), MUSIC and, on request, BP smearing removed.
 
 Use the accepted station list and polarity corrections from a catalog BP event.
 Every estimator sees the same samples, delays, station amplitudes and weights

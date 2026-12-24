@@ -25,8 +25,8 @@ REGIONS = {
 }
 OTHER = "#7b8084"
 # One color for each array, in order of size. Gray is kept for rejected stations.
-ARRAY_COLORS = ("#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2", "#bcbd22", "#17becf",
-                "#0b3c5d", "#f4c20d", "#7a0177")
+ARRAY_COLORS = ("#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2", "#7f8c00", "#17becf",
+                "#0b3c5d", "#b8860b", "#7a0177")
 LEFT_OUT = "array left out, grade D"  # reason in rejected_stations.tsv
 
 

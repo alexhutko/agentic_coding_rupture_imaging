@@ -142,7 +142,7 @@ def main():
 
 {details(t)}
 
-*Minutes. Middle value, and in brackets the usual range.*
+*Minutes. Middle value, and in brackets the range: for downloads the middle 80% of the earthquakes, for calculations the smallest and the largest.*
 
 **These are sums of measured parts, for earthquakes of 2010 and later.** The program does not yet start by itself when an earthquake happens.
 

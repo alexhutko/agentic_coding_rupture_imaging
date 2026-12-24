@@ -73,7 +73,7 @@ def publish(src, target, archive, input_dir):
         fields = dict(
             line.split("\t") for line in snapshot.read_text().splitlines()[1:]
         )
-        provenance = f"This development comparison used the {fields['channels']} channel files and responses available at {fields['utc'].split('.')[0].replace('T', ' ')} UTC. The wider federated search is continuing."
+        provenance = f"This development comparison used the {fields['channels']} channel files and responses available at {fields['utc'].split('.')[0].replace('T', ' ')} UTC."
     else:
         counts = dict(
             line.split("\t", 1)

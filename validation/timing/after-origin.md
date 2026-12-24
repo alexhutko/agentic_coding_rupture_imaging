@@ -19,7 +19,7 @@
 | M8.0 and larger | W phase | 45 | 5 | <1 | <1 | **50 min** |
 | M8.0 and larger | Multi-CMT | 90 | 5 | <1 | 1 (1–3) | **97 min** |
 
-*Minutes. Middle value, and in brackets the usual range.*
+*Minutes. Middle value, and in brackets the range: for downloads the middle 80% of the earthquakes, for calculations the smallest and the largest.*
 
 **These are sums of measured parts, for earthquakes of 2010 and later.** The program does not yet start by itself when an earthquake happens.
 

@@ -41,7 +41,8 @@ def save(st, inv, case, origin):
             continue
         try:
             inv.get_response(sid, t1)
-        except Exception:
+        except Exception as err:
+            print(sid, "skipped, no usable instrument response:", str(err)[:100], flush=True)
             continue
         epoch = inv.select(network=net, station=sta, location=loc, channel=cha, time=t1)
         tmp = xml.with_suffix(".xml.tmp")
@@ -80,7 +81,8 @@ def main():
                     warnings.simplefilter("always")
                     try:
                         st = read(str(wave))
-                    except Exception:
+                    except Exception as err:
+                        print(wave.name, "skipped, cannot be read:", str(err)[:100], flush=True)
                         continue
                 if any("integrity" in str(n.message).lower() for n in notes):
                     continue
@@ -102,7 +104,8 @@ def main():
                     warnings.simplefilter("always")
                     try:
                         st = read(str(wave))
-                    except Exception:
+                    except Exception as err:
+                        print(wave.name, "skipped, cannot be read:", str(err)[:100], flush=True)
                         continue
                 if any("integrity" in str(n.message).lower() for n in notes):
                     continue
