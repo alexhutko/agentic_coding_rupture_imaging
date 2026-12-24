@@ -3,7 +3,7 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-24 22:00:00 UTC | 2026-12-24 14:00:00 PST
+RUPTURE IMAGING   2026-12-24 22:10:00 UTC | 2026-12-24 14:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -12,16 +12,16 @@ Claude, at API prices  $434.20 cumulative for 1199.3 M tokens | since 2026-12-08
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | xhigh (Opus
                        5.6) 0.83 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 9% | weekly 33% | read 2026-12-24 21:41 UTC (13:41 PST)
+Claude current limits: 5-hour 9% | weekly 33% | read 2026-12-24 22:02 UTC (14:02 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.79 h |
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1267.2611 core-h | now 0.0 busy | peak 63.2 | cap 50
+Local CPU              1267.2667 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         8 reserved (8 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           312.40 GB | cap 600 GB
+Project disk           309.91 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
