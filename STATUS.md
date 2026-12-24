@@ -3,7 +3,7 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-24 10:50:00 UTC | 2026-12-24 10:50:00 UTC
+RUPTURE IMAGING   2026-12-24 11:00:00 UTC | 2026-12-24 11:00:00 UTC
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -18,7 +18,7 @@ Local CPU              1265.9477 core-h | now 0.0 busy | peak 63.2 | cap 40
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 40.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           417.20 GB | cap 600 GB
+Project disk           417.21 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
                        iteration max
