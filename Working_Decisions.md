@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-23 · Megathrust depth: lone far dots of a weaker array ignored, results by magnitude
+
+**A weaker array's dots far from everything the best array sees are ignored (investigator decision).** For each earthquake, the best array is the grade A regional array with the most stations. A dot of any other array, the GSN included, more than 100 km from every dot of the best array (all methods, both bands) is ignored. Prompted by the Mentawai 2010 trench-side array, whose CS result of −162 km down the dip rested on three far dots; it is now −4 km. The rule drops 1–4% of the dots. Before → after, high minus low band, same regional array: BP −3.0 → −2.5 km, BP smearing removed +2.1 → +2.1, MUSIC +0.2 → +0.2, CS +2.8 → +2.4. The largest change: BP with the GSN in both bands, +3.6 → +1.1 km. [Megathrust depth](science/megathrust-depth/README.md)
+
+**The results table is split by magnitude, with the number of earthquakes and arrays (investigator request).** For BP smearing removed and CS, the high band lies deeper for larger earthquakes: about 2 km for M7.0–7.4 and about 5 km for M8.0 and larger (16 earthquakes). [Results](science/megathrust-depth/README.md#results)
+
 ## 2026-12-22 · Megathrust depth with all four methods
 
 **All four P-wave methods, not BP alone (investigator request).** The 629 arrays were rerun with BP, BP smearing removed, MUSIC and CS: the high band in a 10 s window, and the low band in a 10 s and a 40 s window (1,887 runs, none failed). Result: BP smearing removed and CS put the high band 2–4 km deeper, the sign Yin and Denolle report. BP smearing removed puts it 6–7 km farther down the dip from every direction; BP, MUSIC and CS depend on the array's side. BP's opposite sign in the 10 s window comes from the low band's wider spread and disappears in the 40 s window (−3.0 km becomes −0.2 km). [Megathrust depth](science/megathrust-depth/README.md)

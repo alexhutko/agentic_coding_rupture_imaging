@@ -24,7 +24,7 @@ AI wrote the programs and these pages, directed by the investigator. All seismog
 | Question | Short answer | Compared with |
 |---|---|---|
 | **[Do all large strike-slip earthquakes rupture faster than the S wave?](science/supershear/README.md)** | Not all, but some do over part of their length. With all four methods and each array tested on its own, 7 of 74 strike-slip earthquakes of M7 and larger show a supershear segment of 50 km or more (Mandalay 2025 among them); about 3 would be expected by chance. A looser rule calls 15. The test misses many supershear segments. |  Wang, Mori and Koketsu (2016); Bao and others (2022) |
-| **[Do megathrust earthquakes radiate low frequencies shallower, and does it depend on the array?](science/megathrust-depth/README.md)** | Yes, a little. With the same stations in both bands, BP smearing removed and CS put the high band 2–4 km deeper, as the paper found. BP smearing removed puts it 6–7 km farther down the dip from every direction; BP, MUSIC and CS depend on the array's side. 104 earthquakes on Slab2, with and without an aftershock calibration. | Yin and Denolle (2021) |
+| **[Do megathrust earthquakes radiate low frequencies shallower, and does it depend on the array?](science/megathrust-depth/README.md)** | Yes, a little. With the same stations in both bands, BP smearing removed and CS put the high band 2–4 km deeper, as the paper found. BP smearing removed puts it 6–8 km farther down the dip from every direction; BP, MUSIC and CS depend on the array's side. 104 earthquakes on Slab2, with and without an aftershock calibration. | Yin and Denolle (2021) |
 
 <!-- latest -->
 
