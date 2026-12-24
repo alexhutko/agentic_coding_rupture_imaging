@@ -49,13 +49,13 @@
 
 | Earthquake | Arrays and methods that pass (fastest stretch) |
 |---|---|
-| 2003 M7.6 Carlsberg Ridge | EA_az048: BP, MUSIC (6.7 km/s); EU_az330: MUSIC (4.9); NEC_az050: CS, MUSIC (6.4) |
-| 2010 M7.5 Nicobar Islands | EA_az034: BP, MUSIC (7.0); JK_az039: BP smearing removed (5.7) |
-| 2013 M7.7 Scotia Sea | AF_az100: BP smearing removed, MUSIC (6.0); CAR_az335: BP smearing removed (5.6) |
-| 2015 M7.1 northern Mid-Atlantic Ridge | AK_az335: MUSIC (4.9); NA_az285: BP (6.9) |
-| 2019 M7.2 Sofifi, Indonesia | AK_az015: MUSIC (5.8); AU_az145: BP smearing removed (5.7) |
-| 2025 M7.7 Mandalay, Myanmar | AK_az040: BP, MUSIC (6.7); AU_az140: BP smearing removed, MUSIC (5.5); AU_az141: MUSIC (5.7) |
-| 2026 M7.4 Attu Station, Alaska | JP_az235: CS (6.2); NA_az015: BP (6.6) |
+| [2003 M7.6 Carlsberg Ridge](../../catalog_results/2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md) | EA_az048: BP, MUSIC (6.7 km/s); EU_az330: MUSIC (4.9); NEC_az050: CS, MUSIC (6.4) |
+| [2010 M7.5 Nicobar Islands](../../catalog_results/2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) | EA_az034: BP, MUSIC (7.0); JK_az039: BP smearing removed (5.7) |
+| [2013 M7.7 Scotia Sea](../../catalog_results/2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | AF_az100: BP smearing removed, MUSIC (6.0); CAR_az335: BP smearing removed (5.6) |
+| [2015 M7.1 northern Mid-Atlantic Ridge](../../catalog_results/2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | AK_az335: MUSIC (4.9); NA_az285: BP (6.9) |
+| [2019 M7.2 Sofifi, Indonesia](../../catalog_results/2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | AK_az015: MUSIC (5.8); AU_az145: BP smearing removed (5.7) |
+| [2025 M7.7 Mandalay, Myanmar](../../catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | AK_az040: BP, MUSIC (6.7); AU_az140: BP smearing removed, MUSIC (5.5); AU_az141: MUSIC (5.7) |
+| [2026 M7.4 Attu Station, Alaska](../../catalog_results/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) | JP_az235: CS (6.2); NA_az015: BP (6.6) |
 
 *Strict rule. By magnitude: 3 of 42 earthquakes of M7.0–7.4, and 4 of 32 of M7.5 and larger. Several of these speeds are close to the P wave, so some may be jumps between faults rather than one fast front.*
 
@@ -67,17 +67,17 @@
 
 | Earthquake | Bao and others (2022) | BP | BP smearing removed | MUSIC | CS | Strict rule | Looser rule |
 |---|---|---:|---:|---:|---:|---|---|
-| 2001 M7.8 Kunlun | supershear, reported before | 3.5 (1) | 3.2 (2) | 3.5 (1) | 3.8 (1) | not shown | not shown |
-| 2002 M7.9 Denali | supershear, reported before | 6.1 (4) | 4.8 (3) | 4.7 (2) | 5.7 (6) | not shown | **supershear** |
-| 2009 M7.3 Swan Islands | 100 km at 5.5–6.3 km/s, then 130 km at 3.8–5.4 | 4.9 (2) | 2.5 (3) | 3.1 (3) | 5.2 (2) | not shown | possibly |
-| 2010 M7.0 Papua (Biak) | 100 km at 5.0–6.1 km/s | 6.6 (1) | – | 4.6 (1) | 1.4 (1) | possibly | **supershear** |
-| 2013 M7.5 Craig | supershear, reported before | 4.1 (3) | 4.6 (1) | 4.5 (2) | 3.0 (1) | not shown | possibly |
-| 2013 M7.3 South Sandwich Islands | 4.9–6.2 km/s for 100 km after 20 s | 1.3 (1) | – | – | 4.2 (1) | not shown | not shown |
-| 2016 M7.1 Romanche | supershear toward the west, after a slower start toward the east | 3.6 (1) | – | 0.8 (1) | 1.2 (3) | not shown | not shown |
-| 2017 M7.7 Komandorski | 50 km slower than the Rayleigh wave, then 4.5–4.9 km/s over 200 km | 3.3 (5) | 5.0 (5) | 3.5 (5) | 5.4 (7) | not shown | **supershear** |
-| 2018 M7.5 Swan Islands | 150 km at 4.5–5.5 km/s | 2.8 (1) | 2.4 (4) | 2.2 (2) | 3.9 (2) | not shown | not shown |
-| 2018 M7.5 Palu | supershear, reported before | 4.3 (3) | 4.1 (3) | 6.3 (4) | 5.9 (4) | possibly | **supershear** |
-| 2020 M7.7 Caribbean | 80 km at 2.2–2.6 km/s, then 170 km at 4.6–5.6 | 3.7 (4) | 4.0 (3) | 2.0 (1) | 1.4 (3) | not shown | not shown |
+| [2001 M7.8 Kunlun](../../catalog_results/2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) | supershear, reported before | 3.5 (1) | 3.2 (2) | 3.5 (1) | 3.8 (1) | not shown | not shown |
+| [2002 M7.9 Denali](../../catalog_results/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | supershear, reported before | 6.1 (4) | 4.8 (3) | 4.7 (2) | 5.7 (6) | not shown | **supershear** |
+| [2009 M7.3 Swan Islands](../../catalog_results/2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) | 100 km at 5.5–6.3 km/s, then 130 km at 3.8–5.4 | 4.9 (2) | 2.5 (3) | 3.1 (3) | 5.2 (2) | not shown | possibly |
+| [2010 M7.0 Papua (Biak)](../../catalog_results/2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/README.md) | 100 km at 5.0–6.1 km/s | 6.6 (1) | – | 4.6 (1) | 1.4 (1) | possibly | **supershear** |
+| [2013 M7.5 Craig](../../catalog_results/2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | supershear, reported before | 4.1 (3) | 4.6 (1) | 4.5 (2) | 3.0 (1) | not shown | possibly |
+| [2013 M7.3 South Sandwich Islands](../../catalog_results/2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 4.9–6.2 km/s for 100 km after 20 s | 1.3 (1) | – | – | 4.2 (1) | not shown | not shown |
+| [2016 M7.1 Romanche](../../catalog_results/2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | supershear toward the west, after a slower start toward the east | 3.6 (1) | – | 0.8 (1) | 1.2 (3) | not shown | not shown |
+| [2017 M7.7 Komandorski](../../catalog_results/2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 50 km slower than the Rayleigh wave, then 4.5–4.9 km/s over 200 km | 3.3 (5) | 5.0 (5) | 3.5 (5) | 5.4 (7) | not shown | **supershear** |
+| [2018 M7.5 Swan Islands](../../catalog_results/2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 150 km at 4.5–5.5 km/s | 2.8 (1) | 2.4 (4) | 2.2 (2) | 3.9 (2) | not shown | not shown |
+| [2018 M7.5 Palu](../../catalog_results/2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | supershear, reported before | 4.3 (3) | 4.1 (3) | 6.3 (4) | 5.9 (4) | possibly | **supershear** |
+| [2020 M7.7 Caribbean](../../catalog_results/2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | 80 km at 2.2–2.6 km/s, then 170 km at 4.6–5.6 | 3.7 (4) | 4.0 (3) | 2.0 (1) | 1.4 (3) | not shown | not shown |
 
 *Fastest stretch in km/s, the highest over the arrays, with the number of arrays that have a stretch of 50 km. –: no array has one.*
 
