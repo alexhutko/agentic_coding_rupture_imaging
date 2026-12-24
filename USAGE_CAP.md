@@ -13,7 +13,7 @@
 # Edit numbers in place. Blank = unset. GB is decimal. Checked locally each minute.
 # Optional: AI_HOURS, AI_HOURS.medium.standard (any effort/speed), CPU_HOURS.
 AI_USD=1000
-CPUS=40
+CPUS=50
 DISK_GB=600
 RAM_GB=500
 AI_HOURS=

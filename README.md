@@ -68,11 +68,11 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-24 18:20:00 UTC | 2026-12-24 10:20:00 PST
+RUPTURE IMAGING   2026-12-24 18:30:00 UTC | 2026-12-24 10:30:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $417.24 cumulative for 1165.7 M tokens | since 2026-12-08 |
+Claude, at API prices  $418.75 cumulative for 1168.9 M tokens | since 2026-12-08 |
                        Opus 5.5 and Opus 5.6 | 40 replies without a known price are
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | xhigh (Opus
@@ -93,7 +93,7 @@ Current constraint     Rule changes wait for the investigator's decisions
 
 ### Usage caps
 
-AI budget **$1,000** · CPUs **40** · RAM **500 GB** · Project disk **600 GB**
+AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **600 GB**
 
 **[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. CPU and RAM allocations account for other users and leave at least 20% of the host free. The monitor reads edits every minute. [Formatted limits](USAGE_CAP.md) · [PDF](pdfs/USAGE_CAP.pdf)
 
