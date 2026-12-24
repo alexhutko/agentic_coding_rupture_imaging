@@ -424,7 +424,7 @@ def summarize(catalog, checks, out):
         "| 150 | 21 |",
         "| 200 | 21 |",
         "",
-        "This test used the more difficult earthquakes on purpose.",
+        "This test used the more difficult earthquakes on purpose. The source was free to move. The table counts the 190 earthquakes that had, with every list, at least 8 usable stations and no gap in direction larger than 200°.",
         "",
         "[Multiple-centroid inversion](multi-cmt.md) · [Settings and examples](README.md) · [Print guide](../pdfs/guides/wphase.pdf)",
     ]

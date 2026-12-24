@@ -68,11 +68,11 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-24 18:30:00 UTC | 2026-12-24 10:30:00 PST
+RUPTURE IMAGING   2026-12-24 18:40:00 UTC | 2026-12-24 10:40:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $418.75 cumulative for 1168.9 M tokens | since 2026-12-08 |
+Claude, at API prices  $423.05 cumulative for 1177.4 M tokens | since 2026-12-08 |
                        Opus 5.5 and Opus 5.6 | 40 replies without a known price are
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | xhigh (Opus
@@ -112,7 +112,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **600 GB**
 | To do this | Open |
 |---|---|
 | Image an earthquake with BP, MUSIC and CS | [First image](guides/README.md) · [Regional array tests](validation/regional-arrays/README.md) |
-| Judge whether an image can be trusted | [Grades for BP, MUSIC and CS](guides/grades.md) |
+| Judge whether an image can be trusted | [Grades for BP, MUSIC and CS](guides/grades.md) · [What was set by hand, and what can mislead](guides/special-cases.md) |
 | See what station weights and travel-time corrections do to an image | [The same seismograms with each choice](validation/station-treatments/README.md) |
 | Download seismograms, or sign in to EarthScope | [Download guide](guides/data-acquisition.md) · [How long to wait for a data center](validation/download-timeouts/README.md) |
 | Find the magnitude, or when and where moment was released | [W phase, one or two sources, or multi-CMT?](guides/multi-cmt.md#one-source-two-or-several) · [Solutions for 130 earthquakes of M7.5 and larger](guides/multi-cmt/events/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |

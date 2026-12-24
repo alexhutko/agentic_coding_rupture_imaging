@@ -92,5 +92,8 @@
 - **"Possibly" is weak.** One array with one method passes as often in slow synthetic ruptures (22% of earthquakes at 3.5 km/s) as in the catalog (11 of 74).
 - **A jump is not a front.** Rupture that jumps from one fault to the next, or a second fault set off by the P wave, can look like a fast stretch. The rules remove only jumps faster than 7 km/s.
 - **The S-wave speed is that of iasp91**, not the local crust.
+- **The rules changed while the results were being studied.** A first version judged the whole rupture instead of a segment, and called 3 of 73 earthquakes (Romanche 2016, New Ireland 2019, Mandalay 2025). A second version measured segments, but also counted jumps between separate bright spots as fast rupture. The present version requires one continuous front. The limits come from synthetic ruptures, not from the real earthquakes.
+- **The dots choose the fault plane.** Of the two USGS planes, the one along the long axis of the dots is used. If that is the wrong plane, the speed is wrong too.
+- **The analysis programs are not public yet.** The tables linked below hold every measured value.
 
 [Every array and method, with its class, fastest stretch and limit](segment_arrays.tsv) · [Verdicts, strict rule](segment_verdicts.tsv) · [Verdicts, looser rule](segment_verdicts_sensitivity.tsv) · [Limits](limits.tsv) · [Call rates of every percentile on the synthetic ruptures](rule_calls.tsv) · [Print this page](../../pdfs/science/supershear/README.pdf)

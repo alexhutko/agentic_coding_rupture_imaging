@@ -7,6 +7,7 @@ Each page answers one question about the data or the settings. You do not need t
 | Question | Short answer |
 |---|---|
 | [How good is an image?](../guides/grades.md) | Grades A to D, from the stations, the clutter, and whether the methods agree |
+| [What was set by hand?](../guides/special-cases.md) | A few settings for eleven earthquakes, listed with the reasons |
 | [When is a BP map cluttered?](array-clutter/README.md) | When more than 20% of it is bright |
 | [Which CS sources can be trusted?](cs-array-quality/README.md) | Those found again by each half of the stations |
 | [Do BP, MUSIC and CS agree?](compressive-sensing/README.md) | Very well for Wenchuan, less so for Illapel |

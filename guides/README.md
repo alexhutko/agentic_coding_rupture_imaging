@@ -16,6 +16,7 @@ These programs make images of where and when a large earthquake radiated P waves
 | Then | Guide |
 |---|---|
 | Can the image be trusted? | [Grades A to D](grades.md) |
+| Which earthquakes are treated differently, and what can mislead? | [What was set by hand](special-cases.md) |
 | How are several arrays combined? | [Combined arrays](combined-arrays.md) |
 | W phase or multi-CMT? | [One source, two, or several](multi-cmt.md#one-source-two-or-several) |
 | How soon after an earthquake? | [Timing of results](../validation/timing/after-origin.md) |
