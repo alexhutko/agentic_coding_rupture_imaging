@@ -5,7 +5,8 @@ For every imaged array, count the candidate stations inside its window (from
 the earthquake's federated station list, 30-90 degrees) by download outcome:
 
   received                  a usable P record is on disk
-  no_data                   the data center answered with no data for every channel
+  no_data                   no usable record: the data center sent nothing, or sent a record with gaps
+                            around the P wave, a short one, or one without an instrument response
   provider_error            requested, but the data center failed or was closed
   never_requested           the download time ran out before a request was sent
                             (includes requests cancelled at the time limit)
@@ -200,13 +201,13 @@ def main():
         "Each station has one of four outcomes:",
         "",
         "- **received**: a usable P-wave seismogram arrived",
-        "- **no data**: the data centers have nothing for this station at that time",
+        "- **no usable record** (`no_data` in the table): the data centers sent nothing for this station, or sent a record that cannot be used, because it has gaps around the P wave, is too short, or has no instrument response",
         "- **data center failed**: the data center did not answer properly, or had already failed three times (`provider_error` in the table)",
         "- **never requested**: the download ended before this station was requested",
         "",
         f"{len(rows):,} arrays from {len({r[0] for r in rows}):,} earthquakes were checked. "
         f"Counting a station once for each array that includes it, {total['received']:,} candidates were received, "
-        f"{total['no_data']:,} had no data, {total['provider_error']:,} were lost because a data center failed, and "
+        f"{total['no_data']:,} had no usable record, {total['provider_error']:,} were lost because a data center failed, and "
         f"{total['never_requested']:,} were never requested. "
         f"{amount(flagged, events, bold=True)} more than {100 * args.flag:g}% of "
         f"{'their' if flagged else 'its'} candidates never requested, and **{len(failed):,} arrays in {len(failed_events):,} earthquakes** "

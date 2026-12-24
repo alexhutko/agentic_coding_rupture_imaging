@@ -206,7 +206,7 @@ def readme(out, labels):
         "|---|---:|---:|",
         f"| Candidate stations, all {len(names)} earthquakes | {total(old, 'candidate_stations'):,} | {total(new, 'candidate_stations'):,} |",
         f"| Stations received | **{total(old, 'received'):,}** | **{total(new, 'received'):,}** |",
-        f"| No data at the data center | {total(old, 'no_data'):,} | {total(new, 'no_data'):,} |",
+        f"| No usable record at the data center | {total(old, 'no_data'):,} | {total(new, 'no_data'):,} |",
         f"| Lost because a data center failed | {total(old, 'provider_error'):,} | {total(new, 'provider_error'):,} |",
         f"| Never requested, because time ran out | **{total(old, 'never_requested'):,}** | **{total(new, 'never_requested'):,}** |",
         f"| Requests sent | {total(old, 'http_requests'):,} | {total(new, 'http_requests'):,} |",

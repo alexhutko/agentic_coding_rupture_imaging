@@ -8,7 +8,7 @@ The same 8 earthquakes were started together, once with the old rules and once w
 |---|---:|---:|
 | Candidate stations, all 8 earthquakes | 20,868 | 20,778 |
 | Stations received | **2,730** | **13,064** |
-| No data at the data center | 2,200 | 7,376 |
+| No usable record at the data center | 2,200 | 7,376 |
 | Lost because a data center failed | 5,489 | 338 |
 | Never requested, because time ran out | **10,449** | **0** |
 | Requests sent | 590 | 1,145 |

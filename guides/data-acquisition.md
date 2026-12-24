@@ -24,7 +24,7 @@ The program lists every broadband station that should have been running, asks Ea
 
 **The candidates come from station lists, not from a test download.** EarthScope's FedCatalog and the European EIDA routing service list every HHZ and BHZ channel that the data centers say was operating at the origin time. Every station on those lists at 30°–90° is a candidate. The tables call this number `wanted`. [EarthScope FedCatalog](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/eidaws/routing/1/)
 
-A listed station may still have no data for that day, because it was down or its data were never archived. In the December 9, 2026 downloads of 202 earthquakes, about 30% of the candidates had no data. A perfect download therefore never reaches 100% of `wanted`.
+A listed station may still have no usable record for that day, because it was down, its data were never archived, or its record has gaps. In the December 9, 2026 downloads of 202 earthquakes, about 30% of the candidates had no usable record. Nearly always nothing was sent: in two test downloads of about 190 earthquakes on December 10, 2026, only 2.4% of these stations had sent a record that could not be used (6,167 of 257,598). A perfect download therefore never reaches 100% of `wanted`.
 
 The weekly test of time limits uses a different list. Its *expected* stations are those that actually returned seismograms in a recent reference download with very long time limits. [Weekly test](../validation/download-timeouts/README.md)
 
@@ -183,7 +183,7 @@ The totals in `acquisition.tsv` count each candidate station once:
 |---|---|
 | `wanted` | Candidate stations: listed as operating, 30°–90° from the source |
 | `usable_stations` | Stations with a complete P-wave record and response |
-| `no_data` | The data centers have nothing for this station at that time |
+| `no_data` | No usable record. The data centers sent nothing for this station, or sent a record with gaps around the P wave, one that is too short, or one without an instrument response |
 | `provider_error` | The station was requested, but every data center that lists it failed |
 | `not_requested_center_closed` | Never requested, because its data center had failed three times or reached its limit |
 | `not_requested_time_budget` | Never requested, because the time ran out |
