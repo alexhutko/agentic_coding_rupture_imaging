@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-24 19:30:00 UTC | 2026-12-24 11:30:00 PST
+RUPTURE IMAGING   2026-12-24 19:40:00 UTC | 2026-12-24 11:40:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -19,11 +19,11 @@ Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.55 
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1267.0571 core-h | now 0.3 busy | peak 63.2 | cap 50
-CPU allocation         14 reserved (14 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1267.1068 core-h | now 0.1 busy | peak 63.2 | cap 50
+CPU allocation         14 reserved (14 nice + 0 non-nice) | 45.6 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           358.78 GB | cap 600 GB
+Project disk           352.24 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -188,7 +188,7 @@ What Claude did (newest first)
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-24 19:30:00 UTC | 2026-12-24 11:30:00 PST
+RUPTURE IMAGING   2026-12-24 19:40:00 UTC | 2026-12-24 11:40:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -202,11 +202,11 @@ Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.55 
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1267.0571 core-h | now 0.3 busy | peak 63.2 | cap 50
-CPU allocation         14 reserved (14 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1267.1068 core-h | now 0.1 busy | peak 63.2 | cap 50
+CPU allocation         14 reserved (14 nice + 0 non-nice) | 45.6 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           358.78 GB | cap 600 GB
+Project disk           352.24 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -385,7 +385,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-24 19:30:00 UTC | 2026-12-24 11:30:00 PST
+RUPTURE IMAGING   2026-12-24 19:40:00 UTC | 2026-12-24 11:40:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -399,11 +399,11 @@ Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.55 
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1267.0571 core-h | now 0.3 busy | peak 63.2 | cap 50
-CPU allocation         14 reserved (14 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1267.1068 core-h | now 0.1 busy | peak 63.2 | cap 50
+CPU allocation         14 reserved (14 nice + 0 non-nice) | 45.6 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           358.78 GB | cap 600 GB
+Project disk           352.24 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -589,7 +589,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-24 19:30:00 UTC | 2026-12-24 11:30:00 PST
+RUPTURE IMAGING   2026-12-24 19:40:00 UTC | 2026-12-24 11:40:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -603,11 +603,11 @@ Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.55 
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1267.0571 core-h | now 0.3 busy | peak 63.2 | cap 50
-CPU allocation         14 reserved (14 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              1267.1068 core-h | now 0.1 busy | peak 63.2 | cap 50
+CPU allocation         14 reserved (14 nice + 0 non-nice) | 45.6 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           358.78 GB | cap 600 GB
+Project disk           352.24 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
