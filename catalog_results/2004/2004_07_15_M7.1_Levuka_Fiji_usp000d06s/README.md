@@ -16,7 +16,7 @@ Station coverage for the M7.1 Levuka Fiji earthquake. Colors identify the region
 | Stations with a usable record | 632 (64.8%) |
 | – downloaded in this search | 193 |
 | – already on disk | 439 |
-| No data at any data center | 343 (35.2%) |
+| No FDSNWS waveforms available | 343 (35.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 337 |

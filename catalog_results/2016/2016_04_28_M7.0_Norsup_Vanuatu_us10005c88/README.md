@@ -16,7 +16,7 @@ Station coverage for the M7.0 Norsup Vanuatu earthquake. Colors identify the reg
 | Stations with a usable record | 1,241 (76.7%) |
 | – downloaded in this search | 1,186 |
 | – already on disk | 55 |
-| No data at any data center | 377 (23.3%) |
+| No FDSNWS waveforms available | 377 (23.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 39 |

@@ -16,7 +16,7 @@ Station coverage for the M9.1 Great Sumatra-Andaman Islands earthquake. Colors i
 | Stations with a usable record | 430 (51.8%) |
 | – downloaded in this search | 13 |
 | – already on disk | 417 |
-| No data at any data center | 400 (48.2%) |
+| No FDSNWS waveforms available | 400 (48.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 307 |

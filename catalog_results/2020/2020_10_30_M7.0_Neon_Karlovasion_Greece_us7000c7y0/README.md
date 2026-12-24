@@ -16,7 +16,7 @@ Station coverage for the M7.0 Neon Karlovasion Greece earthquake. Colors identif
 | Stations with a usable record | 1,669 (66.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,669 |
-| No data at any data center | 848 (33.6%) |
+| No FDSNWS waveforms available | 848 (33.6%) |
 | The data center failed | 4 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 262 |

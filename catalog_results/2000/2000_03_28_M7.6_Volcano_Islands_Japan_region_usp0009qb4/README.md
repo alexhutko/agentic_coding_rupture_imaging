@@ -16,7 +16,7 @@ Station coverage for the M7.6 Volcano Islands Japan region earthquake. Colors id
 | Stations with a usable record | 357 (56.5%) |
 | – downloaded in this search | 72 |
 | – already on disk | 285 |
-| No data at any data center | 275 (43.5%) |
+| No FDSNWS waveforms available | 275 (43.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 200 |

@@ -16,7 +16,7 @@ Station coverage for the M7.9 Bengkulu Indonesia earthquake. Colors identify the
 | Stations with a usable record | 197 (55.6%) |
 | – downloaded in this search | 0 |
 | – already on disk | 197 |
-| No data at any data center | 157 (44.4%) |
+| No FDSNWS waveforms available | 157 (44.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 125 |

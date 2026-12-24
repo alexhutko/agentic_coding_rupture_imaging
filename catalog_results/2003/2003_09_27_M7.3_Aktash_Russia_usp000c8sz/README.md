@@ -16,7 +16,7 @@ Station coverage for the M7.3 Aktash Russia earthquake. Colors identify the regi
 | Stations with a usable record | 635 (53.5%) |
 | – downloaded in this search | 67 |
 | – already on disk | 568 |
-| No data at any data center | 553 (46.5%) |
+| No FDSNWS waveforms available | 553 (46.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 286 |

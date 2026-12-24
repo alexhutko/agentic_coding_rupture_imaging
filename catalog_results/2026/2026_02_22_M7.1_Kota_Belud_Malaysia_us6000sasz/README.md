@@ -16,7 +16,7 @@ Station coverage for the M7.1 Kota Belud Malaysia earthquake. Colors identify th
 | Stations with a usable record | 1,337 (55.5%) |
 | – downloaded in this search | 1 |
 | – already on disk | 1,336 |
-| No data at any data center | 1,039 (43.2%) |
+| No FDSNWS waveforms available | 1,039 (43.2%) |
 | The data center failed | 21 (0.9%) |
 | Never requested, or cut off | 10 (0.4%) |
 | Stations used in the images | 555 |

@@ -16,7 +16,7 @@ Station coverage for the M7.4 Santa Maria Xadani Mexico earthquake. Colors ident
 | Stations with a usable record | 2,817 (77.7%) |
 | – downloaded in this search | 1,819 |
 | – already on disk | 998 |
-| No data at any data center | 807 (22.3%) |
+| No FDSNWS waveforms available | 807 (22.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 652 |

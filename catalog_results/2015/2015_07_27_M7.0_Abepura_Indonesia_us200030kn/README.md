@@ -16,7 +16,7 @@ Station coverage for the M7.0 Abepura Indonesia earthquake. Colors identify the 
 | Stations with a usable record | 754 (75.6%) |
 | – downloaded in this search | 57 |
 | – already on disk | 697 |
-| No data at any data center | 243 (24.4%) |
+| No FDSNWS waveforms available | 243 (24.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 282 |

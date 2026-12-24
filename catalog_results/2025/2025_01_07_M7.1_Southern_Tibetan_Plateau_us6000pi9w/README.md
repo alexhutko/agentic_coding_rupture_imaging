@@ -16,7 +16,7 @@ Station coverage for the M7.1 Southern Tibetan Plateau earthquake. Colors identi
 | Stations with a usable record | 3,301 (67.9%) |
 | – downloaded in this search | 141 |
 | – already on disk | 3,160 |
-| No data at any data center | 1,563 (32.1%) |
+| No FDSNWS waveforms available | 1,563 (32.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 682 |

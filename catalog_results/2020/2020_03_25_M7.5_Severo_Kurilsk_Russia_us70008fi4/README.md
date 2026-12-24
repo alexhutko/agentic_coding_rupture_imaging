@@ -16,7 +16,7 @@ Station coverage for the M7.5 Severo Kurilsk Russia earthquake. Colors identify 
 | Stations with a usable record | 4,287 (70.6%) |
 | – downloaded in this search | 12 |
 | – already on disk | 4,275 |
-| No data at any data center | 1,776 (29.2%) |
+| No FDSNWS waveforms available | 1,776 (29.2%) |
 | The data center failed | 10 (0.2%) |
 | Never requested, or cut off | 1 (0.0%) |
 | Stations used in the images | 663 |

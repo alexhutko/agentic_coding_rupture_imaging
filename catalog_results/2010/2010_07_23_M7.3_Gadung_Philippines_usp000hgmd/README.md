@@ -16,7 +16,7 @@ Station coverage for the M7.3 Gadung Philippines earthquake. Colors identify the
 | Stations with a usable record | 815 (65.7%) |
 | – downloaded in this search | 575 |
 | – already on disk | 240 |
-| No data at any data center | 425 (34.3%) |
+| No FDSNWS waveforms available | 425 (34.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 154 |

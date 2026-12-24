@@ -16,7 +16,7 @@ Station coverage for the M7.1 Gizo Solomon Islands earthquake. Colors identify t
 | Stations with a usable record | 677 (68.8%) |
 | – downloaded in this search | 3 |
 | – already on disk | 674 |
-| No data at any data center | 307 (31.2%) |
+| No FDSNWS waveforms available | 307 (31.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 64 |

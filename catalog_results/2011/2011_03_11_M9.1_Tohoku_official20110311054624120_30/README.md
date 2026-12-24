@@ -16,7 +16,7 @@ Station coverage for the M9.1 Great Tohoku, Japan earthquake. Colors identify th
 | Stations with a usable record | 2,310 (69.0%) |
 | – downloaded in this search | 216 |
 | – already on disk | 2,094 |
-| No data at any data center | 1,040 (31.0%) |
+| No FDSNWS waveforms available | 1,040 (31.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,233 |

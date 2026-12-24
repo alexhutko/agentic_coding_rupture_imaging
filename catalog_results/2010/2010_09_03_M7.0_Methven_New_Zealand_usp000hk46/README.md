@@ -16,7 +16,7 @@ Station coverage for the M7.0 Methven New Zealand earthquake. Colors identify th
 | Stations with a usable record | 323 (64.6%) |
 | – downloaded in this search | 279 |
 | – already on disk | 44 |
-| No data at any data center | 177 (35.4%) |
+| No FDSNWS waveforms available | 177 (35.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 18 |

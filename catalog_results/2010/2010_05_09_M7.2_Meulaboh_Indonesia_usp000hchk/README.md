@@ -16,7 +16,7 @@ Station coverage for the M7.2 Meulaboh Indonesia earthquake. Colors identify the
 | Stations with a usable record | 1,284 (63.1%) |
 | – downloaded in this search | 20 |
 | – already on disk | 1,264 |
-| No data at any data center | 751 (36.9%) |
+| No FDSNWS waveforms available | 751 (36.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 396 |

@@ -16,7 +16,7 @@ Station coverage for the M8.0 Tonga earthquake. Colors identify the regional arr
 | Stations with a usable record | 850 (63.4%) |
 | – downloaded in this search | 178 |
 | – already on disk | 672 |
-| No data at any data center | 490 (36.6%) |
+| No FDSNWS waveforms available | 490 (36.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 498 |

@@ -16,7 +16,7 @@ Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the re
 | Stations with a usable record | 1,111 (59.4%) |
 | – downloaded in this search | 16 |
 | – already on disk | 1,095 |
-| No data at any data center | 757 (40.5%) |
+| No FDSNWS waveforms available | 757 (40.5%) |
 | The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 895 |

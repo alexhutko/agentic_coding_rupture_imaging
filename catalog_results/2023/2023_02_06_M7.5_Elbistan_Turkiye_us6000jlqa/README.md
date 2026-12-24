@@ -16,7 +16,7 @@ Station coverage for the M7.5 Elbistan, Kahramanmaras earthquake sequence earthq
 | Stations with a usable record | 1,365 (63.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,365 |
-| No data at any data center | 796 (36.8%) |
+| No FDSNWS waveforms available | 796 (36.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 760 |

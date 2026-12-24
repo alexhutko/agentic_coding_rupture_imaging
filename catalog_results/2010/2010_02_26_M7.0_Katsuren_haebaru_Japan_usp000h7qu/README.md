@@ -16,7 +16,7 @@ Station coverage for the M7.0 Katsuren haebaru Japan earthquake. Colors identify
 | Stations with a usable record | 1,266 (60.5%) |
 | – downloaded in this search | 22 |
 | – already on disk | 1,244 |
-| No data at any data center | 827 (39.5%) |
+| No FDSNWS waveforms available | 827 (39.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 377 |

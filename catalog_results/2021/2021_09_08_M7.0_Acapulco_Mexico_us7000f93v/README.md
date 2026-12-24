@@ -16,7 +16,7 @@ Station coverage for the M7.0 Acapulco Mexico earthquake. Colors identify the re
 | Stations with a usable record | 2,651 (75.1%) |
 | – downloaded in this search | 1,717 |
 | – already on disk | 934 |
-| No data at any data center | 881 (24.9%) |
+| No FDSNWS waveforms available | 881 (24.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 589 |

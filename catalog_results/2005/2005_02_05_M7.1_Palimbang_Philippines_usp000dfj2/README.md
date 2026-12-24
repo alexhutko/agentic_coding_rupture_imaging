@@ -16,7 +16,7 @@ Station coverage for the M7.1 Palimbang Philippines earthquake. Colors identify 
 | Stations with a usable record | 302 (50.6%) |
 | – downloaded in this search | 10 |
 | – already on disk | 292 |
-| No data at any data center | 295 (49.4%) |
+| No FDSNWS waveforms available | 295 (49.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 146 |

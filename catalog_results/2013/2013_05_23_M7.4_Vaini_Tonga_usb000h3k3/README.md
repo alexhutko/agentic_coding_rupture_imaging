@@ -16,7 +16,7 @@ Station coverage for the M7.4 Vaini Tonga earthquake. Colors identify the region
 | Stations with a usable record | 1,027 (70.0%) |
 | – downloaded in this search | 652 |
 | – already on disk | 375 |
-| No data at any data center | 441 (30.0%) |
+| No FDSNWS waveforms available | 441 (30.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 118 |

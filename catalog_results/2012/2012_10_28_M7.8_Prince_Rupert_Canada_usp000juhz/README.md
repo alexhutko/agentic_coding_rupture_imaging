@@ -16,7 +16,7 @@ Station coverage for the M7.8 Prince Rupert Canada earthquake. Colors identify t
 | Stations with a usable record | 2,641 (71.6%) |
 | – downloaded in this search | 1,730 |
 | – already on disk | 911 |
-| No data at any data center | 1,045 (28.4%) |
+| No FDSNWS waveforms available | 1,045 (28.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 656 |

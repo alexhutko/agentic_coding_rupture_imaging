@@ -16,7 +16,7 @@ Station coverage for the M7.4 South Georgia Island region earthquake. Colors ide
 | Stations with a usable record | 735 (60.1%) |
 | – downloaded in this search | 533 |
 | – already on disk | 202 |
-| No data at any data center | 487 (39.9%) |
+| No FDSNWS waveforms available | 487 (39.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 148 |

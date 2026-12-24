@@ -16,7 +16,7 @@ Station coverage for the M7.0 South of the Fiji Islands earthquake. Color gives 
 | Stations with a usable record | 1,206 (72.2%) |
 | – downloaded in this search | 1,162 |
 | – already on disk | 44 |
-| No data at any data center | 464 (27.8%) |
+| No FDSNWS waveforms available | 464 (27.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 14 |

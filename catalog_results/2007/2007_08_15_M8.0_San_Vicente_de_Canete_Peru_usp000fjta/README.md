@@ -16,7 +16,7 @@ Station coverage for the M8.0 Pisco, Peru earthquake. Colors identify the region
 | Stations with a usable record | 1,181 (68.0%) |
 | – downloaded in this search | 193 |
 | – already on disk | 988 |
-| No data at any data center | 556 (32.0%) |
+| No FDSNWS waveforms available | 556 (32.0%) |
 | The data center failed | 1 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 819 |

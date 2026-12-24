@@ -16,7 +16,7 @@ Station coverage for the M7.5 Barra Patuca Honduras earthquake. Colors identify 
 | Stations with a usable record | 3,311 (77.8%) |
 | – downloaded in this search | 0 |
 | – already on disk | 3,311 |
-| No data at any data center | 945 (22.2%) |
+| No FDSNWS waveforms available | 945 (22.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 717 |

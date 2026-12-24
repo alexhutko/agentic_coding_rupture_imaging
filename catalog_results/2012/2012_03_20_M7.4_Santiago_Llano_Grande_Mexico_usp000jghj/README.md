@@ -16,7 +16,7 @@ Station coverage for the M7.4 Santiago Llano Grande Mexico earthquake. Colors id
 | Stations with a usable record | 1,775 (68.8%) |
 | – downloaded in this search | 922 |
 | – already on disk | 853 |
-| No data at any data center | 804 (31.2%) |
+| No FDSNWS waveforms available | 804 (31.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 599 |

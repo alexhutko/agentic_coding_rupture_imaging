@@ -16,7 +16,7 @@ Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the s
 | Stations with a usable record | 803 (65.8%) |
 | – downloaded in this search | 733 |
 | – already on disk | 70 |
-| No data at any data center | 417 (34.2%) |
+| No FDSNWS waveforms available | 417 (34.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 31 |

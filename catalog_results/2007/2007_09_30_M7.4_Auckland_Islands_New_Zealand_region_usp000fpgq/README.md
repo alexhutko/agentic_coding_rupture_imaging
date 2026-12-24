@@ -16,7 +16,7 @@ Station coverage for the M7.4 Auckland Islands New Zealand region earthquake. Co
 | Stations with a usable record | 157 (56.7%) |
 | – downloaded in this search | 93 |
 | – already on disk | 64 |
-| No data at any data center | 118 (42.6%) |
+| No FDSNWS waveforms available | 118 (42.6%) |
 | The data center failed | 2 (0.7%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 39 |

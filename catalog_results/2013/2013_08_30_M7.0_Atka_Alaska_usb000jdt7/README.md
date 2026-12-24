@@ -16,7 +16,7 @@ Station coverage for the M7.0 Atka Alaska earthquake. Colors identify the region
 | Stations with a usable record | 3,292 (71.6%) |
 | – downloaded in this search | 1 |
 | – already on disk | 3,291 |
-| No data at any data center | 1,298 (28.2%) |
+| No FDSNWS waveforms available | 1,298 (28.2%) |
 | The data center failed | 8 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 491 |

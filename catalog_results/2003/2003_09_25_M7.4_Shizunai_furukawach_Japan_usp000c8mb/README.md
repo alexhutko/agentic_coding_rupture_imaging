@@ -16,7 +16,7 @@ Station coverage for the M7.4 Shizunai furukawach Japan earthquake. Colors ident
 | Stations with a usable record | 843 (55.0%) |
 | – downloaded in this search | 214 |
 | – already on disk | 629 |
-| No data at any data center | 691 (45.0%) |
+| No FDSNWS waveforms available | 691 (45.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 144 |

@@ -16,7 +16,7 @@ Station coverage for the M7.8 Muisne Ecuador earthquake. Colors identify the reg
 | Stations with a usable record | 2,662 (73.0%) |
 | – downloaded in this search | 197 |
 | – already on disk | 2,465 |
-| No data at any data center | 985 (27.0%) |
+| No FDSNWS waveforms available | 985 (27.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 561 |

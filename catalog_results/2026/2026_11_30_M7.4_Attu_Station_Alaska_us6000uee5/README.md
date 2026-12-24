@@ -16,7 +16,7 @@ Station coverage for the M7.4 Attu Station Alaska earthquake. Colors identify th
 | Stations with a usable record | 4,823 (66.6%) |
 | – downloaded in this search | 4 |
 | – already on disk | 4,819 |
-| No data at any data center | 2,399 (33.1%) |
+| No FDSNWS waveforms available | 2,399 (33.1%) |
 | The data center failed | 20 (0.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,008 |

@@ -16,7 +16,7 @@ Station coverage for the M8.8 Kamchatka Peninsula, Russia earthquake. Colors ide
 | Stations with a usable record | 4,929 (68.4%) |
 | – downloaded in this search | 3 |
 | – already on disk | 4,926 |
-| No data at any data center | 2,277 (31.6%) |
+| No FDSNWS waveforms available | 2,277 (31.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 716 |

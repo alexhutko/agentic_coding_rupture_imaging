@@ -16,7 +16,7 @@ Station coverage for the M7.6 Tilichiki Russia earthquake. Colors identify the r
 | Stations with a usable record | 1,420 (60.5%) |
 | – downloaded in this search | 188 |
 | – already on disk | 1,232 |
-| No data at any data center | 929 (39.5%) |
+| No FDSNWS waveforms available | 929 (39.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 981 |

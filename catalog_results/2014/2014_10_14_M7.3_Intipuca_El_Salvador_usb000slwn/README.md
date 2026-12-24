@@ -16,7 +16,7 @@ Station coverage for the M7.3 Intipuca El Salvador earthquake. Colors identify t
 | Stations with a usable record | 2,596 (76.7%) |
 | – downloaded in this search | 0 |
 | – already on disk | 2,596 |
-| No data at any data center | 787 (23.3%) |
+| No FDSNWS waveforms available | 787 (23.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 690 |

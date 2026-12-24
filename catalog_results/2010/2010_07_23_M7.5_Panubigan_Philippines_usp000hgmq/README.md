@@ -16,7 +16,7 @@ Station coverage for the M7.5 Panubigan Philippines earthquake. Colors identify 
 | Stations with a usable record | 822 (66.1%) |
 | – downloaded in this search | 160 |
 | – already on disk | 662 |
-| No data at any data center | 422 (33.9%) |
+| No FDSNWS waveforms available | 422 (33.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 190 |

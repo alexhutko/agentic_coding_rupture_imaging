@@ -16,7 +16,7 @@ Station coverage for the M7.0 Tobelo Indonesia earthquake. Colors identify the r
 | Stations with a usable record | 255 (46.1%) |
 | – downloaded in this search | 11 |
 | – already on disk | 244 |
-| No data at any data center | 298 (53.9%) |
+| No FDSNWS waveforms available | 298 (53.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 144 |

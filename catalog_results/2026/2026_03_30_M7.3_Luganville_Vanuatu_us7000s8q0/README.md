@@ -16,7 +16,7 @@ Station coverage for the M7.3 Luganville Vanuatu earthquake. Colors identify the
 | Stations with a usable record | 1,671 (70.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,671 |
-| No data at any data center | 548 (23.0%) |
+| No FDSNWS waveforms available | 548 (23.0%) |
 | The data center failed | 160 (6.7%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 227 |

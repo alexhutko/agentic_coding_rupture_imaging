@@ -16,7 +16,7 @@ Station coverage for the M7.3 Nepal earthquake. Colors identify the regional arr
 | Stations with a usable record | 2,246 (68.3%) |
 | – downloaded in this search | 66 |
 | – already on disk | 2,180 |
-| No data at any data center | 1,042 (31.7%) |
+| No FDSNWS waveforms available | 1,042 (31.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 831 |

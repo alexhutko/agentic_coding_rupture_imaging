@@ -16,7 +16,7 @@ Station coverage for the M7.0 Tadine New Caledonia earthquake. Color gives the s
 | Stations with a usable record | 698 (73.6%) |
 | – downloaded in this search | 14 |
 | – already on disk | 684 |
-| No data at any data center | 250 (26.4%) |
+| No FDSNWS waveforms available | 250 (26.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 12 |

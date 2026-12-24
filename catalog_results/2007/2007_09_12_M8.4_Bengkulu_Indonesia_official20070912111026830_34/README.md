@@ -16,7 +16,7 @@ Station coverage for the M8.4 Bengkulu earthquake. Colors identify the regional 
 | Stations with a usable record | 772 (58.6%) |
 | – downloaded in this search | 8 |
 | – already on disk | 764 |
-| No data at any data center | 544 (41.3%) |
+| No FDSNWS waveforms available | 544 (41.3%) |
 | The data center failed | 2 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 481 |

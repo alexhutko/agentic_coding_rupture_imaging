@@ -16,7 +16,7 @@ Station coverage for the M7.0 Anatuya Argentina earthquake. Colors identify the 
 | Stations with a usable record | 344 (55.1%) |
 | – downloaded in this search | 90 |
 | – already on disk | 254 |
-| No data at any data center | 280 (44.9%) |
+| No FDSNWS waveforms available | 280 (44.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 173 |

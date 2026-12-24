@@ -16,7 +16,7 @@ Station coverage for the M7.3 Near the south coast of Papua Indonesia earthquake
 | Stations with a usable record | 318 (61.7%) |
 | – downloaded in this search | 1 |
 | – already on disk | 317 |
-| No data at any data center | 197 (38.3%) |
+| No FDSNWS waveforms available | 197 (38.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 187 |

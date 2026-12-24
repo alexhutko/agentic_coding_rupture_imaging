@@ -16,7 +16,7 @@ Station coverage for the M7.5 Lukatan Philippines earthquake. Colors identify th
 | Stations with a usable record | 253 (52.6%) |
 | – downloaded in this search | 18 |
 | – already on disk | 235 |
-| No data at any data center | 228 (47.4%) |
+| No FDSNWS waveforms available | 228 (47.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 161 |

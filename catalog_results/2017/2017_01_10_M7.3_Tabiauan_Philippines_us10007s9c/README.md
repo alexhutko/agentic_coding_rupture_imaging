@@ -16,7 +16,7 @@ Station coverage for the M7.3 Tabiauan Philippines earthquake. Colors identify t
 | Stations with a usable record | 894 (68.7%) |
 | – downloaded in this search | 774 |
 | – already on disk | 120 |
-| No data at any data center | 407 (31.3%) |
+| No FDSNWS waveforms available | 407 (31.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 23 |

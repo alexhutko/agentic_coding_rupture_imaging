@@ -16,7 +16,7 @@ Station coverage for the M7.2 Azangaro Peru earthquake. Colors identify the regi
 | Stations with a usable record | 2,252 (70.1%) |
 | – downloaded in this search | 1,942 |
 | – already on disk | 310 |
-| No data at any data center | 954 (29.7%) |
+| No FDSNWS waveforms available | 954 (29.7%) |
 | The data center failed | 6 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 189 |

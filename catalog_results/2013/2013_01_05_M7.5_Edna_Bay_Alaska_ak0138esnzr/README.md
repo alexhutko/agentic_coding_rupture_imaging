@@ -16,7 +16,7 @@ Station coverage for the M7.5 Edna Bay Alaska earthquake. Colors identify the re
 | Stations with a usable record | 2,688 (70.4%) |
 | – downloaded in this search | 0 |
 | – already on disk | 2,688 |
-| No data at any data center | 1,032 (27.0%) |
+| No FDSNWS waveforms available | 1,032 (27.0%) |
 | The data center failed | 97 (2.5%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 511 |

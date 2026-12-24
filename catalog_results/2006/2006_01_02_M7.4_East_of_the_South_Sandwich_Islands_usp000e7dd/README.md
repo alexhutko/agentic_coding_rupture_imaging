@@ -16,7 +16,7 @@ Station coverage for the M7.4 East of the South Sandwich Islands earthquake. Col
 | Stations with a usable record | 239 (56.5%) |
 | – downloaded in this search | 6 |
 | – already on disk | 233 |
-| No data at any data center | 184 (43.5%) |
+| No FDSNWS waveforms available | 184 (43.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 124 |

@@ -16,7 +16,7 @@ Station coverage for the M7.4 Bitung Indonesia earthquake. Colors identify the r
 | Stations with a usable record | 778 (62.9%) |
 | – downloaded in this search | 0 |
 | – already on disk | 778 |
-| No data at any data center | 419 (33.9%) |
+| No FDSNWS waveforms available | 419 (33.9%) |
 | The data center failed | 39 (3.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 311 |

@@ -16,7 +16,7 @@ Station coverage for the M7.2 Hotan China earthquake. Colors identify the region
 | Stations with a usable record | 1,230 (63.7%) |
 | – downloaded in this search | 10 |
 | – already on disk | 1,220 |
-| No data at any data center | 700 (36.2%) |
+| No FDSNWS waveforms available | 700 (36.2%) |
 | The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 837 |

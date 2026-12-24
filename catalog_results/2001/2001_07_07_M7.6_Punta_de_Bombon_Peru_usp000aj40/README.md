@@ -16,7 +16,7 @@ Station coverage for the M7.6 Punta de Bombon Peru earthquake. Colors identify t
 | Stations with a usable record | 307 (39.9%) |
 | – downloaded in this search | 121 |
 | – already on disk | 186 |
-| No data at any data center | 463 (60.1%) |
+| No FDSNWS waveforms available | 463 (60.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 95 |

@@ -16,7 +16,7 @@ Station coverage for the M7.3 Funato Japan earthquake. Colors identify the regio
 | Stations with a usable record | 2,752 (71.1%) |
 | – downloaded in this search | 181 |
 | – already on disk | 2,571 |
-| No data at any data center | 1,116 (28.9%) |
+| No FDSNWS waveforms available | 1,116 (28.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 633 |

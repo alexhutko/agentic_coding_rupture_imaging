@@ -16,7 +16,7 @@ Station coverage for the M7.1 Ternate Indonesia earthquake. Colors identify the 
 | Stations with a usable record | 961 (67.8%) |
 | – downloaded in this search | 13 |
 | – already on disk | 948 |
-| No data at any data center | 457 (32.2%) |
+| No FDSNWS waveforms available | 457 (32.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 270 |

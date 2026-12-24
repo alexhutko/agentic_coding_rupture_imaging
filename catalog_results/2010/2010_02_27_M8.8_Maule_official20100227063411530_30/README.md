@@ -16,7 +16,7 @@ Station coverage for the M8.8 Maule, Chile earthquake. Colors identify the regio
 | Stations with a usable record | 1,202 (70.2%) |
 | – downloaded in this search | 92 |
 | – already on disk | 1,110 |
-| No data at any data center | 510 (29.8%) |
+| No FDSNWS waveforms available | 510 (29.8%) |
 | The data center failed | 1 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 930 |

@@ -16,7 +16,7 @@ Station coverage for the M7.1 Merizo Village Guam earthquake. Colors identify th
 | Stations with a usable record | 439 (66.5%) |
 | – downloaded in this search | 150 |
 | – already on disk | 289 |
-| No data at any data center | 221 (33.5%) |
+| No FDSNWS waveforms available | 221 (33.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 148 |

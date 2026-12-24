@@ -16,7 +16,7 @@ Station coverage for the M7.8 Sinabang Indonesia earthquake. Colors identify the
 | Stations with a usable record | 1,346 (66.2%) |
 | – downloaded in this search | 20 |
 | – already on disk | 1,326 |
-| No data at any data center | 688 (33.8%) |
+| No FDSNWS waveforms available | 688 (33.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 351 |

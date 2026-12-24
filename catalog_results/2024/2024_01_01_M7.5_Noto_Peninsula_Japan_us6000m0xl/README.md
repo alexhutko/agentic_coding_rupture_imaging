@@ -16,7 +16,7 @@ Station coverage for the M7.5 Noto Peninsula, Japan earthquake. Colors identify 
 | Stations with a usable record | 4,103 (67.1%) |
 | – downloaded in this search | 11 |
 | – already on disk | 4,092 |
-| No data at any data center | 1,992 (32.6%) |
+| No FDSNWS waveforms available | 1,992 (32.6%) |
 | The data center failed | 20 (0.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 662 |

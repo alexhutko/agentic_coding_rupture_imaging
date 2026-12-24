@@ -16,7 +16,7 @@ Station coverage for the M7.6 Cuyutlan Mexico earthquake. Colors identify the re
 | Stations with a usable record | 286 (39.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 286 |
-| No data at any data center | 444 (60.8%) |
+| No FDSNWS waveforms available | 444 (60.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 129 |

@@ -16,7 +16,7 @@ Station coverage for the M7.3 Alabja Iraq earthquake. Colors identify the region
 | Stations with a usable record | 2,129 (76.8%) |
 | – downloaded in this search | 0 |
 | – already on disk | 2,129 |
-| No data at any data center | 610 (22.0%) |
+| No FDSNWS waveforms available | 610 (22.0%) |
 | The data center failed | 33 (1.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 623 |

@@ -16,7 +16,7 @@ Station coverage for the M8.0 New Ireland earthquake. Colors identify the region
 | Stations with a usable record | 176 (44.8%) |
 | – downloaded in this search | 18 |
 | – already on disk | 158 |
-| No data at any data center | 217 (55.2%) |
+| No FDSNWS waveforms available | 217 (55.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 54 |

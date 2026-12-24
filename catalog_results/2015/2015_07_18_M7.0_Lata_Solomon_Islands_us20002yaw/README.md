@@ -16,7 +16,7 @@ Station coverage for the M7.0 Lata Solomon Islands earthquake. Colors identify t
 | Stations with a usable record | 1,460 (80.2%) |
 | – downloaded in this search | 266 |
 | – already on disk | 1,194 |
-| No data at any data center | 360 (19.8%) |
+| No FDSNWS waveforms available | 360 (19.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 318 |

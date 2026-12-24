@@ -16,7 +16,7 @@ Station coverage for the M7.6 George Town Cayman Islands earthquake. Colors iden
 | Stations with a usable record | 3,963 (72.7%) |
 | – downloaded in this search | 296 |
 | – already on disk | 3,667 |
-| No data at any data center | 1,485 (27.3%) |
+| No FDSNWS waveforms available | 1,485 (27.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 733 |

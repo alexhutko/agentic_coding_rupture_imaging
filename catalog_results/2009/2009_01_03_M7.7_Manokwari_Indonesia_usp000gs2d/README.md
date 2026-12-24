@@ -16,7 +16,7 @@ Station coverage for the M7.7 Manokwari Indonesia earthquake. Colors identify th
 | Stations with a usable record | 456 (55.5%) |
 | – downloaded in this search | 2 |
 | – already on disk | 454 |
-| No data at any data center | 366 (44.5%) |
+| No FDSNWS waveforms available | 366 (44.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 324 |

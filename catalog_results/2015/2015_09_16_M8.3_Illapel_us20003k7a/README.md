@@ -16,7 +16,7 @@ Station coverage for the M8.3 Illapel, Chile earthquake. Colors identify the reg
 | Stations with a usable record | 1,545 (68.9%) |
 | – downloaded in this search | 156 |
 | – already on disk | 1,389 |
-| No data at any data center | 698 (31.1%) |
+| No FDSNWS waveforms available | 698 (31.1%) |
 | The data center failed | 1 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 904 |

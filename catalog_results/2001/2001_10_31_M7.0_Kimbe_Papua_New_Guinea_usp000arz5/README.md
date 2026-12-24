@@ -16,7 +16,7 @@ Station coverage for the M7.0 Kimbe Papua New Guinea earthquake. Colors identify
 | Stations with a usable record | 158 (35.9%) |
 | – downloaded in this search | 11 |
 | – already on disk | 147 |
-| No data at any data center | 282 (64.1%) |
+| No FDSNWS waveforms available | 282 (64.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 75 |

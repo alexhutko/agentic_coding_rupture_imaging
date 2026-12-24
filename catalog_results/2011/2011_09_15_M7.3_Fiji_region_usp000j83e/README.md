@@ -16,7 +16,7 @@ Station coverage for the M7.3 Fiji region earthquake. Colors identify the region
 | Stations with a usable record | 980 (58.6%) |
 | – downloaded in this search | 898 |
 | – already on disk | 82 |
-| No data at any data center | 693 (41.4%) |
+| No FDSNWS waveforms available | 693 (41.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 64 |

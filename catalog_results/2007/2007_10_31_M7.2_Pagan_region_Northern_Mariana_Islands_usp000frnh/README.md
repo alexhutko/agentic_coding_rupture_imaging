@@ -16,7 +16,7 @@ Station coverage for the M7.2 Pagan region Northern Mariana Islands earthquake. 
 | Stations with a usable record | 1,406 (73.8%) |
 | – downloaded in this search | 201 |
 | – already on disk | 1,205 |
-| No data at any data center | 498 (26.2%) |
+| No FDSNWS waveforms available | 498 (26.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 866 |

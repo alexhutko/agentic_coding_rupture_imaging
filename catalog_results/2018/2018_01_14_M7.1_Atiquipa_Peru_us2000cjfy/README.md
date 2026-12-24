@@ -16,7 +16,7 @@ Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regi
 | Stations with a usable record | 1,830 (70.6%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,830 |
-| No data at any data center | 760 (29.3%) |
+| No FDSNWS waveforms available | 760 (29.3%) |
 | The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 474 |

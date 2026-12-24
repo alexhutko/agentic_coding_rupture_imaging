@@ -16,7 +16,7 @@ Station coverage for the M7.4 Bonin Islands Japan region earthquake. Colors iden
 | Stations with a usable record | 491 (51.1%) |
 | – downloaded in this search | 111 |
 | – already on disk | 380 |
-| No data at any data center | 468 (48.8%) |
+| No FDSNWS waveforms available | 468 (48.8%) |
 | The data center failed | 1 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 259 |

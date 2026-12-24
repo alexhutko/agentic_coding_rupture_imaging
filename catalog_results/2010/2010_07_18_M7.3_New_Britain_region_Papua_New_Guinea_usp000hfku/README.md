@@ -16,7 +16,7 @@ Station coverage for the M7.3 New Britain region Papua New Guinea earthquake. Co
 | Stations with a usable record | 614 (66.4%) |
 | – downloaded in this search | 0 |
 | – already on disk | 614 |
-| No data at any data center | 311 (33.6%) |
+| No FDSNWS waveforms available | 311 (33.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 288 |

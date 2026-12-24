@@ -16,7 +16,7 @@ Station coverage for the M7.0 Inarajan Village Guam earthquake. Colors identify 
 | Stations with a usable record | 350 (48.1%) |
 | – downloaded in this search | 122 |
 | – already on disk | 228 |
-| No data at any data center | 378 (51.9%) |
+| No FDSNWS waveforms available | 378 (51.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 135 |

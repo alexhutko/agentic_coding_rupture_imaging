@@ -16,7 +16,7 @@ Station coverage for the M7.0 Padang Indonesia earthquake. Colors identify the r
 | Stations with a usable record | 838 (55.0%) |
 | – downloaded in this search | 8 |
 | – already on disk | 830 |
-| No data at any data center | 687 (45.0%) |
+| No FDSNWS waveforms available | 687 (45.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 617 |

@@ -16,7 +16,7 @@ Station coverage for the M7.6 Pariaman Indonesia earthquake. Colors identify the
 | Stations with a usable record | 1,086 (67.1%) |
 | – downloaded in this search | 25 |
 | – already on disk | 1,061 |
-| No data at any data center | 533 (32.9%) |
+| No FDSNWS waveforms available | 533 (32.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 263 |

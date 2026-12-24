@@ -16,7 +16,7 @@ Station coverage for the M7.0 Malango Solomon Islands earthquake. Colors identif
 | Stations with a usable record | 1,424 (77.3%) |
 | – downloaded in this search | 1,150 |
 | – already on disk | 274 |
-| No data at any data center | 419 (22.7%) |
+| No FDSNWS waveforms available | 419 (22.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 207 |

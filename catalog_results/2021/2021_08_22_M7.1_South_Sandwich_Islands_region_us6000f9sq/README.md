@@ -16,7 +16,7 @@ Station coverage for the M7.1 South Sandwich Islands region earthquake. Colors i
 | Stations with a usable record | 643 (48.0%) |
 | – downloaded in this search | 20 |
 | – already on disk | 623 |
-| No data at any data center | 696 (52.0%) |
+| No FDSNWS waveforms available | 696 (52.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 119 |

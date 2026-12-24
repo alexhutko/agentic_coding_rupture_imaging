@@ -16,7 +16,7 @@ Station coverage for the M7.0 Offshore Cape Mendocino, California earthquake. Co
 | Stations with a usable record | 2,606 (65.9%) |
 | – downloaded in this search | 1,625 |
 | – already on disk | 981 |
-| No data at any data center | 1,347 (34.1%) |
+| No FDSNWS waveforms available | 1,347 (34.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 727 |

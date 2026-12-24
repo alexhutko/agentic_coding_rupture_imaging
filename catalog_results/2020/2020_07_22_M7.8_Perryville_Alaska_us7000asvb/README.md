@@ -16,7 +16,7 @@ Station coverage for the M7.8 Perryville, Alaska earthquake. Colors identify the
 | Stations with a usable record | 3,783 (68.0%) |
 | – downloaded in this search | 2,891 |
 | – already on disk | 892 |
-| No data at any data center | 1,782 (32.0%) |
+| No FDSNWS waveforms available | 1,782 (32.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 575 |

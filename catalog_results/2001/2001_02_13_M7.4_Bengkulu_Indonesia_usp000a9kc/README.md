@@ -16,7 +16,7 @@ Station coverage for the M7.4 Bengkulu Indonesia earthquake. Colors identify the
 | Stations with a usable record | 304 (65.7%) |
 | – downloaded in this search | 11 |
 | – already on disk | 293 |
-| No data at any data center | 159 (34.3%) |
+| No FDSNWS waveforms available | 159 (34.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 155 |

@@ -16,7 +16,7 @@ Station coverage for the M7.3 Isangel Vanuatu earthquake. Colors identify the re
 | Stations with a usable record | 835 (74.6%) |
 | – downloaded in this search | 188 |
 | – already on disk | 647 |
-| No data at any data center | 284 (25.4%) |
+| No FDSNWS waveforms available | 284 (25.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 487 |

@@ -16,7 +16,7 @@ Station coverage for the M7.4 Petropavlovsk Kamchatsky Russia earthquake. Colors
 | Stations with a usable record | 4,964 (68.8%) |
 | – downloaded in this search | 321 |
 | – already on disk | 4,643 |
-| No data at any data center | 2,247 (31.2%) |
+| No FDSNWS waveforms available | 2,247 (31.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 804 |

@@ -16,7 +16,7 @@ Station coverage for the M7.6 Hihifo Tonga earthquake. Color gives the signed lo
 | Stations with a usable record | 2,285 (71.3%) |
 | – downloaded in this search | 2,251 |
 | – already on disk | 34 |
-| No data at any data center | 918 (28.7%) |
+| No FDSNWS waveforms available | 918 (28.7%) |
 | The data center failed | 1 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 20 |

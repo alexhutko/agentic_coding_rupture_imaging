@@ -16,7 +16,7 @@ Station coverage for the M7.3 Flores Sea earthquake. Colors identify the regiona
 | Stations with a usable record | 632 (58.6%) |
 | – downloaded in this search | 0 |
 | – already on disk | 632 |
-| No data at any data center | 447 (41.4%) |
+| No FDSNWS waveforms available | 447 (41.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 82 |

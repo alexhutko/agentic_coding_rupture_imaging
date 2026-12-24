@@ -16,7 +16,7 @@ Station coverage for the M7.7 Kh sh Iran earthquake. Colors identify the regiona
 | Stations with a usable record | 1,907 (70.2%) |
 | – downloaded in this search | 4 |
 | – already on disk | 1,903 |
-| No data at any data center | 800 (29.5%) |
+| No FDSNWS waveforms available | 800 (29.5%) |
 | The data center failed | 9 (0.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 685 |

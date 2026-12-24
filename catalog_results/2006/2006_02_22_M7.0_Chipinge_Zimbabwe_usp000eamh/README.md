@@ -16,7 +16,7 @@ Station coverage for the M7.0 Chipinge Zimbabwe earthquake. Colors identify the 
 | Stations with a usable record | 652 (61.4%) |
 | – downloaded in this search | 5 |
 | – already on disk | 647 |
-| No data at any data center | 410 (38.6%) |
+| No FDSNWS waveforms available | 410 (38.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 499 |

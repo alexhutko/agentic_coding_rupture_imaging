@@ -16,7 +16,7 @@ Station coverage for the M7.1 Riverton New Zealand earthquake. Colors identify t
 | Stations with a usable record | 98 (47.3%) |
 | – downloaded in this search | 3 |
 | – already on disk | 95 |
-| No data at any data center | 109 (52.7%) |
+| No FDSNWS waveforms available | 109 (52.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 60 |

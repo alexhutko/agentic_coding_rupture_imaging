@@ -16,7 +16,7 @@ Station coverage for the M7.1 Sangay Philippines earthquake. Colors identify the
 | Stations with a usable record | 1,207 (66.0%) |
 | – downloaded in this search | 140 |
 | – already on disk | 1,067 |
-| No data at any data center | 623 (34.0%) |
+| No FDSNWS waveforms available | 623 (34.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 415 |

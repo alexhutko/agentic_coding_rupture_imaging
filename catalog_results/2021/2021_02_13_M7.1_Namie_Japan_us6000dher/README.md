@@ -16,7 +16,7 @@ Station coverage for the M7.1 Namie Japan earthquake. Colors identify the region
 | Stations with a usable record | 4,079 (70.2%) |
 | – downloaded in this search | 50 |
 | – already on disk | 4,029 |
-| No data at any data center | 1,730 (29.8%) |
+| No FDSNWS waveforms available | 1,730 (29.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 555 |

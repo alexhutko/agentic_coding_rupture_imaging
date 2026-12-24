@@ -16,7 +16,7 @@ Station coverage for the M7.0 Kamaishi Japan earthquake. Colors identify the reg
 | Stations with a usable record | 1,153 (55.2%) |
 | – downloaded in this search | 188 |
 | – already on disk | 965 |
-| No data at any data center | 936 (44.8%) |
+| No FDSNWS waveforms available | 936 (44.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 752 |

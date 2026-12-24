@@ -16,7 +16,7 @@ Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the 
 | Stations with a usable record | 1,501 (68.0%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,501 |
-| No data at any data center | 705 (32.0%) |
+| No FDSNWS waveforms available | 705 (32.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 112 |

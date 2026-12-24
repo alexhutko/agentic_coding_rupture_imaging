@@ -16,7 +16,7 @@ Station coverage for the M7.2 Pinotepa de Don Luis Mexico earthquake. Colors ide
 | Stations with a usable record | 2,466 (79.1%) |
 | – downloaded in this search | 1,068 |
 | – already on disk | 1,398 |
-| No data at any data center | 653 (20.9%) |
+| No FDSNWS waveforms available | 653 (20.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 909 |

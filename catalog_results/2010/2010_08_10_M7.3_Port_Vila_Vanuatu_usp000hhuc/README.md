@@ -16,7 +16,7 @@ Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the 
 | Stations with a usable record | 814 (69.3%) |
 | – downloaded in this search | 776 |
 | – already on disk | 38 |
-| No data at any data center | 360 (30.7%) |
+| No FDSNWS waveforms available | 360 (30.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 18 |

@@ -158,7 +158,7 @@ def section(name, used=None, imaged=None, cache=None):
         rows += [
             ("– downloaded in this search", f"{int(receipt['received']):,}"),
             ("– already on disk", f"{int(receipt['in_cache']):,}"),
-            ("No data at any data center", share(int(receipt["no_data"]), wanted)),
+            ("No FDSNWS waveforms available", share(int(receipt["no_data"]), wanted)),
             ("The data center failed", share(int(receipt["provider_error"]), wanted)),
             ("Never requested, or cut off", share(sum(int(receipt[k]) for k in (
                 "not_requested_center_closed", "not_requested_time_budget", "cut_off_at_time_limit")), wanted)),

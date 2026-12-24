@@ -16,7 +16,7 @@ Station coverage for the M8.6 Wharton Basin earthquake. Colors identify the regi
 | Stations with a usable record | 1,409 (68.0%) |
 | – downloaded in this search | 21 |
 | – already on disk | 1,388 |
-| No data at any data center | 662 (32.0%) |
+| No FDSNWS waveforms available | 662 (32.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 948 |

@@ -16,7 +16,7 @@ Station coverage for the M7.8 Pazarcik, Kahramanmaras earthquake sequence earthq
 | Stations with a usable record | 1,288 (59.2%) |
 | – downloaded in this search | 981 |
 | – already on disk | 307 |
-| No data at any data center | 887 (40.8%) |
+| No FDSNWS waveforms available | 887 (40.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 136 |

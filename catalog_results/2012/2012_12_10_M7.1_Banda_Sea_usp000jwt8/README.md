@@ -16,7 +16,7 @@ Station coverage for the M7.1 Banda Sea earthquake. Colors identify the regional
 | Stations with a usable record | 619 (71.6%) |
 | – downloaded in this search | 9 |
 | – already on disk | 610 |
-| No data at any data center | 245 (28.4%) |
+| No FDSNWS waveforms available | 245 (28.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 296 |

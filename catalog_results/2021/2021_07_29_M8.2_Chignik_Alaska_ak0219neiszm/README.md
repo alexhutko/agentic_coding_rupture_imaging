@@ -16,7 +16,7 @@ Station coverage for the M8.2 Chignik, Alaska earthquake. Colors identify the re
 | Stations with a usable record | 3,795 (66.3%) |
 | – downloaded in this search | 2,964 |
 | – already on disk | 831 |
-| No data at any data center | 1,931 (33.7%) |
+| No FDSNWS waveforms available | 1,931 (33.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 2,070 |

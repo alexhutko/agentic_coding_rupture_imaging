@@ -16,7 +16,7 @@ Station coverage for the M7.6 Aguililla Mexico earthquake. Colors identify the r
 | Stations with a usable record | 2,576 (72.1%) |
 | – downloaded in this search | 1,763 |
 | – already on disk | 813 |
-| No data at any data center | 981 (27.5%) |
+| No FDSNWS waveforms available | 981 (27.5%) |
 | The data center failed | 16 (0.4%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 237 |

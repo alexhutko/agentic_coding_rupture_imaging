@@ -16,7 +16,7 @@ Station coverage for the M7.8 Gorkha, Nepal earthquake. Colors identify the regi
 | Stations with a usable record | 2,210 (67.6%) |
 | – downloaded in this search | 1,564 |
 | – already on disk | 646 |
-| No data at any data center | 1,059 (32.4%) |
+| No FDSNWS waveforms available | 1,059 (32.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 446 |

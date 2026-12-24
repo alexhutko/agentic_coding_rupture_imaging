@@ -16,7 +16,7 @@ Station coverage for the M7.6 Sulangan Philippines earthquake. Colors identify t
 | Stations with a usable record | 844 (68.2%) |
 | – downloaded in this search | 14 |
 | – already on disk | 830 |
-| No data at any data center | 393 (31.8%) |
+| No FDSNWS waveforms available | 393 (31.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 253 |

@@ -16,7 +16,7 @@ Station coverage for the M7.4 San Jose del Palmar Colombia earthquake. Colors id
 | Stations with a usable record | 4,534 (73.0%) |
 | – downloaded in this search | 0 |
 | – already on disk | 4,534 |
-| No data at any data center | 1,673 (26.9%) |
+| No FDSNWS waveforms available | 1,673 (26.9%) |
 | The data center failed | 4 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 598 |

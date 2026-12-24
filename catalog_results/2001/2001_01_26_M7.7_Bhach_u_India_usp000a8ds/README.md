@@ -16,7 +16,7 @@ Station coverage for the M7.7 Bhach u India earthquake. Colors identify the regi
 | Stations with a usable record | 336 (51.7%) |
 | – downloaded in this search | 15 |
 | – already on disk | 321 |
-| No data at any data center | 314 (48.3%) |
+| No FDSNWS waveforms available | 314 (48.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 251 |

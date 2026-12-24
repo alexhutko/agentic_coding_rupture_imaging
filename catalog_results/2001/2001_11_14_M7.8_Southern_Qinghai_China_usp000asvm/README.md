@@ -16,7 +16,7 @@ Station coverage for the M7.8 Southern Qinghai China earthquake. Colors identify
 | Stations with a usable record | 276 (39.5%) |
 | – downloaded in this search | 0 |
 | – already on disk | 276 |
-| No data at any data center | 423 (60.5%) |
+| No FDSNWS waveforms available | 423 (60.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 170 |

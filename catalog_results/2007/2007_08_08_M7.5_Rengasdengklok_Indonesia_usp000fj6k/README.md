@@ -16,7 +16,7 @@ Station coverage for the M7.5 Rengasdengklok Indonesia earthquake. Colors identi
 | Stations with a usable record | 582 (57.5%) |
 | – downloaded in this search | 7 |
 | – already on disk | 575 |
-| No data at any data center | 430 (42.4%) |
+| No FDSNWS waveforms available | 430 (42.4%) |
 | The data center failed | 1 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 370 |

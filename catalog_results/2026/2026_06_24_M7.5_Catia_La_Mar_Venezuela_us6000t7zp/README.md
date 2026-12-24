@@ -16,7 +16,7 @@ Station coverage for the M7.5 Catia La Mar Venezuela earthquake. Color gives the
 | Stations with a usable record | 4,785 (68.7%) |
 | – downloaded in this search | 976 |
 | – already on disk | 3,809 |
-| No data at any data center | 2,185 (31.3%) |
+| No FDSNWS waveforms available | 2,185 (31.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 35 |

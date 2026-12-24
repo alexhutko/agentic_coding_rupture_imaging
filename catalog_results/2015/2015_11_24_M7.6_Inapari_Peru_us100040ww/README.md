@@ -16,7 +16,7 @@ Station coverage for the M7.6 Inapari Peru earthquake. Colors identify the regio
 | Stations with a usable record | 2,046 (73.9%) |
 | – downloaded in this search | 1,481 |
 | – already on disk | 565 |
-| No data at any data center | 717 (25.9%) |
+| No FDSNWS waveforms available | 717 (25.9%) |
 | The data center failed | 4 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 387 |

@@ -16,7 +16,7 @@ Station coverage for the M7.3 Dongning China earthquake. Colors identify the reg
 | Stations with a usable record | 655 (55.8%) |
 | – downloaded in this search | 178 |
 | – already on disk | 477 |
-| No data at any data center | 519 (44.2%) |
+| No FDSNWS waveforms available | 519 (44.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 328 |

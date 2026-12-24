@@ -16,7 +16,7 @@ Station coverage for the M7.0 Southern Mid Atlantic Ridge earthquake. Colors ide
 | Stations with a usable record | 1,595 (65.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,595 |
-| No data at any data center | 853 (34.8%) |
+| No FDSNWS waveforms available | 853 (34.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 382 |

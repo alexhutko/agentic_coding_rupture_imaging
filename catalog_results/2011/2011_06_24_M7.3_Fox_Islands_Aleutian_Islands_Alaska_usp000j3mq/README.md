@@ -16,7 +16,7 @@ Station coverage for the M7.3 Fox Islands Aleutian Islands Alaska earthquake. Co
 | Stations with a usable record | 2,749 (70.5%) |
 | – downloaded in this search | 2,105 |
 | – already on disk | 644 |
-| No data at any data center | 1,148 (29.5%) |
+| No FDSNWS waveforms available | 1,148 (29.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 507 |

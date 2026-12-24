@@ -16,7 +16,7 @@ Station coverage for the M7.3 Jambi City Indonesia earthquake. Colors identify t
 | Stations with a usable record | 360 (52.2%) |
 | – downloaded in this search | 16 |
 | – already on disk | 344 |
-| No data at any data center | 330 (47.8%) |
+| No FDSNWS waveforms available | 330 (47.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 169 |

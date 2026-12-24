@@ -16,7 +16,7 @@ Station coverage for the M8.4 Arequipa, Peru earthquake. Colors identify the reg
 | Stations with a usable record | 312 (43.3%) |
 | – downloaded in this search | 121 |
 | – already on disk | 191 |
-| No data at any data center | 408 (56.7%) |
+| No FDSNWS waveforms available | 408 (56.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 143 |

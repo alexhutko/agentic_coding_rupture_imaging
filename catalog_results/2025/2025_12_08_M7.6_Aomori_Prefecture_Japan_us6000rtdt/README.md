@@ -16,7 +16,7 @@ Station coverage for the M7.6 Aomori Prefecture, Japan earthquake. Colors identi
 | Stations with a usable record | 5,004 (69.2%) |
 | – downloaded in this search | 317 |
 | – already on disk | 4,687 |
-| No data at any data center | 2,230 (30.8%) |
+| No FDSNWS waveforms available | 2,230 (30.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 781 |

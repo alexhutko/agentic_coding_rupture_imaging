@@ -16,7 +16,7 @@ Station coverage for the M7.5 Tari Papua New Guinea earthquake. Colors identify 
 | Stations with a usable record | 766 (76.4%) |
 | – downloaded in this search | 2 |
 | – already on disk | 764 |
-| No data at any data center | 237 (23.6%) |
+| No FDSNWS waveforms available | 237 (23.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 367 |

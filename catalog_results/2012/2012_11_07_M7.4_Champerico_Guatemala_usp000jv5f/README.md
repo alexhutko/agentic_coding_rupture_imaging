@@ -16,7 +16,7 @@ Station coverage for the M7.4 Champerico Guatemala earthquake. Colors identify t
 | Stations with a usable record | 2,101 (73.7%) |
 | – downloaded in this search | 130 |
 | – already on disk | 1,971 |
-| No data at any data center | 751 (26.3%) |
+| No FDSNWS waveforms available | 751 (26.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 590 |

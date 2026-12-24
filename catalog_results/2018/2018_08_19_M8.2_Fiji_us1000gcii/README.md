@@ -16,7 +16,7 @@ Station coverage for the M8.2 Fiji earthquake. Colors identify the regional arra
 | Stations with a usable record | 1,772 (73.2%) |
 | – downloaded in this search | 63 |
 | – already on disk | 1,709 |
-| No data at any data center | 650 (26.8%) |
+| No FDSNWS waveforms available | 650 (26.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 337 |

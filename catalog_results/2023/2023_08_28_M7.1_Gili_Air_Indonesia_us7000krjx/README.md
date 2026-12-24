@@ -16,7 +16,7 @@ Station coverage for the M7.1 Gili Air Indonesia earthquake. Colors identify the
 | Stations with a usable record | 658 (54.7%) |
 | – downloaded in this search | 0 |
 | – already on disk | 658 |
-| No data at any data center | 505 (42.0%) |
+| No FDSNWS waveforms available | 505 (42.0%) |
 | The data center failed | 40 (3.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 207 |

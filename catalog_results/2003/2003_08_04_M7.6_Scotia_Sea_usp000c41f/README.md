@@ -16,7 +16,7 @@ Station coverage for the M7.6 Scotia Sea earthquake. Colors identify the regiona
 | Stations with a usable record | 140 (36.0%) |
 | – downloaded in this search | 9 |
 | – already on disk | 131 |
-| No data at any data center | 249 (64.0%) |
+| No FDSNWS waveforms available | 249 (64.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 54 |

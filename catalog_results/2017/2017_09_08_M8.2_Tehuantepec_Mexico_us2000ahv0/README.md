@@ -16,7 +16,7 @@ Station coverage for the M8.2 Tehuantepec, Mexico earthquake. Colors identify th
 | Stations with a usable record | 2,571 (77.9%) |
 | – downloaded in this search | 1,717 |
 | – already on disk | 854 |
-| No data at any data center | 731 (22.1%) |
+| No FDSNWS waveforms available | 731 (22.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 554 |

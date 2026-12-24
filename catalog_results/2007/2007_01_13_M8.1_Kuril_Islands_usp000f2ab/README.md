@@ -16,7 +16,7 @@ Station coverage for the M8.1 Kuril Islands earthquake. Colors identify the regi
 | Stations with a usable record | 1,917 (65.6%) |
 | – downloaded in this search | 215 |
 | – already on disk | 1,702 |
-| No data at any data center | 1,006 (34.4%) |
+| No FDSNWS waveforms available | 1,006 (34.4%) |
 | The data center failed | 1 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,310 |

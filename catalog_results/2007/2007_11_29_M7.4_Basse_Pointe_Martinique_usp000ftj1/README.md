@@ -16,7 +16,7 @@ Station coverage for the M7.4 Basse Pointe Martinique earthquake. Colors identif
 | Stations with a usable record | 1,966 (60.3%) |
 | – downloaded in this search | 158 |
 | – already on disk | 1,808 |
-| No data at any data center | 1,294 (39.7%) |
+| No FDSNWS waveforms available | 1,294 (39.7%) |
 | The data center failed | 1 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,525 |

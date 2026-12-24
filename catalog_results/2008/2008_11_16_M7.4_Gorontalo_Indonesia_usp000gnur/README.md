@@ -16,7 +16,7 @@ Station coverage for the M7.4 Gorontalo Indonesia earthquake. Colors identify th
 | Stations with a usable record | 484 (55.8%) |
 | – downloaded in this search | 6 |
 | – already on disk | 478 |
-| No data at any data center | 383 (44.2%) |
+| No FDSNWS waveforms available | 383 (44.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 265 |

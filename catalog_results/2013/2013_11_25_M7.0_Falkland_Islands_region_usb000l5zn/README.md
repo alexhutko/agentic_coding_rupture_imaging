@@ -16,7 +16,7 @@ Station coverage for the M7.0 Falkland Islands region earthquake. Colors identif
 | Stations with a usable record | 593 (47.9%) |
 | – downloaded in this search | 0 |
 | – already on disk | 593 |
-| No data at any data center | 644 (52.1%) |
+| No FDSNWS waveforms available | 644 (52.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 20 |

@@ -16,7 +16,7 @@ Station coverage for the M7.7 Southeast of the Loyalty Islands earthquake. Color
 | Stations with a usable record | 1,106 (72.3%) |
 | – downloaded in this search | 710 |
 | – already on disk | 396 |
-| No data at any data center | 424 (27.7%) |
+| No FDSNWS waveforms available | 424 (27.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 224 |

@@ -16,7 +16,7 @@ Station coverage for the M7.5 Bamboo Flat India earthquake. Colors identify the 
 | Stations with a usable record | 1,106 (56.3%) |
 | – downloaded in this search | 26 |
 | – already on disk | 1,080 |
-| No data at any data center | 860 (43.7%) |
+| No FDSNWS waveforms available | 860 (43.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 416 |

@@ -16,7 +16,7 @@ Station coverage for the M7.0 Aykol China earthquake. Colors identify the region
 | Stations with a usable record | 3,233 (65.8%) |
 | – downloaded in this search | 0 |
 | – already on disk | 3,233 |
-| No data at any data center | 1,646 (33.5%) |
+| No FDSNWS waveforms available | 1,646 (33.5%) |
 | The data center failed | 36 (0.7%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 432 |

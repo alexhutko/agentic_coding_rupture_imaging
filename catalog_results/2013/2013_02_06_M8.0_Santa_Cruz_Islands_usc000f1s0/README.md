@@ -16,7 +16,7 @@ Station coverage for the M8.0 Santa Cruz Islands earthquake. Colors identify the
 | Stations with a usable record | 1,168 (75.8%) |
 | – downloaded in this search | 180 |
 | – already on disk | 988 |
-| No data at any data center | 372 (24.2%) |
+| No FDSNWS waveforms available | 372 (24.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 73 |

@@ -16,7 +16,7 @@ Station coverage for the M7.0 Pangai Tonga earthquake. Colors identify the regio
 | Stations with a usable record | 2,160 (72.0%) |
 | – downloaded in this search | 2 |
 | – already on disk | 2,158 |
-| No data at any data center | 842 (28.0%) |
+| No FDSNWS waveforms available | 842 (28.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 238 |

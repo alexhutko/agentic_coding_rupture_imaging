@@ -16,7 +16,7 @@ Station coverage for the M7.7 Sea of Okhotsk earthquake. Colors identify the reg
 | Stations with a usable record | 2,239 (65.0%) |
 | – downloaded in this search | 159 |
 | – already on disk | 2,080 |
-| No data at any data center | 1,199 (34.8%) |
+| No FDSNWS waveforms available | 1,199 (34.8%) |
 | The data center failed | 4 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,421 |

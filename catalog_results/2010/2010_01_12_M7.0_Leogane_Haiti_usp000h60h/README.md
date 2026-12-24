@@ -16,7 +16,7 @@ Station coverage for the M7.0 Leogane Haiti earthquake. Colors identify the regi
 | Stations with a usable record | 1,826 (63.8%) |
 | – downloaded in this search | 156 |
 | – already on disk | 1,670 |
-| No data at any data center | 1,036 (36.2%) |
+| No FDSNWS waveforms available | 1,036 (36.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 444 |

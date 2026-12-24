@@ -16,7 +16,7 @@ Station coverage for the M7.2 Murghob Tajikistan earthquake. Colors identify the
 | Stations with a usable record | 2,496 (71.2%) |
 | – downloaded in this search | 41 |
 | – already on disk | 2,455 |
-| No data at any data center | 1,012 (28.8%) |
+| No FDSNWS waveforms available | 1,012 (28.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 274 |

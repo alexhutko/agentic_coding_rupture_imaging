@@ -16,7 +16,7 @@ Station coverage for the M7.0 Pondaguitan Philippines earthquake. Colors identif
 | Stations with a usable record | 1,011 (67.0%) |
 | – downloaded in this search | 51 |
 | – already on disk | 960 |
-| No data at any data center | 499 (33.0%) |
+| No FDSNWS waveforms available | 499 (33.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 287 |

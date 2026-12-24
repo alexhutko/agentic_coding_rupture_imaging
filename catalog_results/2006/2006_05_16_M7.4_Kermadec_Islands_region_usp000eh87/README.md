@@ -16,7 +16,7 @@ Station coverage for the M7.4 Kermadec Islands region earthquake. Colors identif
 | Stations with a usable record | 504 (67.6%) |
 | – downloaded in this search | 155 |
 | – already on disk | 349 |
-| No data at any data center | 242 (32.4%) |
+| No FDSNWS waveforms available | 242 (32.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 151 |

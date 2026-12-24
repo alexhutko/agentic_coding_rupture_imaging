@@ -16,7 +16,7 @@ Station coverage for the M7.1 Pedro Bay Alaska earthquake. Colors identify the r
 | Stations with a usable record | 3,257 (70.2%) |
 | – downloaded in this search | 2,384 |
 | – already on disk | 873 |
-| No data at any data center | 1,385 (29.8%) |
+| No FDSNWS waveforms available | 1,385 (29.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 517 |

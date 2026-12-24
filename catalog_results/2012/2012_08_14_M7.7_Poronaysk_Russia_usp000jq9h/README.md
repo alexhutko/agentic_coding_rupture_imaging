@@ -16,7 +16,7 @@ Station coverage for the M7.7 Poronaysk Russia earthquake. Colors identify the r
 | Stations with a usable record | 3,334 (72.7%) |
 | – downloaded in this search | 12 |
 | – already on disk | 3,322 |
-| No data at any data center | 1,255 (27.3%) |
+| No FDSNWS waveforms available | 1,255 (27.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 557 |

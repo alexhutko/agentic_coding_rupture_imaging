@@ -16,7 +16,7 @@ Station coverage for the M7.0 Popondetta Papua New Guinea earthquake. Colors ide
 | Stations with a usable record | 775 (69.1%) |
 | – downloaded in this search | 0 |
 | – already on disk | 775 |
-| No data at any data center | 345 (30.7%) |
+| No FDSNWS waveforms available | 345 (30.7%) |
 | The data center failed | 2 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 166 |

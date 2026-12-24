@@ -16,7 +16,7 @@ Station coverage for the M7.0 Banjar Indonesia earthquake. Colors identify the r
 | Stations with a usable record | 477 (47.7%) |
 | – downloaded in this search | 15 |
 | – already on disk | 462 |
-| No data at any data center | 522 (52.3%) |
+| No FDSNWS waveforms available | 522 (52.3%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 201 |

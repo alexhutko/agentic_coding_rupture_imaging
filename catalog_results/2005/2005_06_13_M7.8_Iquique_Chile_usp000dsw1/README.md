@@ -16,7 +16,7 @@ Station coverage for the M7.8 Iquique Chile earthquake. Colors identify the regi
 | Stations with a usable record | 684 (59.8%) |
 | – downloaded in this search | 179 |
 | – already on disk | 505 |
-| No data at any data center | 459 (40.2%) |
+| No FDSNWS waveforms available | 459 (40.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 353 |

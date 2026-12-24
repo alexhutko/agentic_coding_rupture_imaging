@@ -16,7 +16,7 @@ Station coverage for the M7.5 Maubara Timor Leste earthquake. Colors identify th
 | Stations with a usable record | 212 (38.3%) |
 | – downloaded in this search | 0 |
 | – already on disk | 212 |
-| No data at any data center | 341 (61.7%) |
+| No FDSNWS waveforms available | 341 (61.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 123 |

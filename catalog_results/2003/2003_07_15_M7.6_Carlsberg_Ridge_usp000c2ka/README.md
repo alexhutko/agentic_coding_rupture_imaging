@@ -16,7 +16,7 @@ Station coverage for the M7.6 Carlsberg Ridge earthquake. Colors identify the re
 | Stations with a usable record | 595 (55.5%) |
 | – downloaded in this search | 20 |
 | – already on disk | 575 |
-| No data at any data center | 478 (44.5%) |
+| No FDSNWS waveforms available | 478 (44.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 322 |

@@ -16,7 +16,7 @@ Station coverage for the M7.7 Singaparna Indonesia earthquake. Colors identify t
 | Stations with a usable record | 351 (58.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 351 |
-| No data at any data center | 252 (41.8%) |
+| No FDSNWS waveforms available | 252 (41.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 224 |

@@ -16,7 +16,7 @@ Station coverage for the M7.1 North of Ascension Island earthquake. Colors ident
 | Stations with a usable record | 2,993 (65.8%) |
 | – downloaded in this search | 2,046 |
 | – already on disk | 947 |
-| No data at any data center | 1,559 (34.2%) |
+| No FDSNWS waveforms available | 1,559 (34.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 501 |

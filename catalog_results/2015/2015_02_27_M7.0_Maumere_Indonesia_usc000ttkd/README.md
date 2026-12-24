@@ -16,7 +16,7 @@ Station coverage for the M7.0 Maumere Indonesia earthquake. Colors identify the 
 | Stations with a usable record | 657 (75.0%) |
 | – downloaded in this search | 0 |
 | – already on disk | 657 |
-| No data at any data center | 219 (25.0%) |
+| No FDSNWS waveforms available | 219 (25.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 203 |

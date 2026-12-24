@@ -16,7 +16,7 @@ Station coverage for the M7.2 Adak Alaska earthquake. Colors identify the region
 | Stations with a usable record | 2,037 (62.0%) |
 | – downloaded in this search | 187 |
 | – already on disk | 1,850 |
-| No data at any data center | 1,248 (38.0%) |
+| No FDSNWS waveforms available | 1,248 (38.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,321 |

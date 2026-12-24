@@ -16,7 +16,7 @@ Station coverage for the M8.3 Sea of Okhotsk earthquake. Colors identify the reg
 | Stations with a usable record | 3,572 (75.1%) |
 | – downloaded in this search | 2,938 |
 | – already on disk | 634 |
-| No data at any data center | 1,187 (24.9%) |
+| No FDSNWS waveforms available | 1,187 (24.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 467 |

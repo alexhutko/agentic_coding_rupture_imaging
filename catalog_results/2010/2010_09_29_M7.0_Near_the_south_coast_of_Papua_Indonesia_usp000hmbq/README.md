@@ -16,7 +16,7 @@ Station coverage for the M7.0 Near the south coast of Papua Indonesia earthquake
 | Stations with a usable record | 602 (66.4%) |
 | – downloaded in this search | 0 |
 | – already on disk | 602 |
-| No data at any data center | 304 (33.6%) |
+| No FDSNWS waveforms available | 304 (33.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 397 |

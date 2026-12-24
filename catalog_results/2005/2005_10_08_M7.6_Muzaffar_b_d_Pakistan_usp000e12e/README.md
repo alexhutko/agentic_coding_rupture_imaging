@@ -16,7 +16,7 @@ Station coverage for the M7.6 Muzaffar b d Pakistan earthquake. Colors identify 
 | Stations with a usable record | 619 (52.3%) |
 | – downloaded in this search | 2 |
 | – already on disk | 617 |
-| No data at any data center | 565 (47.7%) |
+| No FDSNWS waveforms available | 565 (47.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 499 |

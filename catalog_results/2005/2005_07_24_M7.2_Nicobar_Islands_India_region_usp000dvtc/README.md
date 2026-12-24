@@ -16,7 +16,7 @@ Station coverage for the M7.2 Nicobar Islands India region earthquake. Colors id
 | Stations with a usable record | 513 (53.3%) |
 | – downloaded in this search | 45 |
 | – already on disk | 468 |
-| No data at any data center | 450 (46.7%) |
+| No FDSNWS waveforms available | 450 (46.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 326 |

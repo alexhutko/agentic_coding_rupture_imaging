@@ -1,5 +1,9 @@
 # Working decisions
 
+## 2026-12-24 · Download statistics: the row for stations without a waveform
+
+**The row "No data at any data center" on the earthquake pages is now "No FDSNWS waveforms available" (investigator decision).** The numbers do not change. The count includes stations that sent a record with gaps around the P wave, a short record, or one without an instrument response: 2.4% of these stations in two test downloads of December 10. [What each count means](guides/data-acquisition.md)
+
 ## 2026-12-23 · Megathrust depth: lone far dots of a weaker array ignored, results by magnitude
 
 **A weaker array's dots far from everything the best array sees are ignored (investigator decision).** For each earthquake, the best array is the grade A regional array with the most stations. A dot of any other array, the GSN included, more than 100 km from every dot of the best array (all methods, both bands) is ignored. Prompted by the Mentawai 2010 trench-side array, whose CS result of −162 km down the dip rested on three far dots; it is now −4 km. The rule drops 1–4% of the dots. Before → after, high minus low band, same regional array: BP −3.0 → −2.5 km, BP smearing removed +2.1 → +2.1, MUSIC +0.2 → +0.2, CS +2.8 → +2.4. The largest change: BP with the GSN in both bands, +3.6 → +1.1 km. [Megathrust depth](science/megathrust-depth/README.md)
@@ -230,7 +234,7 @@ Searches that left any station unanswered, or that failed before requesting stat
 |---|---:|---:|
 | Candidates | 765,400 | |
 | Usable seismogram | 515,544 | 67.4% |
-| No data at any data center | 248,698 | 32.5% |
+| No FDSNWS waveforms available | 248,698 | 32.5% |
 | Data center failed, or was skipped after failing | 1,158 | 0.15% |
 | Never requested because time ran out | 0 | 0% |
 

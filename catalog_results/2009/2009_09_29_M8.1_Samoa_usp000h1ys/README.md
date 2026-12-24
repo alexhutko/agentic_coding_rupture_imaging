@@ -16,7 +16,7 @@ Station coverage for the M8.1 Samoa earthquake. Colors identify the regional arr
 | Stations with a usable record | 1,430 (67.1%) |
 | – downloaded in this search | 25 |
 | – already on disk | 1,405 |
-| No data at any data center | 700 (32.9%) |
+| No FDSNWS waveforms available | 700 (32.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 145 |

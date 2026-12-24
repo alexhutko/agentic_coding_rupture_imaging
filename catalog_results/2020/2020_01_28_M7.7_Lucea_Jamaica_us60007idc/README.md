@@ -16,7 +16,7 @@ Station coverage for the M7.7 Lucea Jamaica earthquake. Colors identify the regi
 | Stations with a usable record | 3,677 (74.6%) |
 | – downloaded in this search | 2,777 |
 | – already on disk | 900 |
-| No data at any data center | 1,249 (25.4%) |
+| No FDSNWS waveforms available | 1,249 (25.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 467 |

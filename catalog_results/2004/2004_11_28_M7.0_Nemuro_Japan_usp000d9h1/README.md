@@ -16,7 +16,7 @@ Station coverage for the M7.0 Nemuro Japan earthquake. Colors identify the regio
 | Stations with a usable record | 916 (51.3%) |
 | – downloaded in this search | 190 |
 | – already on disk | 726 |
-| No data at any data center | 869 (48.7%) |
+| No FDSNWS waveforms available | 869 (48.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 582 |

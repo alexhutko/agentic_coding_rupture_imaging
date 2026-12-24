@@ -16,7 +16,7 @@ Station coverage for the M8.6 Nias–Simeulue, Indonesia earthquake. Colors iden
 | Stations with a usable record | 473 (54.9%) |
 | – downloaded in this search | 11 |
 | – already on disk | 462 |
-| No data at any data center | 388 (45.1%) |
+| No FDSNWS waveforms available | 388 (45.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 312 |

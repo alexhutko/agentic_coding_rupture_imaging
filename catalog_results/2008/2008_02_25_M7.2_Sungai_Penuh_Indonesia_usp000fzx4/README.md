@@ -16,7 +16,7 @@ Station coverage for the M7.2 Sungai Penuh Indonesia earthquake. Colors identify
 | Stations with a usable record | 1,075 (70.4%) |
 | – downloaded in this search | 17 |
 | – already on disk | 1,058 |
-| No data at any data center | 449 (29.4%) |
+| No FDSNWS waveforms available | 449 (29.4%) |
 | The data center failed | 4 (0.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 691 |

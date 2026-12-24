@@ -16,7 +16,7 @@ Station coverage for the M7.9 South Indian Ocean earthquake. Colors identify the
 | Stations with a usable record | 181 (53.6%) |
 | – downloaded in this search | 20 |
 | – already on disk | 161 |
-| No data at any data center | 149 (44.1%) |
+| No FDSNWS waveforms available | 149 (44.1%) |
 | The data center failed | 8 (2.4%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 100 |

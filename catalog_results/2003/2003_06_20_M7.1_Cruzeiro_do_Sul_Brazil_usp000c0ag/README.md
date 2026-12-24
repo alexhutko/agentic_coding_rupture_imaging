@@ -16,7 +16,7 @@ Station coverage for the M7.1 Cruzeiro do Sul Brazil earthquake. Colors identify
 | Stations with a usable record | 591 (56.1%) |
 | – downloaded in this search | 172 |
 | – already on disk | 419 |
-| No data at any data center | 463 (43.9%) |
+| No FDSNWS waveforms available | 463 (43.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 222 |

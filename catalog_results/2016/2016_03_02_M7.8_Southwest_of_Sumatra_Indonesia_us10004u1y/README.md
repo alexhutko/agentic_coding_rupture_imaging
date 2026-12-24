@@ -16,7 +16,7 @@ Station coverage for the M7.8 Southwest of Sumatra Indonesia earthquake. Colors 
 | Stations with a usable record | 1,512 (65.5%) |
 | – downloaded in this search | 800 |
 | – already on disk | 712 |
-| No data at any data center | 794 (34.4%) |
+| No FDSNWS waveforms available | 794 (34.4%) |
 | The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 1 (0.0%) |
 | Stations used in the images | 495 |

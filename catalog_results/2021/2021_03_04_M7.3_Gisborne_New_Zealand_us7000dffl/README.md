@@ -16,7 +16,7 @@ Station coverage for the M7.3 Gisborne New Zealand earthquake. Colors identify t
 | Stations with a usable record | 462 (66.6%) |
 | – downloaded in this search | 49 |
 | – already on disk | 413 |
-| No data at any data center | 232 (33.4%) |
+| No FDSNWS waveforms available | 232 (33.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 213 |

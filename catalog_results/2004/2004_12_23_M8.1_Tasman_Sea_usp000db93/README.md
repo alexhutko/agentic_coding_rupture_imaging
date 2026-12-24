@@ -16,7 +16,7 @@ Station coverage for the M8.1 Tasman Sea earthquake. Colors identify the regiona
 | Stations with a usable record | 109 (51.2%) |
 | – downloaded in this search | 3 |
 | – already on disk | 106 |
-| No data at any data center | 104 (48.8%) |
+| No FDSNWS waveforms available | 104 (48.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 64 |

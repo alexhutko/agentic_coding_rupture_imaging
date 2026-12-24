@@ -16,7 +16,7 @@ Station coverage for the M7.5 Southern Drake Passage earthquake. Colors identify
 | Stations with a usable record | 506 (43.4%) |
 | – downloaded in this search | 0 |
 | – already on disk | 506 |
-| No data at any data center | 659 (56.6%) |
+| No FDSNWS waveforms available | 659 (56.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 236 |

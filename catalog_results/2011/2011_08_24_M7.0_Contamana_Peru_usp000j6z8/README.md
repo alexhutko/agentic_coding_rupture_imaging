@@ -16,7 +16,7 @@ Station coverage for the M7.0 Contamana Peru earthquake. Colors identify the reg
 | Stations with a usable record | 2,225 (72.2%) |
 | – downloaded in this search | 1,768 |
 | – already on disk | 457 |
-| No data at any data center | 856 (27.8%) |
+| No FDSNWS waveforms available | 856 (27.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 328 |

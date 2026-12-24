@@ -16,7 +16,7 @@ Station coverage for the M7.1 Van Turkey earthquake. Colors identify the regiona
 | Stations with a usable record | 1,199 (63.6%) |
 | – downloaded in this search | 0 |
 | – already on disk | 1,199 |
-| No data at any data center | 685 (36.4%) |
+| No FDSNWS waveforms available | 685 (36.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 521 |

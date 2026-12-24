@@ -16,7 +16,7 @@ Station coverage for the M7.2 San Antonio de los Cobres Argentina earthquake. Co
 | Stations with a usable record | 351 (53.8%) |
 | – downloaded in this search | 97 |
 | – already on disk | 254 |
-| No data at any data center | 302 (46.2%) |
+| No FDSNWS waveforms available | 302 (46.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 145 |

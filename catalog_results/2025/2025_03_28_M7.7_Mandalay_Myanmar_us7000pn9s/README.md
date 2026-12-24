@@ -16,7 +16,7 @@ Station coverage for the M7.7 Mandalay, Burma (Myanmar) earthquake. Colors ident
 | Stations with a usable record | 3,290 (70.4%) |
 | – downloaded in this search | 76 |
 | – already on disk | 3,214 |
-| No data at any data center | 1,381 (29.6%) |
+| No FDSNWS waveforms available | 1,381 (29.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,846 |

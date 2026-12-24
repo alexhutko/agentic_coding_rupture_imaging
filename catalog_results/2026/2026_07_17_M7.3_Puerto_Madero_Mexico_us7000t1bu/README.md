@@ -16,7 +16,7 @@ Station coverage for the M7.3 Puerto Madero Mexico earthquake. Colors identify t
 | Stations with a usable record | 3,294 (73.3%) |
 | – downloaded in this search | 0 |
 | – already on disk | 3,294 |
-| No data at any data center | 1,195 (26.6%) |
+| No FDSNWS waveforms available | 1,195 (26.6%) |
 | The data center failed | 2 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 557 |

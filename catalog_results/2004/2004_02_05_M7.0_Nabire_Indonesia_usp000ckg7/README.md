@@ -16,7 +16,7 @@ Station coverage for the M7.0 Nabire Indonesia earthquake. Colors identify the r
 | Stations with a usable record | 317 (61.6%) |
 | – downloaded in this search | 2 |
 | – already on disk | 315 |
-| No data at any data center | 198 (38.4%) |
+| No FDSNWS waveforms available | 198 (38.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 194 |

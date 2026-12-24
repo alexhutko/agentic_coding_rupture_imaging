@@ -16,7 +16,7 @@ Station coverage for the M7.5 Kendari Indonesia earthquake. Colors identify the 
 | Stations with a usable record | 199 (43.9%) |
 | – downloaded in this search | 12 |
 | – already on disk | 187 |
-| No data at any data center | 254 (56.1%) |
+| No FDSNWS waveforms available | 254 (56.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 122 |

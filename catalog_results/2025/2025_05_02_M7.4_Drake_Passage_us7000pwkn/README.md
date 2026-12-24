@@ -16,7 +16,7 @@ Station coverage for the M7.4 Drake Passage earthquake. Colors identify the regi
 | Stations with a usable record | 481 (40.3%) |
 | – downloaded in this search | 0 |
 | – already on disk | 481 |
-| No data at any data center | 714 (59.7%) |
+| No FDSNWS waveforms available | 714 (59.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 184 |

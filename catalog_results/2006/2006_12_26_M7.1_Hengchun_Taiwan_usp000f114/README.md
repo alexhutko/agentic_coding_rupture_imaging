@@ -16,7 +16,7 @@ Station coverage for the M7.1 Hengchun Taiwan earthquake. Colors identify the re
 | Stations with a usable record | 977 (61.3%) |
 | – downloaded in this search | 85 |
 | – already on disk | 892 |
-| No data at any data center | 617 (38.7%) |
+| No FDSNWS waveforms available | 617 (38.7%) |
 | The data center failed | 1 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 606 |

@@ -16,7 +16,7 @@ Station coverage for the M7.2 Pizarro Colombia earthquake. Colors identify the r
 | Stations with a usable record | 791 (56.6%) |
 | – downloaded in this search | 178 |
 | – already on disk | 613 |
-| No data at any data center | 606 (43.4%) |
+| No FDSNWS waveforms available | 606 (43.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 388 |

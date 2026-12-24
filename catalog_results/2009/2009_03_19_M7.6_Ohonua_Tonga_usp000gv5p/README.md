@@ -16,7 +16,7 @@ Station coverage for the M7.6 Ohonua Tonga earthquake. Colors identify the regio
 | Stations with a usable record | 1,283 (73.6%) |
 | – downloaded in this search | 175 |
 | – already on disk | 1,108 |
-| No data at any data center | 461 (26.4%) |
+| No FDSNWS waveforms available | 461 (26.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 104 |

@@ -16,7 +16,7 @@ Station coverage for the M7.9 Arai Japan earthquake. Color gives the signed low-
 | Stations with a usable record | 2,207 (69.0%) |
 | – downloaded in this search | 13 |
 | – already on disk | 2,194 |
-| No data at any data center | 993 (31.0%) |
+| No FDSNWS waveforms available | 993 (31.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 11 |

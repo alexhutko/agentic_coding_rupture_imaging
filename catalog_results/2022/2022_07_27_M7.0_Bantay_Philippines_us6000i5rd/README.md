@@ -16,7 +16,7 @@ Station coverage for the M7.0 Bantay Philippines earthquake. Colors identify the
 | Stations with a usable record | 2,281 (69.6%) |
 | – downloaded in this search | 1,211 |
 | – already on disk | 1,070 |
-| No data at any data center | 989 (30.2%) |
+| No FDSNWS waveforms available | 989 (30.2%) |
 | The data center failed | 8 (0.2%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 480 |

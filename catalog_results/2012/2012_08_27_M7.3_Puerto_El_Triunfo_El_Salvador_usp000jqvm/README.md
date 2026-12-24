@@ -16,7 +16,7 @@ Station coverage for the M7.3 Puerto El Triunfo El Salvador earthquake. Color gi
 | Stations with a usable record | 2,256 (71.8%) |
 | – downloaded in this search | 0 |
 | – already on disk | 2,256 |
-| No data at any data center | 886 (28.2%) |
+| No FDSNWS waveforms available | 886 (28.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 35 |

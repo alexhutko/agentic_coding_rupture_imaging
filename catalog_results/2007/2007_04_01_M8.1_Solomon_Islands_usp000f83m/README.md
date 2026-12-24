@@ -16,7 +16,7 @@ Station coverage for the M8.1 Solomon Islands earthquake. Colors identify the re
 | Stations with a usable record | 649 (70.8%) |
 | – downloaded in this search | 54 |
 | – already on disk | 595 |
-| No data at any data center | 268 (29.2%) |
+| No FDSNWS waveforms available | 268 (29.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 398 |

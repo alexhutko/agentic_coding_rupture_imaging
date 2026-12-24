@@ -16,7 +16,7 @@ Station coverage for the M7.0 Ambunti Papua New Guinea earthquake. Color gives t
 | Stations with a usable record | 867 (67.8%) |
 | – downloaded in this search | 806 |
 | – already on disk | 61 |
-| No data at any data center | 412 (32.2%) |
+| No FDSNWS waveforms available | 412 (32.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 14 |

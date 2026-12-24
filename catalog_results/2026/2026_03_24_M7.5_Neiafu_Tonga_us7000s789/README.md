@@ -16,7 +16,7 @@ Station coverage for the M7.5 Neiafu Tonga earthquake. Colors identify the regio
 | Stations with a usable record | 2,261 (70.0%) |
 | – downloaded in this search | 1 |
 | – already on disk | 2,260 |
-| No data at any data center | 969 (30.0%) |
+| No FDSNWS waveforms available | 969 (30.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 184 |

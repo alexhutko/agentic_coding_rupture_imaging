@@ -16,7 +16,7 @@ Station coverage for the M7.1 Rat Islands Aleutian Islands Alaska earthquake. Co
 | Stations with a usable record | 746 (56.8%) |
 | – downloaded in this search | 193 |
 | – already on disk | 553 |
-| No data at any data center | 568 (43.2%) |
+| No FDSNWS waveforms available | 568 (43.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 303 |

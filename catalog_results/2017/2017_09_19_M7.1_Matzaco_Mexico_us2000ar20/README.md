@@ -16,7 +16,7 @@ Station coverage for the M7.1 Matzaco Mexico earthquake. Colors identify the reg
 | Stations with a usable record | 2,493 (79.9%) |
 | – downloaded in this search | 1,274 |
 | – already on disk | 1,219 |
-| No data at any data center | 626 (20.1%) |
+| No FDSNWS waveforms available | 626 (20.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 920 |

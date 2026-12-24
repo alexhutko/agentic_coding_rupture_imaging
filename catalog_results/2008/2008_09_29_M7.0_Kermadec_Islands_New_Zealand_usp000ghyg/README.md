@@ -16,7 +16,7 @@ Station coverage for the M7.0 Kermadec Islands New Zealand earthquake. Colors id
 | Stations with a usable record | 722 (68.3%) |
 | – downloaded in this search | 224 |
 | – already on disk | 498 |
-| No data at any data center | 335 (31.7%) |
+| No FDSNWS waveforms available | 335 (31.7%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 360 |

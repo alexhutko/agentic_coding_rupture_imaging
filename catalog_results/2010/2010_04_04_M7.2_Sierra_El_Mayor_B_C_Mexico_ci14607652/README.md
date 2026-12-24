@@ -16,7 +16,7 @@ Station coverage for the M7.2 Sierra El Mayor, B.C., Mexico earthquake. Colors i
 | Stations with a usable record | 1,269 (62.9%) |
 | – downloaded in this search | 635 |
 | – already on disk | 634 |
-| No data at any data center | 748 (37.1%) |
+| No FDSNWS waveforms available | 748 (37.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 292 |

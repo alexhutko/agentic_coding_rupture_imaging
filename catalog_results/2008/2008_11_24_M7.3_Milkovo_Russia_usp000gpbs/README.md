@@ -16,7 +16,7 @@ Station coverage for the M7.3 Milkovo Russia earthquake. Colors identify the reg
 | Stations with a usable record | 2,296 (62.7%) |
 | – downloaded in this search | 23 |
 | – already on disk | 2,273 |
-| No data at any data center | 1,366 (37.3%) |
+| No FDSNWS waveforms available | 1,366 (37.3%) |
 | The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,519 |

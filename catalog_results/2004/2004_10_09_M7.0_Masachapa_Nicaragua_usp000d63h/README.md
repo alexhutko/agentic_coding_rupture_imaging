@@ -16,7 +16,7 @@ Station coverage for the M7.0 Masachapa Nicaragua earthquake. Colors identify th
 | Stations with a usable record | 793 (60.9%) |
 | – downloaded in this search | 186 |
 | – already on disk | 607 |
-| No data at any data center | 510 (39.1%) |
+| No FDSNWS waveforms available | 510 (39.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 307 |

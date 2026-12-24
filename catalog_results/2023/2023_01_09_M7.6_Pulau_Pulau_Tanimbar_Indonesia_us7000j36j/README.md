@@ -16,7 +16,7 @@ Station coverage for the M7.6 Pulau Pulau Tanimbar Indonesia earthquake. Color g
 | Stations with a usable record | 623 (64.2%) |
 | – downloaded in this search | 544 |
 | – already on disk | 79 |
-| No data at any data center | 348 (35.8%) |
+| No FDSNWS waveforms available | 348 (35.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 20 |

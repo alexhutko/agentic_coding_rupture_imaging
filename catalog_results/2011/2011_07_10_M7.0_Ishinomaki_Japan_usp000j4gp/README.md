@@ -16,7 +16,7 @@ Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the r
 | Stations with a usable record | 2,304 (68.8%) |
 | – downloaded in this search | 1,548 |
 | – already on disk | 756 |
-| No data at any data center | 1,047 (31.2%) |
+| No FDSNWS waveforms available | 1,047 (31.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 534 |

@@ -16,7 +16,7 @@ Station coverage for the M7.5 Yurimaguas Peru earthquake. Colors identify the re
 | Stations with a usable record | 917 (60.0%) |
 | – downloaded in this search | 185 |
 | – already on disk | 732 |
-| No data at any data center | 611 (40.0%) |
+| No FDSNWS waveforms available | 611 (40.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 489 |

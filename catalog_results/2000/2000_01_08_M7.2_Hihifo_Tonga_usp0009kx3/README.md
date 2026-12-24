@@ -16,7 +16,7 @@ Station coverage for the M7.2 Hihifo Tonga earthquake. Colors identify the regio
 | Stations with a usable record | 386 (55.0%) |
 | – downloaded in this search | 72 |
 | – already on disk | 314 |
-| No data at any data center | 316 (45.0%) |
+| No FDSNWS waveforms available | 316 (45.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 217 |

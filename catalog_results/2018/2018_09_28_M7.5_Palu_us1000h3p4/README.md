@@ -16,7 +16,7 @@ Station coverage for the M7.5 Palu, Indonesia earthquake. Colors identify the re
 | Stations with a usable record | 962 (70.1%) |
 | – downloaded in this search | 41 |
 | – already on disk | 921 |
-| No data at any data center | 410 (29.9%) |
+| No FDSNWS waveforms available | 410 (29.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 474 |

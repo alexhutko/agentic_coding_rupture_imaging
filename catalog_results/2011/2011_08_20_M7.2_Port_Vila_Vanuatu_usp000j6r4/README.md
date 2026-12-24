@@ -12,7 +12,7 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 | Stations with a usable record | 716 (61.1%) |
 | – downloaded in this search | 681 |
 | – already on disk | 35 |
-| No data at any data center | 456 (38.9%) |
+| No FDSNWS waveforms available | 456 (38.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | From EarthScope | 472 (65.9%) |

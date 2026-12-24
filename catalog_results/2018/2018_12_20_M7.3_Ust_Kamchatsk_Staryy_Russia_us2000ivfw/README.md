@@ -16,7 +16,7 @@ Station coverage for the M7.3 Ust Kamchatsk Staryy Russia earthquake. Colors ide
 | Stations with a usable record | 4,363 (72.5%) |
 | – downloaded in this search | 74 |
 | – already on disk | 4,289 |
-| No data at any data center | 1,656 (27.5%) |
+| No FDSNWS waveforms available | 1,656 (27.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 947 |

@@ -16,7 +16,7 @@ Station coverage for the M7.1 Bulolo Papua New Guinea earthquake. Colors identif
 | Stations with a usable record | 954 (76.7%) |
 | – downloaded in this search | 0 |
 | – already on disk | 954 |
-| No data at any data center | 286 (23.0%) |
+| No FDSNWS waveforms available | 286 (23.0%) |
 | The data center failed | 4 (0.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 443 |

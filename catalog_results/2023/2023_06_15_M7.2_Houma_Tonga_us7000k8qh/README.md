@@ -16,7 +16,7 @@ Station coverage for the M7.2 Houma Tonga earthquake. Colors identify the region
 | Stations with a usable record | 1,875 (70.8%) |
 | – downloaded in this search | 116 |
 | – already on disk | 1,759 |
-| No data at any data center | 775 (29.2%) |
+| No FDSNWS waveforms available | 775 (29.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 294 |

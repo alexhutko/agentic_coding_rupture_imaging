@@ -16,7 +16,7 @@ Station coverage for the M7.4 San Pedro de Atacama Chile earthquake. Colors iden
 | Stations with a usable record | 2,106 (62.5%) |
 | – downloaded in this search | 0 |
 | – already on disk | 2,106 |
-| No data at any data center | 1,266 (37.5%) |
+| No FDSNWS waveforms available | 1,266 (37.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 229 |

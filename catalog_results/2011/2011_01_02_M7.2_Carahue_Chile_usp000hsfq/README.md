@@ -16,7 +16,7 @@ Station coverage for the M7.2 Carahue Chile earthquake. Colors identify the regi
 | Stations with a usable record | 1,237 (68.1%) |
 | – downloaded in this search | 150 |
 | – already on disk | 1,087 |
-| No data at any data center | 579 (31.9%) |
+| No FDSNWS waveforms available | 579 (31.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 52 |

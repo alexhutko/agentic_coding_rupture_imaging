@@ -16,7 +16,7 @@ Station coverage for the M7.8 Petropavlovsk Kamchatsky Russia earthquake. Colors
 | Stations with a usable record | 4,823 (66.9%) |
 | – downloaded in this search | 321 |
 | – already on disk | 4,502 |
-| No data at any data center | 2,390 (33.1%) |
+| No FDSNWS waveforms available | 2,390 (33.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 677 |

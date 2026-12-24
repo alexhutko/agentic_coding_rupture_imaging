@@ -16,7 +16,7 @@ Station coverage for the M7.4 Sola Vanuatu earthquake. Colors identify the regio
 | Stations with a usable record | 781 (60.9%) |
 | – downloaded in this search | 81 |
 | – already on disk | 700 |
-| No data at any data center | 501 (39.1%) |
+| No FDSNWS waveforms available | 501 (39.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 94 |

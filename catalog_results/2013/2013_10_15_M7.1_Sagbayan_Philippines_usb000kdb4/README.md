@@ -16,7 +16,7 @@ Station coverage for the M7.1 Sagbayan Philippines earthquake. Colors identify t
 | Stations with a usable record | 1,122 (70.1%) |
 | – downloaded in this search | 940 |
 | – already on disk | 182 |
-| No data at any data center | 479 (29.9%) |
+| No FDSNWS waveforms available | 479 (29.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 99 |

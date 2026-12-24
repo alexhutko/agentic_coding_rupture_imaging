@@ -16,7 +16,7 @@ Station coverage for the M7.0 Southern East Pacific Rise earthquake. Colors iden
 | Stations with a usable record | 2,253 (72.4%) |
 | – downloaded in this search | 204 |
 | – already on disk | 2,049 |
-| No data at any data center | 857 (27.6%) |
+| No FDSNWS waveforms available | 857 (27.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 307 |

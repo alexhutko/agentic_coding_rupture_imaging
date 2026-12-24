@@ -16,7 +16,7 @@ Station coverage for the M7.2 Sarangani Philippines earthquake. Colors identify 
 | Stations with a usable record | 527 (56.9%) |
 | – downloaded in this search | 7 |
 | – already on disk | 520 |
-| No data at any data center | 400 (43.1%) |
+| No FDSNWS waveforms available | 400 (43.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 324 |

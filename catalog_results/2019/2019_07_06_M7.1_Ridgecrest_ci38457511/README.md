@@ -16,7 +16,7 @@ Station coverage for the M7.1 Ridgecrest Earthquake Sequence earthquake. Colors 
 | Stations with a usable record | 2,912 (75.2%) |
 | – downloaded in this search | 1,486 |
 | – already on disk | 1,426 |
-| No data at any data center | 959 (24.8%) |
+| No FDSNWS waveforms available | 959 (24.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 730 |

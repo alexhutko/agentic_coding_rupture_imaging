@@ -16,7 +16,7 @@ Station coverage for the M7.2 Te Anau New Zealand earthquake. Colors identify th
 | Stations with a usable record | 104 (44.4%) |
 | – downloaded in this search | 7 |
 | – already on disk | 97 |
-| No data at any data center | 130 (55.6%) |
+| No FDSNWS waveforms available | 130 (55.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 44 |

@@ -16,7 +16,7 @@ Station coverage for the M8.2 Wharton Basin Aftershock earthquake. Colors identi
 | Stations with a usable record | 1,302 (64.2%) |
 | – downloaded in this search | 19 |
 | – already on disk | 1,283 |
-| No data at any data center | 726 (35.8%) |
+| No FDSNWS waveforms available | 726 (35.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 203 |

@@ -16,7 +16,7 @@ Station coverage for the M7.3 San Agustin Colombia earthquake. Colors identify t
 | Stations with a usable record | 2,797 (75.2%) |
 | – downloaded in this search | 0 |
 | – already on disk | 2,797 |
-| No data at any data center | 923 (24.8%) |
+| No FDSNWS waveforms available | 923 (24.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 544 |

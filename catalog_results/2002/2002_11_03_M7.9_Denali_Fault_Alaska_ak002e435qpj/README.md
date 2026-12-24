@@ -16,7 +16,7 @@ Station coverage for the M7.9 Denali Fault, Alaska earthquake. Colors identify t
 | Stations with a usable record | 742 (54.9%) |
 | – downloaded in this search | 142 |
 | – already on disk | 600 |
-| No data at any data center | 609 (45.1%) |
+| No FDSNWS waveforms available | 609 (45.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 482 |

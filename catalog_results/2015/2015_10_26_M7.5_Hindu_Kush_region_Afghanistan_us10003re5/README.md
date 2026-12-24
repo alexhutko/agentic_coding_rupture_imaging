@@ -16,7 +16,7 @@ Station coverage for the M7.5 Hindu Kush region Afghanistan earthquake. Colors i
 | Stations with a usable record | 2,379 (71.4%) |
 | – downloaded in this search | 1,783 |
 | – already on disk | 596 |
-| No data at any data center | 954 (28.6%) |
+| No FDSNWS waveforms available | 954 (28.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 373 |

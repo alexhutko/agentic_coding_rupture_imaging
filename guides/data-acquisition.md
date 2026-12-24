@@ -183,7 +183,7 @@ The totals in `acquisition.tsv` count each candidate station once:
 |---|---|
 | `wanted` | Candidate stations: listed as operating, 30°–90° from the source |
 | `usable_stations` | Stations with a complete P-wave record and response |
-| `no_data` | No usable record. The data centers sent nothing for this station, or sent a record with gaps around the P wave, one that is too short, or one without an instrument response |
+| `no_data` | "No FDSNWS waveforms available" on the earthquake pages: no usable record. The data centers sent nothing for this station, or sent a record with gaps around the P wave, one that is too short, or one without an instrument response |
 | `provider_error` | The station was requested, but every data center that lists it failed |
 | `not_requested_center_closed` | Never requested, because its data center had failed three times or reached its limit |
 | `not_requested_time_budget` | Never requested, because the time ran out |

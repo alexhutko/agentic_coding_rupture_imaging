@@ -16,7 +16,7 @@ Station coverage for the M7.8 Kokopo Papua New Guinea earthquake. Colors identif
 | Stations with a usable record | 172 (44.4%) |
 | – downloaded in this search | 18 |
 | – already on disk | 154 |
-| No data at any data center | 215 (55.6%) |
+| No FDSNWS waveforms available | 215 (55.6%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 62 |

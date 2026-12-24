@@ -16,7 +16,7 @@ Station coverage for the M7.1 Port Olry Vanuatu earthquake. Colors identify the 
 | Stations with a usable record | 1,308 (77.9%) |
 | – downloaded in this search | 35 |
 | – already on disk | 1,273 |
-| No data at any data center | 372 (22.1%) |
+| No FDSNWS waveforms available | 372 (22.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 209 |

@@ -16,7 +16,7 @@ Station coverage for the M7.0 Macquarie Island region earthquake. Colors identif
 | Stations with a usable record | 407 (49.5%) |
 | – downloaded in this search | 3 |
 | – already on disk | 404 |
-| No data at any data center | 415 (50.5%) |
+| No FDSNWS waveforms available | 415 (50.5%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 142 |

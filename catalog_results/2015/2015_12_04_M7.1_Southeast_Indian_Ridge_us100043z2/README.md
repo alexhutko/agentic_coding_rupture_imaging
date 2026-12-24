@@ -16,7 +16,7 @@ Station coverage for the M7.1 Southeast Indian Ridge earthquake. Colors identify
 | Stations with a usable record | 589 (64.8%) |
 | – downloaded in this search | 433 |
 | – already on disk | 156 |
-| No data at any data center | 308 (33.9%) |
+| No FDSNWS waveforms available | 308 (33.9%) |
 | The data center failed | 12 (1.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 90 |

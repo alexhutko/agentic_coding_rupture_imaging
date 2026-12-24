@@ -16,7 +16,7 @@ Station coverage for the M7.6 Kirakira Solomon Islands earthquake. Colors identi
 | Stations with a usable record | 1,089 (76.6%) |
 | – downloaded in this search | 39 |
 | – already on disk | 1,050 |
-| No data at any data center | 333 (23.4%) |
+| No FDSNWS waveforms available | 333 (23.4%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 249 |

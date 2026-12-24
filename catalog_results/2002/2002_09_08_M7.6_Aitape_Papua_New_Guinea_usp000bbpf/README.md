@@ -16,7 +16,7 @@ Station coverage for the M7.6 Aitape Papua New Guinea earthquake. Colors identif
 | Stations with a usable record | 215 (45.9%) |
 | – downloaded in this search | 0 |
 | – already on disk | 215 |
-| No data at any data center | 253 (54.1%) |
+| No FDSNWS waveforms available | 253 (54.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 156 |

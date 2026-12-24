@@ -16,7 +16,7 @@ Station coverage for the M7.3 Guanaja Honduras earthquake. Colors identify the r
 | Stations with a usable record | 1,626 (64.0%) |
 | – downloaded in this search | 154 |
 | – already on disk | 1,472 |
-| No data at any data center | 915 (36.0%) |
+| No FDSNWS waveforms available | 915 (36.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 120 |

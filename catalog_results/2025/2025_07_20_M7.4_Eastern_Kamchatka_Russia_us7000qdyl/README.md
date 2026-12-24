@@ -16,7 +16,7 @@ Station coverage for the M7.4 Eastern Kamchatka, Russia earthquake. Colors ident
 | Stations with a usable record | 4,931 (68.8%) |
 | – downloaded in this search | 3 |
 | – already on disk | 4,928 |
-| No data at any data center | 2,241 (31.2%) |
+| No FDSNWS waveforms available | 2,241 (31.2%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 576 |

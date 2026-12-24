@@ -16,7 +16,7 @@ Station coverage for the M7.4 Jurm Afghanistan earthquake. Colors identify the r
 | Stations with a usable record | 341 (48.0%) |
 | – downloaded in this search | 0 |
 | – already on disk | 341 |
-| No data at any data center | 370 (52.0%) |
+| No FDSNWS waveforms available | 370 (52.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 278 |

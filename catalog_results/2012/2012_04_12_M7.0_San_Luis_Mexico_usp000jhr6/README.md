@@ -16,7 +16,7 @@ Station coverage for the M7.0 San Luis Mexico earthquake. Colors identify the re
 | Stations with a usable record | 1,509 (64.9%) |
 | – downloaded in this search | 608 |
 | – already on disk | 901 |
-| No data at any data center | 816 (35.1%) |
+| No FDSNWS waveforms available | 816 (35.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 84 |

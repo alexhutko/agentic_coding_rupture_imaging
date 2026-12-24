@@ -16,7 +16,7 @@ Station coverage for the M7.3 Vanuatu region earthquake. Colors identify the reg
 | Stations with a usable record | 1,419 (71.9%) |
 | – downloaded in this search | 46 |
 | – already on disk | 1,373 |
-| No data at any data center | 555 (28.1%) |
+| No FDSNWS waveforms available | 555 (28.1%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 165 |

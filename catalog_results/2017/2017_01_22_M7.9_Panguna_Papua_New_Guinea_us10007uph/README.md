@@ -16,7 +16,7 @@ Station coverage for the M7.9 Panguna Papua New Guinea earthquake. Colors identi
 | Stations with a usable record | 928 (71.2%) |
 | – downloaded in this search | 498 |
 | – already on disk | 430 |
-| No data at any data center | 375 (28.8%) |
+| No FDSNWS waveforms available | 375 (28.8%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 330 |

@@ -16,7 +16,7 @@ Station coverage for the M7.6 Sand Point, Alaska earthquake. Colors identify the
 | Stations with a usable record | 3,921 (69.0%) |
 | – downloaded in this search | 2,937 |
 | – already on disk | 984 |
-| No data at any data center | 1,764 (31.0%) |
+| No FDSNWS waveforms available | 1,764 (31.0%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 629 |

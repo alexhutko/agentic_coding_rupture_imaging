@@ -16,7 +16,7 @@ Station coverage for the M7.6 Kainantu Papua New Guinea earthquake. Color gives 
 | Stations with a usable record | 778 (68.1%) |
 | – downloaded in this search | 746 |
 | – already on disk | 32 |
-| No data at any data center | 365 (31.9%) |
+| No FDSNWS waveforms available | 365 (31.9%) |
 | The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 16 |

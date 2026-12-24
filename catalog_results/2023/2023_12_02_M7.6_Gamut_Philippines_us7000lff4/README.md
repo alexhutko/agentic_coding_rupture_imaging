@@ -16,7 +16,7 @@ Station coverage for the M7.6 Gamut Philippines earthquake. Colors identify the 
 | Stations with a usable record | 973 (60.1%) |
 | – downloaded in this search | 37 |
 | – already on disk | 936 |
-| No data at any data center | 598 (37.0%) |
+| No FDSNWS waveforms available | 598 (37.0%) |
 | The data center failed | 47 (2.9%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 262 |

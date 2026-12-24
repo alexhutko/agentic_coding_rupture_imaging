@@ -16,7 +16,7 @@ Station coverage for the M7.7 Komandorskiye Ostrova Russia region earthquake. Co
 | Stations with a usable record | 3,700 (71.6%) |
 | – downloaded in this search | 0 |
 | – already on disk | 3,700 |
-| No data at any data center | 1,431 (27.7%) |
+| No FDSNWS waveforms available | 1,431 (27.7%) |
 | The data center failed | 39 (0.8%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 853 |
