@@ -50,7 +50,7 @@ def iso(t):
 
 def utc_and_local(t):
     """The time in UTC and in the host's local time zone (investigator request, 17 December 2026)."""
-    return f"{iso(t)} | {datetime.fromtimestamp(t).astimezone().strftime('%Y-%m-%d %H:%M:%S %Z')}"
+    return f"{iso(t)} | {claude_usage.local_time(t).strftime('%Y-%m-%d %H:%M:%S %Z')}"
 
 
 def ai_usage(info):

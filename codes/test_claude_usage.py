@@ -36,6 +36,9 @@ def test_replies_count_once_and_only_for_this_project(tmp_path):
     assert abs(group["thinking_h"] * 3600 - 12) < 1e-6
     each = (4 * 1000 + 0.2 * 1e6 + 5 * 20_000 + 8 * 10_000) / 1e6
     assert abs(total["dollars"] - (2 * each + 20 * 10_000 / 1e6)) < 1e-9
+    # Every model that worked on this project has a price. Another model is counted as left out.
+    assert c.price("claude-opus-5-6", dict(output_tokens=1_000_000)) == 20.0
+    assert c.price("claude-unknown", dict(output_tokens=1_000_000)) is None
     assert c.usage(tmp_path / "none", project) is None
 
 

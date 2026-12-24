@@ -32,6 +32,7 @@ import shlex
 import shutil
 import sys
 import time
+from zoneinfo import ZoneInfo
 
 REPO = Path(__file__).resolve().parents[1]
 PROJECT = REPO.parent
@@ -40,8 +41,10 @@ READINGS = PROJECT / ".status/claude-limits.tsv"
 WORK = Path(__file__).with_name("claude_work.tsv")
 # US dollars per million tokens: input, output, cache read, cache write for
 # 5 minutes and for 1 hour. Fast mode costs twice as much.
-PRICES = {"claude-opus-5-5": (4.0, 20.0, 0.20, 5.0, 8.0)}
-MAIN_MODEL = "claude-opus-5-5"
+# Source: platform.claude.com/docs/en/about-claude/pricing, read on December 24, 2026.
+PRICES = {"claude-opus-5-5": (4.0, 20.0, 0.20, 5.0, 8.0),
+          "claude-opus-5-6": (4.0, 20.0, 0.20, 5.0, 8.0)}
+MAIN_MODELS = tuple(PRICES)  # the models that did the work of this project
 HIGH = {"five_hour": 80.0, "seven_day": 50.0}
 GAP = 900.0  # a longer silence between two readings is not counted
 
@@ -129,8 +132,14 @@ def label(model):
     return f"{name.capitalize()} {'.'.join(version.split('-')[:2])}".strip()
 
 
-def limit_summary(path=READINGS, model=MAIN_MODEL):
-    """For each limit: latest and highest reading, and one model's hours above the mark by effort."""
+def local_time(t):
+    """Local time of this computer. The timer that refreshes the Status runs with its clock set to UTC."""
+    with open("/etc/localtime", "rb") as zone:
+        return datetime.fromtimestamp(t, ZoneInfo.from_file(zone))
+
+
+def limit_summary(path=READINGS, models=MAIN_MODELS):
+    """For each limit: latest and highest reading, and the hours of the main models above the mark, by effort."""
     if not Path(path).is_file():
         return None
     with Path(path).open() as stream:
@@ -146,7 +155,7 @@ def limit_summary(path=READINGS, model=MAIN_MODEL):
         newest = mine[-1][:2]
         above = Counter()
         for a, b in zip(mine, mine[1:]):
-            if a[2] == model and a[1] > mark and b[0] - a[0] <= GAP:
+            if a[2] in models and a[1] > mark and b[0] - a[0] <= GAP:
                 above[a[3]] += (b[0] - a[0]) / 3600
         result[name] = dict(latest=newest[1], highest=max(m[1] for m in mine), since=mine[0][0],
                             read=newest[0], above_h=sum(above.values()), above=dict(above), mark=mark)
@@ -163,17 +172,21 @@ def top_lines(logs=LOGS, readings=READINGS):
         return datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d")
 
     groups = sorted(total["groups"].items(), key=lambda x: -x[1]["active_h"])
-    main = label(MAIN_MODEL)
-    parts = [f"{effort}{'' if model == MAIN_MODEL else ' (' + label(model) + ')'} {g['active_h']:.2f} h"
+    used = sorted({model for (model, _), _ in groups})
+    main = " and ".join(label(m) for m in used if m in MAIN_MODELS) or label(used[0])
+    # Name the model beside its hours as soon as there is more than one.
+    parts = [f"{effort}{'' if len(used) == 1 else ' (' + label(model) + ')'} {g['active_h']:.2f} h"
              for (model, effort), g in groups]
-    out = [f"Claude, at API prices  ${total['dollars']:.2f} cumulative for {sum(total['tokens'].values()) / 1e6:.1f} M tokens | since {day(total['first'])} | {main}",
+    unpriced = sum(g["unpriced"] for _, g in groups)
+    out = [f"Claude, at API prices  ${total['dollars']:.2f} cumulative for {sum(total['tokens'].values()) / 1e6:.1f} M tokens | since {day(total['first'])} | {main}"
+           + (f" | {unpriced:,} replies without a known price are left out" if unpriced else ""),
            "Claude time, est.      " + " | ".join(parts)]
     limits = limit_summary(readings) or {}
     now = [f"{words} {limits[name]['latest']:.0f}%" for name, words in (("five_hour", "5-hour"), ("seven_day", "weekly"))
            if name in limits]
     if now:
         read = datetime.fromtimestamp(max(v["read"] for v in limits.values()), timezone.utc)
-        now.append(f"read {read:%Y-%m-%d %H:%M UTC} ({read.astimezone():%H:%M %Z})")
+        now.append(f"read {read:%Y-%m-%d %H:%M UTC} ({local_time(read.timestamp()):%H:%M %Z})")
     out.append("Claude current limits: " +(" | ".join(now) or "not recorded yet"))
     for name, words in (("five_hour", "80% of 5-hour limit"), ("seven_day", "50% of weekly limit")):
         start = f"{main}, time above {words}"
