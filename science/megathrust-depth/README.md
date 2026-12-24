@@ -17,6 +17,21 @@
 5. **Direction:** the angle between the array's direction and the slab's downdip direction at the epicenter.
 6. **Lone far dots of a weaker array are ignored** (investigator decision, 23 December 2026). The best array of an earthquake is its grade A regional array with the most stations. A dot of any other array, the GSN included, that lies more than 100 km from every dot of the best array (all methods, both bands) is ignored. This drops 1–4% of the dots, depending on the method; the best array keeps all of its dots. 100 km is well beyond the median smearing radius of the low band (62 km).
 
+### What the rows measure
+
+![Chignik 2021, BP from the Europe array: depth, distance down the dip and spread of each band, with the low band in 10 s and in 40 s windows](how_to_read.png)
+
+*One earthquake and one array: each BP dot at its distance down the dip from the epicenter and the Slab2 depth below it. Blue: low band; red: high band. Crosses: strength-weighted means; bars: spread down the dip. Gray: Slab2 along the downdip line through the epicenter; star: epicenter. The boxes give the three numbers this array adds to the table.*
+
+- **Depth:** each dot gets the Slab2 depth below it, and a band's depth is the strength-weighted mean over its dots. The table gives the high band's depth minus the low band's; positive means the high band is deeper.
+- **Down the dip:** each dot's distance from the epicenter in the slab's downdip direction (in map view, at right angles to the slab strike), averaged the same way. Positive means the high band lies farther down the dip.
+- **Spread down the dip:** how widely a band's dots scatter along the dip, as one strength-weighted standard deviation of that distance. Negative means the high band is more compact than the low band.
+- **Why spread matters:** the slab steepens with depth (gray curve), so a band that spreads more reaches deeper on the downdip side than it rises on the updip side. Its mean depth comes out deeper even when its mean position does not move. Distance down the dip does not have this bias.
+- **Both bands from the same regional array:** the two bands use the same stations, so only the frequency differs.
+- **Low band stacked in 40 s windows:** BP adds up the waves in a window that slides along the record in 1 s steps. The standard window is 10 s for both bands, which holds half a cycle to two and a half cycles of a 0.05–0.25 Hz wave. A 40 s window holds as many cycles at 0.25 Hz as 10 s holds at 1 Hz. In the example, it shrinks the low band's spread from 36 to 14 km.
+- **Arrays landward, along the strike, on the trench side:** the angle between the direction to the array and the downdip direction is under 60°, 60–120° or over 120°.
+- **GSN in both bands:** both bands from the global GSN stations. **High band from regional arrays, low band from the GSN:** the comparison of Yin and Denolle, with the two bands from different stations.
+
 ![Four methods, high against low band](methods.png)
 
 *Median over earthquakes of high minus low band, with its 95% range from resampling the earthquakes; each earthquake counts once, as the mean of its arrays. Left: low band in the 10 s window of the high band. Right: low band in a 40 s window.*
@@ -26,11 +41,11 @@
 <!-- results table: made by depthfreq_mag2.py -->
 | High minus low band, median (95% range), km | Magnitude | Earthquakes / arrays | BP | BP smearing removed | MUSIC | CS |
 |---|---|---:|---:|---:|---:|---:|
-| Depth, same regional array | All | 103–104 / 543–579 | **−2.5** (−3.6 to −1.4) | **+2.1** (1.1 to 3.3) | +0.2 (−0.7 to 0.8) | **+2.4** (1.4 to 3.9) |
+| Depth, both bands from the same regional array | All | 103–104 / 543–579 | **−2.5** (−3.6 to −1.4) | **+2.1** (1.1 to 3.3) | +0.2 (−0.7 to 0.8) | **+2.4** (1.4 to 3.9) |
 |  | M7.0–7.4 | 62–63 / 326–357 | **−3.3** (−5.5 to −2.3) | **+1.5** (0.2 to 2.8) | +0.1 (−0.8 to 0.6) | +2.0 (−0.4 to 3.9) |
 |  | M7.5–7.9 | 25 / 132–142 | −0.1 (−2.5 to 1.5) | **+2.8** (1.1 to 4.6) | +0.8 (−2.1 to 1.6) | **+3.0** (0.5 to 6.4) |
 |  | M8.0+ | 16 / 80–86 | −0.5 (−5.2 to 4.7) | **+5.1** (0.1 to 8.5) | −0.3 (−1.8 to 2.4) | **+4.7** (1.1 to 7.6) |
-| Same, low band in a 40 s window | All | 96–104 / 458–579 | −0.3 (−1.7 to 0.5) | **+2.1** (1.1 to 3.3) | +0.8 (−0.4 to 1.9) | **+4.1** (2.6 to 5.0) |
+| Same, low band stacked in 40 s windows | All | 96–104 / 458–579 | −0.3 (−1.7 to 0.5) | **+2.1** (1.1 to 3.3) | +0.8 (−0.4 to 1.9) | **+4.1** (2.6 to 5.0) |
 |  | M7.0–7.4 | 55–63 / 265–357 | **−1.4** (−4.3 to −0.2) | **+1.5** (0.2 to 2.8) | +0.3 (−0.8 to 1.9) | **+3.6** (1.4 to 4.5) |
 |  | M7.5–7.9 | 25 / 110–142 | +1.3 (−1.9 to 2.7) | **+2.8** (1.1 to 4.6) | +2.2 (−0.6 to 3.9) | +4.9 (−2.4 to 9.8) |
 |  | M8.0+ | 16 / 80–85 | +3.4 (−1.9 to 5.6) | **+5.1** (0.1 to 8.5) | −0.3 (−3.0 to 2.0) | **+6.4** (4.1 to 11.0) |
@@ -46,7 +61,7 @@
 |  | M7.0–7.4 | 38–40 / 62–67 | +9.7 (−2.2 to 18.9) | +3.9 (−5.3 to 11.2) | **+9.3** (3.6 to 15.9) | +17.7 (−3.6 to 25.0) |
 |  | M7.5–7.9 | 11 / 15 | **+16.3** (5.4 to 23.5) | +20.2 (−10.6 to 35.8) | **+13.1** (3.5 to 18.1) | +23.0 (−4.5 to 42.6) |
 |  | M8.0+ | 5–7 / 9–11 | +4.8 (−1.0 to 19.2) | +25.8 (−8.5 to 41.7) | +7.9 (−3.4 to 25.3) | +23.5 (−8.3 to 66.4) |
-| Spread down the dip, same regional array | All | 103–104 / 553–581 | **−14.5** (−17.1 to −12.5) | **−5.4** (−6.8 to −2.6) | **−13.4** (−14.5 to −11.0) | **−8.5** (−10.4 to −5.4) |
+| Spread down the dip, both bands from the same regional array | All | 103–104 / 553–581 | **−14.5** (−17.1 to −12.5) | **−5.4** (−6.8 to −2.6) | **−13.4** (−14.5 to −11.0) | **−8.5** (−10.4 to −5.4) |
 |  | M7.0–7.4 | 62–63 / 331–359 | **−13.1** (−16.6 to −10.4) | −3.6 (−5.8 to 0.3) | **−11.7** (−13.9 to −9.1) | **−5.4** (−9.2 to −3.2) |
 |  | M7.5–7.9 | 25 / 136–142 | **−15.4** (−21.7 to −12.5) | **−5.6** (−11.4 to −1.8) | **−14.5** (−18.4 to −10.9) | **−12.9** (−16.7 to −4.1) |
 |  | M8.0+ | 16 / 80–86 | **−19.2** (−23.1 to −12.3) | **−12.0** (−20.1 to −5.9) | **−14.6** (−18.6 to −9.0) | **−10.1** (−14.1 to −5.6) |
@@ -54,7 +69,7 @@
 |  | M7.0–7.4 | 18–20 / 18–20 | +2.3 (−0.7 to 4.4) | not run | +0.2 (−2.1 to 2.3) | +1.6 (−0.4 to 5.9) |
 |  | M7.5–7.9 | 9–10 / 9–10 | +1.4 (−0.9 to 5.1) | not run | +0.3 (−0.6 to 4.6) | −1.4 (−2.0 to 1.9) |
 |  | M8.0+ | 4–10 / 4–10 | −1.7 (−5.2 to 8.2) | not run | – (4 eq.) | +4.1 (−3.9 to 11.2) |
-| Depth, as Yin and Denolle: regional high, GSN low | All | 40 / 270 | **+2.4** (0.9 to 4.5) | not run | +1.1 (−0.1 to 2.7) | +2.9 (0.0 to 5.8) |
+| Depth, high band from regional arrays, low band from the GSN (as Yin and Denolle) | All | 40 / 270 | **+2.4** (0.9 to 4.5) | not run | +1.1 (−0.1 to 2.7) | +2.9 (0.0 to 5.8) |
 |  | M7.0–7.4 | 20 / 135 | **+3.4** (0.9 to 6.7) | not run | +0.5 (−0.7 to 3.2) | **+4.7** (0.2 to 11.4) |
 |  | M7.5–7.9 | 10 / 71 | +1.5 (−0.7 to 3.8) | not run | +1.1 (−0.2 to 3.1) | +0.9 (−2.6 to 3.1) |
 |  | M8.0+ | 10 / 64 | +2.0 (−3.3 to 10.5) | not run | +2.2 (−0.2 to 5.8) | +1.0 (−3.6 to 12.3) |
