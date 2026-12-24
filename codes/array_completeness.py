@@ -214,8 +214,8 @@ def main():
         "[Open problems](../../Current_sticking_points.md) · [Download guide](../../guides/data-acquisition.md)",
         "",
         "Before the downloads were repeated on December 9 and 10, 2026, 708 arrays in 173 earthquakes "
-        "had more than 5% of their candidates never requested. Most images in the catalog were made before then, "
-        "so they do not yet use the stations gained.",
+        "had more than 5% of their candidates never requested. The images now in the catalog were made on December 11, "
+        "with the stations gained. The counts on this page are for the arrays of the older images, of December 6.",
         "",
         "The [table of every array](array_completeness.tsv) has one row per earthquake and array, with the number of stations in each group above.",
         "",

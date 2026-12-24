@@ -8,7 +8,7 @@
 
 **1. Check the first P in two windows.** One ends 3.7 s after the first P, the other 7 s after it. If they give different times, the station is rejected. Of 53 stations, 48 passed. One of them, in Chile, moved by 2.35 s. [Every station](onset-check.tsv)
 
-**2. Start at longer periods.** For this array, the first alignment now uses 0.025–0.25 Hz, and allows shifts of ±7.5 s. The window must contain at least 25% of the largest amplitude.
+**2. Start at longer periods.** For this array, the first alignment now uses 0.025–0.25 Hz, and allows shifts of ±7.5 s. In this test the window also had to contain at least 25% of the largest amplitude. The catalog no longer uses that last rule: since December 11, 2026, stations are matched to an evenly spread group in the middle of the array instead.
 
 | First alignment | End of the window | Typical error left | Stations that pass, of 53 |
 |---|---:|---:|---:|

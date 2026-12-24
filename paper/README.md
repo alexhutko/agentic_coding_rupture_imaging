@@ -30,7 +30,7 @@ The three P-wave methods use iasp91. Multi-CMT uses PREM. A constant translation
 
 ## Catalog coverage
 
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840 arrays. The three P methods share station lists, time shifts and a 2 km source grid. Nearby calibration earthquakes supported slowness corrections on 17 arrays from 11 mainshocks. The six reference comparisons also include long-period centroid moment tensors. [Matched catalog](../catalog_comparisons/README.md) · [Standalone BP](../catalog_results/README.md) · [Four-method comparisons](comparisons/README.md)
+All 401 catalog earthquakes have a native BP and a matched-method outcome. The first catalog, with BP alone, imaged 395 earthquakes. The current catalog, with third-root BP, MUSIC and CS, imaged 398 on 2,826 arrays. The other three had too few usable stations. The three P methods share station lists, time shifts and a 2 km source grid. Nearby calibration earthquakes supported slowness corrections on 9 arrays from 7 mainshocks. The six reference comparisons also include long-period centroid moment tensors. [Matched catalog](../catalog_comparisons/README.md) · [Standalone BP](../catalog_results/README.md) · [Four-method comparisons](comparisons/README.md)
 
 ## AI effort and cost
 

@@ -69,7 +69,7 @@ def bp_grade(stations, distance_range, azimuth_range, clutter, seconds, other=()
     """
     lost, left_out, reasons = array_shape(stations, distance_range, azimuth_range)
     if not one_point_fits:
-        # In images with more stations, 42 of 199 such arrays agreed with the largest array.
+        # Of 188 such arrays, 19% agree with the largest array of the same earthquake (guides/grades.md).
         left_out = True
         reasons.append("the image of one point is larger than the map")
     if clutter > CLUTTER:

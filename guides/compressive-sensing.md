@@ -67,12 +67,12 @@ This is the main test of a CS image. The accepted stations are split into two ha
 | Earthquake and array | Stations | Seconds compared | Seconds that agree |
 |---|---:|---:|---:|
 | Kablalan, West Asia | 53 | 22 | 8 |
-| Denali, Europe | 213 | 9 | 7 |
-| Denali, Asia | 105 | 31 | 21 |
-| Denali, North America | 111 | 12 | 8 |
+| Denali, Europe | 213 | 9 | 6 |
+| Denali, Asia | 105 | 31 | 20 |
+| Denali, North America | 111 | 12 | 10 |
 | Denali, Pacific | 10 | 17 | 0 |
 
-*Agree* means closer together than the width of the point-source response, 49 km for Kablalan. The Pacific array showed sources at 147 different seconds, but none of the 17 that could be tested agreed. [Figure](../decisions/figures/Kablalan_Denali_independent_station_halves.png)
+*Agree* means that the second position lies inside the image that a single point would make at the first position (its outline at half of the peak, about 44 km in radius for Kablalan). The Pacific array showed sources at 147 different seconds, but none of the 17 that could be tested agreed. [Figure](../decisions/figures/Kablalan_Denali_independent_station_halves.png)
 
 ## Credit
 

@@ -49,7 +49,7 @@ On 2,379 real arrays it gave 27 dots per array that arrays in other directions c
 
 **Two special cases:**
 
-- **Kaikōura from Antarctica.** A strong later pulse hid disagreement about the first arrival. This array is first aligned at 0.025–0.25 Hz, allowing shifts of ±7.5 s. The alignment window must contain at least 25% of the largest low-frequency amplitude. With 50% the window did not close until +68.56 s, in the later part of the rupture. [Kaikōura test](../validation/kaikoura/README.md)
+- **Kaikōura from Antarctica.** A strong later pulse hid disagreement about the first arrival. This array is first aligned at 0.025–0.25 Hz, allowing shifts of ±7.5 s. [Kaikōura test](../validation/kaikoura/README.md)
 - **Tohoku from Alaska.** Alaska and the western United States lie in nearly the same direction from Japan. Use `-arrays Alaska -nolf` to take only stations within 1,500 km of central Alaska. At 0.4–1.5 Hz the point-source response is narrower than at 0.25–1 Hz, but some peaks then split into several. [Tohoku from Alaska](../validation/tohoku-alaska/README.md)
 
 **Does the instrument response matter?** For Wenchuan seen from Europe, images from raw counts and from corrected velocity agreed within 1.6 km. For Maule seen from the sparse global network, small changes in the first P changed which stations were accepted, and the strongest peak moved by more than 200 km at the same second. The catalog always uses corrected velocity. [Response tests](../validation/instrument-response/README.md)

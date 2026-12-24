@@ -24,7 +24,7 @@ Only with the full settings, and only if it passes this test:
 - At least four nearby earthquakes can be located.
 - The typical error becomes smaller, and most earthquakes move closer.
 
-In the catalog, 17 of 1,849 arrays pass. All others use ordinary iasp91 times.
+In the catalog of December 11, 2026, 9 of 2,826 arrays pass, for 7 earthquakes: Nabire and Sumatra 2004, Chipinge 2006, Sungai Penuh and Bengkulu 2007, Maule 2010 and Tohoku 2011. All others use ordinary iasp91 times.
 
 **Which earthquakes?** Up to 12, of M5.0 to 6.2, at a similar depth, from five years before to 90 days after the mainshock. For a study in real time, use `--calibrators prior`:
 

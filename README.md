@@ -4,16 +4,16 @@
 
 | Method | What it shows | Earthquakes | Guide |
 |---|---|---:|---|
-| **Backprojection (BP)** | Where coherent P waves came from, second by second | 395 | **[BP guide](guides/backprojection.md)** |
+| **Backprojection (BP)** | Where coherent P waves came from, second by second | 398 | **[BP guide](guides/backprojection.md)** |
 | **BP smearing removed** (new) | The BP sources, with the smearing of the array taken out | 394 | **[Guide](guides/deconvolution.md)** · **[Compared with the others](validation/bp-smearing-removed/README.md)** |
-| **MUSIC** | The same from the phase differences between stations, often sharper | 395 | **[MUSIC guide](guides/music.md)** |
-| **Compressive sensing (CS)** | A few compact sources that explain the P-wave spectra | 395 | **[CS guide](guides/compressive-sensing.md)** |
+| **MUSIC** | The same from the phase differences between stations, often sharper | 398 | **[MUSIC guide](guides/music.md)** |
+| **Compressive sensing (CS)** | A few compact sources that explain the P-wave spectra | 398 | **[CS guide](guides/compressive-sensing.md)** |
 | **W-phase magnitude** | Mw and one moment tensor, from long-period waves | 401 | **[W-phase guide](guides/wphase.md)** |
 | **Multi-CMT** | When and where moment was released, from long-period waves | 130 of M7.5 and larger | **[Multi-CMT guide](guides/multi-cmt.md)** |
 
 **How the methods are tested.** Every array gets a [grade from A to D](guides/grades.md). [Arrays in other directions](guides/combined-arrays.md) confirm or reject each source. [BP smearing removed, BP, MUSIC and CS on 2,379 arrays](validation/bp-smearing-removed/README.md), [synthetic ruptures](guides/deconvolution.md) and [six well-studied earthquakes](paper/comparisons/README.md) show what each method finds and misses. [All tests](validation/README.md) · [Which method to use](guides/README.md)
 
-The four P-wave methods use the same seismograms, and show the path, length and apparent speed of each rupture. Six earthquakes had too few recordings for an image.
+The four P-wave methods use the same seismograms, and show the path, length and apparent speed of each rupture. Three of the 401 earthquakes had too few recordings for an image.
 
 > **In development.** The methods, images and grades are still being tested and can change. Since December 11, 2026, all images are being made again, so some pages are newer than others.
 

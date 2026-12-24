@@ -125,7 +125,7 @@ From Mw 8.5, two sources are tried. The second is kept only if it predicts stati
 | 150 | 21 |
 | 200 | 21 |
 
-This test used the more difficult earthquakes on purpose.
+This test used the more difficult earthquakes on purpose. The source was free to move. The table counts the 190 earthquakes that had, with every list, at least 8 usable stations and no gap in direction larger than 200°.
 
 ![Maps of the station lists with 50, 100, 150 and 200 stations](wphase/GSN_plus_station_counts.png)
 

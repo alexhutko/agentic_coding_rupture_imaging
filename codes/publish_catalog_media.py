@@ -275,8 +275,8 @@ def prepare(row):
         study = "../../../validation/tohoku-alaska/"
         text.extend(["## Alaska-centered backprojection",
                      "Public vertical records within 1,500 km of central Alaska give an independent, shorter-distance "
-                     "view of Tohoku. The 0.25–1 Hz stack retained 82 stations, the 0.4–1.5 Hz stack 77 and the "
-                     "0.4–2 Hz stack 75. The common-station comparison holds 72 station corrections and weights fixed. "
+                     "view of Tohoku. The 0.25–1 Hz stack used 81 stations, the 0.4–1.5 Hz stack 76 and the "
+                     "0.4–2 Hz stack 75. The comparison between bands uses the same 74 stations, time shifts and weights. "
                      "The archived array identifier AK_az000 refers to Greenland and Arctic Canada.",
                      "![Alaska stations, passbands and Tohoku source locations](" + study + "Tohoku_Alaska_frequency_comparison.png)",
                      "The contours give point-source resolution. The lines in the source map join estimates for the same second. "

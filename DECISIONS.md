@@ -9,6 +9,6 @@ These choices apply to the present images. Dated decisions, with their figures, 
 - **Alignment figures.** All panels show the same length of time.
 - **Open questions.** Anything that waits for a decision by the investigator is in [Current sticking points](Current_sticking_points.md).
 
-**Kaikōura seen from Antarctica** needs special treatment, because some paths cross Antarctica and others South America. The first alignment uses 0.025–0.25 Hz and allows shifts of ±7.5 s. Its window grows until the stack reaches 25% of its largest amplitude, but not beyond 25 s after the predicted P. The separate check of the first arrival still applies. This was tested on one earthquake and one array. [Measurements](validation/kaikoura/README.md)
+**Kaikōura seen from Antarctica** needs special treatment, because some paths cross Antarctica and others South America. The first alignment uses 0.025–0.25 Hz and allows shifts of ±7.5 s. The separate check of the first arrival still applies. This was tested on one earthquake and one array. [Measurements](validation/kaikoura/README.md)
 
 **Computing.** Each catalog earthquake uses one processor core, and many run at the same time. Give one earthquake more cores only if the whole run, including figures, becomes clearly faster.

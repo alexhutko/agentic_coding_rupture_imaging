@@ -12,7 +12,7 @@ Each array sees the rupture from one direction, with its own smearing. Where sev
 
 ## Combined positions
 
-**Only arrays with grade A take part** (since December 10, 2026), for each method by its own grade. With fewer than two such arrays there is no combined result, and the best single array has to do.
+**Only arrays with grade A take part,** for each method by its own grade. With fewer than two such arrays there is no combined result, and the best single array has to do.
 
 In each second, every array that sees one clear source has a vote on where it was. The result is the weighted median of the positions. At least two arrays must vote.
 
@@ -31,34 +31,34 @@ In each second, every array that sees one clear source has a vote on where it wa
 
 The surface rupture was mapped in the field, so the answer is known.
 
-![Positions from each array, from the arrays of grade A combined, and the same with more stations](combined-arrays/denali.png)
+![Positions from each array alone, and from the arrays of grade A combined](combined-arrays/denali.png)
 
-*BP, the first 100 seconds. Brown: mapped surface rupture ([Haeussler, USGS, 2009](https://doi.org/10.3133/ds422)). Star: epicenter. Left and middle: images of December 6, 2026. Right: with all stations downloaded by December 10.*
+*BP, the first 100 seconds. Brown: mapped surface rupture ([Haeussler, USGS, 2009](https://doi.org/10.3133/ds422)). Origin of the axes: epicenter.*
 
-| BP positions, distance from the mapped rupture | Arrays | Seconds | Median | Worst tenth, at least |
+| BP positions, distance from the mapped rupture | Arrays | Positions | Median | Worst tenth, at least |
 |---|---:|---:|---:|---:|
-| Equal votes, all arrays | 6 | 44 | 13 km | 36 km |
-| Weighted, grades A and B (the rule before) | 5 | 43 | 11 km | 26 km |
-| **Weighted, only grade A** | 3 | 21 | 17 km | 28 km |
-| **Weighted, only grade A, with more stations** | 6 | 46 | 12 km | 28 km |
+| Each array alone | 6 | 168 | 11 km | 30 km |
+| Combined, every array counts the same | 6 | 45 | 10 km | 19 km |
+| **Combined with weights (used in the catalog)** | 6 | 45 | 11 km | 27 km |
 
-**With few stations, the strict rule has a price:** three arrays are left, and the second half of the rupture is lost. With more stations, all six arrays have an A, and the rupture is nearly complete again.
+- **Combining removes the outliers** of single arrays (left panel, north and southwest of the rupture).
+- **The weights do not help here.** For this earthquake, equal votes are slightly better. One earthquake cannot settle which is better in general.
 
-| Array with grade A, December 6 | Stations | Seconds with one clear source, of active seconds | Radius of the ARF | Weight |
+| Array (all have grade A) | Stations | Seconds with one clear source, of active seconds | Radius of the ARF | Weight |
 |---|---:|---:|---:|---:|
-| Europe (azimuth 20°) | 213 | 16 of 16 | 23 km | 37% |
-| Asia (azimuth 305°) | 105 | 27 of 30 | 24 km | 32% |
-| North America (azimuth 110°) | 111 | 47 of 62 | 21 km | 31% |
+| Europe (azimuth 20°) | 213 | 16 of 16 | 24 km | 30% |
+| North America (azimuth 115°) | 238 | 49 of 64 | 23 km | 23% |
+| Asia (azimuth 305°) | 107 | 25 of 29 | 22 km | 21% |
+| East Asia (azimuth 293°) | 51 | 31 of 43 | 27 km | 10% |
+| North America (azimuth 65°) | 21 | 26 of 82 | 22 km | 10% |
+| Pacific (azimuth 170°) | 21 | 21 of 91 | 23 km | 7% |
 
-### What the rule means for the catalog
+### How many earthquakes have a combined result?
 
-| Earthquakes with at least two arrays of grade A | BP | MUSIC | CS |
+| Of 398 earthquakes, share with at least two arrays of | BP | MUSIC | CS |
 |---|---:|---:|---:|
-| Images of December 6 (395 earthquakes) | 53% | 64% | 42% |
-| The same, if grade B were allowed | 71% | 79% | 68% |
-| **With more stations (400 earthquakes)** | **89%** | **92%** | **73%** |
-
-The arrays also agree better: the typical scatter of BP falls from 15 to 13 km when the arrays with grade B are left out (100 earthquakes).
+| **Grade A (the rule)** | **91%** | **92%** | **73%** |
+| Grade A or B | 97% | 98% | 90% |
 
 ## Combined BP map
 
@@ -66,8 +66,9 @@ Each array's power is divided by its own maximum, and the maps are added. Points
 
 ## Cautions
 
-- **Two arrays can be wrong in the same way.** A wrong origin time or depth moves all of them.
+- **Several arrays can be wrong in the same way.** A wrong origin time or depth moves all of them.
+- **Grade A is not proof.** Far from the epicenter, a grade A array agrees with the largest array in only 41% of the cases ([test](grades.md#do-the-grades-work)).
 - With only two arrays, the median lies between them. There is no way to tell which is right.
 - The frequency band is the same for all regional arrays. The global low-frequency array is not combined with them.
 
-**The images now in the catalog were made on December 6, 2026.** Their combined positions still include all arrays, also grades B to D, and the global array. [Grades](grades.md) · [The calculation](../codes/review_array_tracks.py) · [Print this page](../pdfs/guides/combined-arrays.pdf)
+[How an image gets its grade](grades.md) · [The calculation as a program](../codes/review_array_tracks.py) · [Print this page](../pdfs/guides/combined-arrays.pdf)

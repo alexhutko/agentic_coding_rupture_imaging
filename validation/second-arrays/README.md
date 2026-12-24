@@ -60,7 +60,7 @@ This happened for the 2021 M8.2 Chignik earthquake. Southern California set the 
 
 ## What this does not show
 
-- The main arrays come from the present catalog. Except for Chignik, those images were made before the downloads of December 9 and 10.
+- The main arrays come from the catalog as it was on December 10, 2026. Except for Chignik, those images were made before the downloads of December 9 and 10. The catalog images were made again on December 11.
 - Agreement between arrays does not prove that a source is real. All arrays share the same origin time and Earth model.
 - Two arrays in the same direction are not independent views of the rupture. Combined images should not count them as two.
 

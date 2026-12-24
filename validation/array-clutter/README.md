@@ -10,4 +10,4 @@
 
 **Small earthquakes have smaller maps,** so the same smearing fills a larger share. Typical clutter is 19% for M7.0 to 7.2, and 4% for M8.3 and larger.
 
-The images now in the catalog were made on December 6, before this rule.
+*The figure and the numbers on this page describe the images of December 6, 2026, on which the rule was chosen. The images now in the catalog were made on December 11 with this rule.*
