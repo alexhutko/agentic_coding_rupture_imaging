@@ -68,16 +68,16 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-24 18:40:00 UTC | 2026-12-24 10:40:00 PST
+RUPTURE IMAGING   2026-12-24 18:50:00 UTC | 2026-12-24 10:50:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $423.05 cumulative for 1177.4 M tokens | since 2026-12-08 |
+Claude, at API prices  $425.07 cumulative for 1182.8 M tokens | since 2026-12-08 |
                        Opus 5.5 and Opus 5.6 | 40 replies without a known price are
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | xhigh (Opus
-Phase                  Whole-catalog test of the agreement test and the new dot rule
-                       for BP and CS (investigator decision of December 11).
+Phase                  Every page and program is being read again for clarity and
+                       honesty, and disk use is being reduced (December 24).
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
@@ -85,8 +85,8 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies |
                        rebuilt edition
 Current constraint     Rule changes wait for the investigator's decisions
-                       (Current_sticking_points.md, 11 December). Each is prepared on
-                       its own branch and worktree.
+                       (Current_sticking_points.md). Each is prepared on its own
+                       branch and worktree.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)

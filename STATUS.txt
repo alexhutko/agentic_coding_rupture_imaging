@@ -1,28 +1,28 @@
-RUPTURE IMAGING   2026-12-24 18:40:00 UTC | 2026-12-24 10:40:00 PST
+RUPTURE IMAGING   2026-12-24 18:50:00 UTC | 2026-12-24 10:50:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $423.05 cumulative for 1177.4 M tokens | since 2026-12-08 |
+Claude, at API prices  $425.07 cumulative for 1182.8 M tokens | since 2026-12-08 |
                        Opus 5.5 and Opus 5.6 | 40 replies without a known price are
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | xhigh (Opus
-                       5.6) 0.56 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 98% | weekly 31% | read 2026-12-24 18:39 UTC (10:39 PST)
-Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.32 h |
+                       5.6) 0.61 h | medium (Haiku 5.5) 0.09 h
+Claude current limits: 5-hour 99% | weekly 32% | read 2026-12-24 18:48 UTC (10:48 PST)
+Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.47 h |
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1266.8747 core-h | now 0.3 busy | peak 63.2 | cap 50
+Local CPU              1266.9111 core-h | now 0.5 busy | peak 63.2 | cap 50
 CPU allocation         14 reserved (14 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           382.87 GB | cap 600 GB
+Project disk           377.89 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
 
-Phase                  Whole-catalog test of the agreement test and the new dot rule
-                       for BP and CS (investigator decision of December 11).
+Phase                  Every page and program is being read again for clarity and
+                       honesty, and disk use is being reduced (December 24).
 Catalog                401 events = 9 original references + 2 additional comparisons +
                        390 catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -39,13 +39,13 @@ Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     Rule changes wait for the investigator's decisions
-                       (Current_sticking_points.md, 11 December). Each is prepared on
-                       its own branch and worktree.
-Questions for operator  1) Clutter below M7.5 on the drawn map? 2) Stricter limits for
-                       a short distance range? 3) The deconvolution as a standard
-                       result? 4) The W-phase source free below M7.5? 5) The
-                       rupture-speed rule and the new event-page layout? |
-                       Current_sticking_points.md
+                       (Current_sticking_points.md). Each is prepared on its own
+                       branch and worktree.
+Questions for operator  1) New dot rule and agreement test for CS, agreement test only
+                       for BP and MUSIC? 2) Ignore far CS dots of the best array too?
+                       3) The new event-page layout and the rupture-speed rule? 4)
+                       Strict or looser rule for supershear segments? 5) Image two
+                       overlapping earthquakes together? | Current_sticking_points.md
 Catalog images of December 11 published for all 401 earthquakes, with the new
                        stations, the core matching rule and the grades.
 Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
@@ -72,19 +72,19 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2026-12-24 18:40 UTC
-Active time            10.53 h, of which 3.14 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2026-12-24 18:45 UTC
+Active time            10.57 h, of which 3.15 h thinking (running commands not
             included)
-Cost at API prices     $423.17 for 1177.6 million tokens (input 0.01 M, output 3.57 M,
-            cache read 1158.22 M, cache write 15.82 M), at published prices
-Commands run           3,329
-5-hour limit           98% used now | highest 100% | 2.7 h above 80% since 2026-12-10
-Weekly limit           31% used now | highest 89% | 2.0 h above 50% since 2026-12-10
+Cost at API prices     $425.07 for 1182.8 million tokens (input 0.01 M, output 3.59 M,
+            cache read 1163.36 M, cache write 15.88 M), at published prices
+Commands run           3,359
+5-hour limit           99% used now | highest 100% | 2.9 h above 80% since 2026-12-10
+Weekly limit           32% used now | highest 89% | 2.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / xhigh              5.82            1.81             $250.01    1,972
 opus-5-5 / high               4.05            1.13             $142.03    1,071
-opus-5-6 / xhigh              0.57            0.17              $31.14      135
+opus-5-6 / xhigh              0.61            0.18              $33.03      155
 haiku-5-5 / medium            0.09            0.04            no price       40
 
 What Claude did (newest first)
