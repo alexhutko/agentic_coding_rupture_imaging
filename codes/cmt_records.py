@@ -1,7 +1,7 @@
-"""Turn three-component long-period records into displacement in metres.
+"""Turn three-component long-period records into displacement in meters.
 
 Use one location code per station and read the recorded channel orientations.
-Keep absolute displacement in metres. The inversion uses these amplitudes to
+Keep absolute displacement in meters. The inversion uses these amplitudes to
 estimate seismic moment and relative amplitudes between stations.
 """
 

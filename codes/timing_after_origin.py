@@ -159,7 +159,7 @@ The USGS location starts everything. It came out {u.first_origin_min.median():.0
 
 ## How the parts were measured
 
-- **Download:** {n_down} earthquakes, downloaded again from nothing in December 2026, from 16 data centers. Time spent waiting for other earthquakes in the queue is left out. W-phase and multi-CMT records are one request to EarthScope for about 50 stations.
+- **Download:** {n_down} earthquakes, downloaded again from nothing in December 2026. Together they asked 20 data centers. Time spent waiting for other earthquakes in the queue is left out. W-phase and multi-CMT records are one request to EarthScope for about 50 stations.
 - **Calculate and draw:** {n_calc} earthquakes chosen at random. BP, MUSIC and CS used 8 processor cores, for all arrays, with all maps and movies. W phase and multi-CMT used one core. Green functions were on disk: a new depth adds 1 to 3 minutes.
 - **Records reach the centers:** {ARCHIVE:.0f} minutes are allowed. The next table shows why.
 

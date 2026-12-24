@@ -75,7 +75,7 @@ def earth_model():
 
 
 def parameters(centroid_depth, tensor, stations, make_spectra, name):
-    """Displacement in metres for a one-second source. Station coordinates are geocentric."""
+    """Displacement in meters for a one-second source. Station coordinates are geocentric."""
     dt, end, fmax = 4.0, 5100.0, 0.025
     lines = [
         "0",

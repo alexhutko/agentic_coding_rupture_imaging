@@ -2,7 +2,7 @@
 
 Each calibration earthquake is imaged on its observed first P using mainshock
 station statics. Hold one entire earthquake out before fitting any correction or
-identifying a suspect calibration location. All distances are horizontal kilometres.
+identifying a suspect calibration location. All distances are horizontal kilometers.
 """
 
 import argparse

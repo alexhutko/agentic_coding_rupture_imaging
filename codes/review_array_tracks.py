@@ -176,7 +176,7 @@ def event_velocity(out, event, arrays):
 
 
 def weighted_median_position(points, weights):
-    """Geometric median in kilometres, with the same weights on east and north."""
+    """Geometric median in kilometers, with the same weights on east and north."""
     if len(points) == 2 and np.isclose(weights[0], weights[1]):
         return np.mean(points, axis=0)
     x = np.average(points, axis=0, weights=weights)

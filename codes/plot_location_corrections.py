@@ -92,7 +92,7 @@ def map_field(axis, event, apparent, catalog, half_width, folder, method):
         ),
         output,
     )
-    # Thin the arrows for print only. Their lengths on the map are in kilometres.
+    # Thin the arrows for print only. Their lengths on the map are in kilometers.
     stride = max(2, int(np.ceil(len(x) / 14)))
     visible = np.zeros_like(east, dtype=bool)
     visible[::stride, ::stride] = True

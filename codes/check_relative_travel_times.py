@@ -64,7 +64,7 @@ def main(cache, out):
                     v = (delays(p, tables[1]) - base - true)[valid]
                     return v - v.mean()
 
-                # Numerical derivatives use kilometre-scale perturbations because
+                # Numerical derivatives use kilometer-scale perturbations because
                 # the imaging solver stores differential travel times as float32.
                 def jac(p):
                     return np.column_stack(

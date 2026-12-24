@@ -31,7 +31,7 @@ def plot(repo):
     travel = bp_stack.tt_table(depth)
     locations = np.arange(-406.0, 407.0, 4.0)
     x, y = np.meshgrid(locations, locations)
-    # Match the east/north axes of the full comparison. Four-kilometre spacing
+    # Match the east/north axes of the full comparison. Four-kilometer spacing
     # samples the continuous response for plotting; the original images use 2 km.
     lat = lat0 + y.ravel() / 111.195
     lon = lon0 + x.ravel() / (111.195 * np.cos(np.radians(lat0)))

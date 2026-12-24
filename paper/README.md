@@ -1,36 +1,67 @@
-# Which features of rupture propagation survive a change of imaging method?
+# Do different imaging methods show the same rupture?
 
-## Abstract
+*Summary of the results on six well-studied earthquakes. It is a working draft, written by AI and directed by the investigator. It has not been reviewed or submitted.*
 
-This paper compares third-root backprojection, MUSIC and compressive sensing on two arrays for each of six large earthquakes. Independent long-period moment tensors place those P-wave observations in the context of moment release. It measures the path, extent and apparent velocity of coherent P radiation. A common-band run holds the P seismograms and station shifts fixed. A second run permits a published or array-specific band for each method. Both use the same hypocenter, map limits and source clock. Wenchuan shows northeastward migration on both arrays. At Wharton Basin the arrays resolve different portions of a multifault rupture. At Tohoku the strongest MUSIC signal occurs early, long before the maximum BP power on the same stations. These examples show why the time or position of one maximum is an inadequate measure of agreement. [Six-earthquake results](comparisons/README.md) · [Three-method images](../validation/compressive-sensing/README.md)
+## Short answer
+
+Three methods were compared: third-root backprojection (BP), MUSIC and compressive sensing (CS). Each imaged six large earthquakes from two arrays.
+
+- **The direction of the rupture is the most reliable result.** At Wenchuan, both arrays and all three methods show it moving northeast.
+- **Different arrays can see different parts of a rupture.** At Wharton Basin, where several faults broke, Europe and Australia do.
+- **The time of the strongest peak is not reliable.** At Tohoku, MUSIC is strongest early, long before BP is, with the same stations.
+
+So one maximum, in time or in place, is a poor way to compare two images. The whole path is a better one. [Results for the six earthquakes](comparisons/README.md) · [Images from the three methods](../validation/compressive-sensing/README.md)
 
 ![BP, MUSIC and CS rupture migration on twelve arrays with the global centroid times](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.png)
 
-**Figure 1.** Rupture migration on two arrays for each of six earthquakes, using the full catalog settings. Third-root BP, MUSIC and CS use identical stations on a 2 km grid at 1 s intervals. Each point locates the center of an isolated half-height lobe along the indicated azimuth. Black ticks give the long-period centroid times. [Vector figure](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf) · [Station counts, passbands and source tracks](comparisons/figure1_arrays.tsv) · [Reference-event comparisons](comparisons/README.md)
+**Figure 1.** Distance along the rupture against time, for two arrays and six earthquakes. The three methods use the same stations, a map with points every 2 km, and one map per second. Each point is the center of a single, isolated bright patch. Black ticks: times of the long-period sources (multi-CMT). [Print version](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf) · [Station counts, frequency bands and positions](comparisons/figure1_arrays.tsv) · [Each earthquake](comparisons/README.md)
 
-## Paths, extents and speeds
+## How the comparison was made
 
-**2008-05-12 Wenchuan.** At the 53 times resolved by both methods on both arrays, Europe (N=634) spans 133 km for BP and 137 km for MUSIC and Alaska (N=101) spans 152 km for BP and 148 km for MUSIC. The three-method Alaska comparison (N=102, 0.2–0.6 Hz) gives 2.81 / 2.65 / 2.69 km/s in BP / MUSIC / CS order. [Same-time comparisons](comparisons/Wenchuan/README.md) · [Passband dependence](../validation/compressive-sensing/events/Wenchuan/README.md)
+- **Same input.** Within an array, all three methods use the same seismograms, time shifts, hypocenter and map.
+- **Two choices of frequency band.** One run uses the same band for all methods. A second run gives each method the band that suits it, or the band of a published study.
+- **An independent view.** Multiple centroid moment tensors (multi-CMT) from long-period waves show where and when the moment was released.
 
-**2015-09-16 Illapel and 2015-04-25 Gorkha.** Illapel’s North American array has 690 stations at 0.08–0.5 Hz. At 53 shared times from 13 to 99 s, the northwestward speeds are 2.09 / 1.43 / 1.02 km/s in BP / MUSIC / CS order. Yin, Denolle and Yao reported 1–1.5 km/s in this band. At Gorkha the European array (N=361) resolves east-southeastward propagation. The Alaskan aperture gives a weaker constraint on speed. [Illapel](../validation/compressive-sensing/events/Illapel/README.md) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265) · [Gorkha](comparisons/Gorkha/README.md)
+## Path, length and speed
 
-**2011-03-11 Tohoku.** Europe and North America both image northward and southward radiation. The low-frequency and high-frequency P waves have different source-time histories. MUSIC measures coherence in a moving window. A large early peak does not by itself establish a large early release of moment. [Timing test](../validation/music-timing/README.md) · [Source maps](../validation/compressive-sensing/events/Tohoku/README.md)
+**Wenchuan, 12 May 2008.** The sources stretch over nearly the same distance from both arrays, at the 53 seconds that both methods resolve on both:
 
-**2012-04-11 Wharton Basin and 2010-02-27 Maule.** At Wharton the Australian and European stations image bursts separated by gaps. At Maule both arrays image an extended source. A line through those bursts cannot determine the timing of a fault jump. [Wharton maps](comparisons/Wharton/README.md) · [Meng et al. (2012)](https://doi.org/10.1126/science.1224030) · [Maule maps](comparisons/Maule/README.md)
+| Array | Stations | BP | MUSIC |
+|---|---:|---:|---:|
+| Europe | 634 | 133 km | 137 km |
+| Alaska | 101 | 152 km | 148 km |
 
-## Moment release and rupture extent
+With all three methods on 102 stations in Alaska at 0.2–0.6 Hz, the speed is 2.81 km/s for BP, 2.65 for MUSIC and 2.69 for CS. [Comparison at the same seconds](comparisons/Wenchuan/README.md) · [Effect of the frequency band](../validation/compressive-sensing/events/Wenchuan/README.md)
 
-At Wharton the W-phase model favors an early and a late centroid 63 s apart. Duputel et al. found 70 s. The separation here is 303 km against their 209 km, and the late centroid here moves 143 km when the stations change. Agreement in time and direction supports two episodes. A speed calculated from these centroids would depend strongly on the stations. At Tohoku the main centroid is at 60 s, between the early MUSIC maximum and the later BP maximum. In a search through five sources the two later centroids move 251 and 579 km on separate stations. Their locations give little constraint on the rupture endpoint. [Wharton](comparisons/Wharton/README.md#four-methods) · [Duputel et al. (2012)](https://doi.org/10.1016/j.epsl.2012.07.017) · [Tohoku](comparisons/Tohoku/README.md#four-methods)
+**Illapel, 16 September 2015.** Here the methods disagree about the speed. From 690 stations in North America at 0.08–0.5 Hz, at 53 shared seconds from 13 to 99 s, the speed toward the northwest is 2.09 km/s for BP, 1.43 for MUSIC and 1.02 for CS. Yin, Denolle and Yao reported 1–1.5 km/s in this band. [Illapel](../validation/compressive-sensing/events/Illapel/README.md) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
-## Station selection and interpretation
+**Gorkha, 25 April 2015.** The European array (361 stations) shows the rupture moving east-southeast. The array in Alaska says less about the speed. [Gorkha](comparisons/Gorkha/README.md)
 
-An apparent change in rupture length can arise when a weak late pulse falls below a plotting threshold or when station weights favor a competing lobe. This repository publishes the signed first-P correlations, isolated and competing maxima, maps under a common color stretch, and contours at several levels. Changing the stretch can make a burst easier to see. It cannot move the underlying maximum or recover a burst absent from the image. These six cases do not establish that station selection explains most published disagreements. A comparison with independently chosen station sets is needed to quantify that fraction. [Station-treatment movies](../validation/station-treatments/README.md) · [Supporting information](supporting-information.md)
+**Tohoku, 11 March 2011.** Europe and North America both show sources to the north and to the south. Low and high frequencies are strong at different times. MUSIC measures how well the stations agree, so a large early peak does not mean that much moment was released early. [Timing test](../validation/music-timing/README.md) · [Maps](../validation/compressive-sensing/events/Tohoku/README.md)
 
-The three P-wave methods use iasp91. Multi-CMT uses PREM. A constant translation drops out of the relative paths. An error in a travel-time gradient can affect path length and velocity. Nearby earthquakes with independent locations give a way to test that distortion. Imaging P-wave radiation alone gives no conversion to metres of slip or seismic moment. [Withheld-earthquake calibration](../validation/sebp/README.md) · [Model sensitivity](comparisons/relative_travel_times.tsv) · [Print manuscript](../pdfs/paper/README.pdf)
+**Wharton Basin, 11 April 2012, and Maule, 27 February 2010.** At Wharton, both arrays show bursts with gaps between them. A straight line through the bursts does not tell when the rupture jumped to another fault. At Maule, both arrays show a long source. [Wharton](comparisons/Wharton/README.md) · [Meng et al. (2012)](https://doi.org/10.1126/science.1224030) · [Maule](comparisons/Maule/README.md)
 
-## Catalog coverage
+## Compared with the moment release
 
-All 401 catalog earthquakes have a native BP and a matched-method outcome. The first catalog, with BP alone, imaged 395 earthquakes. The current catalog, with third-root BP, MUSIC and CS, imaged 398 on 2,826 arrays. The other three had too few usable stations. The three P methods share station lists, time shifts and a 2 km source grid. Nearby calibration earthquakes supported slowness corrections on 9 arrays from 7 mainshocks. The six reference comparisons also include long-period centroid moment tensors. [Matched catalog](../catalog_comparisons/README.md) · [Standalone BP](../catalog_results/README.md) · [Four-method comparisons](comparisons/README.md)
+| Earthquake | Long-period result | How sure? |
+|---|---|---|
+| Wharton Basin | An early source with 77% of the moment, and a late one 90 s later and 240 km farther west. Duputel et al. found 70 s and 209 km. | Grade A. Both studies find two episodes in the same direction. The first method of this project gave 63 s and 303 km, so a speed from these two points would not be reliable. |
+| Tohoku | One source, at 60 s. In North America, MUSIC peaks at 6 s and BP at 91 s. | Grade A. Long waves do not show more than one source. In a test with five, the two latest moved by 251 and 579 km when the stations changed. |
+
+[How multi-CMT works, and its grades](../guides/multi-cmt.md) · [Test of the first method](../validation/multi-cmt/README.md) · [Wharton, four methods](comparisons/Wharton/README.md#four-methods) · [Duputel et al. (2012)](https://doi.org/10.1016/j.epsl.2012.07.017) · [Tohoku, four methods](comparisons/Tohoku/README.md#four-methods)
+
+## What can go wrong
+
+- **The choice of stations and of the plotting threshold.** A weak late pulse can fall below the threshold, or the station weights can favor another peak. Then the rupture looks shorter or longer. These six earthquakes do not show how often this explains differences between published studies. That needs station sets chosen independently. [Movies with different station choices](../validation/station-treatments/README.md)
+- **The color scale.** It can make a burst easier to see. It cannot move a peak, or bring back a burst that is not in the image. All values and rejected peaks are published with the maps.
+- **The Earth model.** The P-wave methods use iasp91, and multi-CMT uses PREM. An error that is the same everywhere drops out of the relative paths. An error that changes across the source region changes the length and the speed. Nearby earthquakes with known positions can test this. [Test with nearby earthquakes](../validation/sebp/README.md) · [Test with another Earth model](comparisons/relative_travel_times.tsv)
+- **P waves are not slip.** An image of P waves alone cannot be turned into meters of slip or into moment.
+
+[Methods in detail](supporting-information.md) · [Print this page](../pdfs/paper/README.pdf)
+
+## The whole catalog
+
+All 401 earthquakes were processed. The first catalog, with BP alone, imaged 395 earthquakes. The current catalog, with third-root BP, MUSIC and CS, imaged 398 on 2,826 arrays. The other three had too few usable stations. Nearby earthquakes supported slowness corrections on 9 arrays from 7 mainshocks. [Catalog with three methods](../catalog_comparisons/README.md) · [BP alone](../catalog_results/README.md) · [Six earthquakes with four methods](comparisons/README.md)
 
 ## AI effort and cost
 

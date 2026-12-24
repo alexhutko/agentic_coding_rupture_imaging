@@ -33,7 +33,7 @@ The new prediction used 10 stations. [New-station errors](new_station_prediction
 
 ## Data and reproduction
 
-[Three-component displacement](Sumatra_displacement.npz) · [Channel IDs, UTC windows and sensor orientations](Sumatra_displacement_channels.tsv) · [Raw waveform and response checksums](Sumatra_displacement_inputs.tsv) · [New station data](Sumatra_new_stations_displacement.npz) · [New station channels](Sumatra_new_stations_displacement_channels.tsv) · [Run settings](settings.tsv). The compact NumPy files contain observed displacement in metres, time in seconds after origin, station coordinates and PREM P arrivals. The separate test files contain the same fields.
+[Three-component displacement](Sumatra_displacement.npz) · [Channel IDs, UTC windows and sensor orientations](Sumatra_displacement_channels.tsv) · [Raw waveform and response checksums](Sumatra_displacement_inputs.tsv) · [New station data](Sumatra_new_stations_displacement.npz) · [New station channels](Sumatra_new_stations_displacement_channels.tsv) · [Run settings](settings.tsv). The compact NumPy files contain observed displacement in meters, time in seconds after origin, station coordinates and PREM P arrivals. The separate test files contain the same fields.
 
 Fourier response and orientation were compared across overlapping StationXML epochs. The tables also identify incomplete records and conflicting instrument gains. [Channel response comparison](response_epochs.tsv) · [Original rejected records](Sumatra_displacement_excluded.tsv) · [New rejected records](Sumatra_new_stations_displacement_excluded.tsv)
 

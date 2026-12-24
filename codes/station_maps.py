@@ -3,7 +3,7 @@
 Use an azimuthal equidistant projection for a single regional footprint. Use
 a pole-centered view when high-latitude stations surround a pole, and Equal Earth
 for arrays spread across continents. Both axes have the same scale
-in projected kilometres, independent of the space left by the page layout.
+in projected kilometers, independent of the space left by the page layout.
 """
 
 from station_colors import STATION_CMAP

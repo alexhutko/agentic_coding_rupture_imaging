@@ -74,7 +74,7 @@ def tohoku(source):
         if clock[0] < native[0] or clock[-1] > native[-1]:
             raise ValueError(f"{tr.id} does not span the common record")
         waves.append(np.interp(clock, native, raw))
-    # Two-kilometre spacing in both directions around the archived onset and late pulse.
+    # Two-kilometer spacing in both directions around the archived onset and late pulse.
     dy = 2 / 111.195
     dx = dy / np.cos(np.radians(ev["lat"]))
     return {

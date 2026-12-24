@@ -341,7 +341,7 @@ class Fit:
 def optimize(fit, seed, duration, radius, maxiter):
     """Refine centroid locations and times; solve all moment tensors afresh at each trial."""
     seed = np.asarray(seed, dtype=float)
-    # Nondimensional coordinates balance kilometres and seconds in the search.
+    # Nondimensional coordinates balance kilometers and seconds in the search.
     scales = np.array([radius, radius, duration])
 
     def unpack(v):

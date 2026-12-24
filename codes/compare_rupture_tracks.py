@@ -410,7 +410,7 @@ def draw(root, plots):
             0.036,
             "Centroids of the interior 50% lobes. Each image is translated to its own centroid at the same early pulse (+).\n"
             "Shading outlines the half-height radiation patch at the indicated time. Gaps separate unsupported windows.\n"
-            "The lower panels project the tracks onto the indicated direction. Distances are kilometres on the source grid.",
+            "The lower panels project the tracks onto the indicated direction. Distances are kilometers on the source grid.",
             ha="left",
             fontsize=8,
             linespacing=1.45,
