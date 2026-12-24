@@ -320,7 +320,7 @@ def summarize(catalog, checks, out):
     lines = [
         "# W-phase moment magnitude",
         "",
-        "The W phase is a long-period wave that arrives soon after P. It gives a quick and stable estimate of the moment of a large earthquake. The program here fits one moment tensor, with no volume change, to ground displacement on three components. Kanamori and Rivera introduced the method, and Duputel and colleagues tested it on many large earthquakes. It was written for this project and uses the PREM Earth model and Wang's program QSSP. [Kanamori & Rivera (2008)](https://academic.oup.com/gji/article/175/1/222/717584) · [Duputel et al. (2012)](https://pubs.usgs.gov/publication/70045140) · [Wang et al., QSSP](https://doi.org/10.1093/gji/ggx259)",
+        "The W phase is a long-period wave that arrives soon after P. It gives a quick and stable estimate of the moment of a large earthquake. The program here fits one moment tensor, with no volume change, to ground displacement on three components. Kanamori and Rivera introduced the method, and Duputel and colleagues tested it on many large earthquakes. The program was written for this project and uses the PREM Earth model and Wang's program QSSP. [Kanamori & Rivera (2008)](https://academic.oup.com/gji/article/175/1/222/717584) · [Duputel et al. (2012)](https://pubs.usgs.gov/publication/70045140) · [Wang et al., QSSP](https://doi.org/10.1093/gji/ggx259)",
         "",
         "## Two passes",
         "",

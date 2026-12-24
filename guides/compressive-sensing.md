@@ -1,8 +1,10 @@
 # Image a rupture with compressive sensing
 
-Compressive sensing (CS) asks: **which small number of point sources, radiating together, best explains the P-wave spectra at all stations?** BP and MUSIC show a smooth patch of energy. CS shows a few separate points.
+Compressive sensing (CS) asks: **which small number of point sources, radiating together, best explains the P-wave spectra at all stations?** BP and MUSIC show a smooth patch. CS shows a few separate points.
 
 Run it together with BP and MUSIC on the same seismograms, and compare the direction, length and speed of the rupture.
+
+**Source.** Yao and colleagues (2011) introduced the method for the Tohoku earthquake, and Yin, Denolle and Yao (2018) developed it further. The program here follows Jiuxun Yin's MATLAB program CSBP, rewritten in Python. [Papers and programs](#credit)
 
 **One caution.** CS always returns points, even from poor data. A single point on one CS map is not enough evidence for a source. [How this is tested](#can-two-independent-station-sets-recover-the-same-source)
 

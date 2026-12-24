@@ -2,6 +2,8 @@
 
 MUSIC (multiple signal classification) finds where P waves came from using the **phase differences between stations**. For each second, it searches the map for the point whose predicted phase differences best match the observed ones.
 
+**Source.** The method is from Schmidt (1986), and Meng, Inbal and Ampuero (2011) applied it to teleseismic P waves. The program here follows the MATLAB program MUSICBP of Meng, Bao and Feng, rewritten in Python. [Papers and programs](#credit)
+
 **What it is good for.** MUSIC follows the path of a rupture and can separate sources that BP smears together.
 
 **What it cannot tell you.** The height of a MUSIC peak measures how well the phases agree. It does not measure slip, moment or radiated energy. At Tohoku, MUSIC is strongest for the earliest P waves, although BP power peaks much later. [Timing tests](../validation/music-timing/README.md)
