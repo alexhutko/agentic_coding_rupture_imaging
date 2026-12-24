@@ -3,7 +3,7 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-24 21:40:00 UTC | 2026-12-24 13:40:00 PST
+RUPTURE IMAGING   2026-12-24 21:50:00 UTC | 2026-12-24 13:50:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -12,16 +12,16 @@ Claude, at API prices  $434.20 cumulative for 1199.3 M tokens | since 2026-12-08
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | xhigh (Opus
                        5.6) 0.83 h | medium (Haiku 5.5) 0.09 h
-Claude current limits: 5-hour 8% | weekly 33% | read 2026-12-24 21:07 UTC (13:07 PST)
+Claude current limits: 5-hour 9% | weekly 33% | read 2026-12-24 21:41 UTC (13:41 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | xhigh 1.79 h |
                        recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1267.2480 core-h | now 0.0 busy | peak 63.2 | cap 50
+Local CPU              1267.2535 core-h | now 0.1 busy | peak 63.2 | cap 50
 CPU allocation         8 reserved (8 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
-Project disk           317.87 GB | cap 600 GB
+Project disk           315.48 GB | cap 600 GB
 Codex use through      2026-12-17 16:40:41 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
                        iteration max
@@ -83,7 +83,7 @@ Active time            10.79 h, of which 3.19 h thinking (running commands not
 Cost at API prices     $434.20 for 1199.3 million tokens (input 0.01 M, output 3.66 M,
             cache read 1179.14 M, cache write 16.45 M), at published prices
 Commands run           3,443
-5-hour limit           8% used now | highest 100% | 3.2 h above 80% since 2026-12-10
+5-hour limit           9% used now | highest 100% | 3.2 h above 80% since 2026-12-10
 Weekly limit           33% used now | highest 89% | 2.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
