@@ -22,6 +22,7 @@ from download_queue import (
     ROUTE_READ_TIMEOUT,
 )
 import fcntl
+import gzip
 import hashlib
 import json
 import os
@@ -75,6 +76,29 @@ def atomic(path, data):
             os.replace(tmp.name, path)
         finally:
             Path(tmp.name).unlink(missing_ok=True)
+
+
+def read_reply(path):
+    """One stored reply of a data center, or None if it is not on disk.
+
+    Station responses and lists are text and are kept packed (NAME.bin.gz, about 7% of the size).
+    Seismograms are already compressed by the data center and are kept as they came (NAME.bin).
+    """
+    for name, unpack in ((path, bytes), (path.with_name(path.name + ".gz"), gzip.decompress)):
+        try:
+            return unpack(name.read_bytes())
+        except FileNotFoundError:
+            continue
+    return None
+
+
+def store_reply(path, data):
+    """Keep one reply on disk: text packed, seismograms as they came."""
+    record = data[:6].isdigit()   # a miniSEED record starts with a six-digit sequence number
+    if record:
+        atomic(path, data)
+    else:
+        atomic(path.with_name(path.name + ".gz"), gzip.compress(data, 6, mtime=0))
 
 
 @contextmanager
@@ -529,26 +553,24 @@ class Cache:
             if prior and prior["bytes"] == 0:
                 self.inputs[key] = prior
                 return b""
-            if not path.exists() and self.offline:
+            data = read_reply(path)
+            if data is None and self.offline:
                 self.missing.add(key)
                 raise FileNotFoundError(f"Missing cached {kind} from {provider}: {key}")
-            if path.exists():
-                data = path.read_bytes()
-            else:
+            if data is None:
                 self.verify_earthscope()
                 if provider in self.unavailable:
                     raise DownloadStopped(self.unavailable[provider])
                 # Only identical uncached requests serialize. The lock file is permanent;
                 # unlinking a held file could admit a second writer to the same key.
                 with self.key_lock(key):
-                    if path.exists():
-                        data = path.read_bytes()
-                    else:
+                    data = read_reply(path)
+                    if data is None:
                         data = self.download(
                             url, params, body, kind, optional, provider
                         )
                         if data:
-                            atomic(path, data)
+                            store_reply(path, data)
             digest = hashlib.sha256(data).hexdigest()
             if prior and prior["sha256"] != digest:
                 self.missing.add(key)

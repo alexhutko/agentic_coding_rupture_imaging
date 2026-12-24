@@ -414,3 +414,28 @@ class NetworkTimeTests(unittest.TestCase):
             self.run_.check("koeri")
         self.assertEqual(self.run_.errors, {})
         self.assertIn("koeri: certificate", self.run_.receipt()["configuration_errors"])
+
+    def test_stored_replies(self):
+        """Text is stored packed, seismograms as they came, and both read back exactly without a request."""
+        import hashlib
+        import json
+
+        url = "http://not-a-data-center.invalid/query"
+        replies = {
+            "response": b'<?xml version="1.0"?><FDSNStationXML>' + b"<Pole>1.0</Pole>" * 500,
+            "seismogram": b"000001D " + bytes(range(256)) * 4,
+        }
+        cache = federated.Cache(self.folder / "cache", offline=True, event="stored", run=self.run_)
+        for body, data in replies.items():
+            signature = json.dumps([url, None, body], sort_keys=True).encode()
+            path = cache.root / (hashlib.sha256(signature).hexdigest() + ".bin")
+            federated.store_reply(path, data)
+            packed = path.with_name(path.name + ".gz")
+            self.assertEqual((path.exists(), packed.exists()), (body == "seismogram", body == "response"))
+            self.assertEqual(cache.fetch(url, body=body, kind="waveform"), data)
+            # A text reply that was stored before December 24, 2026 is not packed. It must still be read.
+            packed.unlink(missing_ok=True)
+            path.write_bytes(data)
+            self.assertEqual(cache.fetch(url, body=body, kind="waveform"), data)
+        with self.assertRaises(FileNotFoundError):
+            cache.fetch(url, body="never asked", kind="waveform")
