@@ -175,6 +175,8 @@ The full record is in `data/backprojection/<earthquake>/`:
 | `acquisition_passes.tsv` | The same totals for each round |
 | `download_requests.tsv` | Every request: data center, number of stations, size and time taken |
 
+Every answer of a data center is also kept as it came, in `data/restart/fdsn`, so that nothing has to be asked for twice. Station lists and instrument responses are packed there (`.gz`), which takes about 7% of the space. The programs read them directly.
+
 The totals in `acquisition.tsv` count each candidate station once:
 
 | Name in the file | Meaning |

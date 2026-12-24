@@ -58,7 +58,7 @@ On 2,379 real arrays it gave 27 dots per array that arrays in other directions c
 
 Each station has the weight **1/(1 + N)**, where N is the number of other accepted stations within 250 km. A lone station counts fully, and a station in a dense cluster counts for less. The weights are then scaled to add up to 1.
 
-For example, the Mandalay image from Europe uses 663 stations. WM.AVE has no neighbors and carries 4.36% of the total weight. FR.OGCN has 156 neighbors and carries 0.028%. The median station has 67 neighbors. [The calculation](../codes/bp_stack.py#L248-L259)
+For example, the Mandalay image from Europe uses 663 stations. WM.AVE has no neighbors and carries 4.36% of the total weight. FR.OGCN has 156 neighbors and carries 0.028%. The median station has 67 neighbors. [The calculation, function station_weights](../codes/bp_stack.py)
 
 Other programs do this differently. EarthScope's BP lowers the weight of clusters using both distance and azimuth. MUSIC, as published, weights all stations equally. You can use either kind of weight with either method. [EarthScope's weights](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/lib/back_projection_lib.py#L357-L412) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Maps with each choice](../validation/station-treatments/README.md#station-weights) · [Equations](../paper/supporting-information.md#station-influence)
 
@@ -108,7 +108,7 @@ python codes/run_rupture_imaging.py --method compare --example --preset full --b
 
 ## Source grid
 
-The map points are 2 km apart, at the catalog depth of the earthquake. All arrays for one earthquake use the same points. **The grid spacing is not the resolution.** The point-source response gives that. For Mandalay seen from Europe it is about 109 × 77 km wide at half power. [Grid calculation](../codes/bp_stack.py#L135-L165) · [Mandalay point-source result](../validation/station-spacing/README.md)
+The map points are 2 km apart, at the catalog depth of the earthquake. All arrays for one earthquake use the same points. **The grid spacing is not the resolution.** The point-source response gives that. For Mandalay seen from Europe it is about 109 × 77 km wide at half power. [Grid calculation, function make_grid](../codes/bp_stack.py) · [Mandalay point-source result](../validation/station-spacing/README.md)
 
 The magnitude sets the size of the map. Values in between are interpolated:
 
@@ -122,7 +122,7 @@ The magnitude sets the size of the map. Values in between are interpolated:
 | 8.8 | 525 | 1,052 |
 | 9.2 | 675 | 1,352 |
 
-The M9.1 Sumatra–Andaman map is larger toward the north. It reaches 480 km west, 280 km east, 240 km south and 1,320 km north of the epicenter. [How the size is set](../codes/bp_params.py#L162-L192) · [Sumatra–Andaman map](../codes/bp_params.py#L249-L265)
+The M9.1 Sumatra–Andaman map is larger toward the north. It reaches 480 km west, 280 km east, 240 km south and 1,320 km north of the epicenter. [How the size is set, function scale_by_magnitude](../codes/bp_params.py) · [Four earthquakes with longer maps](special-cases.md)
 
 ## Image sampling and beam power
 
