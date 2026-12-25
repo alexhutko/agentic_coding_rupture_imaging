@@ -6,7 +6,7 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-25 03:00:00 UTC | 2026-12-24 19:00:00 PST
+RUPTURE IMAGING   2026-12-25 03:10:00 UTC | 2026-12-24 19:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -16,7 +16,7 @@ Claude, at API prices  $503.76 cumulative for 1311.9 M tokens | since 2026-12-08
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
                        5.6) 2.17 h | xhigh (Opus 5.6) 0.93 h | medium (Haiku 5.5) 0.09
                        h
-Claude current limits: 5-hour 12% | weekly 46% | read 2026-12-25 03:00 UTC (19:00 PST)
+Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-25 03:07 UTC (19:07 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h |
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
@@ -88,7 +88,7 @@ Cost at API prices     $503.76 for 1311.9 million tokens (input 0.01 M, output 4
             cache read 1286.84 M, cache write 20.57 M), at published prices
 Commands run           4,143
 5-hour limit           12% used now | highest 100% | 3.7 h above 80% since 2026-12-10
-Weekly limit           46% used now | highest 89% | 2.0 h above 50% since 2026-12-10
+Weekly limit           0% used now | highest 89% | 2.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / xhigh              5.82            1.81             $250.01    1,972
