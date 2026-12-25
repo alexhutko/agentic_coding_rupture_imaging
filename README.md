@@ -68,11 +68,11 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-25 00:40:01 UTC | 2026-12-24 16:40:01 PST
+RUPTURE IMAGING   2026-12-25 00:50:00 UTC | 2026-12-24 16:50:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $468.48 cumulative for 1252.5 M tokens | since 2026-12-08 |
+Claude, at API prices  $473.18 cumulative for 1259.4 M tokens | since 2026-12-08 |
                        Opus 5.5 and Opus 5.6 | 40 replies without a known price are
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
