@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-25 09:00:00 UTC | 2026-12-25 01:00:00 PST
+RUPTURE IMAGING   2026-12-25 09:10:00 UTC | 2026-12-25 01:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -190,7 +190,7 @@ What Claude did (newest first)
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-25 09:00:00 UTC | 2026-12-25 01:00:00 PST
+RUPTURE IMAGING   2026-12-25 09:10:00 UTC | 2026-12-25 01:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -389,7 +389,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-25 09:00:00 UTC | 2026-12-25 01:00:00 PST
+RUPTURE IMAGING   2026-12-25 09:10:00 UTC | 2026-12-25 01:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -595,7 +595,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-25 09:00:00 UTC | 2026-12-25 01:00:00 PST
+RUPTURE IMAGING   2026-12-25 09:10:00 UTC | 2026-12-25 01:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
