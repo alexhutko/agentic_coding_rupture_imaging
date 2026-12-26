@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-26 21:10:00 UTC | 2026-12-26 13:10:00 PST
+RUPTURE IMAGING   2026-12-26 21:20:00 UTC | 2026-12-26 13:20:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -15,7 +15,7 @@ Claude, at API prices  $503.76 cumulative for 1311.9 M tokens | since 2026-12-08
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
                        5.6) 2.17 h | xhigh (Opus 5.6) 0.93 h | medium (Haiku 5.5) 0.09
                        h
-Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 18:06 UTC (10:06 PST)
+Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 21:10 UTC (13:10 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h |
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
@@ -190,7 +190,7 @@ What Claude did (newest first)
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-26 21:10:00 UTC | 2026-12-26 13:10:00 PST
+RUPTURE IMAGING   2026-12-26 21:20:00 UTC | 2026-12-26 13:20:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -200,7 +200,7 @@ Claude, at API prices  $503.76 cumulative for 1311.9 M tokens | since 2026-12-08
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
                        5.6) 2.17 h | xhigh (Opus 5.6) 0.93 h | medium (Haiku 5.5) 0.09
                        h
-Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 18:06 UTC (10:06 PST)
+Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 21:10 UTC (13:10 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h |
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
@@ -389,7 +389,7 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-26 21:10:00 UTC | 2026-12-26 13:10:00 PST
+RUPTURE IMAGING   2026-12-26 21:20:00 UTC | 2026-12-26 13:20:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -399,7 +399,7 @@ Claude, at API prices  $503.76 cumulative for 1311.9 M tokens | since 2026-12-08
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
                        5.6) 2.17 h | xhigh (Opus 5.6) 0.93 h | medium (Haiku 5.5) 0.09
                        h
-Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 18:06 UTC (10:06 PST)
+Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 21:10 UTC (13:10 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h |
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
@@ -595,7 +595,7 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-26 21:10:00 UTC | 2026-12-26 13:10:00 PST
+RUPTURE IMAGING   2026-12-26 21:20:00 UTC | 2026-12-26 13:20:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -605,7 +605,7 @@ Claude, at API prices  $503.76 cumulative for 1311.9 M tokens | since 2026-12-08
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
                        5.6) 2.17 h | xhigh (Opus 5.6) 0.93 h | medium (Haiku 5.5) 0.09
                        h
-Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 18:06 UTC (10:06 PST)
+Claude current limits: 5-hour 12% | weekly 0% | read 2026-12-26 21:10 UTC (13:10 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h |
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
