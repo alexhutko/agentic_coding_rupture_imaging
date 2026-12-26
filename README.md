@@ -68,7 +68,7 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Resources & Status
 
 ```text
-RUPTURE IMAGING   2026-12-26 16:00:00 UTC | 2026-12-26 08:00:00 PST
+RUPTURE IMAGING   2026-12-26 16:10:00 UTC | 2026-12-26 08:10:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
