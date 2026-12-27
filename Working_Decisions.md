@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-27 03:48 UTC · Waveform download limits
+
+<!-- matched-timeouts 2026-12-20 -->
+For the test week ending 2026-12-20, **2,191, 5,526 and 5,528** of 5,648 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. For individual minutes, doubling returned over 1% more stations in 6 of 6. Changes ranged from 185.3% to 566.8%. [Six minutes and station counts](validation/download-timeouts/README.md)
+
 ## 2026-12-24 · Download statistics: the row for stations without a waveform
 
 **The row "No data at any data center" on the earthquake pages is now "No FDSNWS waveforms available" (investigator decision).** The numbers do not change. The count includes stations that sent a record with gaps around the P wave, a short record, or one without an instrument response: 2.4% of these stations in two test downloads of December 10. [What each count means](guides/data-acquisition.md)
