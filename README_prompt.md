@@ -6,7 +6,7 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2027-01-02 21:50:00 UTC | 2027-01-02 13:50:00 PST
+RUPTURE IMAGING   2027-01-02 22:00:00 UTC | 2027-01-02 14:00:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -21,7 +21,7 @@ Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h 
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1342.6705 core-h | now 0.0 busy | peak 63.2 | cap 50
+Local CPU              1342.6709 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
