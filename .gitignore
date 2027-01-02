@@ -1,0 +1,11 @@
+env/
+external/
+data/
+results/
+logs/
+.status/
+site_settings.txt
+__pycache__/
+*.pyc
+*.part
+current_download_requests

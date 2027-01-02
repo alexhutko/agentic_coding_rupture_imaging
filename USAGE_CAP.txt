@@ -1,0 +1,6 @@
+# The most this project's programs may use at once on this computer. Edit the numbers at any time.
+# A blank value means no limit. Whatever they say, 20% of the computer's processors and memory stay
+# free for other users. GB are 10^9 bytes. DISK_GB counts data/ and results/.
+CPUS=24
+RAM_GB=64
+DISK_GB=200

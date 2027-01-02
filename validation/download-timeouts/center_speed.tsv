@@ -1,0 +1,20 @@
+center	waveform_requests_answered	waveform_requests_failed	failure_fraction	median_s_per_100_stations
+auspass.edu.au	1	0	0.000	78.83
+earthscope	94	11	0.105	30.02
+eida-france	5	0	0.000	3.81
+eida-sc3.infp.ro	2	0	0.000	18.81
+eida.bgr.de	3	0	0.000	33.67
+eida.ethz.ch	2	0	0.000	16.60
+eida.gein.noa.gr	3	0	0.000	40.68
+eida.geo.uib.no	2	0	0.000	8.69
+erde.geophysik.uni-muenchen.de	1	0	0.000	16.83
+fdsnws.sismologia.ign.es	2	0	0.000	5.45
+geofon	0	5	1.000	
+koeri	2	0	0.000	150.56
+seisrequest.iag.usp.br	1	0	0.000	19.68
+service.ncedc.org	3	0	0.000	0.37
+service.scedc.caltech.edu	9	0	0.000	17.22
+webservices.ingv.it	6	0	0.000	76.51
+ws.icgc.cat	1	0	0.000	10.28
+ws.ipgp.fr	1	0	0.000	27.12
+www.orfeus-eu.org	8	0	0.000	48.12
