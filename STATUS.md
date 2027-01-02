@@ -3,22 +3,22 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2027-01-02 05:30:00 UTC | 2027-01-01 21:30:00 PST
+RUPTURE IMAGING   2027-01-02 05:40:00 UTC | 2027-01-01 21:40:00 PST
 Codex dollars, est.    $924.28 cumulative for 1379.3 M tokens | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
-Claude, at API prices  $505.86 cumulative for 1314.6 M tokens | since 2026-12-08 |
+Claude, at API prices  $506.70 cumulative for 1315.8 M tokens | since 2026-12-08 |
                        Opus 5.5 and Opus 5.6 | 43 replies without a known price are
                        left out
 Claude time, est.      xhigh (Opus 5.5) 5.82 h | high (Opus 5.5) 4.05 h | max (Opus
-                       5.6) 2.17 h | xhigh (Opus 5.6) 0.96 h | medium (Haiku 5.5) 0.09
+                       5.6) 2.17 h | xhigh (Opus 5.6) 0.99 h | medium (Haiku 5.5) 0.09
                        h
 Claude current limits: 5-hour 12% | weekly 0% | read 2027-01-01 02:04 UTC (18:04 PST)
 Opus 5.5 and Opus 5.6, time above 80% of 5-hour limit: high 1.41 h | max 0.45 h |
                        xhigh 1.79 h | recorded since 2026-12-10
 Opus 5.5 and Opus 5.6, time above 50% of weekly limit: xhigh 1.99 h | recorded since
                        2026-12-10
-Local CPU              1342.6272 core-h | now 0.0 busy | peak 63.2 | cap 50
+Local CPU              1342.6277 core-h | now 0.0 busy | peak 63.2 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      173.13 GB | cap 500 GB
@@ -78,12 +78,12 @@ xhigh/standard                   4.50              109.76                 1,015
 
 WORK BY CLAUDE (Claude Code, Anthropic)
 
-Period                 2026-12-08 18:11 UTC to 2027-01-02 05:30 UTC
-Active time            13.09 h, of which 3.95 h thinking (running commands not
+Period                 2026-12-08 18:11 UTC to 2027-01-02 05:36 UTC
+Active time            13.13 h, of which 3.98 h thinking (running commands not
             included)
-Cost at API prices     $505.86 for 1314.6 million tokens (input 0.01 M, output 4.46 M,
-            cache read 1289.43 M, cache write 20.72 M), at published prices
-Commands run           4,170
+Cost at API prices     $506.70 for 1315.8 million tokens (input 0.01 M, output 4.47 M,
+            cache read 1290.57 M, cache write 20.77 M), at published prices
+Commands run           4,179
 5-hour limit           12% used now | highest 100% | 3.7 h above 80% since 2026-12-10
 Weekly limit           0% used now | highest 89% | 2.0 h above 50% since 2026-12-10
 
@@ -91,7 +91,7 @@ Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
 opus-5-5 / xhigh              5.82            1.81             $250.01    1,972
 opus-5-5 / high               4.05            1.13             $142.03    1,071
 opus-5-6 / max                2.17            0.72              $66.71      416
-opus-5-6 / xhigh              0.96            0.25              $47.11      273
+opus-5-6 / xhigh              0.99            0.27              $47.95      277
 haiku-5-5 / medium            0.09            0.04            no price       43
 
 What Claude did (newest first)
